@@ -446,6 +446,7 @@ function sectionHead(s) {
 
 function renderCatalog() {
   const root = document.getElementById("catalog");
+  if (!root) return;  // the English homepage (12-2026, tools/build_home.py) draws its shelf in HTML; home.js applies OFFER
   const combos = activeCombos();
   const comboSection = combos.length ? `
     <section class="section" id="combos">

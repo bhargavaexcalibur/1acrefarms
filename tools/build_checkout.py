@@ -275,7 +275,7 @@ HERO_SHOP = '<a href="#spices" class="btn btn-primary">Shop our packs</a>'
 
 def index_html(src, live):
     src = INDEX_CART_RE.sub("", src)
-    src = INDEX_VOICE_RE.sub("", src)  # "Order by voice on WhatsApp" in the hero: only while direct orders are open
+    src = INDEX_VOICE_RE.sub("", src)  # "Order by voice on WhatsApp" next to the header "Shop our packs" pill: only while direct orders are open
     if live:
         if src.count(HERO_SHOP) != 1:
             fail("index.html: the hero's 'Shop our packs' button not found exactly once")

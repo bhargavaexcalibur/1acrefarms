@@ -1252,6 +1252,7 @@ def main():
     import build_guides
     import build_i18n
     import build_checkout
+    import build_home
     facts = pack_facts()
     live = [p for p in PACKS if is_live(p)]
     check_mrps(live)
@@ -1274,6 +1275,7 @@ def main():
         stale = [f for f in ("index.html", "policies.html") if FSSAI_ECOM_LIC not in (ROOT / f).read_text(encoding="utf-8")]
         if stale:
             sys.exit(f"FSSAI_ECOM_LIC is set but not yet added by hand to {', '.join(stale)} (see the GRANT DAY comments)")
+    build_home.write()  # the English homepage from catalogue.json + app.js + marketplaces.json (before CART/VOICE/LANG go in)
     build_checkout.hand_written()  # app.js, styles.css, index.html, policies.html follow CHECKOUT_LIVE (after every check that
     # can stop the build, so a stopped build never leaves them half switched)
     for p in live:
@@ -1300,6 +1302,7 @@ def main():
     build_recipes.build(live)
     build_guides.build(live)
     build_i18n.build(live)  # adds the language menu + hreflang to every page above
+    build_home.check()  # claim words, MRPs = catalogue.json, slugs, licence, dark jaggery only, ids, files
     build_checkout.build(live)  # /checkout/: the page, its modules (lib/) and its strings (i18n/), hidden until live
     merchant_feed(live)  # /merchant-feed.xml for Google Merchant Center (free listings)
     # sitemap last: each URL's lastmod comes from its finished page (see lastmod())
