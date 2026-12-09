@@ -94,9 +94,9 @@
   <link rel="preload" as="image" href="/assets/home/p-hero-land.webp" media="(min-width: 760px)" fetchpriority="high" />
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <link rel="stylesheet" href="home.css" />
+  <link rel="stylesheet" href="home.css?v=08ecf4e1" />
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
-  <script src="home.js" defer></script>
+  <script src="home.js?v=c2acfd4a" defer></script>
   <!-- I18N:HEAD -->
   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MB6JX532"></script>
   <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());</script>
@@ -573,19 +573,24 @@
 
     <section class="kitchen" id="kitchen" aria-labelledby="kitchen-h">
       <div class="kitchen-in">
-        <div class="kitchen-reels">
-          <div class="vid kr" data-clips="dabba" data-phone-still><picture><source media="(min-width: 760px)" srcset="/assets/home/p-dabba-land.webp" width="1280" height="720" /><img class="poster" src="/assets/home/p-dabba-port.webp" alt="A steel masala dabba with its lid open" width="720" height="1280" loading="lazy" decoding="async" /></picture><video muted playsinline loop preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video></div>
-          <div class="vid kr kr-mid" data-clips="kitchenleaf"><picture><source media="(min-width: 760px)" srcset="/assets/home/p-kitchenleaf-land.webp" width="1280" height="720" /><img class="poster" src="/assets/home/p-kitchenleaf-port.webp" alt="A meal served on a banana leaf" width="720" height="1280" loading="lazy" decoding="async" /></picture><video muted playsinline loop preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video></div>
-          <div class="vid kr kr-diya" data-clips="diya" data-phone-still><picture><source media="(min-width: 760px)" srcset="/assets/home/p-diya-land.webp" width="1280" height="720" /><img class="poster" src="/assets/home/p-diya-port.webp" alt="A clay diya being lit" width="720" height="1280" loading="lazy" decoding="async" /></picture><video muted playsinline loop preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video></div>
-        </div>
+        <figure class="kitchen-hero">
+          <picture><source media="(min-width: 760px)" srcset="/assets/home/ammamma-fire-land.webp" width="1620" height="1080" /><img src="/assets/home/ammamma-fire-port.webp" alt="Hands feeding firewood into a clay stove under a steel pot, lit only by the fire" width="1200" height="960" loading="lazy" decoding="async" /></picture>
+          <span class="kh-fire" aria-hidden="true"></span>
+        </figure>
         <div class="kitchen-copy">
           <h2 class="kicker" id="kitchen-h">Ammamma&rsquo;s kitchen <span aria-hidden="true">&middot;</span> <span lang="te">అమ్మమ్మ వంటిల్లు</span></h2>
           <p class="kitchen-lines">
+            <span>The kattela poyyi, lit before dawn.</span>
             <span>The steel dabba on the shelf.</span>
             <span>A pinch of pasupu in the pappu.</span>
             <span>Bellam pongali on a banana leaf.</span>
             <span>A diya lit before we ate.</span>
           </p>
+          <div class="kitchen-reels">
+            <div class="vid kr"><img class="poster" src="/assets/home/t-dabba-np1.webp" alt="A steel masala dabba seen from above, its spice cups open, on a wooden table" width="480" height="600" loading="lazy" decoding="async" /></div>
+            <div class="vid kr" data-clips="kitchenleaf"><picture><source media="(min-width: 760px)" srcset="/assets/home/p-kitchenleaf-land.webp" width="1280" height="720" /><img class="poster" src="/assets/home/p-kitchenleaf-port.webp" alt="A meal served on a banana leaf" width="720" height="1280" loading="lazy" decoding="async" /></picture><video muted playsinline loop preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video></div>
+            <div class="vid kr kr-diya" data-clips="diya" data-phone-still><picture><source media="(min-width: 760px)" srcset="/assets/home/p-diya-land.webp" width="1280" height="720" /><img class="poster" src="/assets/home/p-diya-port.webp" alt="A clay diya being lit" width="720" height="1280" loading="lazy" decoding="async" /></picture><video muted playsinline loop preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video></div>
+          </div>
           <a class="kitchen-cta" href="#recipes">Cook it again <span aria-hidden="true">&darr;</span></a>
         </div>
       </div>

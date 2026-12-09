@@ -11,6 +11,7 @@ and I18N:BANNER, so this runs again on its own output without drift.
 
 tools/build_pages.py runs write() before build_checkout / build_i18n (they rewrite CART, VOICE, LANG and I18N:HEAD) and
 check() after. Run alone: python3 -I tools/build_home.py"""
+import hashlib
 import html
 import json
 import re
@@ -292,6 +293,12 @@ ON = ' class="is-on"'
 shots = "".join(f'<span{ON if i == 0 else ""}>{s}</span>' for i, s in enumerate(SHOTS))
 
 
+def ver(name):
+    """?v=<content hash> on home.css / home.js: a changed file gets a new URL, so browsers never keep a stale copy
+    (GitHub Pages sends max-age=600, and Safari kept the old home.css after the 09-12 sticky-map fix)."""
+    return hashlib.sha1((ROOT / name).read_bytes()).hexdigest()[:8]
+
+
 def render():
     check_offer()
     shelf = "\n".join(shelf_card(i, c) for i, c in enumerate(ORDER))
@@ -308,9 +315,9 @@ def render():
   <link rel="preload" as="image" href="{IMG}p-hero-land.webp" media="(min-width: 760px)" fetchpriority="high" />
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <link rel="stylesheet" href="home.css" />
+  <link rel="stylesheet" href="home.css?v={ver('home.css')}" />
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
-  <script src="home.js" defer></script>
+  <script src="home.js?v={ver('home.js')}" defer></script>
 {i18n_head}
 </head>
 <body class="m-home">
@@ -394,19 +401,24 @@ def render():
 
     <section class="kitchen" id="kitchen" aria-labelledby="kitchen-h">
       <div class="kitchen-in">
-        <div class="kitchen-reels">
-          {vid("dabba", "dabba", "A steel masala dabba with its lid open", cls="vid kr", extra=" data-phone-still")}
-          {vid("kitchenleaf", "kitchenleaf", "A meal served on a banana leaf", cls="vid kr kr-mid")}
-          {vid("diya", "diya", "A clay diya being lit", cls="vid kr kr-diya", extra=" data-phone-still")}
-        </div>
+        <figure class="kitchen-hero">
+          <picture><source media="(min-width: 760px)" srcset="{IMG}ammamma-fire-land.webp" width="1620" height="1080" /><img src="{IMG}ammamma-fire-port.webp" alt="Hands feeding firewood into a clay stove under a steel pot, lit only by the fire" width="1200" height="960" loading="lazy" decoding="async" /></picture>
+          <span class="kh-fire" aria-hidden="true"></span>
+        </figure>
         <div class="kitchen-copy">
           <h2 class="kicker" id="kitchen-h">Ammamma&rsquo;s kitchen <span aria-hidden="true">&middot;</span> <span lang="te">అమ్మమ్మ వంటిల్లు</span></h2>
           <p class="kitchen-lines">
+            <span>The kattela poyyi, lit before dawn.</span>
             <span>The steel dabba on the shelf.</span>
             <span>A pinch of pasupu in the pappu.</span>
             <span>Bellam pongali on a banana leaf.</span>
             <span>A diya lit before we ate.</span>
           </p>
+          <div class="kitchen-reels">
+            <div class="vid kr"><img class="poster" src="{IMG}t-dabba-np1.webp" alt="A steel masala dabba seen from above, its spice cups open, on a wooden table" width="480" height="600" loading="lazy" decoding="async" /></div>
+            {vid("kitchenleaf", "kitchenleaf", "A meal served on a banana leaf", cls="vid kr")}
+            {vid("diya", "diya", "A clay diya being lit", cls="vid kr kr-diya", extra=" data-phone-still")}
+          </div>
           <a class="kitchen-cta" href="#recipes">Cook it again <span aria-hidden="true">&darr;</span></a>
         </div>
       </div>
