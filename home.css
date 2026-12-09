@@ -479,7 +479,7 @@ a.is-added { pointer-events: none; }
   .pk-media { aspect-ratio: 7 / 8; }
   .pouch { bottom: 26px; height: 70%; }
   .swipe-only { display: none; }
-  .map-col { padding: 0; }
+  .map-col { padding: 0; align-self: stretch; }  /* full row height, so .map-sticky has room to stay pinned beside all 5 chapters */
   .places-in { max-width: 1280px; margin: 0 auto; padding: 96px var(--gutter); display: grid; grid-template-columns: minmax(340px, .8fr) 1.2fr; gap: 56px; align-items: start; }
   .map-sticky { position: sticky; top: calc(var(--hdr) + 24px); }
   .apmap-svg { max-height: calc(100vh - var(--hdr) - 300px); min-height: 280px; }
