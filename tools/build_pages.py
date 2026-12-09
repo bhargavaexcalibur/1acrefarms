@@ -74,7 +74,7 @@ FOOTER_ADDR = footer_addr()
 # "FSSAI Reg. No. (packing unit)". index.html and policies.html are hand-written: add it there by hand (see the
 # GRANT DAY comments in both); main() stops the build until both carry the number.
 FSSAI_REG = "20126161000590"
-FSSAI_ECOM_LIC = ""
+FSSAI_ECOM_LIC = "10126999000699"
 FSSAI_ECOM_LIC_LABEL = "FSSAI Lic. No."  # final wording is set on grant day
 # Owner's dated decision (Bhargava, 11-11-2026, typed to Shiva and confirmed to the SEO & Web session) to open direct
 # orders BEFORE the Central licence is granted (filing 14-11). It only lets CHECKOUT_LIVE = True build without
