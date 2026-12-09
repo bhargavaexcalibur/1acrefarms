@@ -80,7 +80,7 @@ FSSAI_ECOM_LIC_LABEL = "FSSAI Lic. No."  # final wording is set on grant day
 # orders BEFORE the Central licence is granted (filing 14-11). It only lets CHECKOUT_LIVE = True build without
 # FSSAI_ECOM_LIC; pages keep showing "FSSAI Reg. No. 20126161000590" alone until the licence number is set. The Worker
 # needs the same date in wrangler.toml [vars] PRE_GRANT_OWNER_GO. Empty it once the licence is granted and set.
-PRE_GRANT_OWNER_GO = "2026-11-11"
+PRE_GRANT_OWNER_GO = ""
 if PRE_GRANT_OWNER_GO and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", PRE_GRANT_OWNER_GO):
     sys.exit(f"PRE_GRANT_OWNER_GO must be empty or YYYY-MM-DD, not {PRE_GRANT_OWNER_GO!r}")
 if FSSAI_ECOM_LIC and not re.fullmatch(r"\d{14}", FSSAI_ECOM_LIC):
