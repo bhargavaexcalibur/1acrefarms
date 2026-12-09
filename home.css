@@ -567,3 +567,6 @@ a.is-added { pointer-events: none; }
   .js .ch-super span, .js .ch-fact { opacity: 1; transform: none; }
   .pl.is-on .pl-halo { opacity: .25; }
 }
+
+/* sections focused by in-page links (home.js 7): no focus ring for a mouse click */
+.m-home [tabindex="-1"]:focus:not(:focus-visible) { outline: none; }

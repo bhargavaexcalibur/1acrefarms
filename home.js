@@ -243,4 +243,40 @@
     card.addEventListener("focusin", on);
     card.addEventListener("focusout", function (e) { if (!card.contains(e.relatedTarget)) off(st); });
   });
+
+  /* ---------- 7. a refresh lands on the shop (Bhargava 09-12: "refreshing the site lands me on recipe instead of the packs").
+     In-page links scroll without writing #section into the address bar; a reload starts at the top, where the hero and the
+     7 packs are, instead of the browser restoring the old scroll spot or jumping to an old #section. A pack deep link
+     (/#cashew-kernels or /?p=CASH, from reels and the language pages) still rings that pack (section 5). ---------- */
+  var navEntry = (performance.getEntriesByType && performance.getEntriesByType("navigation")[0]) || {};
+  var isReload = navEntry.type === "reload" || (!!performance.navigation && performance.navigation.type === 1);
+  var packHash = function () {
+    var t = location.hash.length > 1 ? d.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
+    return !!(t && t.classList.contains("pk"));
+  };
+  var dropHash = function () {
+    if (location.hash && !packHash() && history.replaceState) history.replaceState(history.state, "", location.pathname + location.search);
+  };
+  if (isReload && !packHash() && !/[?&]p=/i.test(location.search)) {
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    dropHash();
+    window.scrollTo(0, 0);
+    window.addEventListener("load", function () { if (!touched) window.scrollTo(0, 0); }, { once: true });
+  } else {
+    window.addEventListener("load", function () { setTimeout(dropHash, 0); }, { once: true });  // /#story from another page: go there, then drop the hash
+  }
+  d.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var id = decodeURIComponent((a.getAttribute("href") || "").slice(1));
+    if (!id) return;
+    var smooth = reduce.matches ? "auto" : "smooth";
+    if (id === "top") { e.preventDefault(); window.scrollTo({ top: 0, behavior: smooth }); return; }
+    var t = d.getElementById(id);
+    if (!t) return;
+    e.preventDefault();
+    t.scrollIntoView({ behavior: smooth, block: "start" });
+    if (!/^(A|BUTTON|INPUT|SELECT|TEXTAREA|SUMMARY)$/.test(t.tagName) && !t.hasAttribute("tabindex")) t.setAttribute("tabindex", "-1");
+    try { t.focus({ preventScroll: true }); } catch (err) { /* old browsers */ }
+  });
 })();
