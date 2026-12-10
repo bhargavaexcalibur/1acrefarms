@@ -10650,6 +10650,31 @@
    "src": "front of the pack",
    "t": "পেকৰ সন্মুখৰ অংশ",
    "back": "Pack's front part"
+  },
+  "ui.offer_sankranti": {
+   "src": "Sankranti price",
+   "t": "সংক্ৰান্তিৰ দাম",
+   "back": "Sankranti's price"
+  },
+  "ui.prior_30": {
+   "src": "Lowest price in the last 30 days",
+   "t": "যোৱা 30 দিনৰ আটাইতকৈ কম দাম",
+   "back": "Lowest price of the past 30 days"
+  },
+  "ui.sankranti_bar": {
+   "src": "Sankranti prices on this website",
+   "t": "এই ৱেবছাইটত সংক্ৰান্তিৰ দাম",
+   "back": "Sankranti's price(s) on this website"
+  },
+  "ui.sankranti_order_by": {
+   "src": "Order by Wed 6 Jan for delivery before Bhogi (14 Jan)",
+   "t": "ভোগীৰ (14 জানুৱাৰী) আগতে ডেলিভাৰীৰ বাবে বুধবাৰ 6 জানুৱাৰীৰ ভিতৰত অৰ্ডাৰ কৰক",
+   "back": "For delivery before Bhogi (14 January), please order by Wednesday 6 January"
+  },
+  "co.packPrior": {
+   "src": "Lowest price in the last 30 days: {prior}",
+   "t": "যোৱা 30 দিনৰ আটাইতকৈ কম দাম: {prior}",
+   "back": "Lowest price of the past 30 days: {prior}"
   }
  }
 }

@@ -14,6 +14,7 @@
   "packsTitle": "Your packs",
   "packMeta": "{grams} g · MRP {price} (incl. of all taxes) · {unit} per g · {details}",
   "packMetaOffer": "{grams} g · MRP {mrp} · website offer price {price} (incl. of all taxes) · {unit} per g · {details}",
+  "packPrior": "Lowest price in the last 30 days: {prior}",
   "packDetails": "Pack details",
   "less": "One less: {name}",
   "more": "One more: {name}",

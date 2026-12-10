@@ -179,10 +179,11 @@ test("address form validation", () => {
   assert.equal(validateCustomer(null).ok, false);
 });
 
-// Website offer 25-11-2026 -> end of 24-12-2026 (catalogue.json "offer"; Bhargava via Shiva 25-11: "go 9%, except the cane jaggery").
+// Website offers (catalogue.json "offers"): the 9% offer 25-11-2026 -> end of 24-12-2026 (Bhargava via Shiva 25-11: "go 9%,
+// except the cane jaggery") and Sankranti 01-01-2027 -> end of 17-01-2027 (Bhargava 10-12-2026: "lets do price cuts for Sankranthi").
 test("website offer: offer price only inside its window, never cane jaggery, never above MRP", async () => {
-  const { OFFER, offerActive, offerProblems, unitRupees, NO_DISCOUNT } = await import("../src/pricing.js");
-  assert.ok(OFFER, "the offer block is valid (no problems)");
+  const { OFFERS, offerActive, offerAt, offerProblems, unitRupees, priorRupees, NO_DISCOUNT } = await import("../src/pricing.js");
+  assert.equal(OFFERS.length, 2, "both offers are valid (no problems)");
   assert.deepEqual(offerProblems(await import("../src/catalogue.json", { with: { type: "json" } }).then((m) => m.default)), []);
   const before = Date.parse("2026-11-24T23:59:59+05:30");
   const first = Date.parse("2026-11-25T00:00:00+05:30");
@@ -192,18 +193,21 @@ test("website offer: offer price only inside its window, never cane jaggery, nev
   assert.equal(offerActive(first), true);
   assert.equal(offerActive(last), true);
   assert.equal(offerActive(after), false, "ends at the end of 24-12 (IST)");
+  assert.equal(offerAt(first).id, "web9-2026");
   const want = { TURM: 360, KPAS: 450, SANN: 450, TEJA: 450, TBEL: 450, CASH: 810, CBEL: 234 };
   for (const [code, price] of Object.entries(want)) {
     assert.equal(unitRupees(code, first), price, `${code} on offer`);
     assert.equal(unitRupees(code, before), CATALOGUE[code].mrp, `${code} at MRP before`);
     assert.equal(unitRupees(code, after), CATALOGUE[code].mrp, `${code} at MRP after`);
     assert.ok(unitRupees(code, first) <= CATALOGUE[code].mrp, `${code} never above MRP`);
+    assert.equal(priorRupees(code, first), null, "the 9% offer started before the prior-price rule");
   }
   assert.ok(NO_DISCOUNT.includes("CBEL"));
   // one hill turmeric during the offer = Rs 450, MRP 495 kept on the line; mixed cart with cane jaggery
   const q1 = quoteCart([{ code: "KPAS", qty: 1 }], first);
   assert.equal(q1.totalPaise, 45000);
   assert.equal(q1.lines[0].mrpPaise, 49500);
+  assert.equal(q1.lines[0].priorPaise, undefined);
   assert.equal(q1.savedPaise, 4500);
   assert.equal(q1.offer, "Website offer");
   const q2 = quoteCart([{ code: "TURM", qty: 2 }, { code: "CBEL", qty: 1 }], first);
@@ -213,14 +217,62 @@ test("website offer: offer price only inside its window, never cane jaggery, nev
   assert.equal(quoteCart([{ code: "CBEL", qty: 2 }], first).offer, null);
 });
 
-test("website offer: a broken offer block is refused (fail closed to MRP)", async () => {
+test("Sankranti 2027: 01-01 to the end of 17-01 (IST), prior = 30-day lowest, MRP between the two offers", async () => {
+  const { offerActive, offerAt, unitRupees, priorRupees, lowestBefore } = await import("../src/pricing.js");
+  const doc = await import("../src/catalogue.json", { with: { type: "json" } }).then((m) => m.default);
+  const gap = Date.parse("2026-12-31T23:59:59+05:30");
+  const first = Date.parse("2027-01-01T00:00:00+05:30");
+  const bhogi = Date.parse("2027-01-14T09:00:00+05:30");
+  const last = Date.parse("2027-01-17T23:59:59+05:30");
+  const after = Date.parse("2027-01-18T00:00:00+05:30");
+  assert.equal(offerActive(gap), false, "25-12 to 31-12: MRP");
+  assert.equal(offerActive(after), false, "back to MRP on 18-01");
+  for (const t of [first, bhogi, last]) assert.equal(offerAt(t).id, "sankranti-2027");
+  const want = { KPAS: [405, 450], TEJA: [405, 450], SANN: [405, 450], TBEL: [405, 450], TURM: [324, 360], CASH: [729, 810], CBEL: [234, null] };
+  for (const [code, [price, prior]] of Object.entries(want)) {
+    for (const t of [first, bhogi, last]) {
+      assert.equal(unitRupees(code, t), price, `${code} Sankranti price`);
+      assert.equal(priorRupees(code, t), prior, `${code} prior price`);
+    }
+    assert.equal(unitRupees(code, gap), CATALOGUE[code].mrp, `${code} at MRP 25-12 to 31-12`);
+    assert.equal(unitRupees(code, after), CATALOGUE[code].mrp, `${code} at MRP from 18-01`);
+    if (prior) assert.equal(lowestBefore(doc, code, first), prior, `${code} prior = lowest price 02-12 to 31-12`);
+    const digits = String(price).split("").reduce((a, d) => a + Number(d), 0);
+    assert.equal(digits % 9, 0, `${code} ${price}: Rule of Nine`);
+  }
+  const q = quoteCart([{ code: "KPAS", qty: 2 }, { code: "CBEL", qty: 1 }, { code: "CASH", qty: 1 }], bhogi);
+  assert.equal(q.totalPaise, (2 * 405 + 234 + 729) * 100);
+  assert.equal(q.lines.find((l) => l.code === "KPAS").priorPaise, 45000);
+  assert.equal(q.lines.find((l) => l.code === "CASH").priorPaise, 81000);
+  assert.equal(q.lines.find((l) => l.code === "CBEL").priorPaise, undefined);
+  assert.equal(q.offer, "Sankranti price");
+  assert.equal(q.deliveryPaise, 0);
+});
+
+test("website offer: a broken offer list is refused (fail closed to MRP)", async () => {
   const { offerProblems } = await import("../src/pricing.js");
   const packs = [{ code: "TURM", mrp: 396 }, { code: "CBEL", mrp: 234 }];
-  const base = { label: "x", start: "2026-11-25T00:00:00+05:30", end: "2026-12-25T00:00:00+05:30" };
-  assert.deepEqual(offerProblems({ packs, offer: { ...base, prices: { TURM: 360 } } }), []);
-  assert.match(offerProblems({ packs, offer: { ...base, prices: { CBEL: 225 } } })[0], /never discounted/);
-  assert.match(offerProblems({ packs, offer: { ...base, prices: { TURM: 396 } } })[0], /below its MRP/);
-  assert.match(offerProblems({ packs, offer: { ...base, prices: { TURM: 361 } } })[0], /Rule of Nine/);
-  assert.match(offerProblems({ packs, offer: { ...base, prices: { XXXX: 9 } } })[0], /not in the catalogue/);
-  assert.match(offerProblems({ packs, offer: { ...base, end: base.start, prices: { TURM: 360 } } })[0], /start before end/);
+  const base = { id: "x", label: "x", start: "2026-11-25T00:00:00+05:30", end: "2026-12-25T00:00:00+05:30" };
+  const one = (o) => offerProblems({ packs, offers: [{ ...base, ...o }] });
+  assert.deepEqual(one({ prices: { TURM: 360 } }), []);
+  assert.match(one({ prices: { CBEL: 225 } })[0], /never discounted/);
+  assert.match(one({ prices: { TURM: 396 } })[0], /below its MRP/);
+  assert.match(one({ prices: { TURM: 361 } })[0], /Rule of Nine/);
+  assert.match(one({ prices: { XXXX: 9 } })[0], /not in the catalogue/);
+  assert.match(one({ end: base.start, prices: { TURM: 360 } })[0], /start before end/);
+  assert.match(offerProblems({ packs, offer: { ...base, prices: { TURM: 360 } } })[0], /replaced by the "offers" list/);
+  // two offers may not overlap
+  const late = { id: "y", label: "y", start: "2026-12-20T00:00:00+05:30", end: "2026-12-30T00:00:00+05:30", prices: { TURM: 351 } };
+  assert.match(offerProblems({ packs, offers: [{ ...base, prices: { TURM: 360 } }, late] }).join(), /overlaps/);
+  // from 01-01-2027 an offer must carry the 30-day lowest price, and it must be the real one
+  const snk = { id: "s", label: "s", start: "2027-01-01T00:00:00+05:30", end: "2027-01-18T00:00:00+05:30", prices: { TURM: 324 } };
+  const hist = { ...base, prices: { TURM: 360 } };
+  assert.deepEqual(offerProblems({ packs, offers: [hist, { ...snk, prior: { TURM: 360 } }] }), []);
+  assert.match(offerProblems({ packs, offers: [hist, snk] })[0], /prior missing/);
+  assert.match(offerProblems({ packs, offers: [hist, { ...snk, prior: { TURM: 396 } }] })[0], /not the 30-day lowest price 360/);
+  assert.match(offerProblems({ packs, offers: [{ ...snk, prior: { TURM: 360 } }] })[0], /not the 30-day lowest price 396/, "no history = MRP");
+  assert.match(offerProblems({ packs, offers: [hist, { ...snk, prices: { TURM: 360 }, prior: { TURM: 360 } }] }).join(), /below its prior price/);
+  // an offer that ended more than 30 days before does not count
+  const old = { ...base, id: "o", start: "2026-10-01T00:00:00+05:30", end: "2026-11-01T00:00:00+05:30", prices: { TURM: 342 } };
+  assert.deepEqual(offerProblems({ packs, offers: [old, hist, { ...snk, prior: { TURM: 360 } }] }), []);
 });

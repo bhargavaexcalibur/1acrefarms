@@ -155,6 +155,15 @@ UI = {
                      "take (nothing was added)"),
     "ui.offer": (bp.OFFER_LABEL, "short label next to the offer dates on a product page: a lower price on this website for a "
                  "limited time (the dates follow in digits); plain, no urgency, no 'sale' hype"),
+    # Sankranti 2027 price cut (10-12-2026; 1-17 Jan 2027), OPTIONAL. Law: show the prior (30-day lowest) price, no "% off".
+    "ui.offer_sankranti": (bp.SANKRANTI_LABEL, "short label before a price on a product page: the lower price this website charges "
+                           "during the Sankranti festival days (1-17 January); plain, no hype, no 'sale', no 'off'"),
+    "ui.prior_30": (bp.PRIOR_LABEL, "short label before a price: the lowest price this pack sold for on this website in the 30 days "
+                    "before the Sankranti price began (a legal disclosure; keep it exact and neutral); keep the number 30"),
+    "ui.sankranti_bar": (bp.SANKRANTI_BAR, "thin strip at the top of the home page: during the Sankranti festival days this "
+                         "website charges lower prices (the dates follow in digits); plain, no hype, no 'sale', no 'off'"),
+    "ui.sankranti_order_by": (bp.SANKRANTI_ORDER_BY, "a tip: orders placed by Wednesday 6 January reach before Bhogi, the first "
+                              "day of Sankranti (14 January). Keep 'Bhogi' as the festival's name; keep the digits 6 and 14"),
     "ui.also_on": (bp.ALSO_ON_LABEL, "short label before links to our listings on other shopping websites (Amazon.in, Meesho, "
                    "JioMart; those names stay in Latin letters and are not part of this string); keep the colon"),
     # Pack-page photo gallery (21-11-2026): English in build_pages GALLERY_LABELS; all OPTIONAL. Used as image alt text
@@ -307,7 +316,7 @@ def pack_keys(p):
 OPTIONAL = {"ui.amazon", "ui.incl_tax", "ui.store", "ui.review", "ui.addr_shop", "ui.addr_hours", "ui.addr_office",
             "ui.not_online", "ui.grievance", "ui.care_officer", "ui.proprietor", "ui.call_wa",
             "ui.legal_name", "ui.add_to_cart", "ui.buy_now", "ui.free_delivery", "ui.cart", "ui.cart_added",
-            "ui.cart_full", "ui.voice_order", "ui.voice_prefill"} | {f"ui.g_{k}" for k in bp.GALLERY_LABELS} | {"ui.also_on", "ui.offer", "ui.label_title", "ui.label_note", "ui.g_front"}  # newer strings: English is shown until translated
+            "ui.cart_full", "ui.voice_order", "ui.voice_prefill"} | {f"ui.g_{k}" for k in bp.GALLERY_LABELS} | {"ui.also_on", "ui.offer", "ui.label_title", "ui.label_note", "ui.g_front", "ui.offer_sankranti", "ui.prior_30", "ui.sankranti_bar", "ui.sankranti_order_by"}  # newer strings: English is shown until translated
 OPTIONAL |= set(bc.strings_en())  # every checkout page string (co.<key>)
 PAGE_UI = [k for k in UI if not k.startswith("ui.l_") and k not in OPTIONAL] + ["ui.see_pack"]
 HOME_UI = [k for k in UI if k not in OPTIONAL]
@@ -535,14 +544,11 @@ def translated_note(t, code):
 def pack_card(code, t, p):
     k = f"pack.{p['code']}"
     # 08-11-2026: no price on the site until the pack is buyable on Amazon.in (bp.shows_price)
-    offer = bp.offer_price(p)
     if not bp.shows_price(p):
         po_price = ""
-    elif offer:  # MRP struck + offer price; the MRP-only version comes back by itself after the end date (bp.offer_js)
-        po_price = (f"\n          <span class=\"po-price offer-only\">MRP <s>₹{p['mrp']}</s> <b>₹{offer}</b> · {p['g']} g</span>"
-                    f"\n          <span class=\"po-price mrp-only\" hidden>MRP ₹{p['mrp']} · {p['g']} g</span>")
-    else:
-        po_price = f"\n          <span class=\"po-price\">MRP ₹{p['mrp']} · {p['g']} g</span>"
+    else:  # MRP line, plus one dated line per website offer not yet ended (bp.OFFER_JS, added once per page, switches them)
+        po_price = "\n          " + bp.offer_card_price(p, f"<span class=\"po-price\">MRP ₹{p['mrp']} · {p['g']}&nbsp;g</span>",
+                                                       offer_words(code, t))
     return f"""        <a class="pdp-other" href="/{code}/{p['slug']}/">
           <img src="/assets/packs/{p['pack']}" alt="{e(t[k + '.name'])}, {p['g']} g" width="800" height="1122" loading="lazy" />
           <span class="po-name">{x(code, t[k + '.name'])}</span>
@@ -555,6 +561,11 @@ def opt(code, t, key):
     if key in t:
         return x(code, t[key])
     return f'<span lang="en" dir="ltr">{e(UI[key][0])}</span>'
+
+
+def offer_words(code, t):
+    """{i18n key: marked-up text} for how a website offer is shown (bp.OFFER_SHOW): translated once it passes, else English."""
+    return {k: opt(code, t, k) for k in ("ui.offer", "ui.offer_sankranti", "ui.prior_30", "ui.sankranti_order_by")}
 
 
 def direct_btns(code, t, p):
@@ -812,10 +823,9 @@ def pack_page(code, t, p, packs, facts):
           <span class="mrp"><small>MRP</small> ₹{p['mrp']}</span>
           <span class="upp">{x(code, f"{p['g']} g")} · {x(code, f"₹{p['mrp'] / p['g']:.2f}")} {x(code, t['ui.per_g'])}</span>
         </div>"""
-    offer = bp.offer_price(p)
     grams = p["g"]
-    upp_offer = f"{x(code, f'{grams} g')} · {x(code, f'₹{offer / grams:.2f}')} {x(code, t['ui.per_g'])}" if offer else ""
-    price = ((bp.offer_price_block(p, offer, mrp_row, opt(code, t, 'ui.offer'), upp_offer) if offer else mrp_row) + f"""
+    upp_for = lambda price: f"{x(code, f'{grams} g')} · {x(code, f'₹{price / grams:.2f}')} {x(code, t['ui.per_g'])}"
+    price = (bp.offer_price_block(p, mrp_row, upp_for, offer_words(code, t)) + f"""
         <p class="tax">{opt(code, t, 'ui.incl_tax')}</p>{bp.free_line(p, opt(code, t, 'ui.free_delivery'))}""") if bp.shows_price(p) else ""
     status = "" if bp.amazon_link(p) or bp.direct(p) else f'\n        <p class="pdp-status">{opt(code, t, "ui.not_online")}</p>'
     return head(code, t[k + ".title"], desc, url, "product", f"{SITE}/assets/packs/{p['pack']}",
@@ -916,7 +926,7 @@ def home_page(code, t, packs, pages=()):
       <h2>{x(code, t['ui.l_packs'])}</h2>
       <div class="pdp-other-grid">
 {cards}
-      </div>{bp.offer_js() if any(bp.offer_price(q) for q in packs) else ""}
+      </div>{bp.OFFER_JS if any(bp.offer_states(q) for q in packs) else ""}
     </section>{more_links(code, t, pages)}
     {translated_note(t, code)}
   </main>

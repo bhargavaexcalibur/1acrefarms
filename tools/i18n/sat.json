@@ -10655,6 +10655,31 @@
    "src": "All label text is printed on the front and back panels. MRP, unit sale price, batch number and the packed-on, best-before and use-by dates are printed on each pouch at packing.",
    "t": "ᱞᱮᱵᱮᱞ ᱨᱮᱭᱟᱜ ᱡᱚᱛᱚ ᱚᱞ ᱢᱟᱲᱟᱝ ᱟᱨ ᱛᱟᱭᱚᱢ ᱯᱮᱱᱮᱞ ᱨᱮ ᱪᱷᱟᱯᱟ ᱟᱠᱟᱱᱟ ᱾ MRP, ᱭᱩᱱᱤᱴ ᱟᱠᱷᱨᱤᱧ ᱜᱚᱱᱚᱝ, ᱵᱮᱪ ᱱᱟᱢᱵᱟᱨ, ᱟᱨ ᱯᱮᱠ ᱛᱟᱨᱤᱠ, ᱡᱚᱛᱚ ᱠᱷᱚᱱ ᱵᱮᱥ ᱵᱮᱵᱷᱟᱨ ᱨᱮᱭᱟᱜ ᱢᱩᱪᱟᱹᱫ ᱛᱟᱨᱤᱠ ᱟᱨ ᱵᱮᱵᱷᱟᱨ ᱨᱮᱭᱟᱜ ᱢᱩᱪᱟᱹᱫ ᱛᱟᱨᱤᱠ ᱯᱮᱠ ᱚᱠᱛᱚ ᱨᱮ ᱡᱚᱛᱚ ᱯᱟᱣᱪ ᱨᱮ ᱪᱷᱟᱯᱟ ᱦᱩᱭᱩᱜ ᱠᱟᱱᱟ ᱾",
    "back": "All the label's writing has been printed on the front and back panel. MRP, unit selling price, batch number, and pack date, best (better-than-all) use end date and use end date are printed on all pouches at packing time."
+  },
+  "ui.offer_sankranti": {
+   "src": "Sankranti price",
+   "t": "ᱥᱟᱠᱨᱟᱫ ᱜᱚᱱᱚᱝ",
+   "back": "Sakrat price"
+  },
+  "ui.prior_30": {
+   "src": "Lowest price in the last 30 days",
+   "t": "ᱱᱤᱛ ᱞᱟᱦᱟ ᱨᱮᱱᱟᱜ 30 ᱢᱟᱦᱟᱸ ᱨᱮ ᱡᱚᱛᱚ ᱠᱷᱚᱱ ᱠᱚᱢ ᱜᱚᱱᱚᱝ",
+   "back": "Lowest price in the 30 days before now"
+  },
+  "ui.sankranti_bar": {
+   "src": "Sankranti prices on this website",
+   "t": "ᱱᱚᱶᱟ ᱣᱮᱵᱥᱟᱭᱤᱴ ᱨᱮ ᱥᱟᱠᱨᱟᱫ ᱜᱚᱱᱚᱝ",
+   "back": "Sakrat price on this website"
+  },
+  "ui.sankranti_order_by": {
+   "src": "Order by Wed 6 Jan for delivery before Bhogi (14 Jan)",
+   "t": "ᱵᱷᱚᱜᱤ (14 ᱡᱟᱱᱩᱣᱟᱨᱤ) ᱞᱟᱦᱟ ᱰᱮᱞᱤᱵᱷᱟᱨᱤ ᱞᱟᱹᱜᱤᱫ ᱵᱩᱫᱷᱵᱟᱨ 6 ᱡᱟᱱᱩᱣᱟᱨᱤ ᱦᱟᱹᱵᱤᱡ ᱚᱨᱰᱟᱨ ᱢᱮ",
+   "back": "For delivery before Bhogi (14 January), order by Wednesday 6 January"
+  },
+  "co.packPrior": {
+   "src": "Lowest price in the last 30 days: {prior}",
+   "t": "ᱱᱤᱛ ᱞᱟᱦᱟ ᱨᱮᱱᱟᱜ 30 ᱢᱟᱦᱟᱸ ᱨᱮ ᱡᱚᱛᱚ ᱠᱷᱚᱱ ᱠᱚᱢ ᱜᱚᱱᱚᱝ: {prior}",
+   "back": "Lowest price in the 30 days before now: {prior}"
   }
  }
 }

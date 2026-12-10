@@ -40,44 +40,97 @@ export function catalogueProblems(doc) {
   return out.concat(offerProblems(doc));
 }
 
-// WEBSITE OFFER (Bhargava 25-11-2026, via Shiva: "go 9%, except the cane jaggery"; MRP stays printed and shown struck
-// through; free delivery unchanged). catalogue.json "offer" = { label, start, end (ISO, IST), prices: {CODE: rupees} }.
-// The Worker charges the offer price only inside [start, end); outside it, or with any problem below, it charges the MRP
-// (fail closed). Rules checked here and by the tests: below the MRP, a whole number of rupees, the Rule of Nine (digits sum
-// to 9), never a pack in NO_DISCOUNT (cane jaggery: Bhargava's rule, Rs 234 is its floor), only packs in the catalogue.
+// WEBSITE OFFERS. catalogue.json "offers" = a dated list, one entry per offer, kept after it ends (it is the price history):
+//   { id, label, start, end (ISO, IST; end exclusive), prices: {CODE: rupees}, prior?: {CODE: rupees} }.
+// 25-11 to 24-12-2026: the 9% "Website offer" (Bhargava via Shiva: "go 9%, except the cane jaggery").
+// 01-01 to 17-01-2027: "Sankranti price" (Bhargava 10-12-2026: "lets do price cuts for Sankranthi").
+// The Worker charges an offer price only inside that offer's [start, end); outside every offer, or with any problem below,
+// it charges the MRP (fail closed). Rules checked here and by the tests: below the MRP, a whole number of rupees, the Rule
+// of Nine (digits sum to 9), never a pack in NO_DISCOUNT (cane jaggery: Bhargava's rule, Rs 234 is its floor), only packs
+// in the catalogue, no two offers overlapping. PRIOR PRICE (E-Commerce (Amendment) Rules 2026, r.4(13), in force
+// 01-01-2027): an announced price reduction must show the prior price = "the lowest price ... thirty days prior to the
+// announcement". Every offer starting on or after PRIOR_RULE_FROM must carry "prior" for each of its packs, and it must
+// equal lowestBefore() = the lowest price this website charged in the 30 days before the offer's start (from this list).
 export const NO_DISCOUNT = Object.freeze(["CBEL"]);
-export function offerProblems(doc) {
-  const o = doc?.offer;
-  if (o === undefined || o === null) return [];
-  const out = [];
-  const start = Date.parse(o.start ?? "");
-  const end = Date.parse(o.end ?? "");
-  if (!Number.isFinite(start) || !Number.isFinite(end) || !(start < end)) out.push("offer: start/end must be ISO dates, start before end");
-  if (typeof o.label !== "string" || !o.label.trim()) out.push("offer: label");
-  const mrps = Object.fromEntries((Array.isArray(doc.packs) ? doc.packs : []).map((p) => [p?.code, p?.mrp]));
-  const prices = o.prices && typeof o.prices === "object" ? o.prices : null;
-  if (!prices || !Object.keys(prices).length) out.push("offer: prices missing");
-  for (const [code, price] of Object.entries(prices || {})) {
-    if (!(code in mrps)) out.push(`offer: ${code} is not in the catalogue`);
-    else if (NO_DISCOUNT.includes(code)) out.push(`offer: ${code} is never discounted`);
-    else if (!Number.isInteger(price) || price < 1 || price >= mrps[code]) out.push(`offer: ${code} must be a whole number of rupees below its MRP`);
-    else if (price % 9 !== 0) out.push(`offer: ${code} price ${price} breaks the Rule of Nine`);
+export const PRIOR_RULE_FROM = Date.parse("2027-01-01T00:00:00+05:30");
+const DAY_MS = 86400000;
+const offerList = (doc) => (Array.isArray(doc?.offers) ? doc.offers : []);
+
+// The lowest price (rupees) of `code` on this website in the 30 days before `startMs`, from the offers list and the MRP.
+// Offer prices are always below the MRP, so it is the lowest offer price that overlaps the window, else the MRP.
+export function lowestBefore(doc, code, startMs) {
+  const mrp = (Array.isArray(doc?.packs) ? doc.packs : []).find((p) => p?.code === code)?.mrp;
+  if (!Number.isInteger(mrp)) return null;
+  const from = startMs - 30 * DAY_MS;
+  let low = mrp;
+  for (const o of offerList(doc)) {
+    const s = Date.parse(o?.start ?? ""), e = Date.parse(o?.end ?? ""), price = o?.prices?.[code];
+    if (Number.isFinite(s) && Number.isFinite(e) && s < startMs && e > from && Number.isInteger(price) && price < low) low = price;
   }
+  return low;
+}
+
+export function offerProblems(doc) {
+  if (doc?.offer !== undefined) return ['offer: the single "offer" block was replaced by the "offers" list (10-12-2026)'];
+  if (doc?.offers === undefined || doc?.offers === null) return [];
+  if (!Array.isArray(doc.offers)) return ["offers: must be a list"];
+  const out = [];
+  const mrps = Object.fromEntries((Array.isArray(doc.packs) ? doc.packs : []).map((p) => [p?.code, p?.mrp]));
+  const ids = new Set();
+  const spans = [];
+  doc.offers.forEach((o, i) => {
+    const at = `offers[${i}]${o && o.id ? ` (${o.id})` : ""}`;
+    if (!o || typeof o !== "object") { out.push(`${at}: not an object`); return; }
+    if (typeof o.id !== "string" || !/^[a-z0-9-]+$/.test(o.id)) out.push(`${at}: id (lower-case letters, digits, hyphens)`);
+    else if (ids.has(o.id)) out.push(`${at}: id repeated`);
+    ids.add(o.id);
+    const start = Date.parse(o.start ?? "");
+    const end = Date.parse(o.end ?? "");
+    if (!Number.isFinite(start) || !Number.isFinite(end) || !(start < end)) out.push(`${at}: start/end must be ISO dates, start before end`);
+    else spans.push([start, end, at]);
+    if (typeof o.label !== "string" || !o.label.trim()) out.push(`${at}: label`);
+    const prices = o.prices && typeof o.prices === "object" ? o.prices : null;
+    if (!prices || !Object.keys(prices).length) out.push(`${at}: prices missing`);
+    for (const [code, price] of Object.entries(prices || {})) {
+      if (!(code in mrps)) out.push(`${at}: ${code} is not in the catalogue`);
+      else if (NO_DISCOUNT.includes(code)) out.push(`${at}: ${code} is never discounted`);
+      else if (!Number.isInteger(price) || price < 1 || price >= mrps[code]) out.push(`${at}: ${code} must be a whole number of rupees below its MRP`);
+      else if (price % 9 !== 0) out.push(`${at}: ${code} price ${price} breaks the Rule of Nine`);
+    }
+    const prior = o.prior === undefined ? null : o.prior;
+    if (prior !== null && (typeof prior !== "object" || Array.isArray(prior))) out.push(`${at}: prior must be {CODE: rupees}`);
+    else if (prior === null && Number.isFinite(start) && start >= PRIOR_RULE_FROM) out.push(`${at}: prior missing (r.4(13): an offer from 01-01-2027 shows the 30-day lowest price)`);
+    else if (prior) {
+      if (Object.keys(prior).sort().join() !== Object.keys(prices || {}).sort().join()) out.push(`${at}: prior must name exactly the packs in prices`);
+      for (const [code, was] of Object.entries(prior)) {
+        const want = Number.isFinite(start) ? lowestBefore(doc, code, start) : null;
+        if (!Number.isInteger(was) || was !== want) out.push(`${at}: prior ${code} ${was} is not the 30-day lowest price ${want}`);
+        else if (!(prices?.[code] < was)) out.push(`${at}: ${code} offer price must be below its prior price ${was}`);
+      }
+    }
+  });
+  spans.sort((x, y) => x[0] - y[0]);
+  for (let i = 1; i < spans.length; i++) if (spans[i][0] < spans[i - 1][1]) out.push(`${spans[i][2]}: overlaps ${spans[i - 1][2]}`);
   return out;
 }
-export const OFFER = (() => {
-  const o = CATALOGUE_DATA.offer;
-  if (!o || offerProblems(CATALOGUE_DATA).length) return null;
-  return Object.freeze({ label: o.label, start: Date.parse(o.start), end: Date.parse(o.end), startIso: o.start, endIso: o.end,
-    prices: Object.freeze({ ...o.prices }) });
+export const OFFERS = (() => {
+  if (offerProblems(CATALOGUE_DATA).length) return Object.freeze([]);
+  return Object.freeze(offerList(CATALOGUE_DATA).map((o) => Object.freeze({
+    id: o.id, label: o.label, start: Date.parse(o.start), end: Date.parse(o.end), startIso: o.start, endIso: o.end,
+    prices: Object.freeze({ ...o.prices }), prior: o.prior ? Object.freeze({ ...o.prior }) : null,
+  })));
 })();
-export const offerActive = (now = Date.now()) => !!OFFER && now >= OFFER.start && now < OFFER.end;
-// The price one pack sells for at `now` (rupees, incl. GST): the offer price while the offer runs, otherwise the MRP.
+// The offer running at `now` (or null): at most one, since offers never overlap.
+export const offerAt = (now = Date.now()) => OFFERS.find((o) => now >= o.start && now < o.end) || null;
+export const offerActive = (now = Date.now()) => !!offerAt(now);
+// The price one pack sells for at `now` (rupees, incl. GST): the running offer's price for it, otherwise the MRP.
 export function unitRupees(code, now = Date.now()) {
   const p = CATALOGUE[code];
   if (!p) return null;
-  return (offerActive(now) && OFFER.prices[code]) || p.mrp;
+  return offerAt(now)?.prices[code] || p.mrp;
 }
+// The prior price (30-day lowest, rupees) to show next to the running offer's price for `code`, or null when none applies.
+export const priorRupees = (code, now = Date.now()) => offerAt(now)?.prior?.[code] || null;
 
 // { CODE: { name, mrp, hsn, slug, image, sku, grams, sellable } } in catalogue order. A malformed row is never
 // sellable (fail closed); catalogueProblems() names it.
@@ -168,8 +221,9 @@ export function quoteCart(items, now = Date.now()) {
     if (qty > LIMITS.maxQtyPerLine) errors.push({ field: "items", code: "qty_over_limit", item: code });
     const { name, mrp, hsn } = CATALOGUE[code];
     const unit = unitRupees(code, now);
+    const prior = priorRupees(code, now);
     lines.push({ code, sku: skuOf(code), name, grams: PACK_GRAMS, qty, unitPaise: unit * 100, mrpPaise: mrp * 100,
-      totalPaise: unit * qty * 100, hsn });
+      ...(prior ? { priorPaise: prior * 100 } : {}), totalPaise: unit * qty * 100, hsn });
     packs += qty;
     subtotalRupees += unit * qty;
     mrpRupees += mrp * qty;
@@ -186,7 +240,7 @@ export function quoteCart(items, now = Date.now()) {
     totalPaise: (subtotalRupees + DELIVERY_FEE_RUPEES) * 100, // = sum of selling price x qty (MRP outside an offer)
     mrpTotalPaise: mrpRupees * 100,
     savedPaise: (mrpRupees - subtotalRupees) * 100, // 0 outside an offer
-    offer: subtotalRupees < mrpRupees ? OFFER.label : null,
+    offer: subtotalRupees < mrpRupees ? offerAt(now)?.label ?? null : null,
   };
 }
 

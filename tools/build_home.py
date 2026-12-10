@@ -18,6 +18,9 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_pages as bp  # noqa: E402  (offer words + the app.js / catalogue.json offer check)
+
 ROOT = Path(__file__).resolve().parents[1]
 HOME = ROOT / "tools" / "home"
 UP = "/"
@@ -30,7 +33,6 @@ APP = (ROOT / "app.js").read_text(encoding="utf-8")
 
 AMAZON = json.loads(re.search(r"^const AMAZON = (\{.*?\});", APP, re.M).group(1))
 PACKS = {p["code"]: p for p in CAT["packs"]}
-OFFER_DOC = CAT.get("offer") or {}
 
 e = html.escape
 
@@ -274,14 +276,16 @@ if "GRANT DAY" not in footer or "PACK-LINKS:START" not in footer:
 banner = live(r"<!-- I18N:BANNER -->.*?<!-- /I18N:BANNER -->")
 
 
+BAR_IDS = ("web9-2026", "sankranti-2027")  # offers with a strip in the offer bar (page markup above)
+
+
 def check_offer():
-    """app.js OFFER = catalogue.json offer (home.js reads app.js's OFFER; build_pages.check_offer_app_js says the same)."""
-    if not OFFER_DOC:
-        return
-    m = re.search(r"const OFFER = \{.*?prices: \{(.*?)\}", APP, re.S)
-    got = {k: int(v) for k, v in re.findall(r'"([A-Z]{4})@540": (\d+)', m.group(1))} if m else {}
-    if got != OFFER_DOC.get("prices"):
-        sys.exit(f"build_home: app.js OFFER {got} differs from catalogue.json {OFFER_DOC.get('prices')}")
+    """app.js OFFERS = catalogue.json offers (home.js reads app.js's OFFER; build_pages.check_offer_app_js checks the same),
+    and every offer has its strip in the offer bar."""
+    bp.check_offer_app_js()
+    for o in CAT.get("offers") or []:
+        if o["id"] not in BAR_IDS:
+            sys.exit(f"build_home: no offer-bar text for offer {o['id']}")
 
 
 TICKER = ["FSSAI Licensed &middot; Lic. No. 10126999000699", "Free delivery across India", "Never above MRP",
@@ -323,7 +327,7 @@ def render():
 <body class="m-home">
 {DEFS}
   <a class="skip" href="#spices">Skip to the 7 packs</a>
-  <p class="offerbar" data-offer-bar><span data-offer-off>Free delivery across India &middot; Never above MRP</span><span data-offer-on hidden><b>Website offer</b> &middot; {{pct}}% off {{n}} packs till {{until}}<span class="ob-tail"> &middot; Free delivery</span></span></p>
+  <p class="offerbar" data-offer-bar><span data-offer-off>Free delivery across India &middot; Never above MRP</span><span data-offer-on="web9-2026" hidden><b>Website offer</b> &middot; {{pct}}% off {{n}} packs till {{until}}<span class="ob-tail"> &middot; Free delivery</span></span><span data-offer-on="sankranti-2027" hidden><b>{e(bp.SANKRANTI_BAR)}</b> &middot; {{from}} &ndash; {{until}}<span data-offer-tip hidden> &middot; {e(bp.SANKRANTI_ORDER_BY)}</span></span></p>
 
   <header class="hdr" id="top">
     <div class="hdr-in">
@@ -347,7 +351,7 @@ def render():
     </div>
   </header>
 
-  <main id="main" data-tpl-save="Save {{amt}}" data-tpl-offer="Offer price">
+  <main id="main" data-tpl-save="Save {{amt}}" data-tpl-offer="Offer price" data-tpl-offer-sankranti-2027="{e(bp.SANKRANTI_LABEL)}" data-tpl-prior="{e(bp.PRIOR_LABEL)} {{amt}}">
     <section class="cine" aria-labelledby="cine-h1">
       {vid("hero", "hero", "Turmeric powder, red chilli, cashews, dark jaggery and palmyra palms in a short loop", cls="vid", extra=" data-hero", eager_hero=True)}
       <div class="reel" aria-hidden="true">

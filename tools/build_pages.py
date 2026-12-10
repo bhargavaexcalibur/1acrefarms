@@ -152,71 +152,228 @@ def direct(p):
     return CHECKOUT_LIVE and CATALOGUE.get(p["code"], {}).get("sellable") is True
 
 
-# WEBSITE OFFER (catalogue.json "offer"; Bhargava 25-11-2026 via Shiva: "go 9%, except the cane jaggery"). The Worker charges
-# it (src/pricing.js, same file); the pages show the MRP struck through + the offer price while it runs. A page built during
-# the offer also carries the MRP version (hidden) and OFFER_JS, which swaps back by itself after the end date, so nothing
-# stale shows even before the next build; a build after the end drops the offer markup altogether.
-OFFER_DOC = json.loads(CATALOGUE_JSON.read_text(encoding="utf-8")).get("offer") or None
+# WEBSITE OFFERS (catalogue.json "offers": a dated list; the Worker charges them, src/pricing.js, same file).
+#   web9-2026       25-11 to 24-12-2026, Bhargava 25-11 via Shiva: "go 9%, except the cane jaggery".
+#   sankranti-2027  01-01 to 17-01-2027, Bhargava 10-12-2026: "lets do price cuts for Sankranthi".
+# A page carries one price block per offer that has not ended (plus the MRP block), each marked with its dates; OFFER_JS
+# shows the one that runs now, so the pages switch at midnight IST by themselves, with no rebuild. Without JavaScript the
+# block that ran at build time shows. A build after an offer's end drops its markup.
+# PRIOR PRICE (E-Commerce (Amendment) Rules 2026, r.4(13), in force 01-01-2027): an announced price cut shows the prior
+# price = the lowest price in the 30 days before the announcement. Offers from then on carry "prior" per pack; the Worker
+# tests and check_offers() recompute it from the list. Such an offer is shown as "Sankranti price / Lowest price in the
+# last 30 days / MRP" (MRP not struck, no "% off", no "Save" against the MRP).
+OFFER_DOCS = json.loads(CATALOGUE_JSON.read_text(encoding="utf-8")).get("offers") or []
 BUILD_NOW = dt.datetime.now(dt.timezone.utc)
+PRIOR_RULE_FROM = dt.datetime.fromisoformat("2027-01-01T00:00:00+05:30")
+
+OFFER_LABEL = "Website offer"
+# Sankranti 2027. These pages say "Sankranti price / Lowest price in the last 30 days / MRP", never "% off" (playbook 8.3).
+PRIOR_LABEL = "Lowest price in the last 30 days"
+SANKRANTI_LABEL = "Sankranti price"
+SANKRANTI_BAR = "Sankranti prices on this website"
+SANKRANTI_ORDER_BY = "Order by Wed 6 Jan for delivery before Bhogi (14 Jan)"
+# How each offer is shown (prices live in catalogue.json; words live here). label/prior/tip = (i18n key, English).
+# strike = the MRP shown struck through (only before the prior-price rule); tip_until = the tip's own end (exclusive).
+OFFER_SHOW = {
+    "web9-2026": {"label": ("ui.offer", OFFER_LABEL), "strike": True},
+    "sankranti-2027": {"label": ("ui.offer_sankranti", SANKRANTI_LABEL), "prior": ("ui.prior_30", PRIOR_LABEL),
+                       "tip": ("ui.sankranti_order_by", SANKRANTI_ORDER_BY), "tip_until": "2027-01-07T00:00:00+05:30",
+                       "bar": ("ui.sankranti_bar", SANKRANTI_BAR), "strike": False},
+}
+
+
+def _win(o):
+    return dt.datetime.fromisoformat(o["start"]), dt.datetime.fromisoformat(o["end"])
+
+
+def lowest_before(code, start):
+    """The lowest price of `code` on this website in the 30 days before `start` (offers list + MRP): the prior price."""
+    low = CATALOGUE[code]["mrp"]
+    for o in OFFER_DOCS:
+        s, e = _win(o)
+        price = (o.get("prices") or {}).get(code)
+        if s < start and e > start - dt.timedelta(days=30) and isinstance(price, int) and price < low:
+            low = price
+    return low
+
+
+def check_offers():
+    """Every offer: words in OFFER_SHOW, prices below MRP / Rule of Nine / never CBEL, no overlaps, and (from 01-01-2027)
+    a prior price = the 30-day lowest. The Worker refuses the same things (offerProblems); this stops the site build too."""
+    spans = []
+    for o in OFFER_DOCS:
+        oid = o.get("id")
+        if oid not in OFFER_SHOW:
+            sys.exit(f"catalogue.json offer {oid!r} has no words in build_pages.OFFER_SHOW")
+        s, e = _win(o)
+        if not s < e:
+            sys.exit(f"offer {oid}: start must be before end")
+        spans.append((s, e, oid))
+        prices, prior = o.get("prices") or {}, o.get("prior")
+        for code, price in prices.items():
+            mrp = CATALOGUE.get(code, {}).get("mrp")
+            if code == "CBEL" or not isinstance(price, int) or not mrp or not 0 < price < mrp or price % 9:
+                sys.exit(f"offer {oid}: {code} {price} breaks the rules (below MRP, Rule of Nine, never CBEL)")
+        if s >= PRIOR_RULE_FROM or prior is not None:
+            if not isinstance(prior, dict) or set(prior) != set(prices):
+                sys.exit(f"offer {oid}: 'prior' (30-day lowest price) must name every pack in 'prices' (r.4(13))")
+            for code, was in prior.items():
+                if was != lowest_before(code, s) or not prices[code] < was:
+                    sys.exit(f"offer {oid}: prior {code} {was} != 30-day lowest {lowest_before(code, s)} (or not above the offer price)")
+            if OFFER_SHOW[oid].get("strike") or "prior" not in OFFER_SHOW[oid]:
+                sys.exit(f"offer {oid}: from 01-01-2027 an offer shows the prior price, not a struck MRP")
+    spans.sort()
+    for (s1, e1, a), (s2, e2, b) in zip(spans, spans[1:]):
+        if s2 < e1:
+            sys.exit(f"offers {a} and {b} overlap")
 
 
 def check_offer_app_js():
-    """app.js's home-page OFFER prices must equal catalogue.json's offer (what the Worker charges)."""
-    if not OFFER_DOC:
-        return
+    """app.js's OFFERS (home page, cart) must equal catalogue.json's offers (what the Worker charges)."""
     src = (ROOT / "app.js").read_text(encoding="utf-8")
-    m = re.search(r"const OFFER = \{.*?prices: \{(.*?)\}", src, re.S)
-    got = {k: int(v) for k, v in re.findall(r'"([A-Z]{4})@540": (\d+)', m.group(1))} if m else {}
-    if got != OFFER_DOC.get("prices"):
-        sys.exit(f"app.js OFFER prices {got} differ from catalogue.json offer {OFFER_DOC.get('prices')}")
-    for key in ("start", "end"):
-        if f'Date.parse("{OFFER_DOC[key]}")' not in src:
-            sys.exit(f"app.js OFFER {key} differs from catalogue.json offer {key} {OFFER_DOC[key]}")
+    for o in OFFER_DOCS:
+        m = re.search(r'\{\s*id: "' + re.escape(o["id"]) + r'",(.*?)\n  \}', src.split("const OFFERS = [", 1)[-1], re.S)
+        if not m:
+            sys.exit(f"app.js OFFERS has no entry for {o['id']}")
+        body = m.group(1)
+        for key in ("prices", "prior"):
+            got_m = re.search(key + r': \{(.*?)\}', body, re.S)
+            got = {k: int(v) for k, v in re.findall(r'"([A-Z]{4})@540": (\d+)', got_m.group(1))} if got_m else None
+            if got != o.get(key):
+                sys.exit(f"app.js OFFERS {o['id']} {key} {got} differ from catalogue.json {o.get(key)}")
+        for key in ("start", "end"):
+            if f'Date.parse("{o[key]}")' not in body:
+                sys.exit(f"app.js OFFERS {o['id']} {key} differs from catalogue.json {o[key]}")
+    block = re.search(r"^const OFFERS = \[(.*?)^\];", src, re.S | re.M)
+    ids = re.findall(r'^\s*\{\s*id: "([\w-]+)"', block.group(1), re.M) if block else []
+    if sorted(ids) != sorted(o["id"] for o in OFFER_DOCS):
+        sys.exit(f"app.js OFFERS ids {ids} differ from catalogue.json")
 
 
-def offer_window():
-    """(start, end) as aware datetimes, or None."""
-    if not OFFER_DOC:
-        return None
-    return dt.datetime.fromisoformat(OFFER_DOC["start"]), dt.datetime.fromisoformat(OFFER_DOC["end"])
+def offer_states(p):
+    """[(offer, price, prior)] for every offer that has not ended at build time and covers this pack (sold here)."""
+    if not direct(p):
+        return []
+    out = []
+    for o in OFFER_DOCS:
+        s, e = _win(o)
+        price = (o.get("prices") or {}).get(p["code"])
+        if price is None or BUILD_NOW >= e:
+            continue
+        out.append((o, price, (o.get("prior") or {}).get(p["code"])))
+    return out
+
+
+def running(o):
+    s, e = _win(o)
+    return s <= BUILD_NOW < e
 
 
 def offer_price(p):
     """The offer price (rupees) if a website offer runs at build time and covers this pack (sold here), else None."""
-    w = offer_window()
-    if not w or not direct(p) or not (w[0] <= BUILD_NOW < w[1]):
-        return None
-    price = (OFFER_DOC.get("prices") or {}).get(p["code"])
-    if price is None:  # not in the offer (cane jaggery never is)
-        return None
-    if not isinstance(price, int) or not 0 < price < p["mrp"] or p["code"] == "CBEL" or price % 9:
-        sys.exit(f"catalogue.json offer price for {p['code']} breaks the rules (below MRP, Rule of Nine, never CBEL)")
-    return price
+    return next((price for o, price, _ in offer_states(p) if running(o)), None)
 
 
-def offer_dates():
+def offer_window(p=None):
+    """(start, end) of the offer running at build time (for this pack, if given), or None."""
+    for o in OFFER_DOCS:
+        if running(o) and (p is None or p["code"] in (o.get("prices") or {})):
+            return _win(o)
+    return None
+
+
+def offer_dates(o):
     """'25-11-2026 – 24-12-2026' (the last day shown = the day before the exclusive end)."""
-    s, e = offer_window()
+    s, e = _win(o)
     last = (e - dt.timedelta(seconds=1)).astimezone(e.tzinfo)
     return f"{s.strftime('%d-%m-%Y')} – {last.strftime('%d-%m-%Y')}"
 
 
-OFFER_LABEL = "Website offer"
+def when(start, end):
+    return f' data-from="{start}" data-to="{end}"'
+
+
+# One small script per page: shows each dated block (data-from/data-to) only inside its dates and the MRP block only when
+# no offer block of its group shows. ?offerpreview=<offer id> shows that offer as on its first day (checking only).
+# It runs where it stands and again at DOMContentLoaded, so pack cards further down the page switch too.
+OFFER_JS = ("<script>(function(){var f=function(){var n=Date.now(),m=location.search.match(/[?&]offerpreview=([\\w-]+)/),d=document;"
+            "if(m){var a=d.querySelector('[data-offer=\"'+m[1]+'\"]');if(a)n=Date.parse(a.getAttribute('data-from'));}"
+            "var on=function(e){return n>=Date.parse(e.getAttribute('data-from'))&&n<Date.parse(e.getAttribute('data-to'));};"
+            "d.querySelectorAll('.price-states').forEach(function(g){var any=false;"
+            "g.querySelectorAll('[data-offer]').forEach(function(e){var v=on(e);e.hidden=!v;any=any||v;});"
+            "g.querySelectorAll('.mrp-only').forEach(function(e){e.hidden=any;});"
+            "g.querySelectorAll('[data-when]').forEach(function(e){e.hidden=!on(e);});});};f();"
+            "document.addEventListener('DOMContentLoaded',f);})();</script>")
 
 
 def offer_js():
-    end = OFFER_DOC["end"]
-    return ("<script>(function(){if(Date.now()<Date.parse(" + json.dumps(end) + "))return;"
-            "document.querySelectorAll('.offer-only').forEach(function(n){n.hidden=true;});"
-            "document.querySelectorAll('.mrp-only').forEach(function(n){n.hidden=false;});})();</script>")
+    return OFFER_JS
 
 
-def offer_price_block(p, offer, mrp_html, label=None, upp_offer=None):
-    """The price block during an offer: offer version shown, MRP version (mrp_html) hidden for after the end date."""
-    return (f'\n        <div class="price-row offer-only">\n          <span class="mrp"><small>MRP</small> <s>₹{p["mrp"]}</s> '
-            f'<b class="offer-price">₹{offer}</b></span>\n          <span class="upp">{upp_offer}</span>\n        </div>'
-            f'\n        <p class="offer-tag offer-only">{label or OFFER_LABEL} · <span lang="en" dir="ltr">{offer_dates()}</span></p>'
-            f'\n        <div class="mrp-only" hidden>{mrp_html}\n        </div>{offer_js()}')
+def _txt(o, part, words=None):
+    """English (or the translated `words[key]`) for one part of how an offer is shown."""
+    spec = OFFER_SHOW[o["id"]].get(part)
+    if not spec:
+        return ""
+    key, en_text = spec
+    return (words or {}).get(key) or en_text
+
+
+def offer_price_block(p, mrp_html, upp_for, words=None, wrap=lambda t: t):
+    """The price block of a pack page: one dated block per offer not yet ended + the MRP block (mrp_html), in a
+    .price-states group switched by OFFER_JS. upp_for(price) = the per-gram line; words = translated strings by key;
+    wrap(text) = how a translated string is marked up (build_i18n passes its lang wrapper)."""
+    states = offer_states(p)
+    if not states:
+        return mrp_html
+    shown_offer = any(running(o) for o, _, _ in states)
+    out = ['\n        <div class="price-states">']
+    for o, price, prior in states:
+        show = OFFER_SHOW[o["id"]]
+        hid = "" if running(o) else " hidden"
+        label = wrap(_txt(o, "label", words))
+        dates = f'<span lang="en" dir="ltr">{offer_dates(o)}</span>'
+        if show.get("strike"):
+            out.append(f'\n        <div class="offer-state" data-offer="{o["id"]}"{when(o["start"], o["end"])}{hid}>'
+                       f'\n        <div class="price-row">\n          <span class="mrp"><small>MRP</small> <s>₹{p["mrp"]}</s> '
+                       f'<b class="offer-price">₹{price}</b></span>\n          <span class="upp">{upp_for(price)}</span>\n        </div>'
+                       f'\n        <p class="offer-tag">{label} · {dates}</p>\n        </div>')
+        else:
+            tip = ""
+            if show.get("tip"):
+                tip = (f'\n        <p class="offer-tip" data-when{when(o["start"], show["tip_until"])}'
+                       f'{"" if running(o) and BUILD_NOW < dt.datetime.fromisoformat(show["tip_until"]) else " hidden"}>'
+                       f'{wrap(_txt(o, "tip", words))}</p>')
+            out.append(f'\n        <div class="offer-state" data-offer="{o["id"]}"{when(o["start"], o["end"])}{hid}>'
+                       f'\n        <div class="price-row">\n          <span class="mrp"><small>{label}</small> '
+                       f'<b class="offer-price">₹{price}</b></span>\n          <span class="upp">{upp_for(price)}</span>\n        </div>'
+                       f'\n        <p class="offer-prior">{wrap(_txt(o, "prior", words))} <b>₹{prior}</b> · <span lang="en">MRP</span> ₹{p["mrp"]}</p>'
+                       f'\n        <p class="offer-tag">{dates}</p>{tip}\n        </div>')
+    out.append(f'\n        <div class="mrp-only"{" hidden" if shown_offer else ""}>{mrp_html}\n        </div>')
+    out.append("\n        </div>" + OFFER_JS)
+    return "".join(out)
+
+
+def offer_card_price(p, mrp_span, words=None, wrap=lambda t: t):
+    """The short price line of a pack card (language homes / 'other packs'): dated spans + the MRP span, no script
+    (the page adds OFFER_JS once). mrp_span = the plain MRP line."""
+    states = offer_states(p)
+    if not states:
+        return mrp_span
+    shown_offer = any(running(o) for o, _, _ in states)
+    out = ['<span class="price-states">']
+    for o, price, prior in states:
+        hid = "" if running(o) else " hidden"
+        if OFFER_SHOW[o["id"]].get("strike"):
+            out.append(f'<span class="po-price" data-offer="{o["id"]}"{when(o["start"], o["end"])}{hid}>MRP <s>₹{p["mrp"]}</s> '
+                       f'<b>₹{price}</b> · {p["g"]}&nbsp;g</span>')
+        else:
+            out.append(f'<span class="po-price" data-offer="{o["id"]}"{when(o["start"], o["end"])}{hid}>{wrap(_txt(o, "label", words))} '
+                       f'<b>₹{price}</b> · {p["g"]}&nbsp;g<span class="po-prior">{wrap(_txt(o, "prior", words))} ₹{prior} · '
+                       f'<span lang="en">MRP</span> ₹{p["mrp"]}</span></span>')
+    out.append(mrp_span.replace('<span class="po-price">', f'<span class="po-price mrp-only"{" hidden" if shown_offer else ""}>', 1))
+    out.append("</span>")
+    return "".join(out)
 
 
 # The short delivery and returns terms, shared with the checkout page and the order e-mail: TERMS in
@@ -690,7 +847,7 @@ def product_ld(p, facts):
                     "url": url,
                     "priceCurrency": "INR",
                     "price": str(offer_price(p) or p["mrp"]),
-                    **({"priceValidUntil": (offer_window()[1] - dt.timedelta(seconds=1)).date().isoformat()} if offer_price(p) else {}),
+                    **({"priceValidUntil": (offer_window(p)[1] - dt.timedelta(seconds=1)).date().isoformat()} if offer_price(p) else {}),
                     "availability": "https://schema.org/InStock",
                     "itemCondition": "https://schema.org/NewCondition",
                     "seller": {"@type": "Organization", "@id": f"{SITE}/#business", "name": "1acrefarms"},
@@ -882,13 +1039,15 @@ def gtin_ok(g):
 
 
 def feed_sale(p):
-    """sale_price + sale_price_effective_date for a pack in a website offer that has not ended (Google applies the dates)."""
-    w = offer_window()
-    price = (OFFER_DOC or {}).get("prices", {}).get(p["code"])
-    if not w or BUILD_NOW >= w[1] or not direct(p) or not isinstance(price, int) or not 0 < price < p["mrp"] or p["code"] == "CBEL":
+    """sale_price + sale_price_effective_date for the EARLIEST website offer on this pack that has not ended (Google applies
+    the dates; one sale price per item, so a build after 24-12-2026 carries the Sankranti dates 01-01 to 18-01-2027)."""
+    states = offer_states(p)
+    if not states:
         return []
+    o, price, _ = states[0]
+    s, e = _win(o)
     iso = lambda d: d.strftime("%Y-%m-%dT%H:%M%z")
-    return [f"<g:sale_price>{price}.00 INR</g:sale_price>", f"<g:sale_price_effective_date>{iso(w[0])}/{iso(w[1])}</g:sale_price_effective_date>"]
+    return [f"<g:sale_price>{price}.00 INR</g:sale_price>", f"<g:sale_price_effective_date>{iso(s)}/{iso(e)}</g:sale_price_effective_date>"]
 
 
 def feed_item(p):
@@ -1034,7 +1193,9 @@ HEAD_ASSETS = """  <link rel="preconnect" href="https://fonts.googleapis.com" />
 
 def po_price(q):
     """The MRP line of an "other packs" tile, only while that pack is buyable on Amazon.in."""
-    return f"\n          <span class=\"po-price\">MRP ₹{q['mrp']} · {q['g']} g</span>" if shows_price(q) else ""
+    if not shows_price(q):
+        return ""
+    return "\n          " + offer_card_price(q, f"<span class=\"po-price\">MRP ₹{q['mrp']} · {q['g']}&nbsp;g</span>")
 
 
 def page(p, live, facts, guides=(), recipes=()):
@@ -1062,8 +1223,7 @@ def page(p, live, facts, guides=(), recipes=()):
           <span class="mrp"><small>MRP</small> ₹{p['mrp']}</span>
           <span class="upp">{p['g']} g · {per_g}</span>
         </div>"""
-    offer = offer_price(p)
-    price_block = ((offer_price_block(p, offer, mrp_row, upp_offer=f"{p['g']} g · ₹{offer / p['g']:.2f} per g") if offer else mrp_row)
+    price_block = (offer_price_block(p, mrp_row, lambda price: f"{p['g']} g · ₹{price / p['g']:.2f} per g")
                    + f"""
         <p class="tax">Incl. of all taxes</p>{free_line(p)}""") if shows_price(p) else ""
     status = "" if amazon_link(p) or direct(p) else f'\n        <p class="pdp-status">{NOT_ONLINE}</p>'
@@ -1153,7 +1313,7 @@ def page(p, live, facts, guides=(), recipes=()):
       <h2>Our other packs</h2>
       <div class="pdp-other-grid">
 {others_html}
-      </div>
+      </div>{OFFER_JS if not offer_states(p) and any(offer_states(q) for q in others) else ""}
     </section>
   </main>
 
@@ -1257,12 +1417,13 @@ def main():
     live = [p for p in PACKS if is_live(p)]
     check_mrps(live)
     check_catalogue()
+    check_offers()
     check_offer_app_js()
     if CHECKOUT_LIVE and not (FSSAI_ECOM_LIC or PRE_GRANT_OWNER_GO):
         sys.exit("CHECKOUT_LIVE = True needs the granted FSSAI Central licence in FSSAI_ECOM_LIC, or the owner's dated "
                  "PRE_GRANT_OWNER_GO decision (run tools/switch_on.py: it checks every gate)")
     for chunk in (NOT_ONLINE, SHIP_AMAZON, SHIP_NOT_ONLINE, FOOTER_CARE, footer_base(), *LEGAL_LABELS.values(),
-                  *DIRECT_LABELS.values(), *VOICE_LABELS.values(), ALSO_ON_LABEL, OFFER_LABEL, SHIP_HERE_INTRO, SHIP_AMAZON_TOO, SHIP_AMAZON_ONLY, SHIP_NOT_ONLINE_LIVE,
+                  *DIRECT_LABELS.values(), *VOICE_LABELS.values(), ALSO_ON_LABEL, OFFER_LABEL, PRIOR_LABEL, SANKRANTI_LABEL, SANKRANTI_BAR, SANKRANTI_ORDER_BY, SHIP_HERE_INTRO, SHIP_AMAZON_TOO, SHIP_AMAZON_ONLY, SHIP_NOT_ONLINE_LIVE,
                   *SHIP_HEADS.values(), *seller_terms().values()):
         if BANNED.search(text_of(chunk)):
             sys.exit(f"Banned claim word in the footer/order lines: {BANNED.search(text_of(chunk)).group(0)!r}")

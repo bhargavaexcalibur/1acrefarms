@@ -10655,6 +10655,31 @@
    "src": "All label text is printed on the front and back panels. MRP, unit sale price, batch number and the packed-on, best-before and use-by dates are printed on each pouch at packing.",
    "t": "लेबेलनि गासैबो लिरनाय सिगां आरो उनथिं पेनेलआव छापा खालामनाय जादों। MRP, युनिट फाननाय बेसेन, बेच नम्बर, आरो पेक खालामनाय तारिख, गासैनिख्रुइ मोजां बाहायनायनि जोबनाय तारिख आरो बाहायनायनि जोबनाय तारिख पेक खालामनाय समाव मोनफ्रोम पाउचआव छापा खालामनाय जायो।",
    "back": "All the label's writing has been printed on the front and back panels. MRP, unit selling price, batch number, and packing date, best-of-all good-use ending date and use ending date are printed on each pouch at packing time."
+  },
+  "ui.offer_sankranti": {
+   "src": "Sankranti price",
+   "t": "संक्रान्ति बेसेन",
+   "back": "Sankranti price"
+  },
+  "ui.prior_30": {
+   "src": "Lowest price in the last 30 days",
+   "t": "जोबनाय 30 सानाव गासैनिफ्राय खम बेसेन",
+   "back": "In the finished 30 days, price lower than all"
+  },
+  "ui.sankranti_bar": {
+   "src": "Sankranti prices on this website",
+   "t": "बे वेबसाइटआव संक्रान्ति बेसेनफोर",
+   "back": "Sankranti prices on this website"
+  },
+  "ui.sankranti_order_by": {
+   "src": "Order by Wed 6 Jan for delivery before Bhogi (14 Jan)",
+   "t": "भोगी (14 जानुवारी) नि सिगां डेलिभारि मोनो थाखाय बुधबार 6 जानुवारी सिम अर्डार खालाम",
+   "back": "To get delivery before Bhogi (14 January), do order by Wednesday 6 January"
+  },
+  "co.packPrior": {
+   "src": "Lowest price in the last 30 days: {prior}",
+   "t": "जोबनाय 30 सानाव गासैनिफ्राय खम बेसेन: {prior}",
+   "back": "In the finished 30 days, price lower than all: {prior}"
   }
  }
 }

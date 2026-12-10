@@ -10655,6 +10655,31 @@
    "src": "All label text is printed on the front and back panels. MRP, unit sale price, batch number and the packed-on, best-before and use-by dates are printed on each pouch at packing.",
    "t": "लेबल दी सारी लिखत अगले ते पिछले पैनलें पर छपी दी ऐ। MRP, इकाई बिक्री मुल्ल, बैच नंबर, ते पैकिंग दी तरीक, उत्तम बरतने दी आखरी तरीक ते बरतने दी आखरी तरीक हर पाउच पर पैकिंग बेल्लै छापियां जंदियां न।",
    "back": "All the label's writing is printed on the front and back panels. MRP, unit sale price, batch number, and packing date, best-use last date and use last date are printed on every pouch at packing time."
+  },
+  "ui.offer_sankranti": {
+   "src": "Sankranti price",
+   "t": "संक्रांति कीमत",
+   "back": "Sankranti price"
+  },
+  "ui.prior_30": {
+   "src": "Lowest price in the last 30 days",
+   "t": "पिछले 30 दिनें दी सारें कोला घट्ट कीमत",
+   "back": "Lowest price of the last 30 days"
+  },
+  "ui.sankranti_bar": {
+   "src": "Sankranti prices on this website",
+   "t": "इस वेबसाइट उप्पर संक्रांति दियां कीमतां",
+   "back": "Sankranti's prices on this website"
+  },
+  "ui.sankranti_order_by": {
+   "src": "Order by Wed 6 Jan for delivery before Bhogi (14 Jan)",
+   "t": "भोगी (14 जनवरी) थमां पैह्लें डिलीवरी आस्तै बुद्धवार 6 जनवरी तगर ऑर्डर करो",
+   "back": "For delivery before Bhogi (14 January), order by Wednesday 6 January"
+  },
+  "co.packPrior": {
+   "src": "Lowest price in the last 30 days: {prior}",
+   "t": "पिछले 30 दिनें दी सारें कोला घट्ट कीमत: {prior}",
+   "back": "Lowest price of the last 30 days: {prior}"
   }
  }
 }

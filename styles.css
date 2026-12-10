@@ -704,6 +704,11 @@ span[lang="hi"], span[lang="sa"], .card-te span[lang="sa"], .pt-te[lang="sa"] { 
 /* Website offer on pack pages and language home cards (25-11-2026): MRP struck through, offer price beside it */
 .price-row .mrp s, .po-price s { font-weight: 500; color: var(--ink-faint); margin-right: 4px; }
 .offer-price, .po-price b { color: var(--orange); font-weight: 700; }
+/* Sankranti 2027 and later offers (r.4(13)): the 30-day lowest price + MRP under the offer price, and a dated tip */
+.offer-prior { margin: 3px 0 0; font-size: .8rem; color: var(--ink-soft); }
+.offer-prior b { font-weight: 600; color: var(--ink); }
+.offer-tip { margin: 4px 0 0; font-size: .78rem; font-weight: 600; color: var(--green); }
+.po-prior { display: block; font-size: .72rem; color: var(--ink-soft); }
 
 /* Full pack label (FSSAI query 4, 26-11-2026): square studio front + printed back side by side, a smaller side photo
    below; each opens full size */

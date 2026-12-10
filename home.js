@@ -11,45 +11,62 @@
   var hasIO = "IntersectionObserver" in window;
   var main = $("#main");
 
-  /* ---------- 1. prices: ONE source, app.js `const OFFER` (tools/build_pages.py checks it against catalogue.json, which the
-     checkout Worker charges). The HTML carries M.R.P. only, so the page falls back to M.R.P. by itself after the end date. ---------- */
+  /* ---------- 1. prices: ONE source, app.js `const OFFER` = the website offer running now (tools/build_pages.py checks app.js's
+     OFFERS against catalogue.json, which the checkout Worker charges). The HTML carries M.R.P. only, so the page falls back to
+     M.R.P. by itself outside every offer. An offer with `prior` (from 01-01-2027, E-Commerce Amendment Rules 2026 r.4(13))
+     shows "<label> ₹405 · Lowest price in the last 30 days ₹450 · M.R.P. ₹495": no struck M.R.P., no "% off", no "Save". ---------- */
   function readOffer() {
     var o = null;
     try { if (typeof OFFER === "object" && OFFER && OFFER.prices) o = OFFER; } catch (err) { o = null; }
     if (!o) return null;
     var t = function (x) { return typeof x === "number" ? x : Date.parse(x); };
-    return { start: t(o.start), end: t(o.end), prices: o.prices || {} };
+    return { id: o.id || "", start: t(o.start), end: t(o.end), prices: o.prices || {}, prior: o.prior || null,
+      tipUntil: o.tipUntil ? t(o.tipUntil) : 0 };
   }
   var OFF = readOffer();
-  var now = Date.now();
-  var offerOn = !!OFF && ((now >= OFF.start && now < OFF.end) || /[?&]offerpreview=1\b/.test(location.search));
+  var preview = /[?&]offerpreview=/.test(location.search);
+  var now = OFF && preview ? OFF.start : Date.now();      // a preview shows the offer as on its first day
+  var offerOn = !!OFF && now >= OFF.start && now < OFF.end;
   // ₹ in its own span, drawn from the system font: phones never fetch Inter's 83 KB latin-ext file for one glyph
   var rs = function (n) { return '<span class="inr">₹</span>' + Number(n).toLocaleString("en-IN"); };
   var fill = function (tpl, map) { return tpl.replace(/\{(\w+)\}/g, function (m, k) { return k in map ? map[k] : m; }); };
+  var tpl = function (name, dflt) { return (main && main.getAttribute("data-tpl-" + name)) || dflt; };
 
   if (offerOn) {
-    var saveTpl = (main && main.getAttribute("data-tpl-save")) || "Save {amt}";
-    var nowWord = (main && main.getAttribute("data-tpl-offer")) || "Offer price";
+    var saveTpl = tpl("save", "Save {amt}");
+    var nowWord = tpl("offer-" + OFF.id, tpl("offer", "Offer price"));
+    var priorTpl = tpl("prior", "Lowest price in the last 30 days {amt}");
     var pct = 100, onCodes = {};
     $$("[data-price]").forEach(function (el) {
       var host = el.closest("[data-code]");
       if (!host) return;
       var code = host.getAttribute("data-code"), mrp = Number(host.getAttribute("data-mrp")), g = host.getAttribute("data-g") || "540";
       var sale = OFF.prices[code + "@" + g];
-      if (!sale || !(sale < mrp)) return;                 // CBEL is never in the offer: stays "₹234 M.R.P."
+      if (!sale || !(sale < mrp)) return;                 // CBEL is never in an offer: stays "₹234 M.R.P."
+      var lab = el.querySelector(".mrp-l"), mrpWord = lab ? lab.textContent : "M.R.P.";
+      if (OFF.prior) {
+        var prior = OFF.prior[code + "@" + g];
+        if (!prior) return;                                // a prior-price offer without its prior shows nothing new
+        onCodes[code] = 1;
+        el.classList.add("has-prior");
+        el.innerHTML = '<span class="ofl">' + nowWord + '</span> <b>' + rs(sale) + '</b> <span class="was">' +
+          fill(priorTpl, { amt: rs(prior) }) + ' · ' + mrpWord + ' ' + rs(mrp) + '</span>';
+        return;
+      }
       onCodes[code] = 1;
       pct = Math.min(pct, Math.floor((1 - sale / mrp) * 100 + 1e-9));
-      var lab = el.querySelector(".mrp-l"), mrpWord = lab ? lab.textContent : "M.R.P.";
       var save = fill(saveTpl, { amt: rs(mrp - sale) });
       el.innerHTML = '<b><span class="vh">' + nowWord + ' </span>' + rs(sale) + '</b> <span class="was">' + mrpWord + ' <s>' + rs(mrp) + '</s></span>' +
         (el.classList.contains("mini-price") ? ' <span class="mini-save">' + save + '</span>' : "");
       var chip = host.querySelector("[data-save]");
       if (chip) { chip.innerHTML = save; chip.hidden = false; }
     });
-    var n = Object.keys(onCodes).length, on = $("[data-offer-on]"), off = $("[data-offer-off]");
+    var n = Object.keys(onCodes).length, on = $('[data-offer-on="' + OFF.id + '"]'), off = $("[data-offer-off]");
     if (n && on && off) {
-      var until = new Date(OFF.end - 1).toLocaleDateString("en-IN", { day: "numeric", month: "short", timeZone: "Asia/Kolkata" });
-      on.innerHTML = fill(on.innerHTML, { pct: pct, n: n, until: until });
+      var day = function (ms) { return new Date(ms).toLocaleDateString("en-IN", { day: "numeric", month: "short", timeZone: "Asia/Kolkata" }); };
+      on.innerHTML = fill(on.innerHTML, { pct: pct, n: n, until: day(OFF.end - 1), from: day(OFF.start) });
+      var tip = on.querySelector("[data-offer-tip]");
+      if (tip) tip.hidden = !(OFF.tipUntil && now < OFF.tipUntil);
       on.hidden = false; off.hidden = true;
     }
   }

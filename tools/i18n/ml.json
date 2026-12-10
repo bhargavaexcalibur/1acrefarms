@@ -10655,6 +10655,31 @@
    "src": "All label text is printed on the front and back panels. MRP, unit sale price, batch number and the packed-on, best-before and use-by dates are printed on each pouch at packing.",
    "t": "ലേബലിലെ എല്ലാ എഴുത്തും മുൻ, പിൻ പാനലുകളിൽ അച്ചടിച്ചിട്ടുണ്ട്. MRP, യൂണിറ്റ് വിൽപ്പന വില, ബാച്ച് നമ്പർ, പാക്ക് ചെയ്ത തീയതി, മികച്ച ഉപയോഗത്തിനുള്ള അവസാന തീയതി, ഉപയോഗത്തിനുള്ള അവസാന തീയതി എന്നിവ പാക്ക് ചെയ്യുമ്പോൾ ഓരോ പൗച്ചിലും അച്ചടിക്കുന്നു.",
    "back": "All the writing on the label is printed on the front and back panels. MRP, unit sale price, batch number, packed date, last date for best use, last date for use: these are printed on each pouch when packing."
+  },
+  "ui.offer_sankranti": {
+   "src": "Sankranti price",
+   "t": "സംക്രാന്തി വില",
+   "back": "Sankranti price"
+  },
+  "ui.prior_30": {
+   "src": "Lowest price in the last 30 days",
+   "t": "കഴിഞ്ഞ 30 ദിവസത്തെ ഏറ്റവും കുറഞ്ഞ വില",
+   "back": "Lowest price of the past 30 days"
+  },
+  "ui.sankranti_bar": {
+   "src": "Sankranti prices on this website",
+   "t": "ഈ വെബ്സൈറ്റിൽ സംക്രാന്തി വിലകൾ",
+   "back": "Sankranti prices on this website"
+  },
+  "ui.sankranti_order_by": {
+   "src": "Order by Wed 6 Jan for delivery before Bhogi (14 Jan)",
+   "t": "ഭോഗിക്ക് (14 ജനുവരി) മുമ്പ് ഡെലിവറിക്ക് ബുധനാഴ്ച 6 ജനുവരിക്കകം ഓർഡർ ചെയ്യുക",
+   "back": "For delivery before Bhogi (14 January), order by Wednesday 6 January"
+  },
+  "co.packPrior": {
+   "src": "Lowest price in the last 30 days: {prior}",
+   "t": "കഴിഞ്ഞ 30 ദിവസത്തെ ഏറ്റവും കുറഞ്ഞ വില: {prior}",
+   "back": "Lowest price of the past 30 days: {prior}"
   }
  }
 }

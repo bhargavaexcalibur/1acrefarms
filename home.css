@@ -218,6 +218,9 @@ ul, ol { list-style: none; }
 .pk-price b { font: 700 18px/1.2 var(--sans); letter-spacing: -.01em; }
 .mrp-l, .was { font: 500 11.5px/1.3 var(--sans); color: var(--ink-soft); }
 .was s { text-decoration-thickness: 1px; }
+/* a prior-price offer (from 01-01-2027): "<label> ₹405" on one line, "Lowest price in the last 30 days ₹450 · M.R.P. ₹495" under it */
+.ofl { font: 600 11.5px/1.3 var(--sans); color: var(--orange-deep); }
+.has-prior .was { flex-basis: 100%; }
 .pk-acts, .mini-acts { display: flex; gap: 6px; }
 .pk-acts { margin-top: 8px; }
 .buy, .add {

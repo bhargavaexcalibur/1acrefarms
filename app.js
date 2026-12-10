@@ -11,19 +11,39 @@
 
 const WHATSAPP_NUMBER = "917899929779"; // 91 (India) + 7899929779 — WhatsApp Business number
 
-// Website offer (Bhargava 25-11-2026, via Shiva: "go 9%, except the cane jaggery"): this website, 25-11 to 24-12-2026 (IST).
-// The SAME prices as checkout-worker/src/catalogue.json "offer", which the Worker charges; tools/build_pages.py stops the build
-// if they differ. MRP never changes and stays shown, struck through. Cane jaggery is never in an offer (Bhargava's rule).
-// It switches itself on and off by date; ?offerpreview=1 shows it early for checking.
+// Website offers: the SAME list as checkout-worker/src/catalogue.json "offers", which the Worker charges; tools/build_pages.py
+// stops the build if they differ. MRP never changes. Cane jaggery is never in an offer (Bhargava's rule). Each one switches
+// itself on and off by date (IST); ?offerpreview=<id> shows that one early for checking (?offerpreview=1 = the next one).
+//   web9-2026       Bhargava 25-11-2026 via Shiva: "go 9%, except the cane jaggery". MRP shown struck through.
+//   sankranti-2027  Bhargava 10-12-2026: "lets do price cuts for Sankranthi". From 01-01-2027 the E-Commerce (Amendment)
+//                   Rules 2026 r.4(13): a price cut shows the prior price = the lowest price in the 30 days before it
+//                   ("prior"), so it is shown as "Sankranti price / Lowest price in the last 30 days / MRP", never "% off".
 // (Earlier: the Vijayadashami offer 20-26 Oct 2026, TURM 324 / KPAS 405 / TBEL 405.)
-const OFFER = {
-  start: Date.parse("2026-11-25T00:00:00+05:30"),
-  end: Date.parse("2026-12-25T00:00:00+05:30"),
-  label: "Website offer · 25 Nov – 24 Dec",
-  prices: { "TURM@540": 360, "KPAS@540": 450, "SANN@540": 450, "TEJA@540": 450, "TBEL@540": 450, "CASH@540": 810 },
-};
-const offerOn = () => (Date.now() >= OFFER.start && Date.now() < OFFER.end) || /[?&]offerpreview=1\b/.test(location.search);
-const offerPrice = (p, sku) => (offerOn() && OFFER.prices[`${p.code}@${sku.g}`]) || null;
+const OFFERS = [
+  { id: "web9-2026",
+    start: Date.parse("2026-11-25T00:00:00+05:30"),
+    end: Date.parse("2026-12-25T00:00:00+05:30"),
+    label: "Website offer · 25 Nov – 24 Dec",
+    prices: { "TURM@540": 360, "KPAS@540": 450, "SANN@540": 450, "TEJA@540": 450, "TBEL@540": 450, "CASH@540": 810 },
+  },
+  { id: "sankranti-2027",
+    start: Date.parse("2027-01-01T00:00:00+05:30"),
+    end: Date.parse("2027-01-18T00:00:00+05:30"),
+    label: "Sankranti price · 1–17 Jan",
+    prices: { "KPAS@540": 405, "TEJA@540": 405, "SANN@540": 405, "TBEL@540": 405, "TURM@540": 324, "CASH@540": 729 },
+    prior: { "KPAS@540": 450, "TEJA@540": 450, "SANN@540": 450, "TBEL@540": 450, "TURM@540": 360, "CASH@540": 810 },
+    tipUntil: Date.parse("2027-01-07T00:00:00+05:30"),
+  },
+];
+// The offer running now (or the one asked for by ?offerpreview=), else null. home.js reads this same const.
+const OFFER = (() => {
+  const m = location.search.match(/[?&]offerpreview=([\w-]+)/);
+  if (m) return OFFERS.find((o) => o.id === m[1]) || (m[1] === "1" ? OFFERS.find((o) => Date.now() < o.end) : null) || null;
+  return OFFERS.find((o) => Date.now() >= o.start && Date.now() < o.end) || null;
+})();
+const offerOn = () => !!OFFER;
+const offerPrice = (p, sku) => (OFFER && OFFER.prices[`${p.code}@${sku.g}`]) || null;
+const priorPrice = (p, sku) => (OFFER && OFFER.prior && OFFER.prior[`${p.code}@${sku.g}`]) || null;
 const sellPrice = (p, sku) => offerPrice(p, sku) || sku.mrp;
 
 // Deepavali combos (approved by Bhargav 12-10-2026): WhatsApp + website only, 27 Oct – 8 Nov 2026 (IST),
@@ -544,7 +564,10 @@ function packCard(p) {
         <p class="card-origin">${p.origin}</p>
         ${sizes}
         <div class="price-row">
-          ${offerPrice(p, sku)
+          ${priorPrice(p, sku)  // from 01-01-2027: offer price + the 30-day lowest + MRP, no struck MRP, no "Save" (r.4(13))
+            ? `<span class="mrp offer"><small>${OFFER.label.split(" · ")[0]}</small> ${inr(offerPrice(p, sku))}</span>
+               <span class="save">Lowest price in the last 30 days ${inr(priorPrice(p, sku))} · MRP ${inr(sku.mrp)}</span>`
+            : offerPrice(p, sku)
             ? `<span class="mrp offer"><small>MRP</small> <s>${inr(sku.mrp)}</s> ${inr(offerPrice(p, sku))}</span>
                <span class="save">Save ${inr(sku.mrp - offerPrice(p, sku))}</span>`
             : `<span class="mrp"><small>MRP</small> ${inr(sku.mrp)}</span>`}

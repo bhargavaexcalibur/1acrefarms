@@ -10655,6 +10655,31 @@
    "src": "All label text is printed on the front and back panels. MRP, unit sale price, batch number and the packed-on, best-before and use-by dates are printed on each pouch at packing.",
    "t": "لیبل کی ساری تحریر سامنے اور پیچھے کے پینل پر چھپی ہے۔ MRP، اکائی قیمتِ فروخت، بیچ نمبر، اور پیکنگ کی تاریخ، بہترین استعمال کی آخری تاریخ اور استعمال کی آخری تاریخ ہر پاؤچ پر پیکنگ کے وقت چھاپی جاتی ہیں۔",
    "back": "All the label's writing is printed on the front and back panel. MRP, unit sale price, batch number, and packing date, best-use last date and use last date are printed on every pouch at packing time."
+  },
+  "ui.offer_sankranti": {
+   "src": "Sankranti price",
+   "t": "سنکرانتی قیمت",
+   "back": "Sankranti price"
+  },
+  "ui.prior_30": {
+   "src": "Lowest price in the last 30 days",
+   "t": "پچھلے 30 دن کی سب سے کم قیمت",
+   "back": "Lowest price of the last 30 days"
+  },
+  "ui.sankranti_bar": {
+   "src": "Sankranti prices on this website",
+   "t": "اس ویب سائٹ پر سنکرانتی قیمتیں",
+   "back": "Sankranti prices on this website"
+  },
+  "ui.sankranti_order_by": {
+   "src": "Order by Wed 6 Jan for delivery before Bhogi (14 Jan)",
+   "t": "بھوگی (14 جنوری) سے پہلے ڈیلیوری کے لیے بدھ 6 جنوری تک آرڈر کریں",
+   "back": "For delivery before Bhogi (14 January), order by Wednesday 6 January"
+  },
+  "co.packPrior": {
+   "src": "Lowest price in the last 30 days: {prior}",
+   "t": "پچھلے 30 دن کی سب سے کم قیمت: {prior}",
+   "back": "Lowest price of the last 30 days: {prior}"
   }
  }
 }

@@ -8,7 +8,7 @@
 // Prices, GST break-up, seller details, short terms, delivery dates and form rules are imported from the Worker's own
 // modules, so what the page shows is what the Worker charges and what the order e-mail says: the sum of the MRPs,
 // nothing added (delivery is free across India). The Worker re-prices every order anyway and is the only authority.
-import { CATALOGUE, LIMITS, PACK_GRAMS, quoteCart, unitPaisePerGram, unitRupees } from "./lib/pricing.js";
+import { CATALOGUE, LIMITS, PACK_GRAMS, priorRupees, quoteCart, unitPaisePerGram, unitRupees } from "./lib/pricing.js";
 import { INDIAN_STATES, validateCustomer } from "./lib/validate.js";
 import { gstBreakup } from "./lib/gst.js";
 import { SELLER, TERMS, isFssaiLicence } from "./lib/seller.js";
@@ -214,15 +214,19 @@ function renderPacks() {
     const atOrder = total >= LIMITS.maxPacksPerOrder;
     const sell = unitRupees(code); // the offer price while a website offer runs, else the MRP (same rule as the Worker)
     const details = newTab(`${PACK_PAGES.has(code) ? `/${LANG}` : ""}/${p.slug}/`, h("packDetails"));
+    // From 01-01-2027 (E-Commerce Amendment Rules 2026 r.4(13)) a price cut also shows the prior price = the 30-day lowest,
+    // and the MRP is then shown plainly (not struck): the reduction is measured from the prior price, not from the MRP.
+    const prior = sell < p.mrp ? priorRupees(code) : null;
     const meta = sell < p.mrp
-      ? h("packMetaOffer", { grams: PACK_GRAMS, mrp: `<s>${esc(inr(p.mrp * 100))}</s>`, price: esc(inr(sell * 100)),
+      ? h("packMetaOffer", { grams: PACK_GRAMS, mrp: prior ? esc(inr(p.mrp * 100)) : `<s>${esc(inr(p.mrp * 100))}</s>`, price: esc(inr(sell * 100)),
         unit: esc(inr2(unitPaisePerGram(sell, PACK_GRAMS))), details })
       : h("packMeta", { grams: PACK_GRAMS, price: esc(inr(p.mrp * 100)), unit: esc(inr2(unitPaisePerGram(p.mrp, PACK_GRAMS))), details });
+    const priorLine = prior ? `<div class="co-pack-meta co-prior">${h("packPrior", { prior: esc(inr(prior * 100)) })}</div>` : "";
     return `<li class="co-pack">
       <img src="../assets/packs/${esc(p.image)}" alt="" width="56" height="56" loading="lazy" />
       <div class="co-pack-info">
         <div class="co-pack-name">${packNameHtml(code)}</div>
-        <div class="co-pack-meta">${meta}</div>
+        <div class="co-pack-meta">${meta}</div>${priorLine}
       </div>
       <div class="co-qty">
         <button type="button" data-code="${code}" data-d="-1" aria-label="${esc(t("less", { name: packName(code) }))}" ${q ? "" : "disabled"}>−</button>

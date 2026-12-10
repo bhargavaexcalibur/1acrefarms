@@ -163,6 +163,22 @@
   "en": "Website offer",
   "note": "short label next to the offer dates on a product page: a lower price on this website for a limited time (the dates follow in digits); plain, no urgency, no 'sale' hype"
  },
+ "ui.offer_sankranti": {
+  "en": "Sankranti price",
+  "note": "short label before a price on a product page: the lower price this website charges during the Sankranti festival days (1-17 January); plain, no hype, no 'sale', no 'off'"
+ },
+ "ui.prior_30": {
+  "en": "Lowest price in the last 30 days",
+  "note": "short label before a price: the lowest price this pack sold for on this website in the 30 days before the Sankranti price began (a legal disclosure; keep it exact and neutral); keep the number 30"
+ },
+ "ui.sankranti_bar": {
+  "en": "Sankranti prices on this website",
+  "note": "thin strip at the top of the home page: during the Sankranti festival days this website charges lower prices (the dates follow in digits); plain, no hype, no 'sale', no 'off'"
+ },
+ "ui.sankranti_order_by": {
+  "en": "Order by Wed 6 Jan for delivery before Bhogi (14 Jan)",
+  "note": "a tip: orders placed by Wednesday 6 January reach before Bhogi, the first day of Sankranti (14 January). Keep 'Bhogi' as the festival's name; keep the digits 6 and 14"
+ },
  "ui.also_on": {
   "en": "Also on:",
   "note": "short label before links to our listings on other shopping websites (Amazon.in, Meesho, JioMart; those names stay in Latin letters and are not part of this string); keep the colon"
