@@ -14,7 +14,7 @@
   /* ---------- 1. prices: ONE source, app.js `const OFFER` = the website offer running now (tools/build_pages.py checks app.js's
      OFFERS against catalogue.json, which the checkout Worker charges). The HTML carries M.R.P. only, so the page falls back to
      M.R.P. by itself outside every offer. An offer with `prior` (from 01-01-2027, E-Commerce Amendment Rules 2026 r.4(13))
-     shows "<label> ₹405 · Lowest price in the last 30 days ₹450 · M.R.P. ₹495": no struck M.R.P., no "% off", no "Save". ---------- */
+     shows "<label> ₹405 · Lowest price in the 30 days before 1 Jan ₹450 · M.R.P. ₹495": no struck M.R.P., no "% off", no "Save". ---------- */
   function readOffer() {
     var o = null;
     try { if (typeof OFFER === "object" && OFFER && OFFER.prices) o = OFFER; } catch (err) { o = null; }
@@ -35,7 +35,7 @@
   if (offerOn) {
     var saveTpl = tpl("save", "Save {amt}");
     var nowWord = tpl("offer-" + OFF.id, tpl("offer", "Offer price"));
-    var priorTpl = tpl("prior", "Lowest price in the last 30 days {amt}");
+    var priorTpl = tpl("prior", "Lowest price in the 30 days before 1 Jan {amt}");
     var pct = 100, onCodes = {};
     $$("[data-price]").forEach(function (el) {
       var host = el.closest("[data-code]");

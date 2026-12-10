@@ -167,8 +167,12 @@ BUILD_NOW = dt.datetime.now(dt.timezone.utc)
 PRIOR_RULE_FROM = dt.datetime.fromisoformat("2027-01-01T00:00:00+05:30")
 
 OFFER_LABEL = "Website offer"
-# Sankranti 2027. These pages say "Sankranti price / Lowest price in the last 30 days / MRP", never "% off" (playbook 8.3).
-PRIOR_LABEL = "Lowest price in the last 30 days"
+# Sankranti 2027. These pages say "Sankranti price / Lowest price in the 30 days before 1 Jan / MRP", never "% off" (playbook
+# 8.3). The label names the date (ChittaGupta 10-12): from 2 Jan the literal "last 30 days" would include the 405 days,
+# while the rule's prior price is the lowest of the 30 days before the announcement. check_offers() stops the build if an
+# offer with a prior price starts on another day, so the label is updated with it.
+PRIOR_LABEL = "Lowest price in the 30 days before 1 Jan"
+PRIOR_LABEL_START = "2027-01-01"
 SANKRANTI_LABEL = "Sankranti price"
 SANKRANTI_BAR = "Sankranti prices on this website"
 SANKRANTI_ORDER_BY = "Order by Wed 6 Jan for delivery before Bhogi (14 Jan)"
@@ -220,6 +224,8 @@ def check_offers():
             for code, was in prior.items():
                 if was != lowest_before(code, s) or not prices[code] < was:
                     sys.exit(f"offer {oid}: prior {code} {was} != 30-day lowest {lowest_before(code, s)} (or not above the offer price)")
+            if s.date().isoformat() != PRIOR_LABEL_START:
+                sys.exit(f"offer {oid} starts {s.date()}: PRIOR_LABEL names {PRIOR_LABEL_START}; update the label (+ ui.prior_30, co.packPrior)")
             if OFFER_SHOW[oid].get("strike") or "prior" not in OFFER_SHOW[oid]:
                 sys.exit(f"offer {oid}: from 01-01-2027 an offer shows the prior price, not a struck MRP")
     spans.sort()
@@ -1040,14 +1046,21 @@ def gtin_ok(g):
 
 def feed_sale(p):
     """sale_price + sale_price_effective_date for the EARLIEST website offer on this pack that has not ended (Google applies
-    the dates; one sale price per item, so a build after 24-12-2026 carries the Sankranti dates 01-01 to 18-01-2027)."""
-    states = offer_states(p)
+    the dates). NOT for an offer with a prior price (from 01-01-2027): Google would show the MRP struck through next to it,
+    a reduction announced against the MRP instead of the prior price (ChittaGupta 10-12). Such an offer goes into the feed
+    as the plain price while it runs (feed_price), and the site is rebuilt at its start and end (crons)."""
+    states = [st for st in offer_states(p) if not st[2]]
     if not states:
         return []
     o, price, _ = states[0]
     s, e = _win(o)
     iso = lambda d: d.strftime("%Y-%m-%dT%H:%M%z")
     return [f"<g:sale_price>{price}.00 INR</g:sale_price>", f"<g:sale_price_effective_date>{iso(s)}/{iso(e)}</g:sale_price_effective_date>"]
+
+
+def feed_price(p):
+    """The feed's plain price: the running prior-price offer's price (Sankranti) at build time, else the MRP."""
+    return next((price for o, price, prior in offer_states(p) if prior and running(o)), p["mrp"])
 
 
 def feed_item(p):
@@ -1064,7 +1077,7 @@ def feed_item(p):
              f"<link>{SITE}/{p['slug']}/</link>", f"<g:image_link>{imgs[0]}</g:image_link>"]
     lines += [f"<g:additional_image_link>{u}</g:additional_image_link>" for u in imgs[1:11]]
     lines += [f"<g:availability>{'in_stock' if direct(p) else 'out_of_stock'}</g:availability>",
-              f"<g:price>{p['mrp']}.00 INR</g:price>", f"<g:maximum_retail_price>{p['mrp']}.00 INR</g:maximum_retail_price>",
+              f"<g:price>{feed_price(p)}.00 INR</g:price>", f"<g:maximum_retail_price>{p['mrp']}.00 INR</g:maximum_retail_price>",
               *feed_sale(p),
               "<g:brand>1acrefarms</g:brand>", f"<g:gtin>{GTIN[code]}</g:gtin>",
               "<g:condition>new</g:condition>", f"<g:google_product_category>{GOOGLE_CATEGORY[code]}</g:google_product_category>",

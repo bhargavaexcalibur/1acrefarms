@@ -10662,9 +10662,9 @@
    "back": "Sakrat price"
   },
   "ui.prior_30": {
-   "src": "Lowest price in the last 30 days",
-   "t": "ᱱᱤᱛ ᱞᱟᱦᱟ ᱨᱮᱱᱟᱜ 30 ᱢᱟᱦᱟᱸ ᱨᱮ ᱡᱚᱛᱚ ᱠᱷᱚᱱ ᱠᱚᱢ ᱜᱚᱱᱚᱝ",
-   "back": "Lowest price in the 30 days before now"
+   "src": "Lowest price in the 30 days before 1 Jan",
+   "t": "1 ᱡᱟᱱᱩᱣᱟᱨᱤ ᱞᱟᱦᱟ ᱨᱮᱱᱟᱜ 30 ᱢᱟᱦᱟᱸ ᱨᱮ ᱡᱚᱛᱚ ᱠᱷᱚᱱ ᱠᱚᱢ ᱜᱚᱱᱚᱝ",
+   "back": "Lowest price in the 30 days before 1 January"
   },
   "ui.sankranti_bar": {
    "src": "Sankranti prices on this website",
@@ -10677,9 +10677,9 @@
    "back": "For delivery before Bhogi (14 January), order by Wednesday 6 January"
   },
   "co.packPrior": {
-   "src": "Lowest price in the last 30 days: {prior}",
-   "t": "ᱱᱤᱛ ᱞᱟᱦᱟ ᱨᱮᱱᱟᱜ 30 ᱢᱟᱦᱟᱸ ᱨᱮ ᱡᱚᱛᱚ ᱠᱷᱚᱱ ᱠᱚᱢ ᱜᱚᱱᱚᱝ: {prior}",
-   "back": "Lowest price in the 30 days before now: {prior}"
+   "src": "Lowest price in the 30 days before 1 Jan: {prior}",
+   "t": "1 ᱡᱟᱱᱩᱣᱟᱨᱤ ᱞᱟᱦᱟ ᱨᱮᱱᱟᱜ 30 ᱢᱟᱦᱟᱸ ᱨᱮ ᱡᱚᱛᱚ ᱠᱷᱚᱱ ᱠᱚᱢ ᱜᱚᱱᱚᱝ: {prior}",
+   "back": "Lowest price in the 30 days before 1 January: {prior}"
   }
  }
 }

@@ -42,8 +42,8 @@
    "note": "same line as packMeta while a website offer runs: weight, the MRP printed on the pack, then the lower offer price this website charges (incl. all taxes), price per gram at the offer price, then a link; keep MRP and every {placeholder}; plain facts, no urgency"
   },
   "packPrior": {
-   "en": "Lowest price in the last 30 days: {prior}",
-   "note": "second line under a pack while a Sankranti-type price cut runs: the lowest price this website charged for this pack in the 30 days before the cut began (a legal disclosure under Indian e-commerce rules; exact and neutral); keep 30 and {prior}"
+   "en": "Lowest price in the 30 days before 1 Jan: {prior}",
+   "note": "second line under a pack while the Sankranti price runs: the lowest price this website charged for this pack in the 30 days before 1 January, when the Sankranti price began (a legal disclosure under Indian e-commerce rules; exact and neutral); keep 30, 1 and {prior}"
   },
   "packDetails": {
    "en": "Pack details",

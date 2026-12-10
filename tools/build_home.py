@@ -101,7 +101,7 @@ def shelf_card(i, code):
           <div class="pk-body">
             <h3 class="pk-name"><a href="{page(code)}">{e(p["name"])}</a></h3>
             <p class="pk-te"><span lang="te">{mt["te"]}</span> <span aria-hidden="true">·</span> {p["grams"]}&nbsp;g</p>
-            <p class="pk-price" data-price>{price_html(code)}</p>
+            <p class="pk-price" data-price translate="no">{price_html(code)}</p>
             {acts(code)}
           </div>
         </li>'''
@@ -125,7 +125,7 @@ def mini(code):
                 <div class="mini-txt">
                   <p class="mini-name"><a href="{page(code)}">{e(p["name"])}</a></p>
                   <p class="mini-te"><span lang="te">{mt["te"]}</span> · {mt["tr"]} · {p["grams"]}&nbsp;g</p>
-                  <p class="mini-price" data-price>{price_html(code)}</p>
+                  <p class="mini-price" data-price translate="no">{price_html(code)}</p>
                 </div>
                 {acts(code, "mini-acts")}
                 {also(code)}
@@ -318,10 +318,10 @@ def render():
   <link rel="preload" as="image" href="{IMG}p-hero-port.webp" media="(max-width: 759px)" fetchpriority="high" />
   <link rel="preload" as="image" href="{IMG}p-hero-land.webp" media="(min-width: 760px)" fetchpriority="high" />
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="stylesheet" href="home.css?v={ver('home.css')}" />
-  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
-  <script src="home.js?v={ver('home.js')}" defer></script>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/home.css?v={ver('home.css')}" />
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />
+  <script src="/home.js?v={ver('home.js')}" defer></script>
 {i18n_head}
 </head>
 <body class="m-home">
@@ -359,7 +359,7 @@ def render():
         <p class="reel-tag"><span class="reel-dot"></span><span class="reel-shots">{shots}</span></p>
       </div>
       <div class="cine-copy">
-        <p class="motto">Let the soil <em>breathe</em> again.</p>
+        <p class="motto" translate="no">Let the soil <em>breathe</em> again.</p>
         <h1 class="cine-h1" id="cine-h1">Turmeric, chilli, jaggery &amp; cashew from Andhra Pradesh. 7&nbsp;packs of 540&nbsp;g, packed in Narasaraopet.</h1>
       </div>
     </section>
@@ -388,7 +388,7 @@ def render():
             <p class="kicker">Where it comes from</p>
             <h2 id="places-h">Every pack has a&nbsp;place.</h2>
             <p class="lede">Seven packs. Five places. <em>One state.</em> All seven are packed in Narasaraopet, Palnadu.</p>
-            <figure class="apmap">
+            <figure class="apmap" translate="no">
 {MAP}
             </figure>
             <ol class="legend" role="list" aria-hidden="true">
@@ -478,7 +478,7 @@ def render():
     <a class="bb-cart" href="{UP}checkout/">Cart <span class="cart-count" data-cart-count hidden></span></a>
   </div>
 
-  <script src="app.js"></script>
+  <script src="/app.js"></script>
 {banner}
 </body>
 </html>
@@ -521,7 +521,7 @@ def check(src=None):
         problems.append("FSSAI licence line missing")
     if PALE.search(src) or PALE.search((ROOT / "home.js").read_text(encoding="utf-8")):
         problems.append("pale-jaggery / Punjab cane clip referenced (dark jaggery only)")
-    for need in ('id="spices"', 'id="story"', 'id="footerWhatsapp"', 'id="year"', '<script src="app.js"></script>'):
+    for need in ('id="spices"', 'id="story"', 'id="footerWhatsapp"', 'id="year"', '<script src="/app.js"></script>'):
         if need not in src:
             problems.append(f"missing {need}")
     for ref in set(re.findall(r'(?:src|srcset|href)="(/assets/home/[^"]+)"', src)):

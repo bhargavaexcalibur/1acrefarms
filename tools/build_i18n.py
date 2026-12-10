@@ -159,7 +159,8 @@ UI = {
     "ui.offer_sankranti": (bp.SANKRANTI_LABEL, "short label before a price on a product page: the lower price this website charges "
                            "during the Sankranti festival days (1-17 January); plain, no hype, no 'sale', no 'off'"),
     "ui.prior_30": (bp.PRIOR_LABEL, "short label before a price: the lowest price this pack sold for on this website in the 30 days "
-                    "before the Sankranti price began (a legal disclosure; keep it exact and neutral); keep the number 30"),
+                    "before 1 January, when the Sankranti price began (a legal disclosure; keep it exact and neutral); "
+                    "keep the numbers 30 and 1"),
     "ui.sankranti_bar": (bp.SANKRANTI_BAR, "thin strip at the top of the home page: during the Sankranti festival days this "
                          "website charges lower prices (the dates follow in digits); plain, no hype, no 'sale', no 'off'"),
     "ui.sankranti_order_by": (bp.SANKRANTI_ORDER_BY, "a tip: orders placed by Wednesday 6 January reach before Bhogi, the first "

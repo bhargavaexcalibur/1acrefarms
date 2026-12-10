@@ -168,8 +168,8 @@
   "note": "short label before a price on a product page: the lower price this website charges during the Sankranti festival days (1-17 January); plain, no hype, no 'sale', no 'off'"
  },
  "ui.prior_30": {
-  "en": "Lowest price in the last 30 days",
-  "note": "short label before a price: the lowest price this pack sold for on this website in the 30 days before the Sankranti price began (a legal disclosure; keep it exact and neutral); keep the number 30"
+  "en": "Lowest price in the 30 days before 1 Jan",
+  "note": "short label before a price: the lowest price this pack sold for on this website in the 30 days before 1 January, when the Sankranti price began (a legal disclosure; keep it exact and neutral); keep the numbers 30 and 1"
  },
  "ui.sankranti_bar": {
   "en": "Sankranti prices on this website",
@@ -7962,6 +7962,10 @@
  "co.packMetaOffer": {
   "en": "{grams} g · MRP {mrp} · website offer price {price} (incl. of all taxes) · {unit} per g · {details}",
   "note": "checkout page: same line as packMeta while a website offer runs: weight, the MRP printed on the pack, then the lower offer price this website charges (incl. all taxes), price per gram at the offer price, then a link; keep MRP and every {placeholder}; plain facts, no urgency"
+ },
+ "co.packPrior": {
+  "en": "Lowest price in the 30 days before 1 Jan: {prior}",
+  "note": "checkout page: second line under a pack while the Sankranti price runs: the lowest price this website charged for this pack in the 30 days before 1 January, when the Sankranti price began (a legal disclosure under Indian e-commerce rules; exact and neutral); keep 30, 1 and {prior}"
  },
  "co.packDetails": {
   "en": "Pack details",

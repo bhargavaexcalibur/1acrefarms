@@ -10657,9 +10657,9 @@
    "back": "Sankranti price"
   },
   "ui.prior_30": {
-   "src": "Lowest price in the last 30 days",
-   "t": "ꯍꯧꯈꯤꯕ ꯅꯨꯃꯤꯠ 30 ꯒꯤ ꯈ꯭ꯕꯥꯏꯗꯒꯤ ꯍꯟꯊꯕ ꯃꯃꯜ",
-   "back": "Lowest price of the past 30 days"
+   "src": "Lowest price in the 30 days before 1 Jan",
+   "t": "ꯖꯥꯅꯨꯋꯥꯔꯤ 1 ꯒꯤ ꯃꯃꯥꯡꯒꯤ ꯅꯨꯃꯤꯠ 30 ꯒꯤ ꯈ꯭ꯕꯥꯏꯗꯒꯤ ꯍꯟꯊꯕ ꯃꯃꯜ",
+   "back": "Lowest price of the 30 days before January 1"
   },
   "ui.sankranti_bar": {
    "src": "Sankranti prices on this website",
@@ -10672,9 +10672,9 @@
    "back": "To get delivery before Bhogi (January 14), please order by Wednesday January 6"
   },
   "co.packPrior": {
-   "src": "Lowest price in the last 30 days: {prior}",
-   "t": "ꯍꯧꯈꯤꯕ ꯅꯨꯃꯤꯠ 30 ꯒꯤ ꯈ꯭ꯕꯥꯏꯗꯒꯤ ꯍꯟꯊꯕ ꯃꯃꯜ: {prior}",
-   "back": "Lowest price of the past 30 days: {prior}"
+   "src": "Lowest price in the 30 days before 1 Jan: {prior}",
+   "t": "ꯖꯥꯅꯨꯋꯥꯔꯤ 1 ꯒꯤ ꯃꯃꯥꯡꯒꯤ ꯅꯨꯃꯤꯠ 30 ꯒꯤ ꯈ꯭ꯕꯥꯏꯗꯒꯤ ꯍꯟꯊꯕ ꯃꯃꯜ: {prior}",
+   "back": "Lowest price of the 30 days before January 1: {prior}"
   }
  }
 }

@@ -17,7 +17,7 @@ const WHATSAPP_NUMBER = "917899929779"; // 91 (India) + 7899929779 — WhatsApp 
 //   web9-2026       Bhargava 25-11-2026 via Shiva: "go 9%, except the cane jaggery". MRP shown struck through.
 //   sankranti-2027  Bhargava 10-12-2026: "lets do price cuts for Sankranthi". From 01-01-2027 the E-Commerce (Amendment)
 //                   Rules 2026 r.4(13): a price cut shows the prior price = the lowest price in the 30 days before it
-//                   ("prior"), so it is shown as "Sankranti price / Lowest price in the last 30 days / MRP", never "% off".
+//                   ("prior"), so it is shown as "Sankranti price / Lowest price in the 30 days before 1 Jan / MRP", never "% off".
 // (Earlier: the Vijayadashami offer 20-26 Oct 2026, TURM 324 / KPAS 405 / TBEL 405.)
 const OFFERS = [
   { id: "web9-2026",
@@ -566,7 +566,7 @@ function packCard(p) {
         <div class="price-row">
           ${priorPrice(p, sku)  // from 01-01-2027: offer price + the 30-day lowest + MRP, no struck MRP, no "Save" (r.4(13))
             ? `<span class="mrp offer"><small>${OFFER.label.split(" · ")[0]}</small> ${inr(offerPrice(p, sku))}</span>
-               <span class="save">Lowest price in the last 30 days ${inr(priorPrice(p, sku))} · MRP ${inr(sku.mrp)}</span>`
+               <span class="save">Lowest price in the 30 days before 1 Jan ${inr(priorPrice(p, sku))} · MRP ${inr(sku.mrp)}</span>`
             : offerPrice(p, sku)
             ? `<span class="mrp offer"><small>MRP</small> <s>${inr(sku.mrp)}</s> ${inr(offerPrice(p, sku))}</span>
                <span class="save">Save ${inr(sku.mrp - offerPrice(p, sku))}</span>`

@@ -10662,9 +10662,9 @@
    "back": "Sankranti price"
   },
   "ui.prior_30": {
-   "src": "Lowest price in the last 30 days",
-   "t": "जोबनाय 30 सानाव गासैनिफ्राय खम बेसेन",
-   "back": "In the finished 30 days, price lower than all"
+   "src": "Lowest price in the 30 days before 1 Jan",
+   "t": "1 जानुवारी नि सिगांनि 30 सानाव गासैनिफ्राय खम बेसेन",
+   "back": "In the 30 days before 1 January, price lower than all"
   },
   "ui.sankranti_bar": {
    "src": "Sankranti prices on this website",
@@ -10677,9 +10677,9 @@
    "back": "To get delivery before Bhogi (14 January), do order by Wednesday 6 January"
   },
   "co.packPrior": {
-   "src": "Lowest price in the last 30 days: {prior}",
-   "t": "जोबनाय 30 सानाव गासैनिफ्राय खम बेसेन: {prior}",
-   "back": "In the finished 30 days, price lower than all: {prior}"
+   "src": "Lowest price in the 30 days before 1 Jan: {prior}",
+   "t": "1 जानुवारी नि सिगांनि 30 सानाव गासैनिफ्राय खम बेसेन: {prior}",
+   "back": "In the 30 days before 1 January, price lower than all: {prior}"
   }
  }
 }
