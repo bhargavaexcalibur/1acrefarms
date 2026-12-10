@@ -10680,6 +10680,721 @@
    "src": "Lowest price in the 30 days before 1 Jan: {prior}",
    "t": "1 ਜਨਵਰੀ ਤੋਂ ਪਹਿਲਾਂ ਦੇ 30 ਦਿਨਾਂ ਦੀ ਸਭ ਤੋਂ ਘੱਟ ਕੀਮਤ: {prior}",
    "back": "Lowest price of the 30 days before 1 January: {prior}"
+  },
+  "ui.h_skip": {
+   "src": "Skip to the 7 packs",
+   "t": "ਸਿੱਧਾ 7 ਪੈਕਾਂ ਤੱਕ ਜਾਓ",
+   "back": "Go directly to the 7 packs"
+  },
+  "ui.h_bar_off": {
+   "src": "Free delivery across India · Never above MRP",
+   "t": "ਪੂਰੇ ਭਾਰਤ ਵਿੱਚ ਮੁਫ਼ਤ ਡਿਲੀਵਰੀ · MRP ਤੋਂ ਵੱਧ ਕਦੇ ਨਹੀਂ",
+   "back": "Free delivery in all of India · Never above MRP"
+  },
+  "ui.h_bar_pct": {
+   "src": "{pct}% off {n} packs till {until}",
+   "t": "{until} ਤੱਕ {n} ਪੈਕਾਂ ਉੱਤੇ {pct}% ਛੋਟ",
+   "back": "{pct}% discount on {n} packs until {until}"
+  },
+  "ui.h_free": {
+   "src": "Free delivery",
+   "t": "ਮੁਫ਼ਤ ਡਿਲੀਵਰੀ",
+   "back": "Free delivery"
+  },
+  "ui.h_nav_packs": {
+   "src": "Packs",
+   "t": "ਪੈਕ",
+   "back": "Packs"
+  },
+  "ui.h_nav_places": {
+   "src": "Places",
+   "t": "ਥਾਵਾਂ",
+   "back": "Places"
+  },
+  "ui.h_nav_kitchen": {
+   "src": "Ammamma's kitchen",
+   "t": "ਅੱਮੱਮਾ ਦੀ ਰਸੋਈ",
+   "back": "Ammamma's kitchen"
+  },
+  "ui.h_shop": {
+   "src": "Shop our packs",
+   "t": "ਸਾਡੇ ਪੈਕ ਵੇਖੋ",
+   "back": "See our packs"
+  },
+  "ui.h_all7": {
+   "src": "All 7 packs",
+   "t": "ਸਾਰੇ 7 ਪੈਕ",
+   "back": "All 7 packs"
+  },
+  "ui.h_save": {
+   "src": "Save {amt}",
+   "t": "{amt} ਦੀ ਬਚਤ",
+   "back": "Saving of {amt}"
+  },
+  "ui.h_offer_price": {
+   "src": "Offer price",
+   "t": "ਆਫ਼ਰ ਕੀਮਤ",
+   "back": "Offer price"
+  },
+  "ui.h_added": {
+   "src": "Added",
+   "t": "ਜੋੜਿਆ",
+   "back": "Added"
+  },
+  "ui.h_full": {
+   "src": "Full",
+   "t": "ਭਰ ਗਿਆ",
+   "back": "Got full"
+  },
+  "ui.h_aria_buy": {
+   "src": "Buy now: {name} 540 g",
+   "t": "ਹੁਣੇ ਖਰੀਦੋ: {name} 540 g",
+   "back": "Buy now: {name} 540 g"
+  },
+  "ui.h_aria_add": {
+   "src": "Add {name} to cart",
+   "t": "{name} ਕਾਰਟ ਵਿੱਚ ਪਾਓ",
+   "back": "Put {name} in the cart"
+  },
+  "ui.h_aria_on": {
+   "src": "{name} on {market}",
+   "t": "{market} ਉੱਤੇ {name}",
+   "back": "{name} on {market}"
+  },
+  "seg.142d8c6469ce": {
+   "src": "Pasupu · Palnadu & Guntur",
+   "t": "ਪਸੁਪੂ · ਪਲਨਾਡੂ ਅਤੇ ਗੁੰਟੂਰ",
+   "back": "Pasupu · Palnadu and Guntur"
+  },
+  "seg.2b664f960692": {
+   "src": "Kaaram · Guntur",
+   "t": "ਕਾਰਮ · ਗੁੰਟੂਰ",
+   "back": "Karam · Guntur"
+  },
+  "seg.63e6896b309a": {
+   "src": "Jeedipappu · Chirala & Bapatla",
+   "t": "ਜੀਡੀਪੱਪੂ · ਚੀਰਾਲਾ ਅਤੇ ਬਾਪਟਲਾ",
+   "back": "Jeedipappu · Chirala and Bapatla"
+  },
+  "seg.c18dc09f7c48": {
+   "src": "Bellam · Chittoor & Anakapalli",
+   "t": "ਬੇਲਮ · ਚਿੱਤੂਰ ਅਤੇ ਅਨਕਾਪੱਲੀ",
+   "back": "Bellam · Chittoor and Anakapalli"
+  },
+  "seg.0f0d9d986e57": {
+   "src": "Thati bellam · Godavari delta",
+   "t": "ਤਾਟੀ ਬੇਲਮ · ਗੋਦਾਵਰੀ ਡੈਲਟਾ",
+   "back": "Tati Bellam · Godavari Delta"
+  },
+  "seg.99297702c1cb": {
+   "src": "Turmeric, chilli, jaggery & cashew from Andhra Pradesh. 7 packs of 540 g, packed in Narasaraopet.",
+   "t": "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼ ਤੋਂ ਹਲਦੀ, ਮਿਰਚ, ਗੁੜ ਅਤੇ ਕਾਜੂ। 540 g ਦੇ 7 ਪੈਕ, ਨਰਸਰਾਓਪੇਟ ਵਿੱਚ ਪੈਕ ਕੀਤੇ।",
+   "back": "Turmeric, chilli, jaggery and cashew from Andhra Pradesh. 7 packs of 540 g, packed in Narasaraopet."
+  },
+  "seg.fdc0d6d524ab": {
+   "src": "All 7 packs ⟦1⟧·⟦/1⟧ ⟦2⟧Free delivery⟦/2⟧",
+   "t": "ਸਾਰੇ 7 ਪੈਕ ⟦1⟧·⟦/1⟧ ⟦2⟧ਮੁਫ਼ਤ ਡਿਲੀਵਰੀ⟦/2⟧",
+   "back": "All 7 packs ⟦1⟧·⟦/1⟧ ⟦2⟧Free delivery⟦/2⟧"
+  },
+  "seg.4ae8a6119dec": {
+   "src": "⟦1⟧540 g each · ⟦/1⟧swipe ⟦2⟧→⟦/2⟧",
+   "t": "⟦1⟧ਹਰ ਇੱਕ 540 g · ⟦/1⟧ਸਵਾਈਪ ਕਰੋ ⟦2⟧→⟦/2⟧",
+   "back": "⟦1⟧Each one 540 g · ⟦/1⟧Swipe ⟦2⟧→⟦/2⟧"
+  },
+  "seg.801f35884a8e": {
+   "src": "Palnadu · Guntur",
+   "t": "ਪਲਨਾਡੂ · ਗੁੰਟੂਰ",
+   "back": "Palnadu · Guntur"
+  },
+  "seg.c38860a3ba58": {
+   "src": "Buy now",
+   "t": "ਹੁਣੇ ਖਰੀਦੋ",
+   "back": "Buy now"
+  },
+  "seg.8db25ead0515": {
+   "src": "Araku · Maredumilli",
+   "t": "ਅਰਾਕੂ · ਮਾਰੇਡੂਮਿੱਲੀ",
+   "back": "Araku · Maredumilli"
+  },
+  "seg.1c4b7814613e": {
+   "src": "Medium heat",
+   "t": "ਦਰਮਿਆਨਾ ਤਿੱਖਾ",
+   "back": "Medium hot"
+  },
+  "seg.f432ccfc0c5b": {
+   "src": "Extra hot",
+   "t": "ਬਹੁਤ ਤਿੱਖਾ",
+   "back": "Very hot"
+  },
+  "seg.ae1ef0143294": {
+   "src": "Dark",
+   "t": "ਗੂੜ੍ਹਾ",
+   "back": "Dark"
+  },
+  "seg.95637e100012": {
+   "src": "Chittoor · Anakapalli",
+   "t": "ਚਿੱਤੂਰ · ਅਨਕਾਪੱਲੀ",
+   "back": "Chittoor · Anakapalli"
+  },
+  "seg.8ec697f5fd85": {
+   "src": "Godavari delta",
+   "t": "ਗੋਦਾਵਰੀ ਡੈਲਟਾ",
+   "back": "Godavari Delta"
+  },
+  "seg.40d69781a778": {
+   "src": "Whole",
+   "t": "ਸਾਬਤ",
+   "back": "Whole"
+  },
+  "seg.340f18108621": {
+   "src": "Chirala · Bapatla",
+   "t": "ਚੀਰਾਲਾ · ਬਾਪਟਲਾ",
+   "back": "Chirala · Bapatla"
+  },
+  "seg.6ae30618b805": {
+   "src": "FSSAI Licensed · Lic. No. 10126999000699",
+   "t": "FSSAI ਲਾਇਸੈਂਸਸ਼ੁਦਾ · Lic. No. 10126999000699",
+   "back": "FSSAI licensed · Lic. No. 10126999000699"
+  },
+  "seg.f61921a9e95a": {
+   "src": "Free delivery across India",
+   "t": "ਪੂਰੇ ਭਾਰਤ ਵਿੱਚ ਮੁਫ਼ਤ ਡਿਲੀਵਰੀ",
+   "back": "Free delivery in all of India"
+  },
+  "seg.419dfc8ab1d7": {
+   "src": "Never above MRP",
+   "t": "MRP ਤੋਂ ਵੱਧ ਕਦੇ ਨਹੀਂ",
+   "back": "Never above MRP"
+  },
+  "seg.9b46ccc0b513": {
+   "src": "Packed in Narasaraopet, Palnadu",
+   "t": "ਨਰਸਰਾਓਪੇਟ, ਪਲਨਾਡੂ ਵਿੱਚ ਪੈਕ ਕੀਤੇ",
+   "back": "Packed in Narasaraopet, Palnadu"
+  },
+  "seg.4939d2972c78": {
+   "src": "Secure checkout by Razorpay",
+   "t": "Razorpay ਰਾਹੀਂ ਸੁਰੱਖਿਅਤ ਭੁਗਤਾਨ",
+   "back": "Secure payment through Razorpay"
+  },
+  "seg.8da017ca648d": {
+   "src": "Also on Amazon · Flipkart · Meesho · JioMart",
+   "t": "Amazon · Flipkart · Meesho · JioMart ਉੱਤੇ ਵੀ",
+   "back": "Also on Amazon · Flipkart · Meesho · JioMart"
+  },
+  "seg.799d8f14e5b5": {
+   "src": "Where it comes from",
+   "t": "ਇਹ ਕਿੱਥੋਂ ਆਉਂਦਾ ਹੈ",
+   "back": "Where this comes from"
+  },
+  "seg.06b5f80f8b4b": {
+   "src": "Every pack has a place.",
+   "t": "ਹਰ ਪੈਕ ਦੀ ਆਪਣੀ ਇੱਕ ਥਾਂ ਹੈ।",
+   "back": "Every pack has a place of its own."
+  },
+  "seg.ab03af4ed7e4": {
+   "src": "Seven packs. Five places. ⟦1⟧One state.⟦/1⟧ All seven are packed in Narasaraopet, Palnadu.",
+   "t": "ਸੱਤ ਪੈਕ। ਪੰਜ ਥਾਵਾਂ। ⟦1⟧ਇੱਕ ਰਾਜ।⟦/1⟧ ਸੱਤੇ ਪੈਕ ਨਰਸਰਾਓਪੇਟ, ਪਲਨਾਡੂ ਵਿੱਚ ਪੈਕ ਹੁੰਦੇ ਹਨ।",
+   "back": "Seven packs. Five places. ⟦1⟧One state.⟦/1⟧ All seven packs are packed in Narasaraopet, Palnadu."
+  },
+  "seg.02085e81ec08": {
+   "src": "Palnadu & Guntur",
+   "t": "ਪਲਨਾਡੂ ਅਤੇ ਗੁੰਟੂਰ",
+   "back": "Palnadu and Guntur"
+  },
+  "seg.40455f563e92": {
+   "src": "Turmeric · Sannam · Teja",
+   "t": "ਹਲਦੀ · ਸੰਨਮ · ਤੇਜਾ",
+   "back": "Turmeric · Sannam · Teja"
+  },
+  "seg.1b02ce902a6a": {
+   "src": "Araku & Maredumilli hills",
+   "t": "ਅਰਾਕੂ ਅਤੇ ਮਾਰੇਡੂਮਿੱਲੀ ਦੀਆਂ ਪਹਾੜੀਆਂ",
+   "back": "The hills of Araku and Maredumilli"
+  },
+  "seg.66da695a5b58": {
+   "src": "Hill turmeric",
+   "t": "ਪਹਾੜੀ ਹਲਦੀ",
+   "back": "Hill turmeric"
+  },
+  "seg.245d0fa7118f": {
+   "src": "Chittoor & Anakapalli",
+   "t": "ਚਿੱਤੂਰ ਅਤੇ ਅਨਕਾਪੱਲੀ",
+   "back": "Chittoor and Anakapalli"
+  },
+  "seg.6079dfcfe5e6": {
+   "src": "Cane jaggery",
+   "t": "ਗੰਨੇ ਦਾ ਗੁੜ",
+   "back": "Sugarcane jaggery"
+  },
+  "seg.5c8eac919600": {
+   "src": "Palm jaggery",
+   "t": "ਤਾੜ ਦਾ ਗੁੜ",
+   "back": "Palm jaggery"
+  },
+  "seg.a9cabeb63b8f": {
+   "src": "Chirala, Bapatla & Vizag coast",
+   "t": "ਚੀਰਾਲਾ, ਬਾਪਟਲਾ ਅਤੇ ਵਿਜ਼ਾਗ ਦਾ ਸਮੁੰਦਰੀ ਕੰਢਾ",
+   "back": "The sea coast of Chirala, Bapatla and Vizag"
+  },
+  "seg.9c9f8e20b10f": {
+   "src": "Cashew kernels",
+   "t": "ਕਾਜੂ",
+   "back": "Cashew"
+  },
+  "seg.d5bb5d922f8e": {
+   "src": "The films are representative footage of each region.",
+   "t": "ਇਹ ਫ਼ਿਲਮਾਂ ਹਰ ਇਲਾਕੇ ਦੀ ਪ੍ਰਤੀਨਿਧ ਫ਼ੁਟੇਜ ਹਨ।",
+   "back": "These films are representative footage of each region."
+  },
+  "seg.7e119ba26944": {
+   "src": "⟦1⟧01⟦/1⟧ Palnadu & Guntur",
+   "t": "⟦1⟧01⟦/1⟧ ਪਲਨਾਡੂ ਅਤੇ ਗੁੰਟੂਰ",
+   "back": "⟦1⟧01⟦/1⟧ Palnadu and Guntur"
+  },
+  "seg.34351fb147bc": {
+   "src": "Chilli red,",
+   "t": "ਮਿਰਚਾਂ ਦੀ ਲਾਲੀ,",
+   "back": "The redness of chillies,"
+  },
+  "seg.bd1e1481b5a8": {
+   "src": "turmeric gold.",
+   "t": "ਹਲਦੀ ਦਾ ਸੋਨਾ।",
+   "back": "the gold of turmeric."
+  },
+  "seg.52fadd6be7b0": {
+   "src": "Our turmeric and our Sannam and Teja chillies come from Palnadu, where we pack, and from next-door Guntur. Sun-dried, then ground.",
+   "t": "ਸਾਡੀ ਹਲਦੀ ਅਤੇ ਸਾਡੀਆਂ ਸੰਨਮ ਅਤੇ ਤੇਜਾ ਮਿਰਚਾਂ ਪਲਨਾਡੂ ਤੋਂ ਆਉਂਦੀਆਂ ਹਨ, ਜਿੱਥੇ ਅਸੀਂ ਪੈਕ ਕਰਦੇ ਹਾਂ, ਅਤੇ ਨਾਲ ਲੱਗਦੇ ਗੁੰਟੂਰ ਤੋਂ। ਪਹਿਲਾਂ ਧੁੱਪ ਵਿੱਚ ਸੁਕਾਈਆਂ, ਫਿਰ ਪੀਸੀਆਂ।",
+   "back": "Our turmeric and our Sannam and Teja chillies come from Palnadu, where we pack, and from neighbouring Guntur. First dried in the sun, then ground."
+  },
+  "seg.8afdcf63c77c": {
+   "src": "⟦#1⟧ · Pasupu · 540 g",
+   "t": "⟦#1⟧ · ਪਸੁਪੂ · 540 g",
+   "back": "⟦#1⟧ · Pasupu · 540 g"
+  },
+  "seg.0ee2fd87140f": {
+   "src": "Also on ⟦1⟧Amazon⟦/1⟧ ⟦2⟧·⟦/2⟧ ⟦3⟧Flipkart⟦/3⟧ ⟦4⟧·⟦/4⟧ ⟦5⟧Meesho⟦/5⟧ ⟦6⟧·⟦/6⟧ ⟦7⟧JioMart⟦/7⟧",
+   "t": "⟦1⟧Amazon⟦/1⟧ ⟦2⟧·⟦/2⟧ ⟦3⟧Flipkart⟦/3⟧ ⟦4⟧·⟦/4⟧ ⟦5⟧Meesho⟦/5⟧ ⟦6⟧·⟦/6⟧ ⟦7⟧JioMart⟦/7⟧ ਉੱਤੇ ਵੀ",
+   "back": "Also on ⟦1⟧Amazon⟦/1⟧ ⟦2⟧·⟦/2⟧ ⟦3⟧Flipkart⟦/3⟧ ⟦4⟧·⟦/4⟧ ⟦5⟧Meesho⟦/5⟧ ⟦6⟧·⟦/6⟧ ⟦7⟧JioMart⟦/7⟧"
+  },
+  "seg.d444410a4d36": {
+   "src": "⟦#1⟧ · Sannam Kaaram · 540 g",
+   "t": "⟦#1⟧ · ਸੰਨਮ ਕਾਰਮ · 540 g",
+   "back": "⟦#1⟧ · Sannam Karam · 540 g"
+  },
+  "seg.9c10fc6bc9b7": {
+   "src": "⟦#1⟧ · Teja Kaaram · 540 g",
+   "t": "⟦#1⟧ · ਤੇਜਾ ਕਾਰਮ · 540 g",
+   "back": "⟦#1⟧ · Teja Karam · 540 g"
+  },
+  "seg.4a90e04e2b3e": {
+   "src": "⟦1⟧02⟦/1⟧ Araku & Maredumilli hills",
+   "t": "⟦1⟧02⟦/1⟧ ਅਰਾਕੂ ਅਤੇ ਮਾਰੇਡੂਮਿੱਲੀ ਦੀਆਂ ਪਹਾੜੀਆਂ",
+   "back": "⟦1⟧02⟦/1⟧ The hills of Araku and Maredumilli"
+  },
+  "seg.f795fe9e2bce": {
+   "src": "Turmeric",
+   "t": "ਹਲਦੀ",
+   "back": "Turmeric"
+  },
+  "seg.e14501d3281c": {
+   "src": "from the hills.",
+   "t": "ਪਹਾੜਾਂ ਤੋਂ।",
+   "back": "from the mountains."
+  },
+  "seg.a30ad316cb9e": {
+   "src": "Konda pasupu comes from the Araku and Maredumilli hills of the Eastern Ghats: whole hill turmeric fingers, ground to a fine powder.",
+   "t": "ਕੋਂਡਾ ਪਸੁਪੂ ਪੂਰਬੀ ਘਾਟ ਦੀਆਂ ਅਰਾਕੂ ਅਤੇ ਮਾਰੇਡੂਮਿੱਲੀ ਪਹਾੜੀਆਂ ਤੋਂ ਆਉਂਦੀ ਹੈ: ਪਹਾੜੀ ਹਲਦੀ ਦੀਆਂ ਸਾਬਤ ਗੰਢੀਆਂ, ਬਰੀਕ ਪਾਊਡਰ ਵਿੱਚ ਪੀਸੀਆਂ।",
+   "back": "Konda Pasupu comes from the Araku and Maredumilli hills of the Eastern Ghats: whole knobs of hill turmeric, ground into fine powder."
+  },
+  "seg.41b6cde5725c": {
+   "src": "⟦#1⟧ · Konda Pasupu · 540 g",
+   "t": "⟦#1⟧ · ਕੋਂਡਾ ਪਸੁਪੂ · 540 g",
+   "back": "⟦#1⟧ · Konda Pasupu · 540 g"
+  },
+  "seg.4bbb51e6bab8": {
+   "src": "⟦1⟧03⟦/1⟧ Chittoor & Anakapalli",
+   "t": "⟦1⟧03⟦/1⟧ ਚਿੱਤੂਰ ਅਤੇ ਅਨਕਾਪੱਲੀ",
+   "back": "⟦1⟧03⟦/1⟧ Chittoor and Anakapalli"
+  },
+  "seg.c4b662722aea": {
+   "src": "Slow-boiled",
+   "t": "ਹੌਲੀ-ਹੌਲੀ ਉਬਾਲਿਆ",
+   "back": "Slowly boiled"
+  },
+  "seg.601bba24f120": {
+   "src": "in open pans.",
+   "t": "ਖੁੱਲ੍ਹੇ ਕੜਾਹਿਆਂ ਵਿੱਚ।",
+   "back": "in open cauldrons."
+  },
+  "seg.6777a51b0b4d": {
+   "src": "Cheruku bellam from the cane belts of Chittoor and Anakapalli. The cane juice is boiled down in open pans until it sets dark.",
+   "t": "ਚਿੱਤੂਰ ਅਤੇ ਅਨਕਾਪੱਲੀ ਦੇ ਗੰਨੇ ਵਾਲੇ ਇਲਾਕਿਆਂ ਤੋਂ ਚੇਰੁਕੂ ਬੇਲਮ। ਗੰਨੇ ਦੇ ਰਸ ਨੂੰ ਖੁੱਲ੍ਹੇ ਕੜਾਹਿਆਂ ਵਿੱਚ ਉਬਾਲ ਕੇ ਗਾੜ੍ਹਾ ਕੀਤਾ ਜਾਂਦਾ ਹੈ, ਜਦੋਂ ਤੱਕ ਇਹ ਗੂੜ੍ਹੇ ਰੰਗ ਵਿੱਚ ਜੰਮ ਨਾ ਜਾਵੇ।",
+   "back": "Cheruku Bellam from the sugarcane areas of Chittoor and Anakapalli. Sugarcane juice is thickened by boiling in open cauldrons, until it sets in a dark colour."
+  },
+  "seg.ec57327b888d": {
+   "src": "⟦#1⟧ · Cheruku Bellam · 540 g",
+   "t": "⟦#1⟧ · ਚੇਰੁਕੂ ਬੇਲਮ · 540 g",
+   "back": "⟦#1⟧ · Cheruku Bellam · 540 g"
+  },
+  "seg.bee2214377c3": {
+   "src": "⟦1⟧04⟦/1⟧ Godavari delta",
+   "t": "⟦1⟧04⟦/1⟧ ਗੋਦਾਵਰੀ ਡੈਲਟਾ",
+   "back": "⟦1⟧04⟦/1⟧ Godavari Delta"
+  },
+  "seg.855aad99d913": {
+   "src": "palmyra sap.",
+   "t": "ਤਾੜ ਦੇ ਰਸ ਤੋਂ।",
+   "back": "From palm sap."
+  },
+  "seg.d462ecb21d4b": {
+   "src": "Thati bellam is made from the sap of the palmyra, the tall fan palm of the Godavari delta.",
+   "t": "ਤਾਟੀ ਬੇਲਮ ਤਾੜ ਦੇ ਰਸ ਤੋਂ ਬਣਦਾ ਹੈ, ਜੋ ਗੋਦਾਵਰੀ ਡੈਲਟਾ ਦਾ ਉੱਚਾ, ਪੱਖੇ ਵਰਗੇ ਪੱਤਿਆਂ ਵਾਲਾ ਰੁੱਖ ਹੈ।",
+   "back": "Tati Bellam is made from the sap of the palm, which is the tall, fan-like-leaved tree of the Godavari Delta."
+  },
+  "seg.815f5a75aed8": {
+   "src": "⟦#1⟧ · Thati Bellam · 540 g",
+   "t": "⟦#1⟧ · ਤਾਟੀ ਬੇਲਮ · 540 g",
+   "back": "⟦#1⟧ · Tati Bellam · 540 g"
+  },
+  "seg.3f44663e9b82": {
+   "src": "⟦1⟧05⟦/1⟧ Chirala, Bapatla & Vizag coast",
+   "t": "⟦1⟧05⟦/1⟧ ਚੀਰਾਲਾ, ਬਾਪਟਲਾ ਅਤੇ ਵਿਜ਼ਾਗ ਦਾ ਸਮੁੰਦਰੀ ਕੰਢਾ",
+   "back": "⟦1⟧05⟦/1⟧ The sea coast of Chirala, Bapatla and Vizag"
+  },
+  "seg.2b37ae11995d": {
+   "src": "Whole kernels",
+   "t": "ਸਾਬਤ ਕਾਜੂ",
+   "back": "Whole cashews"
+  },
+  "seg.ad7589ac64af": {
+   "src": "from the coast.",
+   "t": "ਸਮੁੰਦਰੀ ਕੰਢੇ ਤੋਂ।",
+   "back": "from the sea coast."
+  },
+  "seg.dd1a565006c4": {
+   "src": "Jeedipappu from the cashew belt along the Andhra coast. Whole kernels, plain and unsalted.",
+   "t": "ਆਂਧਰਾ ਦੇ ਸਮੁੰਦਰੀ ਕੰਢੇ ਦੇ ਕਾਜੂ ਵਾਲੇ ਇਲਾਕੇ ਤੋਂ ਜੀਡੀਪੱਪੂ। ਸਾਬਤ ਕਾਜੂ, ਸਾਦੇ ਅਤੇ ਬਿਨਾਂ ਨਮਕ ਦੇ।",
+   "back": "Jeedipappu from the cashew area of Andhra's sea coast. Whole cashews, plain and without salt."
+  },
+  "seg.01a287a343a7": {
+   "src": "⟦#1⟧ · Jeedipappu · 540 g",
+   "t": "⟦#1⟧ · ਜੀਡੀਪੱਪੂ · 540 g",
+   "back": "⟦#1⟧ · Jeedipappu · 540 g"
+  },
+  "seg.194c7193e5ba": {
+   "src": "Ammamma’s kitchen ⟦1⟧·⟦/1⟧ ⟦#2⟧",
+   "t": "ਅੱਮੱਮਾ ਦੀ ਰਸੋਈ ⟦1⟧·⟦/1⟧ ⟦#2⟧",
+   "back": "Ammamma's kitchen ⟦1⟧·⟦/1⟧ ⟦#2⟧"
+  },
+  "seg.e23bad7a3c43": {
+   "src": "The kattela poyyi, lit before dawn.",
+   "t": "ਪਹੁ ਫੁੱਟਣ ਤੋਂ ਪਹਿਲਾਂ ਬਾਲਿਆ ਕੱਟੇਲਾ ਪੋਯੀ।",
+   "back": "The kattela poyi lit before daybreak."
+  },
+  "seg.65113c47cea5": {
+   "src": "The steel dabba on the shelf.",
+   "t": "ਟਾਂਡ ਉੱਤੇ ਪਿਆ ਸਟੀਲ ਦਾ ਡੱਬਾ।",
+   "back": "The steel box lying on the high shelf."
+  },
+  "seg.2ff6c1000bda": {
+   "src": "A pinch of pasupu in the pappu.",
+   "t": "ਪੱਪੂ ਵਿੱਚ ਚੁਟਕੀ ਭਰ ਪਸੁਪੂ।",
+   "back": "A pinch of pasupu in the pappu."
+  },
+  "seg.911901b4f8aa": {
+   "src": "Bellam pongali on a banana leaf.",
+   "t": "ਕੇਲੇ ਦੇ ਪੱਤੇ ਉੱਤੇ ਬੇਲਮ ਪੋਂਗਲੀ।",
+   "back": "Bellam pongali on a banana leaf."
+  },
+  "seg.c54ae2204e3d": {
+   "src": "A diya lit before we ate.",
+   "t": "ਖਾਣ ਤੋਂ ਪਹਿਲਾਂ ਬਾਲਿਆ ਦੀਵਾ।",
+   "back": "The lamp lit before eating."
+  },
+  "seg.3e2a2c781e3d": {
+   "src": "Cook it again ⟦1⟧↓⟦/1⟧",
+   "t": "ਫਿਰ ਤੋਂ ਪਕਾਓ ⟦1⟧↓⟦/1⟧",
+   "back": "Cook again ⟦1⟧↓⟦/1⟧"
+  },
+  "seg.487591a0e18b": {
+   "src": "Cook it again.",
+   "t": "ਫਿਰ ਤੋਂ ਪਕਾਓ।",
+   "back": "Cook again."
+  },
+  "seg.9dc95e800b8d": {
+   "src": "All recipes ⟦1⟧→⟦/1⟧",
+   "t": "ਸਾਰੀਆਂ ਰੈਸਿਪੀਆਂ ⟦1⟧→⟦/1⟧",
+   "back": "All recipes ⟦1⟧→⟦/1⟧"
+  },
+  "seg.45c6404b544c": {
+   "src": "Sankranti sweet",
+   "t": "ਸੰਕ੍ਰਾਂਤੀ ਦੀ ਮਿਠਾਈ",
+   "back": "Sankranti sweet"
+  },
+  "seg.070ec64ac04b": {
+   "src": "With Cane Jaggery + Cashew Kernels",
+   "t": "ਗੰਨੇ ਦੇ ਗੁੜ + ਕਾਜੂ ਨਾਲ",
+   "back": "With sugarcane jaggery + cashew"
+  },
+  "seg.983be76344ba": {
+   "src": "45 min",
+   "t": "45 ਮਿੰਟ",
+   "back": "45 minutes"
+  },
+  "seg.713c1528bcd5": {
+   "src": "Lunch-box rice",
+   "t": "ਟਿਫ਼ਿਨ ਵਾਲੇ ਚੌਲ",
+   "back": "Tiffin rice"
+  },
+  "seg.b0fa6296ac31": {
+   "src": "With Hill Turmeric Powder + Cashew Kernels",
+   "t": "ਪਹਾੜੀ ਹਲਦੀ ਪਾਊਡਰ + ਕਾਜੂ ਨਾਲ",
+   "back": "With hill turmeric powder + cashew"
+  },
+  "seg.6542948fc996": {
+   "src": "50 min",
+   "t": "50 ਮਿੰਟ",
+   "back": "50 minutes"
+  },
+  "seg.45af27162d9d": {
+   "src": "Andhra chutney",
+   "t": "ਆਂਧਰਾ ਚਟਣੀ",
+   "back": "Andhra chutney"
+  },
+  "seg.a296a9f85a7c": {
+   "src": "With Teja Chilli Powder",
+   "t": "ਤੇਜਾ ਮਿਰਚ ਪਾਊਡਰ ਨਾਲ",
+   "back": "With Teja chilli powder"
+  },
+  "seg.9e3bad8b1b36": {
+   "src": "Everyday dal",
+   "t": "ਰੋਜ਼ ਦੀ ਦਾਲ",
+   "back": "Everyday dal"
+  },
+  "seg.0ae95f5b56bc": {
+   "src": "With Turmeric Powder + Sannam Chilli Powder",
+   "t": "ਹਲਦੀ ਪਾਊਡਰ + ਸੰਨਮ ਮਿਰਚ ਪਾਊਡਰ ਨਾਲ",
+   "back": "With turmeric powder + Sannam chilli powder"
+  },
+  "seg.15b750412480": {
+   "src": "40 min",
+   "t": "40 ਮਿੰਟ",
+   "back": "40 minutes"
+  },
+  "seg.9cc0dceada5b": {
+   "src": "Andhra sweet",
+   "t": "ਆਂਧਰਾ ਦੀ ਮਿਠਾਈ",
+   "back": "Andhra sweet"
+  },
+  "seg.395c366183b1": {
+   "src": "With Palm Jaggery",
+   "t": "ਤਾੜ ਦੇ ਗੁੜ ਨਾਲ",
+   "back": "With palm jaggery"
+  },
+  "seg.22f43ec88cd4": {
+   "src": "Tea-time snack",
+   "t": "ਚਾਹ ਵੇਲੇ ਦਾ ਸਨੈਕ",
+   "back": "Tea-time snack"
+  },
+  "seg.18dcfa51449e": {
+   "src": "With Cashew Kernels + Sannam Chilli Powder",
+   "t": "ਕਾਜੂ + ਸੰਨਮ ਮਿਰਚ ਪਾਊਡਰ ਨਾਲ",
+   "back": "With cashew + Sannam chilli powder"
+  },
+  "seg.a12a2174c266": {
+   "src": "35 min",
+   "t": "35 ਮਿੰਟ",
+   "back": "35 minutes"
+  },
+  "seg.ef7ba152071f": {
+   "src": "Who you are buying from",
+   "t": "ਤੁਸੀਂ ਕਿਸ ਤੋਂ ਖਰੀਦ ਰਹੇ ਹੋ",
+   "back": "Who you are buying from"
+  },
+  "seg.e9ec250c5a5b": {
+   "src": "Plain facts.",
+   "t": "ਸਿੱਧੀਆਂ ਗੱਲਾਂ।",
+   "back": "Straight talk."
+  },
+  "seg.f732114770a2": {
+   "src": "FSSAI Licensed",
+   "t": "FSSAI ਲਾਇਸੈਂਸਸ਼ੁਦਾ",
+   "back": "FSSAI licensed"
+  },
+  "seg.2135ec0cd951": {
+   "src": "Lic. No. 10126999000699",
+   "t": "Lic. No. 10126999000699",
+   "back": "Lic. No. 10126999000699"
+  },
+  "seg.6979a32575eb": {
+   "src": "Packed in Narasaraopet",
+   "t": "ਨਰਸਰਾਓਪੇਟ ਵਿੱਚ ਪੈਕ ਕੀਤੇ",
+   "back": "Packed in Narasaraopet"
+  },
+  "seg.68d030c9cb80": {
+   "src": "Shop 7, Ponnapati’s Hi Street, Narasaraopet. Walk in Mon–Sat, 9 am–7 pm.",
+   "t": "ਦੁਕਾਨ 7, ਪੋਨਾਪਤੀਜ਼ ਹਾਈ ਸਟ੍ਰੀਟ, ਨਰਸਰਾਓਪੇਟ। ਸੋਮਵਾਰ ਤੋਂ ਸ਼ਨਿੱਚਰਵਾਰ, ਸਵੇਰੇ 9 ਤੋਂ ਸ਼ਾਮ 7 ਵਜੇ ਤੱਕ ਆ ਕੇ ਮਿਲੋ।",
+   "back": "Shop 7, Ponapatis High Street, Narasaraopet. Come and meet us Monday to Saturday, from 9 in the morning to 7 in the evening."
+  },
+  "seg.98aa5831422e": {
+   "src": "Free delivery",
+   "t": "ਮੁਫ਼ਤ ਡਿਲੀਵਰੀ",
+   "back": "Free delivery"
+  },
+  "seg.c20c796cca13": {
+   "src": "On every order, anywhere in India.",
+   "t": "ਹਰ ਆਰਡਰ ਉੱਤੇ, ਭਾਰਤ ਵਿੱਚ ਕਿਤੇ ਵੀ।",
+   "back": "On every order, anywhere in India."
+  },
+  "seg.0518355b4c67": {
+   "src": "The MRP printed on the pack includes GST. You never pay more.",
+   "t": "ਪੈਕ ਉੱਤੇ ਛਪੀ MRP ਵਿੱਚ GST ਸ਼ਾਮਲ ਹੈ। ਤੁਸੀਂ ਕਦੇ ਵੀ ਇਸ ਤੋਂ ਵੱਧ ਨਹੀਂ ਦਿੰਦੇ।",
+   "back": "GST is included in the MRP printed on the pack. You never pay more than this."
+  },
+  "seg.2e08ca7aa75d": {
+   "src": "UPI, debit or credit card, net banking or wallet.",
+   "t": "UPI, ਡੈਬਿਟ ਜਾਂ ਕ੍ਰੈਡਿਟ ਕਾਰਡ, ਨੈੱਟ ਬੈਂਕਿੰਗ ਜਾਂ ਵਾਲਿਟ।",
+   "back": "UPI, debit or credit card, net banking or wallet."
+  },
+  "seg.ade8f4572345": {
+   "src": "Also on marketplaces",
+   "t": "ਆਨਲਾਈਨ ਬਜ਼ਾਰਾਂ ਉੱਤੇ ਵੀ",
+   "back": "Also on online marketplaces"
+  },
+  "seg.32e3f0b01d23": {
+   "src": "⟦1⟧Our Amazon.in store⟦/1⟧, Flipkart, Meesho and JioMart.",
+   "t": "⟦1⟧Amazon.in ਉੱਤੇ ਸਾਡੀ ਦੁਕਾਨ⟦/1⟧, Flipkart, Meesho ਅਤੇ JioMart।",
+   "back": "⟦1⟧Our shop on Amazon.in⟦/1⟧, Flipkart, Meesho and JioMart."
+  },
+  "seg.ffe648011733": {
+   "src": "Delivery & payment",
+   "t": "ਡਿਲੀਵਰੀ ਅਤੇ ਭੁਗਤਾਨ",
+   "back": "Delivery and payment"
+  },
+  "seg.1e84f3af6ef6": {
+   "src": "Before you order.",
+   "t": "ਆਰਡਰ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ।",
+   "back": "Before ordering."
+  },
+  "seg.0654449a2a8f": {
+   "src": "Buy now opens our checkout with that pack in your cart. Add more packs with ⟦1⟧+⟦/1⟧⟦2⟧the plus button⟦/2⟧ and pay once.",
+   "t": "“ਹੁਣੇ ਖਰੀਦੋ” ਦਬਾਉਣ ਨਾਲ ਸਾਡਾ ਚੈੱਕਆਊਟ ਖੁੱਲ੍ਹਦਾ ਹੈ, ਅਤੇ ਉਹ ਪੈਕ ਤੁਹਾਡੇ ਕਾਰਟ ਵਿੱਚ ਹੁੰਦਾ ਹੈ। ⟦1⟧+⟦/1⟧⟦2⟧ਪਲੱਸ ਬਟਨ⟦/2⟧ ਨਾਲ ਹੋਰ ਪੈਕ ਜੋੜੋ ਅਤੇ ਇੱਕੋ ਵਾਰ ਭੁਗਤਾਨ ਕਰੋ।",
+   "back": "Pressing “Buy now” opens our checkout, and that pack is in your cart. Add more packs with the ⟦1⟧+⟦/1⟧⟦2⟧plus button⟦/2⟧ and pay in one go."
+  },
+  "seg.3af4d1846462": {
+   "src": "How fast will it reach me?",
+   "t": "ਇਹ ਮੇਰੇ ਤੱਕ ਕਿੰਨੀ ਜਲਦੀ ਪਹੁੰਚੇਗਾ?",
+   "back": "How soon will it reach me?"
+  },
+  "seg.7b1a1a73218a": {
+   "src": "We pack and ship from Narasaraopet on the next working day after you pay (Saturday and Sunday orders ship on Monday). After dispatch it usually takes 2–4 days in Andhra Pradesh and Telangana, 4–7 days in the rest of India, and up to 10 days for the North-East, J&K, Ladakh and the islands. You get the courier name and a tracking link on WhatsApp or by email.",
+   "t": "ਤੁਹਾਡੇ ਭੁਗਤਾਨ ਤੋਂ ਬਾਅਦ ਅਗਲੇ ਕੰਮਕਾਜੀ ਦਿਨ ਅਸੀਂ ਨਰਸਰਾਓਪੇਟ ਤੋਂ ਪੈਕ ਕਰਕੇ ਭੇਜ ਦਿੰਦੇ ਹਾਂ (ਸ਼ਨਿੱਚਰਵਾਰ ਅਤੇ ਐਤਵਾਰ ਦੇ ਆਰਡਰ ਸੋਮਵਾਰ ਨੂੰ ਭੇਜੇ ਜਾਂਦੇ ਹਨ)। ਭੇਜਣ ਤੋਂ ਬਾਅਦ ਆਮ ਤੌਰ ਉੱਤੇ ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼ ਅਤੇ ਤੇਲੰਗਾਨਾ ਵਿੱਚ 2–4 ਦਿਨ, ਬਾਕੀ ਭਾਰਤ ਵਿੱਚ 4–7 ਦਿਨ, ਅਤੇ ਉੱਤਰ-ਪੂਰਬ, ਜੰਮੂ-ਕਸ਼ਮੀਰ, ਲੱਦਾਖ ਅਤੇ ਟਾਪੂਆਂ ਲਈ 10 ਦਿਨ ਤੱਕ ਲੱਗਦੇ ਹਨ। ਕੂਰੀਅਰ ਦਾ ਨਾਂ ਅਤੇ ਟ੍ਰੈਕਿੰਗ ਲਿੰਕ ਤੁਹਾਨੂੰ WhatsApp ਉੱਤੇ ਜਾਂ ਈਮੇਲ ਰਾਹੀਂ ਮਿਲ ਜਾਂਦਾ ਹੈ।",
+   "back": "On the next working day after your payment we pack and send it from Narasaraopet (Saturday and Sunday orders are sent on Monday). After sending, it usually takes 2–4 days in Andhra Pradesh and Telangana, 4–7 days in the rest of India, and up to 10 days for the North-East, Jammu-Kashmir, Ladakh and the islands. You get the courier's name and tracking link on WhatsApp or by email."
+  },
+  "seg.2773dfb35fcb": {
+   "src": "Is delivery free?",
+   "t": "ਕੀ ਡਿਲੀਵਰੀ ਮੁਫ਼ਤ ਹੈ?",
+   "back": "Is delivery free?"
+  },
+  "seg.8e92994e27d9": {
+   "src": "Yes, on every order, anywhere in India. You never pay more than the MRP printed on the pack, which includes GST. There are no delivery, packing or payment charges.",
+   "t": "ਹਾਂ, ਹਰ ਆਰਡਰ ਉੱਤੇ, ਭਾਰਤ ਵਿੱਚ ਕਿਤੇ ਵੀ। ਤੁਸੀਂ ਪੈਕ ਉੱਤੇ ਛਪੀ MRP ਤੋਂ ਵੱਧ ਕਦੇ ਨਹੀਂ ਦਿੰਦੇ, ਅਤੇ ਉਸ ਵਿੱਚ GST ਸ਼ਾਮਲ ਹੈ। ਡਿਲੀਵਰੀ, ਪੈਕਿੰਗ ਜਾਂ ਭੁਗਤਾਨ ਦਾ ਕੋਈ ਖਰਚਾ ਨਹੀਂ ਲੱਗਦਾ।",
+   "back": "Yes, on every order, anywhere in India. You never pay more than the MRP printed on the pack, and GST is included in it. There is no charge for delivery, packing or payment."
+  },
+  "seg.e581d527b2e2": {
+   "src": "How do I pay? Is cash on delivery available?",
+   "t": "ਭੁਗਤਾਨ ਕਿਵੇਂ ਕਰਾਂ? ਕੀ ਕੈਸ਼ ਆਨ ਡਿਲੀਵਰੀ ਮਿਲਦੀ ਹੈ?",
+   "back": "How do I pay? Is cash on delivery available?"
+  },
+  "seg.fd070b5c78f8": {
+   "src": "Online, on our checkout page, through Razorpay: UPI, debit or credit card, net banking or wallet. Orders here are prepaid, so there is no cash on delivery on our website for now. Our packs are also on Amazon.in, Flipkart, Meesho and JioMart, where that marketplace’s own payment options apply.",
+   "t": "ਆਨਲਾਈਨ, ਸਾਡੇ ਚੈੱਕਆਊਟ ਪੰਨੇ ਉੱਤੇ, Razorpay ਰਾਹੀਂ: UPI, ਡੈਬਿਟ ਜਾਂ ਕ੍ਰੈਡਿਟ ਕਾਰਡ, ਨੈੱਟ ਬੈਂਕਿੰਗ ਜਾਂ ਵਾਲਿਟ। ਇੱਥੇ ਆਰਡਰਾਂ ਦਾ ਭੁਗਤਾਨ ਪਹਿਲਾਂ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਹਾਲ ਦੀ ਘੜੀ ਸਾਡੀ ਵੈੱਬਸਾਈਟ ਉੱਤੇ ਕੈਸ਼ ਆਨ ਡਿਲੀਵਰੀ ਨਹੀਂ ਹੈ। ਸਾਡੇ ਪੈਕ Amazon.in, Flipkart, Meesho ਅਤੇ JioMart ਉੱਤੇ ਵੀ ਹਨ, ਜਿੱਥੇ ਉਸ ਬਜ਼ਾਰ ਦੇ ਆਪਣੇ ਭੁਗਤਾਨ ਦੇ ਤਰੀਕੇ ਲਾਗੂ ਹੁੰਦੇ ਹਨ।",
+   "back": "Online, on our checkout page, through Razorpay: UPI, debit or credit card, net banking or wallet. Here orders are paid for first, so for the time being there is no cash on delivery on our website. Our packs are also on Amazon.in, Flipkart, Meesho and JioMart, where that marketplace's own payment methods apply."
+  },
+  "seg.a227ffbd1911": {
+   "src": "What if a pack arrives damaged?",
+   "t": "ਜੇ ਪੈਕ ਖ਼ਰਾਬ ਹਾਲਤ ਵਿੱਚ ਪਹੁੰਚੇ ਤਾਂ?",
+   "back": "What if the pack arrives in bad condition?"
+  },
+  "seg.c6c0e6bff882": {
+   "src": "Send us a photo or video on WhatsApp or by email, ideally within 48 hours of delivery. We send a free replacement or give a full refund, as you prefer.",
+   "t": "ਸਾਨੂੰ WhatsApp ਉੱਤੇ ਜਾਂ ਈਮੇਲ ਰਾਹੀਂ ਫ਼ੋਟੋ ਜਾਂ ਵੀਡੀਓ ਭੇਜੋ, ਹੋ ਸਕੇ ਤਾਂ ਡਿਲੀਵਰੀ ਦੇ 48 ਘੰਟਿਆਂ ਦੇ ਅੰਦਰ। ਜਿਵੇਂ ਤੁਸੀਂ ਚਾਹੋ, ਅਸੀਂ ਮੁਫ਼ਤ ਦੂਜਾ ਪੈਕ ਭੇਜਦੇ ਹਾਂ ਜਾਂ ਪੂਰੇ ਪੈਸੇ ਵਾਪਸ ਕਰਦੇ ਹਾਂ।",
+   "back": "Send us a photo or video on WhatsApp or by email, if possible within 48 hours of delivery. As you wish, we send a second pack free or refund the full money."
+  },
+  "seg.3b20ee302c60": {
+   "src": "Can I order on WhatsApp?",
+   "t": "ਕੀ WhatsApp ਉੱਤੇ ਆਰਡਰ ਕਰ ਸਕਦੇ ਹਾਂ?",
+   "back": "Can we order on WhatsApp?"
+  },
+  "seg.832847bac4f0": {
+   "src": "Yes, by text or a voice note. We reply with your total at MRP, with free delivery, and a link to pay on our checkout page. ⟦1⟧Order by voice on WhatsApp⟦/1⟧.",
+   "t": "ਹਾਂ, ਲਿਖ ਕੇ ਜਾਂ ਵੌਇਸ ਨੋਟ ਨਾਲ। ਅਸੀਂ MRP ਮੁਤਾਬਕ ਤੁਹਾਡਾ ਕੁੱਲ ਜੋੜ, ਮੁਫ਼ਤ ਡਿਲੀਵਰੀ ਸਮੇਤ, ਅਤੇ ਸਾਡੇ ਚੈੱਕਆਊਟ ਪੰਨੇ ਉੱਤੇ ਭੁਗਤਾਨ ਦਾ ਲਿੰਕ ਭੇਜਦੇ ਹਾਂ। ⟦1⟧WhatsApp ਉੱਤੇ ਵੌਇਸ ਮੈਸੇਜ ਨਾਲ ਆਰਡਰ ਕਰੋ⟦/1⟧।",
+   "back": "Yes, by writing or with a voice note. We send your total as per MRP, including free delivery, and a payment link on our checkout page. ⟦1⟧Order with a voice message on WhatsApp⟦/1⟧."
+  },
+  "seg.e7e5f0fcc3c5": {
+   "src": "Shipping, returns and refunds in full",
+   "t": "ਸ਼ਿਪਿੰਗ, ਵਾਪਸੀ ਅਤੇ ਰਿਫ਼ੰਡ ਦੀ ਪੂਰੀ ਜਾਣਕਾਰੀ",
+   "back": "Full information on shipping, returns and refunds"
+  },
+  "seg.4c4015c19199": {
+   "src": "Turmeric powder, red chilli, cashews, dark jaggery and palmyra palms in a short loop",
+   "t": "ਇੱਕ ਛੋਟੇ ਲੂਪ ਵਿੱਚ ਹਲਦੀ ਪਾਊਡਰ, ਲਾਲ ਮਿਰਚ, ਕਾਜੂ, ਗੂੜ੍ਹਾ ਗੁੜ ਅਤੇ ਤਾੜ ਦੇ ਰੁੱਖ",
+   "back": "Turmeric powder, red chillies, cashews, dark jaggery and palm trees in a short loop"
+  },
+  "seg.3fafd16c667c": {
+   "src": "Facts about ordering from 1acrefarms",
+   "t": "1acrefarms ਤੋਂ ਆਰਡਰ ਕਰਨ ਬਾਰੇ ਤੱਥ",
+   "back": "Facts about ordering from 1acrefarms"
+  },
+  "seg.9f1c7a6fc4a0": {
+   "src": "Red chillies drying in long rows on a field, seen from above",
+   "t": "ਖੇਤ ਵਿੱਚ ਲੰਮੀਆਂ ਕਤਾਰਾਂ ਵਿੱਚ ਸੁੱਕਦੀਆਂ ਲਾਲ ਮਿਰਚਾਂ, ਉੱਪਰੋਂ ਦਿਸਦੀਆਂ",
+   "back": "Red chillies drying in long rows in a field, seen from above"
+  },
+  "seg.09e091cc790f": {
+   "src": "Morning mist over green hills and fields",
+   "t": "ਹਰੀਆਂ ਪਹਾੜੀਆਂ ਅਤੇ ਖੇਤਾਂ ਉੱਤੇ ਸਵੇਰ ਦੀ ਧੁੰਦ",
+   "back": "Morning mist over green hills and fields"
+  },
+  "seg.3d40004d95e9": {
+   "src": "Dark reddish-brown blocks of cane jaggery on a wooden board",
+   "t": "ਲੱਕੜ ਦੇ ਫੱਟੇ ਉੱਤੇ ਗੰਨੇ ਦੇ ਗੁੜ ਦੀਆਂ ਗੂੜ੍ਹੀਆਂ ਲਾਲ-ਭੂਰੀਆਂ ਡਲੀਆਂ",
+   "back": "Dark red-brown lumps of sugarcane jaggery on a wooden board"
+  },
+  "seg.277594e9bda7": {
+   "src": "Palmyra palms reflected in a village pond at dawn",
+   "t": "ਪਹੁ ਫੁੱਟਣ ਵੇਲੇ ਪਿੰਡ ਦੇ ਛੱਪੜ ਵਿੱਚ ਤਾੜ ਦੇ ਰੁੱਖਾਂ ਦਾ ਪਰਛਾਵਾਂ",
+   "back": "Reflection of palm trees in a village pond at daybreak"
+  },
+  "seg.ed84ea3fa26b": {
+   "src": "Whole cashew kernels falling in slow motion",
+   "t": "ਹੌਲੀ ਗਤੀ ਵਿੱਚ ਡਿੱਗਦੇ ਸਾਬਤ ਕਾਜੂ",
+   "back": "Whole cashews falling in slow motion"
+  },
+  "seg.426f7ef38617": {
+   "src": "Hands feeding firewood into a clay stove under a steel pot, lit only by the fire",
+   "t": "ਸਟੀਲ ਦੇ ਪਤੀਲੇ ਹੇਠਾਂ ਮਿੱਟੀ ਦੇ ਚੁੱਲ੍ਹੇ ਵਿੱਚ ਬਾਲਣ ਪਾਉਂਦੇ ਹੱਥ, ਸਿਰਫ਼ ਅੱਗ ਦੀ ਰੋਸ਼ਨੀ ਵਿੱਚ",
+   "back": "Hands feeding fuel into a clay stove under a steel pot, only in the light of the fire"
+  },
+  "seg.b58730dbf968": {
+   "src": "A steel masala dabba seen from above, its spice cups open, on a wooden table",
+   "t": "ਲੱਕੜ ਦੇ ਮੇਜ਼ ਉੱਤੇ ਸਟੀਲ ਦਾ ਮਸਾਲਾ ਡੱਬਾ, ਉੱਪਰੋਂ ਦਿਸਦਾ, ਮਸਾਲਿਆਂ ਦੀਆਂ ਕਟੋਰੀਆਂ ਖੁੱਲ੍ਹੀਆਂ",
+   "back": "Steel spice box on a wooden table, seen from above, the spice bowls open"
+  },
+  "seg.f53fc9e39af9": {
+   "src": "A meal served on a banana leaf",
+   "t": "ਕੇਲੇ ਦੇ ਪੱਤੇ ਉੱਤੇ ਪਰੋਸਿਆ ਖਾਣਾ",
+   "back": "Food served on a banana leaf"
+  },
+  "seg.204105260e36": {
+   "src": "A clay diya being lit",
+   "t": "ਬਾਲਿਆ ਜਾ ਰਿਹਾ ਮਿੱਟੀ ਦਾ ਦੀਵਾ",
+   "back": "A clay lamp being lit"
+  },
+  "seg.f9a1796d4abb": {
+   "src": "FSSAI logo",
+   "t": "FSSAI ਲੋਗੋ",
+   "back": "FSSAI logo"
   }
  }
 }

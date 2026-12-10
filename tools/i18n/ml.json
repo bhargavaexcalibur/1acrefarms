@@ -10680,6 +10680,721 @@
    "src": "Lowest price in the 30 days before 1 Jan: {prior}",
    "t": "ജനുവരി 1-ന് മുമ്പുള്ള 30 ദിവസത്തെ ഏറ്റവും കുറഞ്ഞ വില: {prior}",
    "back": "Lowest price of the 30 days before January 1: {prior}"
+  },
+  "ui.h_skip": {
+   "src": "Skip to the 7 packs",
+   "t": "7 പാക്കറ്റുകളിലേക്ക് പോകാം",
+   "back": "Let's go to the 7 packets"
+  },
+  "ui.h_bar_off": {
+   "src": "Free delivery across India · Never above MRP",
+   "t": "ഇന്ത്യയിലെവിടെയും സൗജന്യ ഡെലിവറി · ഒരിക്കലും MRP-ക്ക് മുകളിലല്ല",
+   "back": "Free delivery anywhere in India · Never above MRP"
+  },
+  "ui.h_bar_pct": {
+   "src": "{pct}% off {n} packs till {until}",
+   "t": "{until} വരെ {n} പാക്കറ്റുകൾക്ക് {pct}% കിഴിവ്",
+   "back": "{pct}% reduction for {n} packets until {until}"
+  },
+  "ui.h_free": {
+   "src": "Free delivery",
+   "t": "സൗജന്യ ഡെലിവറി",
+   "back": "Free delivery"
+  },
+  "ui.h_nav_packs": {
+   "src": "Packs",
+   "t": "പാക്കറ്റുകൾ",
+   "back": "Packets"
+  },
+  "ui.h_nav_places": {
+   "src": "Places",
+   "t": "നാടുകൾ",
+   "back": "Native lands"
+  },
+  "ui.h_nav_kitchen": {
+   "src": "Ammamma's kitchen",
+   "t": "അമ്മമ്മയുടെ അടുക്കള",
+   "back": "Ammamma's kitchen"
+  },
+  "ui.h_shop": {
+   "src": "Shop our packs",
+   "t": "പാക്കറ്റുകൾ വാങ്ങൂ",
+   "back": "Buy the packets"
+  },
+  "ui.h_all7": {
+   "src": "All 7 packs",
+   "t": "എല്ലാ 7 പാക്കറ്റുകളും",
+   "back": "All 7 packets"
+  },
+  "ui.h_save": {
+   "src": "Save {amt}",
+   "t": "{amt} ലാഭം",
+   "back": "{amt} profit"
+  },
+  "ui.h_offer_price": {
+   "src": "Offer price",
+   "t": "ഓഫർ വില",
+   "back": "Offer price"
+  },
+  "ui.h_added": {
+   "src": "Added",
+   "t": "ചേർത്തു",
+   "back": "Added"
+  },
+  "ui.h_full": {
+   "src": "Full",
+   "t": "നിറഞ്ഞു",
+   "back": "Filled"
+  },
+  "ui.h_aria_buy": {
+   "src": "Buy now: {name} 540 g",
+   "t": "ഇപ്പോൾ വാങ്ങൂ: {name} 540 g",
+   "back": "Buy now: {name} 540 g"
+  },
+  "ui.h_aria_add": {
+   "src": "Add {name} to cart",
+   "t": "{name} കാർട്ടിൽ ചേർക്കൂ",
+   "back": "Add {name} to the cart"
+  },
+  "ui.h_aria_on": {
+   "src": "{name} on {market}",
+   "t": "{market}-ൽ {name}",
+   "back": "{name} on {market}"
+  },
+  "seg.142d8c6469ce": {
+   "src": "Pasupu · Palnadu & Guntur",
+   "t": "പസുപു · പൽനാട് & ഗുണ്ടൂർ",
+   "back": "Pasupu · Palnad & Guntur"
+  },
+  "seg.2b664f960692": {
+   "src": "Kaaram · Guntur",
+   "t": "കാരം · ഗുണ്ടൂർ",
+   "back": "Karam · Guntur"
+  },
+  "seg.63e6896b309a": {
+   "src": "Jeedipappu · Chirala & Bapatla",
+   "t": "ജീഡിപപ്പു · ചീരാല & ബാപട്ല",
+   "back": "Jeedipappu · Chirala & Bapatla"
+  },
+  "seg.c18dc09f7c48": {
+   "src": "Bellam · Chittoor & Anakapalli",
+   "t": "ബെല്ലം · ചിറ്റൂർ & അനകാപ്പള്ളി",
+   "back": "Bellam · Chittoor & Anakapalli"
+  },
+  "seg.0f0d9d986e57": {
+   "src": "Thati bellam · Godavari delta",
+   "t": "താട്ടി ബെല്ലം · ഗോദാവരി ഡെൽറ്റ",
+   "back": "Thatti Bellam · Godavari Delta"
+  },
+  "seg.99297702c1cb": {
+   "src": "Turmeric, chilli, jaggery & cashew from Andhra Pradesh. 7 packs of 540 g, packed in Narasaraopet.",
+   "t": "ആന്ധ്രാപ്രദേശിൽ നിന്നുള്ള മഞ്ഞൾ, മുളക്, ശർക്കര & കശുവണ്ടി. 540 g വീതമുള്ള 7 പാക്കറ്റുകൾ, നരസറാവുപേട്ടയിൽ പാക്ക് ചെയ്തത്.",
+   "back": "Turmeric, chilli, jaggery & cashew from Andhra Pradesh. 7 packets of 540 g each, packed in Narasaraopet."
+  },
+  "seg.fdc0d6d524ab": {
+   "src": "All 7 packs ⟦1⟧·⟦/1⟧ ⟦2⟧Free delivery⟦/2⟧",
+   "t": "എല്ലാ 7 പാക്കറ്റുകളും ⟦1⟧·⟦/1⟧ ⟦2⟧സൗജന്യ ഡെലിവറി⟦/2⟧",
+   "back": "All 7 packets ⟦1⟧·⟦/1⟧ ⟦2⟧Free delivery⟦/2⟧"
+  },
+  "seg.4ae8a6119dec": {
+   "src": "⟦1⟧540 g each · ⟦/1⟧swipe ⟦2⟧→⟦/2⟧",
+   "t": "⟦1⟧ഓരോന്നും 540 g · ⟦/1⟧സ്വൈപ്പ് ചെയ്യൂ ⟦2⟧→⟦/2⟧",
+   "back": "⟦1⟧Each one 540 g · ⟦/1⟧Swipe ⟦2⟧→⟦/2⟧"
+  },
+  "seg.801f35884a8e": {
+   "src": "Palnadu · Guntur",
+   "t": "പൽനാട് · ഗുണ്ടൂർ",
+   "back": "Palnad · Guntur"
+  },
+  "seg.c38860a3ba58": {
+   "src": "Buy now",
+   "t": "ഇപ്പോൾ വാങ്ങൂ",
+   "back": "Buy now"
+  },
+  "seg.8db25ead0515": {
+   "src": "Araku · Maredumilli",
+   "t": "അരക്കു · മാരേഡുമില്ലി",
+   "back": "Araku · Maredumilli"
+  },
+  "seg.1c4b7814613e": {
+   "src": "Medium heat",
+   "t": "ഇടത്തരം എരിവ്",
+   "back": "Medium pungency"
+  },
+  "seg.f432ccfc0c5b": {
+   "src": "Extra hot",
+   "t": "കൂടുതൽ എരിവ്",
+   "back": "More pungency"
+  },
+  "seg.ae1ef0143294": {
+   "src": "Dark",
+   "t": "കടും നിറം",
+   "back": "Deep colour"
+  },
+  "seg.95637e100012": {
+   "src": "Chittoor · Anakapalli",
+   "t": "ചിറ്റൂർ · അനകാപ്പള്ളി",
+   "back": "Chittoor · Anakapalli"
+  },
+  "seg.8ec697f5fd85": {
+   "src": "Godavari delta",
+   "t": "ഗോദാവരി ഡെൽറ്റ",
+   "back": "Godavari Delta"
+  },
+  "seg.40d69781a778": {
+   "src": "Whole",
+   "t": "മുഴുവൻ പരിപ്പ്",
+   "back": "Whole kernel"
+  },
+  "seg.340f18108621": {
+   "src": "Chirala · Bapatla",
+   "t": "ചീരാല · ബാപട്ല",
+   "back": "Chirala · Bapatla"
+  },
+  "seg.6ae30618b805": {
+   "src": "FSSAI Licensed · Lic. No. 10126999000699",
+   "t": "FSSAI ലൈസൻസുള്ളത് · Lic. No. 10126999000699",
+   "back": "Having FSSAI licence · Lic. No. 10126999000699"
+  },
+  "seg.f61921a9e95a": {
+   "src": "Free delivery across India",
+   "t": "ഇന്ത്യയിലെവിടെയും സൗജന്യ ഡെലിവറി",
+   "back": "Free delivery anywhere in India"
+  },
+  "seg.419dfc8ab1d7": {
+   "src": "Never above MRP",
+   "t": "ഒരിക്കലും MRP-ക്ക് മുകളിലല്ല",
+   "back": "Never above MRP"
+  },
+  "seg.9b46ccc0b513": {
+   "src": "Packed in Narasaraopet, Palnadu",
+   "t": "പൽനാട്ടിലെ നരസറാവുപേട്ടയിൽ പാക്ക് ചെയ്തത്",
+   "back": "Packed in Narasaraopet in Palnad"
+  },
+  "seg.4939d2972c78": {
+   "src": "Secure checkout by Razorpay",
+   "t": "Razorpay വഴി സുരക്ഷിതമായ ചെക്ക്ഔട്ട്",
+   "back": "Secure checkout via Razorpay"
+  },
+  "seg.8da017ca648d": {
+   "src": "Also on Amazon · Flipkart · Meesho · JioMart",
+   "t": "ഇവിടെയും ലഭ്യം: Amazon · Flipkart · Meesho · JioMart",
+   "back": "Available here too: Amazon · Flipkart · Meesho · JioMart"
+  },
+  "seg.799d8f14e5b5": {
+   "src": "Where it comes from",
+   "t": "എവിടെ നിന്ന് വരുന്നു",
+   "back": "Where it comes from"
+  },
+  "seg.06b5f80f8b4b": {
+   "src": "Every pack has a place.",
+   "t": "ഓരോ പാക്കറ്റിനും ഒരു നാടുണ്ട്.",
+   "back": "Each packet has a native land."
+  },
+  "seg.ab03af4ed7e4": {
+   "src": "Seven packs. Five places. ⟦1⟧One state.⟦/1⟧ All seven are packed in Narasaraopet, Palnadu.",
+   "t": "ഏഴ് പാക്കറ്റുകൾ. അഞ്ച് നാടുകൾ. ⟦1⟧ഒരേ സംസ്ഥാനം.⟦/1⟧ ഏഴും പാക്ക് ചെയ്യുന്നത് പൽനാട്ടിലെ നരസറാവുപേട്ടയിൽ.",
+   "back": "Seven packets. Five native lands. ⟦1⟧The same state.⟦/1⟧ All seven are packed in Narasaraopet in Palnad."
+  },
+  "seg.02085e81ec08": {
+   "src": "Palnadu & Guntur",
+   "t": "പൽനാട് & ഗുണ്ടൂർ",
+   "back": "Palnad & Guntur"
+  },
+  "seg.40455f563e92": {
+   "src": "Turmeric · Sannam · Teja",
+   "t": "മഞ്ഞൾ · സന്നം · തേജ",
+   "back": "Turmeric · Sannam · Teja"
+  },
+  "seg.1b02ce902a6a": {
+   "src": "Araku & Maredumilli hills",
+   "t": "അരക്കു & മാരേഡുമില്ലി മലകൾ",
+   "back": "Araku & Maredumilli hills"
+  },
+  "seg.66da695a5b58": {
+   "src": "Hill turmeric",
+   "t": "മലയോര മഞ്ഞൾ",
+   "back": "Hill-country turmeric"
+  },
+  "seg.245d0fa7118f": {
+   "src": "Chittoor & Anakapalli",
+   "t": "ചിറ്റൂർ & അനകാപ്പള്ളി",
+   "back": "Chittoor & Anakapalli"
+  },
+  "seg.6079dfcfe5e6": {
+   "src": "Cane jaggery",
+   "t": "കരിമ്പ് ശർക്കര",
+   "back": "Sugarcane jaggery"
+  },
+  "seg.5c8eac919600": {
+   "src": "Palm jaggery",
+   "t": "പനംചക്കര",
+   "back": "Palm jaggery"
+  },
+  "seg.a9cabeb63b8f": {
+   "src": "Chirala, Bapatla & Vizag coast",
+   "t": "ചീരാല, ബാപട്ല & വിശാഖപട്ടണം തീരം",
+   "back": "Chirala, Bapatla & Visakhapatnam coast"
+  },
+  "seg.9c9f8e20b10f": {
+   "src": "Cashew kernels",
+   "t": "കശുവണ്ടിപ്പരിപ്പ്",
+   "back": "Cashew kernels"
+  },
+  "seg.d5bb5d922f8e": {
+   "src": "The films are representative footage of each region.",
+   "t": "ഈ വീഡിയോകൾ ഓരോ പ്രദേശത്തെയും കാണിക്കുന്ന മാതൃകാ ദൃശ്യങ്ങളാണ്.",
+   "back": "These videos are model scenes that show each region."
+  },
+  "seg.7e119ba26944": {
+   "src": "⟦1⟧01⟦/1⟧ Palnadu & Guntur",
+   "t": "⟦1⟧01⟦/1⟧ പൽനാട് & ഗുണ്ടൂർ",
+   "back": "⟦1⟧01⟦/1⟧ Palnad & Guntur"
+  },
+  "seg.34351fb147bc": {
+   "src": "Chilli red,",
+   "t": "മുളകിന്റെ ചുവപ്പ്,",
+   "back": "The red of chilli,"
+  },
+  "seg.bd1e1481b5a8": {
+   "src": "turmeric gold.",
+   "t": "മഞ്ഞളിന്റെ പൊന്ന്.",
+   "back": "The gold of turmeric."
+  },
+  "seg.52fadd6be7b0": {
+   "src": "Our turmeric and our Sannam and Teja chillies come from Palnadu, where we pack, and from next-door Guntur. Sun-dried, then ground.",
+   "t": "ഞങ്ങളുടെ മഞ്ഞളും സന്നം, തേജ മുളകുകളും വരുന്നത് ഞങ്ങൾ പാക്ക് ചെയ്യുന്ന പൽനാട്ടിൽ നിന്നും തൊട്ടടുത്തുള്ള ഗുണ്ടൂരിൽ നിന്നുമാണ്. വെയിലത്ത് ഉണക്കി, പിന്നെ പൊടിക്കുന്നു.",
+   "back": "Our turmeric and the Sannam and Teja chillies come from Palnad where we pack and from nearby Guntur. Dried in the sun, then ground."
+  },
+  "seg.8afdcf63c77c": {
+   "src": "⟦#1⟧ · Pasupu · 540 g",
+   "t": "⟦#1⟧ · പസുപു · 540 g",
+   "back": "⟦#1⟧ · Pasupu · 540 g"
+  },
+  "seg.0ee2fd87140f": {
+   "src": "Also on ⟦1⟧Amazon⟦/1⟧ ⟦2⟧·⟦/2⟧ ⟦3⟧Flipkart⟦/3⟧ ⟦4⟧·⟦/4⟧ ⟦5⟧Meesho⟦/5⟧ ⟦6⟧·⟦/6⟧ ⟦7⟧JioMart⟦/7⟧",
+   "t": "ഇവിടെയും ലഭ്യം: ⟦1⟧Amazon⟦/1⟧ ⟦2⟧·⟦/2⟧ ⟦3⟧Flipkart⟦/3⟧ ⟦4⟧·⟦/4⟧ ⟦5⟧Meesho⟦/5⟧ ⟦6⟧·⟦/6⟧ ⟦7⟧JioMart⟦/7⟧",
+   "back": "Available here too: ⟦1⟧Amazon⟦/1⟧ ⟦2⟧·⟦/2⟧ ⟦3⟧Flipkart⟦/3⟧ ⟦4⟧·⟦/4⟧ ⟦5⟧Meesho⟦/5⟧ ⟦6⟧·⟦/6⟧ ⟦7⟧JioMart⟦/7⟧"
+  },
+  "seg.d444410a4d36": {
+   "src": "⟦#1⟧ · Sannam Kaaram · 540 g",
+   "t": "⟦#1⟧ · സന്നം കാരം · 540 g",
+   "back": "⟦#1⟧ · Sannam Karam · 540 g"
+  },
+  "seg.9c10fc6bc9b7": {
+   "src": "⟦#1⟧ · Teja Kaaram · 540 g",
+   "t": "⟦#1⟧ · തേജ കാരം · 540 g",
+   "back": "⟦#1⟧ · Teja Karam · 540 g"
+  },
+  "seg.4a90e04e2b3e": {
+   "src": "⟦1⟧02⟦/1⟧ Araku & Maredumilli hills",
+   "t": "⟦1⟧02⟦/1⟧ അരക്കു & മാരേഡുമില്ലി മലകൾ",
+   "back": "⟦1⟧02⟦/1⟧ Araku & Maredumilli hills"
+  },
+  "seg.f795fe9e2bce": {
+   "src": "Turmeric",
+   "t": "മഞ്ഞൾ",
+   "back": "Turmeric"
+  },
+  "seg.e14501d3281c": {
+   "src": "from the hills.",
+   "t": "മലകളിൽ നിന്ന്.",
+   "back": "From the hills."
+  },
+  "seg.a30ad316cb9e": {
+   "src": "Konda pasupu comes from the Araku and Maredumilli hills of the Eastern Ghats: whole hill turmeric fingers, ground to a fine powder.",
+   "t": "കൊണ്ട പസുപു വരുന്നത് പൂർവഘട്ടത്തിലെ അരക്കു, മാരേഡുമില്ലി മലകളിൽ നിന്നാണ്: മലയോര മഞ്ഞളിന്റെ മുഴുവൻ വിരലുകൾ നേർത്ത പൊടിയാക്കിയത്.",
+   "back": "Konda Pasupu comes from the Araku and Maredumilli hills of the Eastern Ghats: whole fingers of hill-country turmeric made into fine powder."
+  },
+  "seg.41b6cde5725c": {
+   "src": "⟦#1⟧ · Konda Pasupu · 540 g",
+   "t": "⟦#1⟧ · കൊണ്ട പസുപു · 540 g",
+   "back": "⟦#1⟧ · Konda Pasupu · 540 g"
+  },
+  "seg.4bbb51e6bab8": {
+   "src": "⟦1⟧03⟦/1⟧ Chittoor & Anakapalli",
+   "t": "⟦1⟧03⟦/1⟧ ചിറ്റൂർ & അനകാപ്പള്ളി",
+   "back": "⟦1⟧03⟦/1⟧ Chittoor & Anakapalli"
+  },
+  "seg.c4b662722aea": {
+   "src": "Slow-boiled",
+   "t": "പതുക്കെ വറ്റിച്ചത്",
+   "back": "Slowly boiled down"
+  },
+  "seg.601bba24f120": {
+   "src": "in open pans.",
+   "t": "തുറന്ന ഉരുളികളിൽ.",
+   "back": "In open urulis (wide pans)."
+  },
+  "seg.6777a51b0b4d": {
+   "src": "Cheruku bellam from the cane belts of Chittoor and Anakapalli. The cane juice is boiled down in open pans until it sets dark.",
+   "t": "ചിറ്റൂരിലെയും അനകാപ്പള്ളിയിലെയും കരിമ്പ് മേഖലകളിൽ നിന്നുള്ള ചെറുകു ബെല്ലം. കരിമ്പിൻ നീര് തുറന്ന ഉരുളികളിൽ കടും നിറത്തിൽ ഉറയ്ക്കുന്നതുവരെ വറ്റിക്കുന്നു.",
+   "back": "Cheruku Bellam from the sugarcane regions of Chittoor and Anakapalli. The sugarcane juice is boiled down in open urulis until it sets in a deep colour."
+  },
+  "seg.ec57327b888d": {
+   "src": "⟦#1⟧ · Cheruku Bellam · 540 g",
+   "t": "⟦#1⟧ · ചെറുകു ബെല്ലം · 540 g",
+   "back": "⟦#1⟧ · Cheruku Bellam · 540 g"
+  },
+  "seg.bee2214377c3": {
+   "src": "⟦1⟧04⟦/1⟧ Godavari delta",
+   "t": "⟦1⟧04⟦/1⟧ ഗോദാവരി ഡെൽറ്റ",
+   "back": "⟦1⟧04⟦/1⟧ Godavari Delta"
+  },
+  "seg.855aad99d913": {
+   "src": "palmyra sap.",
+   "t": "കരിമ്പനയുടെ നീരിൽ നിന്ന്.",
+   "back": "From the sap of the palmyra palm."
+  },
+  "seg.d462ecb21d4b": {
+   "src": "Thati bellam is made from the sap of the palmyra, the tall fan palm of the Godavari delta.",
+   "t": "ഗോദാവരി ഡെൽറ്റയിലെ ഉയരമുള്ള വിശറിപ്പനയായ കരിമ്പനയുടെ നീരിൽ നിന്നാണ് താട്ടി ബെല്ലം ഉണ്ടാക്കുന്നത്.",
+   "back": "Thatti Bellam is made from the sap of the palmyra palm, the tall fan palm of the Godavari Delta."
+  },
+  "seg.815f5a75aed8": {
+   "src": "⟦#1⟧ · Thati Bellam · 540 g",
+   "t": "⟦#1⟧ · താട്ടി ബെല്ലം · 540 g",
+   "back": "⟦#1⟧ · Thatti Bellam · 540 g"
+  },
+  "seg.3f44663e9b82": {
+   "src": "⟦1⟧05⟦/1⟧ Chirala, Bapatla & Vizag coast",
+   "t": "⟦1⟧05⟦/1⟧ ചീരാല, ബാപട്ല & വിശാഖപട്ടണം തീരം",
+   "back": "⟦1⟧05⟦/1⟧ Chirala, Bapatla & Visakhapatnam coast"
+  },
+  "seg.2b37ae11995d": {
+   "src": "Whole kernels",
+   "t": "മുഴുവൻ പരിപ്പ്",
+   "back": "Whole kernel"
+  },
+  "seg.ad7589ac64af": {
+   "src": "from the coast.",
+   "t": "തീരത്തുനിന്ന്.",
+   "back": "From the coast."
+  },
+  "seg.dd1a565006c4": {
+   "src": "Jeedipappu from the cashew belt along the Andhra coast. Whole kernels, plain and unsalted.",
+   "t": "ആന്ധ്ര തീരത്തെ കശുവണ്ടി മേഖലയിൽ നിന്നുള്ള ജീഡിപപ്പു. മുഴുവൻ പരിപ്പ്, പ്ലെയിൻ, ഉപ്പില്ലാത്തത്.",
+   "back": "Jeedipappu from the cashew region of the Andhra coast. Whole kernel, plain, without salt."
+  },
+  "seg.01a287a343a7": {
+   "src": "⟦#1⟧ · Jeedipappu · 540 g",
+   "t": "⟦#1⟧ · ജീഡിപപ്പു · 540 g",
+   "back": "⟦#1⟧ · Jeedipappu · 540 g"
+  },
+  "seg.194c7193e5ba": {
+   "src": "Ammamma’s kitchen ⟦1⟧·⟦/1⟧ ⟦#2⟧",
+   "t": "അമ്മമ്മയുടെ അടുക്കള ⟦1⟧·⟦/1⟧ ⟦#2⟧",
+   "back": "Ammamma's kitchen ⟦1⟧·⟦/1⟧ ⟦#2⟧"
+  },
+  "seg.e23bad7a3c43": {
+   "src": "The kattela poyyi, lit before dawn.",
+   "t": "പുലരും മുമ്പേ കത്തിച്ച കട്ടെല പൊയ്യി.",
+   "back": "The kattela poyyi lit before daybreak."
+  },
+  "seg.65113c47cea5": {
+   "src": "The steel dabba on the shelf.",
+   "t": "തട്ടിലെ സ്റ്റീൽ ഡബ്ബ.",
+   "back": "The steel dabba on the shelf."
+  },
+  "seg.2ff6c1000bda": {
+   "src": "A pinch of pasupu in the pappu.",
+   "t": "പപ്പുവിൽ ഒരു നുള്ള് പസുപു.",
+   "back": "A pinch of pasupu in the pappu."
+  },
+  "seg.911901b4f8aa": {
+   "src": "Bellam pongali on a banana leaf.",
+   "t": "വാഴയിലയിൽ ബെല്ലം പൊങ്കലി.",
+   "back": "Bellam pongali on a banana leaf."
+  },
+  "seg.c54ae2204e3d": {
+   "src": "A diya lit before we ate.",
+   "t": "ഉണ്ണും മുമ്പേ കൊളുത്തിയ ദിയ.",
+   "back": "The diya lit before eating the meal."
+  },
+  "seg.3e2a2c781e3d": {
+   "src": "Cook it again ⟦1⟧↓⟦/1⟧",
+   "t": "വീണ്ടും വെച്ചുണ്ടാക്കാം ⟦1⟧↓⟦/1⟧",
+   "back": "Let's cook and make it again ⟦1⟧↓⟦/1⟧"
+  },
+  "seg.487591a0e18b": {
+   "src": "Cook it again.",
+   "t": "വീണ്ടും വെച്ചുണ്ടാക്കാം.",
+   "back": "Let's cook and make it again."
+  },
+  "seg.9dc95e800b8d": {
+   "src": "All recipes ⟦1⟧→⟦/1⟧",
+   "t": "എല്ലാ പാചകക്കുറിപ്പുകളും ⟦1⟧→⟦/1⟧",
+   "back": "All cooking recipes ⟦1⟧→⟦/1⟧"
+  },
+  "seg.45c6404b544c": {
+   "src": "Sankranti sweet",
+   "t": "സംക്രാന്തി മധുരം",
+   "back": "Sankranti sweet"
+  },
+  "seg.070ec64ac04b": {
+   "src": "With Cane Jaggery + Cashew Kernels",
+   "t": "കരിമ്പ് ശർക്കര + കശുവണ്ടിപ്പരിപ്പ് ചേർത്ത്",
+   "back": "With sugarcane jaggery + cashew kernels added"
+  },
+  "seg.983be76344ba": {
+   "src": "45 min",
+   "t": "45 മിനിറ്റ്",
+   "back": "45 minutes"
+  },
+  "seg.713c1528bcd5": {
+   "src": "Lunch-box rice",
+   "t": "ലഞ്ച് ബോക്സ് ചോറ്",
+   "back": "Lunch box rice"
+  },
+  "seg.b0fa6296ac31": {
+   "src": "With Hill Turmeric Powder + Cashew Kernels",
+   "t": "മലയോര മഞ്ഞൾപ്പൊടി + കശുവണ്ടിപ്പരിപ്പ് ചേർത്ത്",
+   "back": "With hill-country turmeric powder + cashew kernels added"
+  },
+  "seg.6542948fc996": {
+   "src": "50 min",
+   "t": "50 മിനിറ്റ്",
+   "back": "50 minutes"
+  },
+  "seg.45af27162d9d": {
+   "src": "Andhra chutney",
+   "t": "ആന്ധ്ര ചട്ണി",
+   "back": "Andhra chutney"
+  },
+  "seg.a296a9f85a7c": {
+   "src": "With Teja Chilli Powder",
+   "t": "തേജ മുളകുപൊടി ചേർത്ത്",
+   "back": "With Teja chilli powder added"
+  },
+  "seg.9e3bad8b1b36": {
+   "src": "Everyday dal",
+   "t": "ദിവസവുമുള്ള പരിപ്പ്",
+   "back": "Everyday dal"
+  },
+  "seg.0ae95f5b56bc": {
+   "src": "With Turmeric Powder + Sannam Chilli Powder",
+   "t": "മഞ്ഞൾപ്പൊടി + സന്നം മുളകുപൊടി ചേർത്ത്",
+   "back": "With turmeric powder + Sannam chilli powder added"
+  },
+  "seg.15b750412480": {
+   "src": "40 min",
+   "t": "40 മിനിറ്റ്",
+   "back": "40 minutes"
+  },
+  "seg.9cc0dceada5b": {
+   "src": "Andhra sweet",
+   "t": "ആന്ധ്ര മധുരം",
+   "back": "Andhra sweet"
+  },
+  "seg.395c366183b1": {
+   "src": "With Palm Jaggery",
+   "t": "പനംചക്കര ചേർത്ത്",
+   "back": "With palm jaggery added"
+  },
+  "seg.22f43ec88cd4": {
+   "src": "Tea-time snack",
+   "t": "ചായക്കടി",
+   "back": "Tea-time snack"
+  },
+  "seg.18dcfa51449e": {
+   "src": "With Cashew Kernels + Sannam Chilli Powder",
+   "t": "കശുവണ്ടിപ്പരിപ്പ് + സന്നം മുളകുപൊടി ചേർത്ത്",
+   "back": "With cashew kernels + Sannam chilli powder added"
+  },
+  "seg.a12a2174c266": {
+   "src": "35 min",
+   "t": "35 മിനിറ്റ്",
+   "back": "35 minutes"
+  },
+  "seg.ef7ba152071f": {
+   "src": "Who you are buying from",
+   "t": "നിങ്ങൾ ആരിൽ നിന്നാണ് വാങ്ങുന്നത്",
+   "back": "Who you are buying from"
+  },
+  "seg.e9ec250c5a5b": {
+   "src": "Plain facts.",
+   "t": "നേരായ കാര്യങ്ങൾ.",
+   "back": "Straight facts."
+  },
+  "seg.f732114770a2": {
+   "src": "FSSAI Licensed",
+   "t": "FSSAI ലൈസൻസുള്ളത്",
+   "back": "Having FSSAI licence"
+  },
+  "seg.2135ec0cd951": {
+   "src": "Lic. No. 10126999000699",
+   "t": "Lic. No. 10126999000699",
+   "back": "Lic. No. 10126999000699"
+  },
+  "seg.6979a32575eb": {
+   "src": "Packed in Narasaraopet",
+   "t": "നരസറാവുപേട്ടയിൽ പാക്ക് ചെയ്തത്",
+   "back": "Packed in Narasaraopet"
+  },
+  "seg.68d030c9cb80": {
+   "src": "Shop 7, Ponnapati’s Hi Street, Narasaraopet. Walk in Mon–Sat, 9 am–7 pm.",
+   "t": "ഷോപ്പ് 7, പൊന്നപാട്ടീസ് ഹൈ സ്ട്രീറ്റ്, നരസറാവുപേട്ട. തിങ്കൾ–ശനി, 9 am–7 pm നേരിട്ട് വരാം.",
+   "back": "Shop 7, Ponnapattees High Street, Narasaraopet. Monday–Saturday, 9 am–7 pm you can come in person."
+  },
+  "seg.98aa5831422e": {
+   "src": "Free delivery",
+   "t": "സൗജന്യ ഡെലിവറി",
+   "back": "Free delivery"
+  },
+  "seg.c20c796cca13": {
+   "src": "On every order, anywhere in India.",
+   "t": "ഓരോ ഓർഡറിനും, ഇന്ത്യയിൽ എവിടെയും.",
+   "back": "For every order, anywhere in India."
+  },
+  "seg.0518355b4c67": {
+   "src": "The MRP printed on the pack includes GST. You never pay more.",
+   "t": "പാക്കറ്റിൽ അച്ചടിച്ച MRP-യിൽ GST ഉൾപ്പെടുന്നു. അതിൽ കൂടുതൽ നിങ്ങൾ ഒരിക്കലും നൽകേണ്ടതില്ല.",
+   "back": "GST is included in the MRP printed on the packet. You never need to give more than that."
+  },
+  "seg.2e08ca7aa75d": {
+   "src": "UPI, debit or credit card, net banking or wallet.",
+   "t": "UPI, ഡെബിറ്റ് അല്ലെങ്കിൽ ക്രെഡിറ്റ് കാർഡ്, നെറ്റ് ബാങ്കിംഗ് അല്ലെങ്കിൽ വാലറ്റ്.",
+   "back": "UPI, debit or credit card, net banking or wallet."
+  },
+  "seg.ade8f4572345": {
+   "src": "Also on marketplaces",
+   "t": "മാർക്കറ്റ്‌പ്ലേസുകളിലും ലഭ്യം",
+   "back": "Available on marketplaces too"
+  },
+  "seg.32e3f0b01d23": {
+   "src": "⟦1⟧Our Amazon.in store⟦/1⟧, Flipkart, Meesho and JioMart.",
+   "t": "⟦1⟧ഞങ്ങളുടെ Amazon.in സ്റ്റോർ⟦/1⟧, Flipkart, Meesho, JioMart.",
+   "back": "⟦1⟧Our Amazon.in store⟦/1⟧, Flipkart, Meesho, JioMart."
+  },
+  "seg.ffe648011733": {
+   "src": "Delivery & payment",
+   "t": "ഡെലിവറിയും പണമടയ്ക്കലും",
+   "back": "Delivery and paying"
+  },
+  "seg.1e84f3af6ef6": {
+   "src": "Before you order.",
+   "t": "ഓർഡർ ചെയ്യും മുമ്പ്.",
+   "back": "Before ordering."
+  },
+  "seg.0654449a2a8f": {
+   "src": "Buy now opens our checkout with that pack in your cart. Add more packs with ⟦1⟧+⟦/1⟧⟦2⟧the plus button⟦/2⟧ and pay once.",
+   "t": "‘ഇപ്പോൾ വാങ്ങൂ’ അമർത്തിയാൽ ആ പാക്കറ്റ് കാർട്ടിലാക്കി ഞങ്ങളുടെ ചെക്ക്ഔട്ട് തുറക്കും. ⟦1⟧+⟦/1⟧⟦2⟧പ്ലസ് ബട്ടൺ⟦/2⟧ വഴി കൂടുതൽ പാക്കറ്റുകൾ ചേർത്ത് ഒറ്റത്തവണ പണമടയ്ക്കൂ.",
+   "back": "If you press ‘Buy now’, our checkout will open with that packet put into the cart. Add more packets via the ⟦1⟧+⟦/1⟧⟦2⟧plus button⟦/2⟧ and pay one time."
+  },
+  "seg.3af4d1846462": {
+   "src": "How fast will it reach me?",
+   "t": "എത്ര വേഗം എനിക്ക് കിട്ടും?",
+   "back": "How fast will I get it?"
+  },
+  "seg.7b1a1a73218a": {
+   "src": "We pack and ship from Narasaraopet on the next working day after you pay (Saturday and Sunday orders ship on Monday). After dispatch it usually takes 2–4 days in Andhra Pradesh and Telangana, 4–7 days in the rest of India, and up to 10 days for the North-East, J&K, Ladakh and the islands. You get the courier name and a tracking link on WhatsApp or by email.",
+   "t": "നിങ്ങൾ പണമടച്ചതിന്റെ അടുത്ത പ്രവൃത്തി ദിവസം ഞങ്ങൾ നരസറാവുപേട്ടയിൽ നിന്ന് പാക്ക് ചെയ്ത് അയയ്ക്കും (ശനി, ഞായർ ഓർഡറുകൾ തിങ്കളാഴ്ച അയയ്ക്കും). അയച്ച ശേഷം സാധാരണയായി ആന്ധ്രാപ്രദേശിലും തെലങ്കാനയിലും 2–4 ദിവസം, ഇന്ത്യയുടെ മറ്റു ഭാഗങ്ങളിൽ 4–7 ദിവസം, വടക്കുകിഴക്കൻ സംസ്ഥാനങ്ങൾ, ജമ്മു-കശ്മീർ, ലഡാക്ക്, ദ്വീപുകൾ എന്നിവിടങ്ങളിലേക്ക് 10 ദിവസം വരെ എടുക്കും. കൊറിയർ പേരും ട്രാക്കിംഗ് ലിങ്കും WhatsApp-ലോ ഇമെയിലിലോ നിങ്ങൾക്ക് ലഭിക്കും.",
+   "back": "We will pack and send from Narasaraopet on the next working day after you pay (Saturday, Sunday orders will be sent on Monday). After sending, it usually takes 2–4 days in Andhra Pradesh and Telangana, 4–7 days in other parts of India, and up to 10 days to the North-Eastern states, Jammu-Kashmir, Ladakh and the islands. You will get the courier name and tracking link on WhatsApp or email."
+  },
+  "seg.2773dfb35fcb": {
+   "src": "Is delivery free?",
+   "t": "ഡെലിവറി സൗജന്യമാണോ?",
+   "back": "Is delivery free?"
+  },
+  "seg.8e92994e27d9": {
+   "src": "Yes, on every order, anywhere in India. You never pay more than the MRP printed on the pack, which includes GST. There are no delivery, packing or payment charges.",
+   "t": "അതെ, ഓരോ ഓർഡറിനും, ഇന്ത്യയിൽ എവിടെയും. പാക്കറ്റിൽ അച്ചടിച്ച, GST ഉൾപ്പെടെയുള്ള MRP-യിൽ കൂടുതൽ നിങ്ങൾ ഒരിക്കലും നൽകേണ്ടതില്ല. ഡെലിവറി, പാക്കിംഗ്, പണമടയ്ക്കൽ ചാർജുകൾ ഒന്നുമില്ല.",
+   "back": "Yes, for every order, anywhere in India. You never need to give more than the MRP printed on the packet, including GST. There are no delivery, packing or payment charges at all."
+  },
+  "seg.e581d527b2e2": {
+   "src": "How do I pay? Is cash on delivery available?",
+   "t": "എങ്ങനെ പണമടയ്ക്കാം? ക്യാഷ് ഓൺ ഡെലിവറി ഉണ്ടോ?",
+   "back": "How can I pay? Is there cash on delivery?"
+  },
+  "seg.fd070b5c78f8": {
+   "src": "Online, on our checkout page, through Razorpay: UPI, debit or credit card, net banking or wallet. Orders here are prepaid, so there is no cash on delivery on our website for now. Our packs are also on Amazon.in, Flipkart, Meesho and JioMart, where that marketplace’s own payment options apply.",
+   "t": "ഓൺലൈനായി, ഞങ്ങളുടെ ചെക്ക്ഔട്ട് പേജിൽ, Razorpay വഴി: UPI, ഡെബിറ്റ് അല്ലെങ്കിൽ ക്രെഡിറ്റ് കാർഡ്, നെറ്റ് ബാങ്കിംഗ് അല്ലെങ്കിൽ വാലറ്റ്. ഇവിടത്തെ ഓർഡറുകൾക്ക് മുൻകൂറായി പണമടയ്ക്കണം, അതിനാൽ ഇപ്പോൾ ഞങ്ങളുടെ വെബ്സൈറ്റിൽ ക്യാഷ് ഓൺ ഡെലിവറി ഇല്ല. ഞങ്ങളുടെ പാക്കറ്റുകൾ Amazon.in, Flipkart, Meesho, JioMart എന്നിവയിലും ലഭ്യമാണ്; അവിടെ ആ മാർക്കറ്റ്‌പ്ലേസിന്റെ സ്വന്തം പണമടയ്ക്കൽ രീതികൾ ബാധകമാണ്.",
+   "back": "Online, on our checkout page, via Razorpay: UPI, debit or credit card, net banking or wallet. Orders here must be paid in advance, so right now there is no cash on delivery on our website. Our packets are also available on Amazon.in, Flipkart, Meesho and JioMart; there, that marketplace's own payment methods apply."
+  },
+  "seg.a227ffbd1911": {
+   "src": "What if a pack arrives damaged?",
+   "t": "പാക്കറ്റ് കേടായി എത്തിയാലോ?",
+   "back": "What if the packet arrives damaged?"
+  },
+  "seg.c6c0e6bff882": {
+   "src": "Send us a photo or video on WhatsApp or by email, ideally within 48 hours of delivery. We send a free replacement or give a full refund, as you prefer.",
+   "t": "WhatsApp-ലോ ഇമെയിലിലോ ഒരു ഫോട്ടോയോ വീഡിയോയോ അയയ്ക്കൂ, കഴിയുമെങ്കിൽ ഡെലിവറി കഴിഞ്ഞ് 48 മണിക്കൂറിനുള്ളിൽ. നിങ്ങളുടെ ഇഷ്ടം പോലെ സൗജന്യമായി പകരം പാക്കറ്റ് അയയ്ക്കുകയോ മുഴുവൻ തുകയും തിരികെ നൽകുകയോ ചെയ്യും.",
+   "back": "Send a photo or video on WhatsApp or email, if you can, within 48 hours after delivery. As you wish, we will either send a replacement packet free or give back the full amount."
+  },
+  "seg.3b20ee302c60": {
+   "src": "Can I order on WhatsApp?",
+   "t": "WhatsApp-ൽ ഓർഡർ ചെയ്യാമോ?",
+   "back": "Can I order on WhatsApp?"
+  },
+  "seg.832847bac4f0": {
+   "src": "Yes, by text or a voice note. We reply with your total at MRP, with free delivery, and a link to pay on our checkout page. ⟦1⟧Order by voice on WhatsApp⟦/1⟧.",
+   "t": "അതെ, മെസേജായോ വോയ്‌സ് നോട്ടായോ. MRP പ്രകാരമുള്ള നിങ്ങളുടെ ആകെ തുക, സൗജന്യ ഡെലിവറി, ഞങ്ങളുടെ ചെക്ക്ഔട്ട് പേജിൽ പണമടയ്ക്കാനുള്ള ലിങ്ക് എന്നിവയോടെ ഞങ്ങൾ മറുപടി നൽകും. ⟦1⟧WhatsApp-ൽ ശബ്ദത്തിലൂടെ ഓർഡർ ചെയ്യൂ⟦/1⟧.",
+   "back": "Yes, as a message or as a voice note. We will reply with your total amount as per MRP, free delivery, and a link to pay on our checkout page. ⟦1⟧Order through voice on WhatsApp⟦/1⟧."
+  },
+  "seg.e7e5f0fcc3c5": {
+   "src": "Shipping, returns and refunds in full",
+   "t": "ഷിപ്പിംഗ്, റിട്ടേൺ, റീഫണ്ട് എന്നിവയുടെ പൂർണ്ണ വിവരം",
+   "back": "Full information on shipping, returns and refunds"
+  },
+  "seg.4c4015c19199": {
+   "src": "Turmeric powder, red chilli, cashews, dark jaggery and palmyra palms in a short loop",
+   "t": "മഞ്ഞൾപ്പൊടി, ചുവന്ന മുളക്, കശുവണ്ടി, കടും നിറമുള്ള ശർക്കര, കരിമ്പനകൾ എന്നിവ ഒരു ചെറിയ ലൂപ്പ് വീഡിയോയിൽ",
+   "back": "Turmeric powder, red chilli, cashew, deep-coloured jaggery and palmyra palms in a short loop video"
+  },
+  "seg.3fafd16c667c": {
+   "src": "Facts about ordering from 1acrefarms",
+   "t": "1acrefarms-ൽ നിന്ന് ഓർഡർ ചെയ്യുന്നതിനെക്കുറിച്ചുള്ള വിവരങ്ങൾ",
+   "back": "Information about ordering from 1acrefarms"
+  },
+  "seg.9f1c7a6fc4a0": {
+   "src": "Red chillies drying in long rows on a field, seen from above",
+   "t": "പാടത്ത് നീണ്ട നിരകളിൽ ഉണങ്ങുന്ന ചുവന്ന മുളക്, മുകളിൽ നിന്നുള്ള കാഴ്ച",
+   "back": "Red chilli drying in long rows in a field, view from above"
+  },
+  "seg.09e091cc790f": {
+   "src": "Morning mist over green hills and fields",
+   "t": "പച്ചക്കുന്നുകൾക്കും വയലുകൾക്കും മുകളിൽ പ്രഭാതമഞ്ഞ്",
+   "back": "Morning mist above green hills and fields"
+  },
+  "seg.3d40004d95e9": {
+   "src": "Dark reddish-brown blocks of cane jaggery on a wooden board",
+   "t": "മരപ്പലകയിൽ കടും ചുവപ്പ്-തവിട്ട് നിറമുള്ള കരിമ്പ് ശർക്കരക്കട്ടകൾ",
+   "back": "Deep red-brown sugarcane jaggery blocks on a wooden plank"
+  },
+  "seg.277594e9bda7": {
+   "src": "Palmyra palms reflected in a village pond at dawn",
+   "t": "പുലർച്ചെ ഗ്രാമക്കുളത്തിൽ പ്രതിഫലിക്കുന്ന കരിമ്പനകൾ",
+   "back": "Palmyra palms reflecting in a village pond at dawn"
+  },
+  "seg.ed84ea3fa26b": {
+   "src": "Whole cashew kernels falling in slow motion",
+   "t": "സ്ലോ മോഷനിൽ വീഴുന്ന മുഴുവൻ കശുവണ്ടിപ്പരിപ്പ്",
+   "back": "Whole cashew kernels falling in slow motion"
+  },
+  "seg.426f7ef38617": {
+   "src": "Hands feeding firewood into a clay stove under a steel pot, lit only by the fire",
+   "t": "സ്റ്റീൽ പാത്രത്തിനു താഴെ മൺ അടുപ്പിലേക്ക് വിറക് വെക്കുന്ന കൈകൾ, തീയുടെ വെളിച്ചം മാത്രം",
+   "back": "Hands placing firewood into a clay hearth below a steel vessel, only the light of the fire"
+  },
+  "seg.b58730dbf968": {
+   "src": "A steel masala dabba seen from above, its spice cups open, on a wooden table",
+   "t": "മരമേശയിൽ, മസാലക്കിണ്ണങ്ങൾ തുറന്നുവെച്ച സ്റ്റീൽ മസാല ഡബ്ബ, മുകളിൽ നിന്നുള്ള കാഴ്ച",
+   "back": "On a wooden table, a steel masala dabba with the spice bowls opened, view from above"
+  },
+  "seg.f53fc9e39af9": {
+   "src": "A meal served on a banana leaf",
+   "t": "വാഴയിലയിൽ വിളമ്പിയ ഊണ്",
+   "back": "A meal served on a banana leaf"
+  },
+  "seg.204105260e36": {
+   "src": "A clay diya being lit",
+   "t": "കൊളുത്തുന്ന ഒരു മൺചെരാത്",
+   "back": "A clay lamp being lit"
+  },
+  "seg.f9a1796d4abb": {
+   "src": "FSSAI logo",
+   "t": "FSSAI ലോഗോ",
+   "back": "FSSAI logo"
   }
  }
 }

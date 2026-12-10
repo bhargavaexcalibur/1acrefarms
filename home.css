@@ -227,7 +227,9 @@ ul, ol { list-style: none; }
   height: 44px; border-radius: 11px; display: inline-flex; align-items: center; justify-content: center;
   font: 600 14px/1 var(--sans); transition: background-color .2s, color .2s, transform .1s;
 }
-.buy { flex: 1 1 auto; padding: 0 12px; background: var(--deep); color: var(--ivory); white-space: nowrap; }
+.buy { flex: 1 1 auto; min-width: 0; padding: 0 12px; background: var(--deep); color: var(--ivory); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* language homes: longer 'Buy now' words fit beside the + button (a smaller label, never clipped off the card) */
+html:not([lang="en"]) .pk-acts .buy, html:not([lang="en"]) .mini-acts .buy { padding: 2px 8px; font-size: 12.5px; line-height: 1.15; letter-spacing: 0; white-space: normal; text-overflow: clip; text-align: center; }
 .buy:hover { background: var(--deep-2); }
 .buy:active, .add:active { transform: translateY(1px); }
 .add { flex: 0 0 44px; border: 1.5px solid var(--deep); color: var(--deep); }
