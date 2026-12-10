@@ -165,6 +165,29 @@ UI = {
                          "website charges lower prices (the dates follow in digits); plain, no hype, no 'sale', no 'off'"),
     "ui.sankranti_order_by": (bp.SANKRANTI_ORDER_BY, "a tip: orders placed by Wednesday 6 January reach before Bhogi, the first "
                               "day of Sankranti (14 January). Keep 'Bhogi' as the festival's name; keep the digits 6 and 14"),
+    # 12-2026 home (the English home's design on every language home; home2_page). OPTIONAL: a language keeps its old
+    # home until these and every piece of the English <main> (seg.*) pass. Keep every {placeholder} as it is.
+    "ui.h_skip": ("Skip to the 7 packs", "link for keyboard users at the very top of the home page: jumps to the list of our 7 packs"),
+    "ui.h_bar_off": ("Free delivery across India · Never above MRP", "thin strip at the top of the home page; MRP = the "
+                     "maximum retail price printed on the pack (keep MRP in Latin letters)"),
+    "ui.h_bar_pct": ("{pct}% off {n} packs till {until}", "thin strip at the top of the home page while a website offer runs: "
+                     "{pct} = a number, {n} = how many packs, {until} = a date; keep the three {placeholders} exactly"),
+    "ui.h_free": ("Free delivery", "short: we charge nothing for delivery"),
+    "ui.h_nav_packs": ("Packs", "menu link to the list of our packs (one or two words)"),
+    "ui.h_nav_places": ("Places", "menu link to the section about the places our packs come from (one or two words)"),
+    "ui.h_nav_kitchen": ("Ammamma's kitchen", "menu link to a section of memories of grandmother's kitchen; Ammamma = "
+                         "grandmother (mother's mother) in Telugu, keep Ammamma as a name"),
+    "ui.h_shop": ("Shop our packs", "button in the header that scrolls to our packs"),
+    "ui.h_all7": ("All 7 packs", "short button at the bottom of the phone screen that scrolls back to the 7 packs"),
+    "ui.h_save": ("Save {amt}", "small tag on a pack during a website offer; {amt} = an amount in rupees, keep {amt} exactly"),
+    "ui.h_offer_price": ("Offer price", "hidden label read out by screen readers before a lower website offer price"),
+    "ui.h_added": ("Added", "one word shown on the + button after it put a pack in the cart"),
+    "ui.h_full": ("Full", "one word shown on the + button when the cart cannot take more packs"),
+    "ui.h_aria_buy": ("Buy now: {name} 540 g", "label read out by screen readers for a Buy now button; {name} = the pack "
+                      "name, keep {name} and 540 g exactly"),
+    "ui.h_aria_add": ("Add {name} to cart", "label read out by screen readers for a + button; {name} = the pack name, keep {name}"),
+    "ui.h_aria_on": ("{name} on {market}", "label read out by screen readers for a link to a pack on a shopping website; "
+                     "{name} = the pack name, {market} = Amazon.in, Flipkart, Meesho or JioMart; keep both placeholders"),
     "ui.also_on": (bp.ALSO_ON_LABEL, "short label before links to our listings on other shopping websites (Amazon.in, Meesho, "
                    "JioMart; those names stay in Latin letters and are not part of this string); keep the colon"),
     # Pack-page photo gallery (21-11-2026): English in build_pages GALLERY_LABELS; all OPTIONAL. Used as image alt text
@@ -218,6 +241,8 @@ def source():
     for base, f in content_files():
         for key, row in ip.sources(f.read_text(encoding="utf-8"), base).items():
             out.setdefault(key, row)
+    for key, row in home2_sources().items():  # the 12-2026 home's <main>, piece by piece (seg.*)
+        out.setdefault(key, row)
     # the checkout page (/checkout/): co.<key>, all OPTIONAL; written to /checkout/i18n/<lang>.json by build_checkout
     for key, row in bc.strings_en().items():
         out.setdefault(key, row)
@@ -260,6 +285,8 @@ def problem(key, src, row):
         return f"numbers changed {missing}"
     if "1acrefarms" in src and "1acrefarms" not in t:
         return "brand name changed"
+    if key.startswith("ui.h_") and sorted(PLACEHOLDER.findall(src)) != sorted(PLACEHOLDER.findall(t)):
+        return "placeholders changed"
     if key.startswith("co."):  # checkout page strings: shown as text (never as markup); {placeholders} must survive
         if sorted(PLACEHOLDER.findall(src)) != sorted(PLACEHOLDER.findall(t)):
             return "placeholders changed"
@@ -317,7 +344,9 @@ def pack_keys(p):
 OPTIONAL = {"ui.amazon", "ui.incl_tax", "ui.store", "ui.review", "ui.addr_shop", "ui.addr_hours", "ui.addr_office",
             "ui.not_online", "ui.grievance", "ui.care_officer", "ui.proprietor", "ui.call_wa",
             "ui.legal_name", "ui.add_to_cart", "ui.buy_now", "ui.free_delivery", "ui.cart", "ui.cart_added",
-            "ui.cart_full", "ui.voice_order", "ui.voice_prefill"} | {f"ui.g_{k}" for k in bp.GALLERY_LABELS} | {"ui.also_on", "ui.offer", "ui.label_title", "ui.label_note", "ui.g_front", "ui.offer_sankranti", "ui.prior_30", "ui.sankranti_bar", "ui.sankranti_order_by"}  # newer strings: English is shown until translated
+            "ui.cart_full", "ui.voice_order", "ui.voice_prefill"} | {f"ui.g_{k}" for k in bp.GALLERY_LABELS} | {"ui.also_on", "ui.offer", "ui.label_title", "ui.label_note", "ui.g_front", "ui.offer_sankranti", "ui.prior_30", "ui.sankranti_bar", "ui.sankranti_order_by", "ui.h_skip", "ui.h_bar_off", "ui.h_bar_pct", "ui.h_free", "ui.h_nav_packs",
+             "ui.h_nav_places", "ui.h_nav_kitchen", "ui.h_shop", "ui.h_all7", "ui.h_save", "ui.h_offer_price", "ui.h_added",
+             "ui.h_full", "ui.h_aria_buy", "ui.h_aria_add", "ui.h_aria_on"}  # newer strings: English is shown until translated
 OPTIONAL |= set(bc.strings_en())  # every checkout page string (co.<key>)
 PAGE_UI = [k for k in UI if not k.startswith("ui.l_") and k not in OPTIONAL] + ["ui.see_pack"]
 HOME_UI = [k for k in UI if k not in OPTIONAL]
@@ -485,8 +514,9 @@ LTR_BITS = re.compile(r"₹\s?\d[\d,.]*|\d[\d,.]*\s?g\b|\d[\d,.]*\+?")
 
 
 def x(code, s):
-    """Escaped body text; on right-to-left pages prices, weights and counts stay left-to-right."""
-    out = e(s)
+    """Escaped body text; on right-to-left pages prices, weights and counts stay left-to-right. Quotes stay as they are
+    (body text only): an escaped apostrophe (&#x27;) would have its digits wrapped in <bdi> on rtl pages."""
+    out = html.escape(s, quote=False)
     if LANG[code]["dir"] == "rtl":
         out = LTR_BITS.sub(lambda m: f'<bdi dir="ltr">{m.group(0)}</bdi>', out)
     return out
@@ -900,6 +930,158 @@ def pack_page(code, t, p, packs, facts):
 """
 
 
+# ---------- the 12-2026 home on every language home (same page as the English one, tools/build_home.py) ----------
+# The English index.html is read back and translated: its <main> piece by piece (i18n_pages, keys seg.*, like the recipe
+# pages), the parts outside <main> (skip link, offer bar, header, buy bar) and the attribute templates with ui.h_* keys.
+# The AP map, the motto and the prices stay as they are (translate="no" in build_home). A language whose pieces have not
+# all passed keeps the old home (home_page) until they do.
+HOME2_ARIA = [
+    (re.compile(r'aria-label="Buy now: ([^"]+) 540 g"'), "ui.h_aria_buy"),
+    (re.compile(r'aria-label="Add ([^"]+) to cart"'), "ui.h_aria_add"),
+    (re.compile(r'aria-label="([^"]+) on (Amazon\.in|Flipkart|Meesho|JioMart)"'), "ui.h_aria_on"),
+]
+HOME2_UI = ["ui.h_skip", "ui.h_bar_off", "ui.h_bar_pct", "ui.h_free", "ui.h_nav_packs", "ui.h_nav_places", "ui.h_nav_kitchen",
+            "ui.h_shop", "ui.h_all7", "ui.h_save", "ui.h_offer_price", "ui.h_added", "ui.h_full", "ui.h_aria_buy",
+            "ui.h_aria_add", "ui.h_aria_on"]
+
+
+def home2_english():
+    """The English home as build_home wrote it, without the language menu / hreflang / banner."""
+    return clean((ROOT / "index.html").read_text(encoding="utf-8"))
+
+
+APMAP = re.compile(r'<figure class="apmap" translate="no" dir="ltr">.*?</figure>', re.S)
+
+
+def home2_main_en(page=None):
+    """The English <main>, with the AP map (never translated; its SVG has <circle><title> the cutter cannot read) taken
+    out as <!--APMAP-->. home2_page() puts it back."""
+    main = re.search(r"<main\b.*?</main>", page or home2_english(), re.S).group(0)
+    if len(APMAP.findall(main)) != 1:
+        sys.exit("home2: the AP map figure must appear once in the English home")
+    return APMAP.sub("<!--APMAP-->", main)
+
+
+def home2_sources():
+    """{seg key: (english, note)} for every piece of the English home's <main> (aria templates excluded: ui.h_aria_*)."""
+    main = home2_main_en()
+    for rx, _ in HOME2_ARIA:
+        main = rx.sub('aria-label=""', main)
+    out = {}
+    for sg in ip.cut(main):
+        note = "text on the home page"
+        if sg.parts:
+            note += "; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+        out[sg.key] = (sg.src, note)
+    for a in re.findall(r'\b(?:alt|aria-label)="([^"]*)"', main):
+        if ip.WORDS.search(a):
+            text = html.unescape(a)
+            out.setdefault(ip.key_of(text), (text, "image description / label on the home page"))
+    return out
+
+
+HOME2_KEYS = None
+
+
+def home2_ready(t):
+    """True when every piece of the new home passes for this language (else it keeps the old home)."""
+    global HOME2_KEYS
+    if HOME2_KEYS is None:
+        HOME2_KEYS = list(home2_sources()) + HOME2_UI + [ip.key_of("Recipes"), ip.key_of("Guides")]
+    return all(k in t for k in HOME2_KEYS)
+
+
+def home2_page(code, t, packs, pages=()):
+    L = LANG[code]
+    page = home2_english()
+    a = lambda k: html.escape(t.get(k) or UI[k][0], quote=True)  # noqa: E731  (attribute text)
+    T = lambda k: x(code, t[k])  # noqa: E731
+    names = {p["name"]: p["code"] for p in bp.PACKS}
+    done = set()
+
+    # <main>: attribute templates, aria templates, then every piece
+    apmap = APMAP.search(page).group(0)
+    main = home2_main_en(page)
+    tpl = [('data-tpl-save="Save {amt}"', f'data-tpl-save="{a("ui.h_save")}"'),
+           ('data-tpl-offer="Offer price"', f'data-tpl-offer="{a("ui.h_offer_price")}"'),
+           (f'data-tpl-offer-sankranti-2027="{e(bp.SANKRANTI_LABEL)}"', f'data-tpl-offer-sankranti-2027="{a("ui.offer_sankranti")}"'),
+           (f'data-tpl-prior="{e(bp.PRIOR_LABEL)} {{amt}}"', f'data-tpl-prior="{a("ui.prior_30")} {{amt}}"')]
+    for old, new in tpl:
+        if main.count(old) != 1:
+            sys.exit(f"home2: {old!r} not found once in the English home")
+        main = main.replace(old, new)
+    main = main.replace('data-added="Added"', f'data-added="{a("ui.h_added")}"').replace('data-full="Full"', f'data-full="{a("ui.h_full")}"')
+
+    def aria(key):
+        def sub(m):
+            name = t.get(f"pack.{names[m.group(1)]}.name") or m.group(1) if m.group(1) in names else m.group(1)
+            v = t[key].replace("{name}", name).replace("{market}", m.group(2) if m.lastindex >= 2 else "")
+            done.add(v)
+            return f'aria-label="{html.escape(v, quote=True)}"'
+        return sub
+    for rx, key in HOME2_ARIA:
+        main = rx.sub(aria(key), main)
+    main = ip.translate(main, lambda src: src if src in done else t[ip.key_of(src)], lambda s_: x(code, s_))
+    main = main.replace("<!--APMAP-->", apmap, 1).replace("  </main>", f"    {translated_note(t, code)}\n  </main>", 1)
+
+    # outside <main>: skip link, offer bar, header (nav, shop button, voice, cart), buy bar
+    top = re.search(r'  <a class="skip".*?</header>\n', page, re.S).group(0)
+    reps = [
+        ('>Skip to the 7 packs</a>', f'>{T("ui.h_skip")}</a>'),
+        ('<span data-offer-off>Free delivery across India &middot; Never above MRP</span>', f'<span data-offer-off>{T("ui.h_bar_off")}</span>'),
+        ('<b>Website offer</b> &middot; {pct}% off {n} packs till {until}<span class="ob-tail"> &middot; Free delivery</span>',
+         f'<b>{opt(code, t, "ui.offer")}</b> &middot; {T("ui.h_bar_pct")}<span class="ob-tail"> &middot; {T("ui.h_free")}</span>'),
+        (f'<b>{e(bp.SANKRANTI_BAR)}</b>', f'<b>{opt(code, t, "ui.sankranti_bar")}</b>'),
+        (f'<span data-offer-tip hidden> &middot; {e(bp.SANKRANTI_ORDER_BY)}</span>', f'<span data-offer-tip hidden> &middot; {opt(code, t, "ui.sankranti_order_by")}</span>'),
+        ('<a href="#spices">Packs</a>', f'<a href="#spices">{T("ui.h_nav_packs")}</a>'),
+        ('<a href="#story">Places</a>', f'<a href="#story">{T("ui.h_nav_places")}</a>'),
+        ('<a href="#kitchen">Ammamma&rsquo;s kitchen</a>', f'<a href="#kitchen">{T("ui.h_nav_kitchen")}</a>'),
+        ('<a href="/recipes/">Recipes</a>', f'<a href="/recipes/">{x(code, t[ip.key_of("Recipes")])}</a>'),
+        ('<a href="/learn/">Guides</a>', f'<a href="/learn/">{x(code, t[ip.key_of("Guides")])}</a>'),
+        ('class="btn btn-primary">Shop our packs</a>', f'class="btn btn-primary">{T("ui.h_shop")}</a>'),
+    ]
+    for old, new in reps:
+        if top.count(old) != 1:
+            sys.exit(f"home2: {old!r} not found once in the English home header")
+        top = top.replace(old, new)
+    top = top.replace(f'<span>{bp.VOICE_LABELS["voice_order"]}</span>', f'<span>{opt(code, t, "ui.voice_order")}</span>')
+    top = top.replace(f'<span class="nav-cart-label">{bp.DIRECT_LABELS["cart"]}</span>', f'<span class="nav-cart-label">{opt(code, t, "ui.cart")}</span>')
+    top = top.replace('class="cart-btn nav-cart" href="/checkout/"', f'class="cart-btn nav-cart" href="{bp.checkout_href(code)}"')
+    bar = re.search(r'  <div class="buybar".*?\n  </div>\n', page, re.S).group(0)
+    bar = bar.replace('</span> All 7 packs</a>', f'</span> {T("ui.h_all7")}</a>') \
+             .replace(f'href="/checkout/">{bp.DIRECT_LABELS["cart"]} <span', f'href="{bp.checkout_href(code)}">{opt(code, t, "ui.cart")} <span')
+    defs = re.search(r'<body class="m-home">\n(.*?)  <a class="skip"', page, re.S).group(1)
+    body = top + "\n" + main + "\n"
+    # links: checkout with this language, voice orders in this language (pack, recipe and guide pages: build() localizes)
+    body = re.sub(r'href="/checkout/\?(buy|add)=([A-Z]{4})"', lambda m: f'href="{bp.checkout_href(code, **{m.group(1): m.group(2)})}"', body)
+    body = body.replace("/o?src=web&amp;l=en", f"/o?src=web&amp;l={code}")
+
+    url = f"/{code}/"
+    ld = json.dumps({"@context": "https://schema.org", "@graph": [
+        {"@type": "CollectionPage", "@id": SITE + url + "#page", "name": t["ui.l_title"], "url": SITE + url,
+         "inLanguage": code, "publisher": {"@id": f"{SITE}/#business"},
+         "mainEntity": {"@type": "ItemList", "itemListElement": [
+             {"@type": "ListItem", "position": i, "url": f"{SITE}/{code}/{p['slug']}/",
+              "name": t[f"pack.{p['code']}.name"]} for i, p in enumerate(packs, 1)]}},
+    ]}, ensure_ascii=False, indent=2)
+    extra = re.search(r'  <link rel="preload" as="image".*?<script src="/home\.js\?v=[0-9a-f]+" defer></script>\n', page, re.S).group(0)
+    extra = extra.replace('  <link rel="stylesheet" href="/styles.css" />\n', "").replace('  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />\n', "")
+    fonts = (f'  <style>html[lang="{code}"] {{ --sans: "Inter", "{L["font"][0]}", system-ui, sans-serif; '
+             f'--serif: "DM Serif Display", "{L["font"][0]}", Georgia, serif; }}</style>\n')
+    head_html = head(code, f"{t['ui.l_title']} | 1acrefarms", t["ui.l_desc"], url, "website", f"{SITE}/assets/og-image.jpg", ld)
+    head_html = head_html.replace("</head>", extra + fonts + "</head>", 1)
+    return head_html + f"""
+<body class="m-home">
+{defs}{body}
+{bp.footer(packs)}
+
+{bar}
+  <script src="/app.js"></script>
+</body>
+</html>
+"""
+
+
 def home_page(code, t, packs, pages=()):
     url = f"/{code}/"
     ld = json.dumps({"@context": "https://schema.org", "@graph": [
@@ -1047,7 +1229,7 @@ def build(live):
     for code, d in langs.items():
         t, packs = d["t"], d["packs"]
         local = {"/"} | {f"/{p['slug']}/" for p in packs} | set(d["pages"])
-        pages = {f"/{code}/": home_page(code, t, packs, d["pages"])}
+        pages = {f"/{code}/": home2_page(code, t, packs, d["pages"]) if home2_ready(t) else home_page(code, t, packs, d["pages"])}
         for p in packs:
             pages[f"/{code}/{p['slug']}/"] = pack_page(code, t, p, packs, facts)
         for base in d["pages"]:

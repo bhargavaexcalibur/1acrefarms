@@ -179,6 +179,70 @@
   "en": "Order by Wed 6 Jan for delivery before Bhogi (14 Jan)",
   "note": "a tip: orders placed by Wednesday 6 January reach before Bhogi, the first day of Sankranti (14 January). Keep 'Bhogi' as the festival's name; keep the digits 6 and 14"
  },
+ "ui.h_skip": {
+  "en": "Skip to the 7 packs",
+  "note": "link for keyboard users at the very top of the home page: jumps to the list of our 7 packs"
+ },
+ "ui.h_bar_off": {
+  "en": "Free delivery across India · Never above MRP",
+  "note": "thin strip at the top of the home page; MRP = the maximum retail price printed on the pack (keep MRP in Latin letters)"
+ },
+ "ui.h_bar_pct": {
+  "en": "{pct}% off {n} packs till {until}",
+  "note": "thin strip at the top of the home page while a website offer runs: {pct} = a number, {n} = how many packs, {until} = a date; keep the three {placeholders} exactly"
+ },
+ "ui.h_free": {
+  "en": "Free delivery",
+  "note": "short: we charge nothing for delivery"
+ },
+ "ui.h_nav_packs": {
+  "en": "Packs",
+  "note": "menu link to the list of our packs (one or two words)"
+ },
+ "ui.h_nav_places": {
+  "en": "Places",
+  "note": "menu link to the section about the places our packs come from (one or two words)"
+ },
+ "ui.h_nav_kitchen": {
+  "en": "Ammamma's kitchen",
+  "note": "menu link to a section of memories of grandmother's kitchen; Ammamma = grandmother (mother's mother) in Telugu, keep Ammamma as a name"
+ },
+ "ui.h_shop": {
+  "en": "Shop our packs",
+  "note": "button in the header that scrolls to our packs"
+ },
+ "ui.h_all7": {
+  "en": "All 7 packs",
+  "note": "short button at the bottom of the phone screen that scrolls back to the 7 packs"
+ },
+ "ui.h_save": {
+  "en": "Save {amt}",
+  "note": "small tag on a pack during a website offer; {amt} = an amount in rupees, keep {amt} exactly"
+ },
+ "ui.h_offer_price": {
+  "en": "Offer price",
+  "note": "hidden label read out by screen readers before a lower website offer price"
+ },
+ "ui.h_added": {
+  "en": "Added",
+  "note": "one word shown on the + button after it put a pack in the cart"
+ },
+ "ui.h_full": {
+  "en": "Full",
+  "note": "one word shown on the + button when the cart cannot take more packs"
+ },
+ "ui.h_aria_buy": {
+  "en": "Buy now: {name} 540 g",
+  "note": "label read out by screen readers for a Buy now button; {name} = the pack name, keep {name} and 540 g exactly"
+ },
+ "ui.h_aria_add": {
+  "en": "Add {name} to cart",
+  "note": "label read out by screen readers for a + button; {name} = the pack name, keep {name}"
+ },
+ "ui.h_aria_on": {
+  "en": "{name} on {market}",
+  "note": "label read out by screen readers for a link to a pack on a shopping website; {name} = the pack name, {market} = Amazon.in, Flipkart, Meesho or JioMart; keep both placeholders"
+ },
  "ui.also_on": {
   "en": "Also on:",
   "note": "short label before links to our listings on other shopping websites (Amazon.in, Meesho, JioMart; those names stay in Latin letters and are not part of this string); keep the colon"
@@ -7922,6 +7986,514 @@
  "seg.d0950d598f8d": {
   "en": "How to check turmeric powder at home · 1acrefarms",
   "note": "share preview text on /learn/turmeric-adulteration-test/"
+ },
+ "seg.142d8c6469ce": {
+  "en": "Pasupu · Palnadu & Guntur",
+  "note": "text on the home page"
+ },
+ "seg.2b664f960692": {
+  "en": "Kaaram · Guntur",
+  "note": "text on the home page"
+ },
+ "seg.63e6896b309a": {
+  "en": "Jeedipappu · Chirala & Bapatla",
+  "note": "text on the home page"
+ },
+ "seg.c18dc09f7c48": {
+  "en": "Bellam · Chittoor & Anakapalli",
+  "note": "text on the home page"
+ },
+ "seg.0f0d9d986e57": {
+  "en": "Thati bellam · Godavari delta",
+  "note": "text on the home page"
+ },
+ "seg.99297702c1cb": {
+  "en": "Turmeric, chilli, jaggery & cashew from Andhra Pradesh. 7 packs of 540 g, packed in Narasaraopet.",
+  "note": "text on the home page"
+ },
+ "seg.fdc0d6d524ab": {
+  "en": "All 7 packs ⟦1⟧·⟦/1⟧ ⟦2⟧Free delivery⟦/2⟧",
+  "note": "text on the home page; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.4ae8a6119dec": {
+  "en": "⟦1⟧540 g each · ⟦/1⟧swipe ⟦2⟧→⟦/2⟧",
+  "note": "text on the home page; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.801f35884a8e": {
+  "en": "Palnadu · Guntur",
+  "note": "text on the home page"
+ },
+ "seg.c38860a3ba58": {
+  "en": "Buy now",
+  "note": "text on the home page"
+ },
+ "seg.8db25ead0515": {
+  "en": "Araku · Maredumilli",
+  "note": "text on the home page"
+ },
+ "seg.1c4b7814613e": {
+  "en": "Medium heat",
+  "note": "text on the home page"
+ },
+ "seg.f432ccfc0c5b": {
+  "en": "Extra hot",
+  "note": "text on the home page"
+ },
+ "seg.ae1ef0143294": {
+  "en": "Dark",
+  "note": "text on the home page"
+ },
+ "seg.95637e100012": {
+  "en": "Chittoor · Anakapalli",
+  "note": "text on the home page"
+ },
+ "seg.8ec697f5fd85": {
+  "en": "Godavari delta",
+  "note": "text on the home page"
+ },
+ "seg.40d69781a778": {
+  "en": "Whole",
+  "note": "text on the home page"
+ },
+ "seg.340f18108621": {
+  "en": "Chirala · Bapatla",
+  "note": "text on the home page"
+ },
+ "seg.6ae30618b805": {
+  "en": "FSSAI Licensed · Lic. No. 10126999000699",
+  "note": "text on the home page"
+ },
+ "seg.f61921a9e95a": {
+  "en": "Free delivery across India",
+  "note": "text on the home page"
+ },
+ "seg.419dfc8ab1d7": {
+  "en": "Never above MRP",
+  "note": "text on the home page"
+ },
+ "seg.9b46ccc0b513": {
+  "en": "Packed in Narasaraopet, Palnadu",
+  "note": "text on the home page"
+ },
+ "seg.4939d2972c78": {
+  "en": "Secure checkout by Razorpay",
+  "note": "text on the home page"
+ },
+ "seg.8da017ca648d": {
+  "en": "Also on Amazon · Flipkart · Meesho · JioMart",
+  "note": "text on the home page"
+ },
+ "seg.799d8f14e5b5": {
+  "en": "Where it comes from",
+  "note": "text on the home page"
+ },
+ "seg.06b5f80f8b4b": {
+  "en": "Every pack has a place.",
+  "note": "text on the home page"
+ },
+ "seg.ab03af4ed7e4": {
+  "en": "Seven packs. Five places. ⟦1⟧One state.⟦/1⟧ All seven are packed in Narasaraopet, Palnadu.",
+  "note": "text on the home page; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.02085e81ec08": {
+  "en": "Palnadu & Guntur",
+  "note": "text on the home page"
+ },
+ "seg.40455f563e92": {
+  "en": "Turmeric · Sannam · Teja",
+  "note": "text on the home page"
+ },
+ "seg.1b02ce902a6a": {
+  "en": "Araku & Maredumilli hills",
+  "note": "text on the home page"
+ },
+ "seg.66da695a5b58": {
+  "en": "Hill turmeric",
+  "note": "text on the home page"
+ },
+ "seg.245d0fa7118f": {
+  "en": "Chittoor & Anakapalli",
+  "note": "text on the home page"
+ },
+ "seg.6079dfcfe5e6": {
+  "en": "Cane jaggery",
+  "note": "text on the home page"
+ },
+ "seg.5c8eac919600": {
+  "en": "Palm jaggery",
+  "note": "text on the home page"
+ },
+ "seg.a9cabeb63b8f": {
+  "en": "Chirala, Bapatla & Vizag coast",
+  "note": "text on the home page"
+ },
+ "seg.9c9f8e20b10f": {
+  "en": "Cashew kernels",
+  "note": "text on the home page"
+ },
+ "seg.d5bb5d922f8e": {
+  "en": "The films are representative footage of each region.",
+  "note": "text on the home page"
+ },
+ "seg.7e119ba26944": {
+  "en": "⟦1⟧01⟦/1⟧ Palnadu & Guntur",
+  "note": "text on the home page; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.34351fb147bc": {
+  "en": "Chilli red,",
+  "note": "text on the home page"
+ },
+ "seg.bd1e1481b5a8": {
+  "en": "turmeric gold.",
+  "note": "text on the home page"
+ },
+ "seg.52fadd6be7b0": {
+  "en": "Our turmeric and our Sannam and Teja chillies come from Palnadu, where we pack, and from next-door Guntur. Sun-dried, then ground.",
+  "note": "text on the home page"
+ },
+ "seg.8afdcf63c77c": {
+  "en": "⟦#1⟧ · Pasupu · 540 g",
+  "note": "text on the home page; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.0ee2fd87140f": {
+  "en": "Also on ⟦1⟧Amazon⟦/1⟧ ⟦2⟧·⟦/2⟧ ⟦3⟧Flipkart⟦/3⟧ ⟦4⟧·⟦/4⟧ ⟦5⟧Meesho⟦/5⟧ ⟦6⟧·⟦/6⟧ ⟦7⟧JioMart⟦/7⟧",
+  "note": "text on the home page; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.d444410a4d36": {
+  "en": "⟦#1⟧ · Sannam Kaaram · 540 g",
+  "note": "text on the home page; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.9c10fc6bc9b7": {
+  "en": "⟦#1⟧ · Teja Kaaram · 540 g",
+  "note": "text on the home page; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.4a90e04e2b3e": {
+  "en": "⟦1⟧02⟦/1⟧ Araku & Maredumilli hills",
+  "note": "text on the home page; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.f795fe9e2bce": {
+  "en": "Turmeric",
+  "note": "text on the home page"
+ },
+ "seg.e14501d3281c": {
+  "en": "from the hills.",
+  "note": "text on the home page"
+ },
+ "seg.a30ad316cb9e": {
+  "en": "Konda pasupu comes from the Araku and Maredumilli hills of the Eastern Ghats: whole hill turmeric fingers, ground to a fine powder.",
+  "note": "text on the home page"
+ },
+ "seg.41b6cde5725c": {
+  "en": "⟦#1⟧ · Konda Pasupu · 540 g",
+  "note": "text on the home page; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.4bbb51e6bab8": {
+  "en": "⟦1⟧03⟦/1⟧ Chittoor & Anakapalli",
+  "note": "text on the home page; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.c4b662722aea": {
+  "en": "Slow-boiled",
+  "note": "text on the home page"
+ },
+ "seg.601bba24f120": {
+  "en": "in open pans.",
+  "note": "text on the home page"
+ },
+ "seg.6777a51b0b4d": {
+  "en": "Cheruku bellam from the cane belts of Chittoor and Anakapalli. The cane juice is boiled down in open pans until it sets dark.",
+  "note": "text on the home page"
+ },
+ "seg.ec57327b888d": {
+  "en": "⟦#1⟧ · Cheruku Bellam · 540 g",
+  "note": "text on the home page; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.bee2214377c3": {
+  "en": "⟦1⟧04⟦/1⟧ Godavari delta",
+  "note": "text on the home page; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.855aad99d913": {
+  "en": "palmyra sap.",
+  "note": "text on the home page"
+ },
+ "seg.d462ecb21d4b": {
+  "en": "Thati bellam is made from the sap of the palmyra, the tall fan palm of the Godavari delta.",
+  "note": "text on the home page"
+ },
+ "seg.815f5a75aed8": {
+  "en": "⟦#1⟧ · Thati Bellam · 540 g",
+  "note": "text on the home page; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.3f44663e9b82": {
+  "en": "⟦1⟧05⟦/1⟧ Chirala, Bapatla & Vizag coast",
+  "note": "text on the home page; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.2b37ae11995d": {
+  "en": "Whole kernels",
+  "note": "text on the home page"
+ },
+ "seg.ad7589ac64af": {
+  "en": "from the coast.",
+  "note": "text on the home page"
+ },
+ "seg.dd1a565006c4": {
+  "en": "Jeedipappu from the cashew belt along the Andhra coast. Whole kernels, plain and unsalted.",
+  "note": "text on the home page"
+ },
+ "seg.01a287a343a7": {
+  "en": "⟦#1⟧ · Jeedipappu · 540 g",
+  "note": "text on the home page; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.194c7193e5ba": {
+  "en": "Ammamma’s kitchen ⟦1⟧·⟦/1⟧ ⟦#2⟧",
+  "note": "text on the home page; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.e23bad7a3c43": {
+  "en": "The kattela poyyi, lit before dawn.",
+  "note": "text on the home page"
+ },
+ "seg.65113c47cea5": {
+  "en": "The steel dabba on the shelf.",
+  "note": "text on the home page"
+ },
+ "seg.2ff6c1000bda": {
+  "en": "A pinch of pasupu in the pappu.",
+  "note": "text on the home page"
+ },
+ "seg.911901b4f8aa": {
+  "en": "Bellam pongali on a banana leaf.",
+  "note": "text on the home page"
+ },
+ "seg.c54ae2204e3d": {
+  "en": "A diya lit before we ate.",
+  "note": "text on the home page"
+ },
+ "seg.3e2a2c781e3d": {
+  "en": "Cook it again ⟦1⟧↓⟦/1⟧",
+  "note": "text on the home page; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.487591a0e18b": {
+  "en": "Cook it again.",
+  "note": "text on the home page"
+ },
+ "seg.9dc95e800b8d": {
+  "en": "All recipes ⟦1⟧→⟦/1⟧",
+  "note": "text on the home page; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.45c6404b544c": {
+  "en": "Sankranti sweet",
+  "note": "text on the home page"
+ },
+ "seg.070ec64ac04b": {
+  "en": "With Cane Jaggery + Cashew Kernels",
+  "note": "text on the home page"
+ },
+ "seg.983be76344ba": {
+  "en": "45 min",
+  "note": "text on the home page"
+ },
+ "seg.713c1528bcd5": {
+  "en": "Lunch-box rice",
+  "note": "text on the home page"
+ },
+ "seg.b0fa6296ac31": {
+  "en": "With Hill Turmeric Powder + Cashew Kernels",
+  "note": "text on the home page"
+ },
+ "seg.6542948fc996": {
+  "en": "50 min",
+  "note": "text on the home page"
+ },
+ "seg.45af27162d9d": {
+  "en": "Andhra chutney",
+  "note": "text on the home page"
+ },
+ "seg.a296a9f85a7c": {
+  "en": "With Teja Chilli Powder",
+  "note": "text on the home page"
+ },
+ "seg.9e3bad8b1b36": {
+  "en": "Everyday dal",
+  "note": "text on the home page"
+ },
+ "seg.0ae95f5b56bc": {
+  "en": "With Turmeric Powder + Sannam Chilli Powder",
+  "note": "text on the home page"
+ },
+ "seg.15b750412480": {
+  "en": "40 min",
+  "note": "text on the home page"
+ },
+ "seg.9cc0dceada5b": {
+  "en": "Andhra sweet",
+  "note": "text on the home page"
+ },
+ "seg.395c366183b1": {
+  "en": "With Palm Jaggery",
+  "note": "text on the home page"
+ },
+ "seg.22f43ec88cd4": {
+  "en": "Tea-time snack",
+  "note": "text on the home page"
+ },
+ "seg.18dcfa51449e": {
+  "en": "With Cashew Kernels + Sannam Chilli Powder",
+  "note": "text on the home page"
+ },
+ "seg.a12a2174c266": {
+  "en": "35 min",
+  "note": "text on the home page"
+ },
+ "seg.ef7ba152071f": {
+  "en": "Who you are buying from",
+  "note": "text on the home page"
+ },
+ "seg.e9ec250c5a5b": {
+  "en": "Plain facts.",
+  "note": "text on the home page"
+ },
+ "seg.f732114770a2": {
+  "en": "FSSAI Licensed",
+  "note": "text on the home page"
+ },
+ "seg.2135ec0cd951": {
+  "en": "Lic. No. 10126999000699",
+  "note": "text on the home page"
+ },
+ "seg.6979a32575eb": {
+  "en": "Packed in Narasaraopet",
+  "note": "text on the home page"
+ },
+ "seg.68d030c9cb80": {
+  "en": "Shop 7, Ponnapati’s Hi Street, Narasaraopet. Walk in Mon–Sat, 9 am–7 pm.",
+  "note": "text on the home page"
+ },
+ "seg.98aa5831422e": {
+  "en": "Free delivery",
+  "note": "text on the home page"
+ },
+ "seg.c20c796cca13": {
+  "en": "On every order, anywhere in India.",
+  "note": "text on the home page"
+ },
+ "seg.0518355b4c67": {
+  "en": "The MRP printed on the pack includes GST. You never pay more.",
+  "note": "text on the home page"
+ },
+ "seg.2e08ca7aa75d": {
+  "en": "UPI, debit or credit card, net banking or wallet.",
+  "note": "text on the home page"
+ },
+ "seg.ade8f4572345": {
+  "en": "Also on marketplaces",
+  "note": "text on the home page"
+ },
+ "seg.32e3f0b01d23": {
+  "en": "⟦1⟧Our Amazon.in store⟦/1⟧, Flipkart, Meesho and JioMart.",
+  "note": "text on the home page; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.ffe648011733": {
+  "en": "Delivery & payment",
+  "note": "text on the home page"
+ },
+ "seg.1e84f3af6ef6": {
+  "en": "Before you order.",
+  "note": "text on the home page"
+ },
+ "seg.0654449a2a8f": {
+  "en": "Buy now opens our checkout with that pack in your cart. Add more packs with ⟦1⟧+⟦/1⟧⟦2⟧the plus button⟦/2⟧ and pay once.",
+  "note": "text on the home page; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.3af4d1846462": {
+  "en": "How fast will it reach me?",
+  "note": "text on the home page"
+ },
+ "seg.7b1a1a73218a": {
+  "en": "We pack and ship from Narasaraopet on the next working day after you pay (Saturday and Sunday orders ship on Monday). After dispatch it usually takes 2–4 days in Andhra Pradesh and Telangana, 4–7 days in the rest of India, and up to 10 days for the North-East, J&K, Ladakh and the islands. You get the courier name and a tracking link on WhatsApp or by email.",
+  "note": "text on the home page"
+ },
+ "seg.2773dfb35fcb": {
+  "en": "Is delivery free?",
+  "note": "text on the home page"
+ },
+ "seg.8e92994e27d9": {
+  "en": "Yes, on every order, anywhere in India. You never pay more than the MRP printed on the pack, which includes GST. There are no delivery, packing or payment charges.",
+  "note": "text on the home page"
+ },
+ "seg.e581d527b2e2": {
+  "en": "How do I pay? Is cash on delivery available?",
+  "note": "text on the home page"
+ },
+ "seg.fd070b5c78f8": {
+  "en": "Online, on our checkout page, through Razorpay: UPI, debit or credit card, net banking or wallet. Orders here are prepaid, so there is no cash on delivery on our website for now. Our packs are also on Amazon.in, Flipkart, Meesho and JioMart, where that marketplace’s own payment options apply.",
+  "note": "text on the home page"
+ },
+ "seg.a227ffbd1911": {
+  "en": "What if a pack arrives damaged?",
+  "note": "text on the home page"
+ },
+ "seg.c6c0e6bff882": {
+  "en": "Send us a photo or video on WhatsApp or by email, ideally within 48 hours of delivery. We send a free replacement or give a full refund, as you prefer.",
+  "note": "text on the home page"
+ },
+ "seg.3b20ee302c60": {
+  "en": "Can I order on WhatsApp?",
+  "note": "text on the home page"
+ },
+ "seg.832847bac4f0": {
+  "en": "Yes, by text or a voice note. We reply with your total at MRP, with free delivery, and a link to pay on our checkout page. ⟦1⟧Order by voice on WhatsApp⟦/1⟧.",
+  "note": "text on the home page; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.e7e5f0fcc3c5": {
+  "en": "Shipping, returns and refunds in full",
+  "note": "text on the home page"
+ },
+ "seg.4c4015c19199": {
+  "en": "Turmeric powder, red chilli, cashews, dark jaggery and palmyra palms in a short loop",
+  "note": "image description / label on the home page"
+ },
+ "seg.3fafd16c667c": {
+  "en": "Facts about ordering from 1acrefarms",
+  "note": "image description / label on the home page"
+ },
+ "seg.9f1c7a6fc4a0": {
+  "en": "Red chillies drying in long rows on a field, seen from above",
+  "note": "image description / label on the home page"
+ },
+ "seg.09e091cc790f": {
+  "en": "Morning mist over green hills and fields",
+  "note": "image description / label on the home page"
+ },
+ "seg.3d40004d95e9": {
+  "en": "Dark reddish-brown blocks of cane jaggery on a wooden board",
+  "note": "image description / label on the home page"
+ },
+ "seg.277594e9bda7": {
+  "en": "Palmyra palms reflected in a village pond at dawn",
+  "note": "image description / label on the home page"
+ },
+ "seg.ed84ea3fa26b": {
+  "en": "Whole cashew kernels falling in slow motion",
+  "note": "image description / label on the home page"
+ },
+ "seg.426f7ef38617": {
+  "en": "Hands feeding firewood into a clay stove under a steel pot, lit only by the fire",
+  "note": "image description / label on the home page"
+ },
+ "seg.b58730dbf968": {
+  "en": "A steel masala dabba seen from above, its spice cups open, on a wooden table",
+  "note": "image description / label on the home page"
+ },
+ "seg.f53fc9e39af9": {
+  "en": "A meal served on a banana leaf",
+  "note": "image description / label on the home page"
+ },
+ "seg.204105260e36": {
+  "en": "A clay diya being lit",
+  "note": "image description / label on the home page"
+ },
+ "seg.f9a1796d4abb": {
+  "en": "FSSAI logo",
+  "note": "image description / label on the home page"
  },
  "co.pageTitle": {
   "en": "Checkout · 1acrefarms",

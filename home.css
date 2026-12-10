@@ -300,6 +300,9 @@ a.is-added { pointer-events: none; }
 }
 .ch + .ch { border-top: 1px solid #0c100a; }
 .minimap { position: absolute; top: 16px; right: 16px; width: 80px; height: auto; filter: drop-shadow(0 2px 8px rgba(0, 0, 0, .45)); }
+/* right-to-left language homes (ur, sd, ks): the mini-map moves to the other corner; the AP map always draws left to right */
+[dir="rtl"] .minimap { right: auto; left: 16px; }
+.apmap { direction: ltr; }
 .mm-land { fill: rgba(18, 24, 17, .35); stroke: rgba(247, 244, 236, .9); stroke-width: 6; stroke-linejoin: round; }
 .mm-dots circle { fill: var(--orange); stroke: var(--ivory); stroke-width: 4; }
 .mm-pin rect { fill: var(--gold-l); }

@@ -663,10 +663,12 @@ document.addEventListener("click", (e) => {
   }
 });
 
-document.getElementById("footerWhatsapp").href = `https://wa.me/${WHATSAPP_NUMBER}`;
+const footWa = document.getElementById("footerWhatsapp");  // language homes use the shared footer, which has no such link
+if (footWa) footWa.href = `https://wa.me/${WHATSAPP_NUMBER}`;
 const ctaWa = document.getElementById("ctaWhatsapp");
 if (ctaWa) ctaWa.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hi 1acrefarms! Please add me to your harvest updates.")}`;
-document.getElementById("year").textContent = new Date().getFullYear();
+const yearEl = document.getElementById("year");
+if (yearEl) yearEl.textContent = new Date().getFullYear();
 
 // highlight active category chip while scrolling
 const chipObserver = new IntersectionObserver((entries) => {

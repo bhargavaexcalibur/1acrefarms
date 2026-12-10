@@ -388,7 +388,7 @@ def render():
             <p class="kicker">Where it comes from</p>
             <h2 id="places-h">Every pack has a&nbsp;place.</h2>
             <p class="lede">Seven packs. Five places. <em>One state.</em> All seven are packed in Narasaraopet, Palnadu.</p>
-            <figure class="apmap" translate="no">
+            <figure class="apmap" translate="no" dir="ltr">
 {MAP}
             </figure>
             <ol class="legend" role="list" aria-hidden="true">
