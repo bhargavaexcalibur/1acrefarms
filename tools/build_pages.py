@@ -1123,7 +1123,18 @@ def feed_images(p):
         print(f"WARNING merchant feed: {code} has no front cut-out of {FEED_MAIN_MIN_PX}+ px in tools/label.json; "
               "main image = the studio pouch photo")
         return [pouch] + gal
-    return [SITE + front["src"], pouch] + [u for u in gal if u != SITE + front["src"]]
+    return [SITE + front["src"], pouch] + feed_gallery_order([u for u in gal if u != SITE + front["src"]])
+
+
+# Shopping carousel order (Merchant audit M7, 11-12-2026): views a shopper can use first (studio angle, shelf, stocked),
+# then back, nutrition and close-up. The 03-story and 05-care crops are back-of-pack text strips: left out of the feed.
+FEED_GALLERY_ORDER = ["06-angle", "07-shelf", "08-stocked", "01-back", "04-nutrition", "02-closeup"]
+
+
+def feed_gallery_order(urls):
+    rank = lambda u: next((i for i, k in enumerate(FEED_GALLERY_ORDER) if f"/{k}." in u or u.rsplit("/", 1)[-1].startswith(k)), None)
+    keep = [u for u in urls if rank(u) is not None]
+    return sorted(keep, key=rank)
 
 
 def gtin_ok(g):
@@ -1153,12 +1164,49 @@ def feed_price(p):
     return next((price for o, price, prior in offer_states(p) if prior and running(o)), p["mrp"])
 
 
+# Feed-only text (Merchant audit M6, 11-12-2026). PACKS category and the pages stay as they are. Every name here is
+# already on the pack pages (te, hi, hi_tr). No price, delivery or offer words: Google forbids promotional text here.
+FEED_TYPE = {
+    "TURM": "Grocery > Spices & Masalas > Turmeric Powder (Haldi, Pasupu)",
+    "KPAS": "Grocery > Spices & Masalas > Turmeric Powder (Haldi, Pasupu) > Hill Turmeric (Konda Pasupu)",
+    "SANN": "Grocery > Spices & Masalas > Red Chilli Powder (Lal Mirch, Kaaram) > Sannam",
+    "TEJA": "Grocery > Spices & Masalas > Red Chilli Powder (Lal Mirch, Kaaram) > Teja, Extra Hot",
+    "CBEL": "Grocery > Sugar & Jaggery > Jaggery (Gud, Bellam) > Cane Jaggery (Cheruku Bellam)",
+    "TBEL": "Grocery > Sugar & Jaggery > Jaggery (Gud, Bellam) > Palm Jaggery (Thati Bellam)",
+    "CASH": "Grocery > Dry Fruits & Nuts > Cashew Nuts (Kaju, Jeedipappu) > Whole, Unsalted",
+}
+FEED_ALSO = {
+    "TURM": "Also called pasupu (పసుపు) in Telugu and haldi (हल्दी) in Hindi.",
+    "KPAS": "Also called konda pasupu (కొండ పసుపు) in Telugu and pahadi haldi (पहाड़ी हल्दी) in Hindi.",
+    "SANN": "Red chilli powder, called sannam kaaram (సన్నం కారం) in Telugu and lal mirch powder in Hindi.",
+    "TEJA": "Red chilli powder, called teja kaaram (తేజ కారం) in Telugu and lal mirch powder in Hindi.",
+    "CBEL": "Also called cheruku bellam (చెరుకు బెల్లం) in Telugu and gud (गन्ने का गुड़) in Hindi.",
+    "TBEL": "Also called thati bellam (తాటి బెల్లం) in Telugu and taad gud (ताड़ का गुड़) in Hindi.",
+    "CASH": "Also called jeedipappu (జీడిపప్పు) in Telugu and kaju (काजू) in Hindi.",
+}
+
+
+def feed_texts(p):
+    """(product_type, highlights, [(detail name, value)]) for one pack: plain facts from PACKS."""
+    note = text_of(p["note"]).replace(" · ", ", ")
+    highlights = [text_of(p["origin"]), note[:1].upper() + note[1:],
+                  "Ingredients: " + text_of(p["ingredients"]).rstrip("."),
+                  f"{p['g']} g resealable zip pouch, packed in Narasaraopet, Andhra Pradesh"] + ([p["allergen"]] if p.get("allergen") else [])
+    details = [("Origin", text_of(p["origin"])), ("Packed in", "Narasaraopet, Andhra Pradesh"),
+               ("Ingredients", text_of(p["ingredients"])), ("Net quantity", f"{p['g']} g")] + \
+              ([("Allergen", p["allergen"])] if p.get("allergen") else [])
+    return FEED_TYPE[p["code"]], highlights, details
+
+
 def feed_item(p):
     """One <item> for Merchant Center (plain facts; the claim filters run on it in merchant_feed())."""
     code = p["code"]
     x = lambda t: html.escape(str(t), quote=False)
     title = feed_title(p)
-    desc = f"{text_of(p['lede'])} Ingredients: {text_of(p['ingredients'])} Net quantity: {p['g']} g."
+    desc = " ".join(t for t in [text_of(p["lede"]), FEED_ALSO[code], "Uses: " + " ".join(text_of(u) for u in p["uses"][:2]),
+                                "Ingredients: " + text_of(p["ingredients"]), p.get("allergen", ""),
+                                f"Net quantity: {p['g']} g, in a resealable zip pouch."] if t)
+    ptype, highlights, details = feed_texts(p)
     imgs = feed_images(p)
     # RSS 2.0 item: title, link and description are plain RSS elements (no g: prefix); everything else is g: (Google
     # answer 160589). maximum_retail_price is India-only and shown in free listings; our price IS the MRP.
@@ -1170,9 +1218,13 @@ def feed_item(p):
               *feed_sale(p),
               "<g:brand>1acrefarms</g:brand>", f"<g:gtin>{GTIN[code]}</g:gtin>",
               "<g:condition>new</g:condition>", f"<g:google_product_category>{GOOGLE_CATEGORY[code]}</g:google_product_category>",
-              f"<g:product_type>{x(p['category'])}</g:product_type>",
+              f"<g:product_type>{x(ptype)}</g:product_type>",
               f"<g:unit_pricing_measure>{p['g']} g</g:unit_pricing_measure>", "<g:unit_pricing_base_measure>1 kg</g:unit_pricing_base_measure>"]
-    return title, desc, "    <item>\n      " + "\n      ".join(lines) + "\n    </item>"
+    lines += [f"<g:product_highlight>{x(h)}</g:product_highlight>" for h in highlights]
+    lines += [f"<g:product_detail><g:section_name>Pack details</g:section_name><g:attribute_name>{x(n)}</g:attribute_name>"
+              f"<g:attribute_value>{x(v)}</g:attribute_value></g:product_detail>" for n, v in details]
+    every_text = " ".join([title, desc, ptype] + highlights + [v for _, v in details])
+    return title, every_text, "    <item>\n      " + "\n      ".join(lines) + "\n    </item>"
 
 
 def merchant_feed(live):
@@ -1187,9 +1239,9 @@ def merchant_feed(live):
             continue
         title, desc, item = feed_item(p)
         for rx in (BANNED, br.CLAIMS, bg.RISKY):
-            hit = rx.search(title + " " + desc)
+            hit = rx.search(title + " " + desc)  # desc = every text field of the item (title, description, type, highlights, details)
             if hit:
-                sys.exit(f"merchant feed: claim word {hit.group(0)!r} in {p['code']} title/description")
+                sys.exit(f"merchant feed: claim word {hit.group(0)!r} in {p['code']} feed text")
         items.append(item)
     MERCHANT_FEED.write_text('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">\n'
                              f"  <channel>\n    <title>1acrefarms</title>\n    <link>{SITE}/</link>\n"
