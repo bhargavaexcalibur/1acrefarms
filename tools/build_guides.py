@@ -231,10 +231,10 @@ GW_GROUPS = [
                   + gw("hi", "अरहर दाल", "arhar dal") + " in Hindi and " + gw("ta", "துவரம் பருப்பு", "thuvaram paruppu")
                   + " in Tamil.",
              links=["/recipes/tomato-pappu/"]),
-        # en IFCT (roselle leaves), MG VP (red sorrel) · hi पटवा MG IFCT (pitwa) Flowers of India, लाल अम्बाड़ी VP Flowers
+        # en IFCT (roselle leaves), MG VP (red sorrel) · hi पटवा MG IFCT (pitwa) Flowers of India, लाल अंबाड़ी VP Flowers
         # of India · ta TL WP IFCT · kn ಪುಂಡಿ WP IFCT AL · ml പുളിവെണ്ട WP VP, മത്തിപ്പുളി WP VP · mr WP IFCT MW
         dict(id="gongura", te="గోంగూర", tr="gongura", en="Roselle or sorrel leaves",
-             names=dict(hi=[("पटवा", "patwa"), ("लाल अम्बाड़ी", "lal ambari")], ta=[("புளிச்சைக்கீரை", "pulichai keerai")],
+             names=dict(hi=[("पटवा", "patwa"), ("लाल अंबाड़ी", "lal ambari")], ta=[("புளிச்சைக்கீரை", "pulichai keerai")],
                         kn=[("ಪುಂಡಿ", "pundi")], ml=[("പുളിവെണ്ട", "pulivenda"), ("മത്തിപ്പുളി", "mathippuli")],
                         mr=[("अंबाडी", "ambadi")]),
              note="Gongura comes from two related Hibiscus plants, roselle (Hibiscus sabdariffa) and kenaf "
@@ -1197,7 +1197,7 @@ GUIDES = [
               "Kannada, and vellulli (garlic) is lahsun in Hindi. The cards below give 20 words in six languages.",
         te_line="పసుపును హిందీలో హల్దీ, కన్నడలో అరిశిన, తమిళ, మలయాళ భాషల్లో మంజళ్, మరాఠీలో హళద్ అంటారు. "
                 "తాటి బెల్లాన్ని హిందీలో తాడ్ కా గుడ్, తమిళంలో కరుప్పట్టి, కన్నడలో తాళె బెల్ల అంటారు. గోంగూరను "
-                "మరాఠీలో అంబాడీ, కన్నడలో పుండి అంటారు. ఈ పేజీలో 20 తెలుగు వంట పదాల పేర్లు ఆరు భాషల్లో ఉన్నాయి.",
+                "మరాఠీలో అంబాడీ, కన్నడలో పుండి అంటారు. ఈ పేజీలో 20 తెలుగు వంటింటి పదాలు, ఆరు భాషల్లో వాటి పేర్లతో ఉన్నాయి.",
         hi_line="पसुपु यानी हल्दी; इसे कन्नड़ में अरिशिन, तमिल और मलयालम में मंजल और मराठी में हळद कहते हैं। "
                 "ताटि बेल्लम यानी ताड़ का गुड़, जिसे तमिल में करुप्पट्टी और कन्नड़ में ताळे बेल्ल कहते हैं। "
                 "गोंगूरा को हिंदी में पटवा और मराठी में अंबाडी कहते हैं। अटुकुलु यानी पोहा, और वेल्लुल्लि यानी लहसुन।",
