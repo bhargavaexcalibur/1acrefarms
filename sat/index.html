@@ -84,6 +84,12 @@
   <link rel="stylesheet" href="/styles.css" />
   <link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />
   <style>html[lang="sat"] body { font-family: "Inter", "Noto Sans Ol Chiki", system-ui, sans-serif; }</style>
+  <link rel="preload" as="image" href="/assets/home/p-hero-port.webp" media="(max-width: 759px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="/assets/home/p-hero-land.webp" media="(min-width: 760px)" fetchpriority="high" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/home.css?v=fe314d1f" />
+  <script src="/home.js?v=aa03295f" defer></script>
+  <style>html[lang="sat"] { --sans: "Inter", "Noto Sans Ol Chiki", system-ui, sans-serif; --serif: "DM Serif Display", "Noto Sans Ol Chiki", Georgia, serif; }</style>
 
   <!-- I18N:HEAD -->
   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MB6JX532"></script>
@@ -93,92 +99,580 @@
   <noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ol+Chiki&amp;family=Noto+Sans+Meetei+Mayek&amp;text=ᱛᱟᱤᱥᱱᱲꯂꯃꯇꯟꯣꯤꯩ&amp;display=swap" rel="stylesheet" /></noscript>
   <!-- /I18N:HEAD -->
 </head>
-<body class="pdp-page i18n-page">
-  <header class="header" id="top">
-    <nav class="nav container">
-      <a href="/sat/" class="brand" aria-label="1acrefarms home">
-        <svg class="logo-mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<body class="m-home">
+  <svg class="defs" width="0" height="0" aria-hidden="true" focusable="false"><defs>
+    <path id="ap-shape" d="M408.2 9.4C408.6 10.8 402.8 15.4 400.2 18.2C397.6 21.0 395.9 22.5 392.7 26.0C389.5 29.5 383.9 35.0 381.2 39.0C378.4 43.0 379.7 46.0 376.2 49.9C372.7 53.8 365.8 58.5 360.2 62.4C354.6 66.3 346.9 69.8 342.7 73.3C338.4 76.9 337.4 80.8 334.7 83.7C331.9 86.7 329.8 88.5 326.2 91.0C322.5 93.5 317.4 95.9 312.7 98.8C307.9 101.7 302.1 105.1 297.6 108.2C293.2 111.2 288.2 114.7 286.1 117.0C284.1 119.3 284.8 120.5 285.1 122.2C285.5 123.9 288.0 125.1 288.1 127.4C288.3 129.7 288.3 133.2 286.1 136.2C284.0 139.3 280.1 142.5 275.1 145.6C270.2 148.7 261.2 153.2 256.6 155.0C252.0 156.7 251.6 155.0 247.6 156.0C243.6 157.0 235.9 158.6 232.6 161.2C229.3 163.8 229.5 168.0 227.6 171.6C225.7 175.2 224.0 181.8 221.1 183.0C218.2 184.3 213.6 179.7 210.1 178.9C206.6 178.0 203.3 177.3 200.1 177.8C196.9 178.4 194.3 179.1 191.1 182.0C187.9 184.9 183.8 189.8 181.1 195.0C178.4 200.2 176.3 207.6 175.1 213.2C173.9 218.8 173.5 223.2 174.1 228.8C174.7 234.4 178.2 241.4 178.6 247.0C179.0 252.6 176.5 257.4 176.6 262.6C176.7 267.8 178.2 273.6 179.1 278.2C180.0 282.8 181.3 286.4 182.1 290.2C182.9 293.9 185.3 298.5 184.1 300.6C182.9 302.6 178.1 301.6 175.1 302.6C172.1 303.7 170.1 305.2 166.1 306.8C162.1 308.4 155.4 309.6 151.1 312.0C146.7 314.4 144.0 318.6 140.1 321.4C136.1 324.1 132.1 326.7 127.6 328.6C123.0 330.5 118.1 329.7 112.6 332.8C107.0 335.9 99.1 346.3 94.0 347.4C89.0 348.4 83.5 343.0 82.0 339.0C80.5 335.1 85.5 328.1 85.0 323.4C84.5 318.8 81.7 315.0 79.0 311.0C76.4 306.9 72.4 302.5 69.0 299.0C65.7 295.5 63.0 291.5 59.0 290.2C55.0 288.9 49.7 292.3 45.0 291.2C40.4 290.1 34.8 286.9 31.0 283.4C27.3 279.9 25.3 275.2 22.5 270.4C19.7 265.6 16.1 260.0 14.0 254.8C11.9 249.6 10.0 244.4 10.0 239.2C10.0 234.0 11.9 228.4 14.0 223.6C16.1 218.8 20.7 214.9 22.5 210.6C24.3 206.3 25.3 201.9 25.0 197.6C24.8 193.3 20.2 188.2 21.0 184.6C21.8 181.0 26.2 177.8 30.0 175.8C33.8 173.8 39.0 172.5 44.0 172.6C49.0 172.8 54.9 175.9 60.0 176.8C65.2 177.7 69.6 178.9 75.0 177.8C80.5 176.8 86.0 172.3 92.5 170.6C99.0 168.8 108.6 170.3 114.1 167.4C119.5 164.6 121.4 157.7 125.1 153.4C128.7 149.1 131.1 144.6 136.1 141.4C141.1 138.2 149.6 136.1 155.1 134.2C160.6 132.3 165.6 132.3 169.1 130.0C172.6 127.7 172.6 122.5 176.1 120.6C179.6 118.7 186.5 120.3 190.1 118.6C193.7 116.8 193.8 112.0 197.6 110.2C201.3 108.5 208.4 109.2 212.6 108.2C216.8 107.1 219.9 106.9 222.6 104.0C225.4 101.1 226.2 95.5 229.1 91.0C232.0 86.5 235.8 80.7 240.1 77.0C244.5 73.2 250.1 71.1 255.1 68.6C260.1 66.2 265.3 65.0 270.1 62.4C275.0 59.8 279.6 56.3 284.1 53.0C288.7 49.7 292.3 45.2 297.6 42.6C303.0 40.0 310.7 40.0 316.2 37.4C321.6 34.8 325.5 30.7 330.2 27.0C334.8 23.4 339.3 18.4 344.2 15.6C349.0 12.8 355.0 10.0 359.2 10.4C363.3 10.8 366.5 15.6 369.2 18.2C371.8 20.8 372.3 26.3 375.2 26.0C378.0 25.7 382.4 19.4 386.2 16.6C389.9 13.9 394.0 10.6 397.7 9.4C401.4 8.1 407.8 7.9 408.2 9.4Z"/>
+    <path id="ap-godavari" d="M229.1 91.0C231.4 92.3 238.7 96.2 242.6 98.8C246.5 101.4 249.9 103.1 252.6 106.6C255.4 110.1 257.7 116.7 259.1 119.6C260.5 122.5 258.9 122.0 261.1 123.8C263.4 125.5 268.8 128.1 272.6 130.0C276.5 131.9 282.2 134.3 284.1 135.2"/>
+    <path id="ap-godavari2" d="M261.1 123.8C261.0 126.1 260.9 132.6 260.1 137.8C259.4 143.0 257.2 152.1 256.6 155.0"/>
+    <path id="ap-krishna" d="M136.1 141.4C139.2 140.4 149.0 136.4 155.1 135.2C161.2 134.0 166.7 133.3 172.6 134.2C178.4 135.0 185.3 138.6 190.1 140.4C194.8 142.2 197.3 142.5 201.1 145.1C204.8 147.7 209.4 152.0 212.6 156.0C215.8 160.0 218.7 165.1 220.1 169.0C221.5 172.9 220.9 177.7 221.1 179.4"/>
+  </defs></svg>
+  <a class="skip" href="#spices">7 ᱯᱮᱠ ᱴᱷᱮᱱ ᱪᱟᱞᱟᱜ ᱢᱮ</a>
+  <p class="offerbar" data-offer-bar><span data-offer-off>ᱡᱚᱛᱚ ᱵᱷᱟᱨᱚᱛ ᱨᱮ ᱵᱤᱱᱟᱹ ᱜᱚᱱᱚᱝ ᱰᱮᱞᱤᱵᱷᱟᱨᱤ · MRP ᱠᱷᱚᱱ ᱡᱚᱠᱷᱚᱱ ᱦᱚᱸ ᱵᱟᱹᱲᱛᱤ ᱵᱟᱝ</span><span data-offer-on="web9-2026" hidden><b>ᱣᱮᱵᱥᱟᱭᱤᱴ ᱚᱯᱷᱚᱨ</b> &middot; {until} ᱦᱟᱹᱵᱤᱡ {n} ᱯᱮᱠ ᱨᱮ {pct}% ᱠᱚᱢ ᱜᱚᱱᱚᱝ<span class="ob-tail"> &middot; ᱵᱤᱱᱟᱹ ᱜᱚᱱᱚᱝ ᱰᱮᱞᱤᱵᱷᱟᱨᱤ</span></span><span data-offer-on="sankranti-2027" hidden><b>ᱱᱚᱶᱟ ᱣᱮᱵᱥᱟᱭᱤᱴ ᱨᱮ ᱥᱟᱠᱨᱟᱫ ᱜᱚᱱᱚᱝ</b> &middot; {from} &ndash; {until}<span data-offer-tip hidden> &middot; ᱵᱷᱚᱜᱤ (14 ᱡᱟᱱᱩᱣᱟᱨᱤ) ᱞᱟᱦᱟ ᱰᱮᱞᱤᱵᱷᱟᱨᱤ ᱞᱟᱹᱜᱤᱫ ᱵᱩᱫᱷᱵᱟᱨ 6 ᱡᱟᱱᱩᱣᱟᱨᱤ ᱦᱟᱹᱵᱤᱡ ᱚᱨᱰᱟᱨ ᱢᱮ</span></span></p>
+
+  <header class="hdr" id="top">
+    <div class="hdr-in">
+      <a href="#top" class="brand" aria-label="1acrefarms home">
+        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false">
           <circle cx="24" cy="24" r="20.4" stroke="currentColor" stroke-width="1.9"/>
           <path d="M19 34 H29" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
           <path d="M24 34 V19" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
           <path d="M24 20C19.741 19.592 16.842 16.137 17.251 11.957C21.438 12.281 24.337 15.735 24 20Z" fill="currentColor"/>
           <path d="M24 18.5C23.663 14.235 26.562 10.78 30.749 10.457C31.158 14.637 28.259 18.092 24 18.5Z" fill="currentColor"/>
         </svg>
-        <span class="brand-text">
-          <span class="brand-name"><span class="one">1</span>acrefarms<span class="tm">™</span></span>
-          <span class="brand-est">Bharat</span>
-        </span>
+        <span class="brand-name"><span class="one">1</span>acrefarms<span class="tm">&trade;</span></span>
       </a>
-      <ul class="nav-links">
-        <li><a href="/sat/#packs">ᱟᱞᱮᱭᱟᱜ ᱯᱮᱠ ᱠᱚ</a></li>
-                <li class="nav-more"><a href="/sat/recipes/">ᱡᱚᱢᱟᱜ ᱵᱮᱱᱟᱣ ᱦᱚᱨᱟ</a></li>
-        <li class="nav-more"><a href="/sat/learn/">ᱞᱟᱹᱭ ᱥᱚᱫᱚᱨ</a></li>
-      </ul>
+      <nav class="hdr-nav" aria-label="Main">
+        <a href="#spices">ᱯᱮᱠ ᱠᱚ</a>
+        <a href="#story">ᱴᱷᱟᱶ ᱠᱚ</a>
+        <a href="#kitchen">ᱟᱢᱢᱟᱢᱢᱟ ᱨᱮᱭᱟᱜ ᱡᱚᱢᱟᱜ ᱵᱮᱱᱟᱣ ᱚᱲᱟᱜ</a>
+        <a href="/sat/recipes/">ᱡᱚᱢᱟᱜ ᱵᱮᱱᱟᱣ ᱦᱚᱨᱟ</a>
+        <a href="/sat/learn/">ᱞᱟᱹᱭ ᱥᱚᱫᱚᱨ</a>
+      </nav>
+      <div class="hdr-tools">
+        <div class="hdr-cta">
+          <a href="#spices" class="btn btn-primary">ᱟᱞᱮᱭᱟᱜ ᱯᱮᱠ ᱠᱚ ᱠᱤᱨᱤᱧ ᱢᱮ</a>
+          <!--VOICE--><a class="btn btn-voice" href="/o?src=web&amp;l=sat" target="_blank" rel="nofollow noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg><span>WhatsApp ᱨᱮ ᱣᱚᱭᱮᱥ ᱢᱮᱥᱮᱡ ᱛᱮ ᱚᱨᱰᱟᱨ ᱢᱮ</span></a><!--/VOICE-->
+        </div>
       <!--LANG--><details class="lang-menu"><summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9M12 3C9.5 5.6 8.2 8.6 8.2 12s1.3 6.4 3.8 9"/></svg><span>ᱥᱟᱱᱛᱟᱲᱤ</span></summary><ul><li><a href="/" lang="en" hreflang="en">English</a></li><li><a href="/as/" lang="as" hreflang="as" data-cta="এই পৃষ্ঠাটো অসমীয়াত পঢ়ক">অসমীয়া <span class="lm-en">Assamese</span></a></li><li><a href="/bn/" lang="bn" hreflang="bn" data-cta="এই পেজটি বাংলায় পড়ুন">বাংলা <span class="lm-en">Bengali</span></a></li><li><a href="/brx/" lang="brx" hreflang="brx" data-cta="बे बिलाइखौ बर&#x27; रावआव फराय">बर&#x27; <span class="lm-en">Bodo</span></a></li><li><a href="/doi/" lang="doi" hreflang="doi" data-cta="एह् सफा डोगरी च पढ़ो">डोगरी <span class="lm-en">Dogri</span></a></li><li><a href="/gu/" lang="gu" hreflang="gu" data-cta="આ પાનું ગુજરાતીમાં વાંચો">ગુજરાતી <span class="lm-en">Gujarati</span></a></li><li><a href="/hi/" lang="hi" hreflang="hi" data-cta="यह पेज हिन्दी में पढ़ें">हिन्दी <span class="lm-en">Hindi</span></a></li><li><a href="/kn/" lang="kn" hreflang="kn" data-cta="ಈ ಪುಟವನ್ನು ಕನ್ನಡದಲ್ಲಿ ಓದಿ">ಕನ್ನಡ <span class="lm-en">Kannada</span></a></li><li><a href="/ks/" lang="ks" hreflang="ks" data-cta="یہ صفحہٕ پٔرِو کٲشرِ منٛز">کٲشُر <span class="lm-en">Kashmiri</span></a></li><li><a href="/kok/" lang="kok" hreflang="kok" data-cta="हें पान कोंकणींत वाचात">कोंकणी <span class="lm-en">Konkani</span></a></li><li><a href="/mai/" lang="mai" hreflang="mai" data-cta="ई पृष्ठ मैथिलीमे पढ़ू">मैथिली <span class="lm-en">Maithili</span></a></li><li><a href="/ml/" lang="ml" hreflang="ml" data-cta="ഈ പേജ് മലയാളത്തിൽ വായിക്കൂ">മലയാളം <span class="lm-en">Malayalam</span></a></li><li><a href="/mni/" lang="mni" hreflang="mni" data-cta="ꯂꯃꯥꯏ ꯑꯁꯤ ꯃꯤꯇꯩꯂꯣꯟꯗꯥ ꯄꯥꯕꯤꯌꯨ">ꯃꯤꯇꯩꯂꯣꯟ <span class="lm-en">Manipuri</span></a></li><li><a href="/mr/" lang="mr" hreflang="mr" data-cta="हे पान मराठीत वाचा">मराठी <span class="lm-en">Marathi</span></a></li><li><a href="/ne/" lang="ne" hreflang="ne" data-cta="यो पेज नेपालीमा पढ्नुहोस्">नेपाली <span class="lm-en">Nepali</span></a></li><li><a href="/or/" lang="or" hreflang="or" data-cta="ଏହି ପୃଷ୍ଠାଟି ଓଡ଼ିଆରେ ପଢ଼ନ୍ତୁ">ଓଡ଼ିଆ <span class="lm-en">Odia</span></a></li><li><a href="/pa/" lang="pa" hreflang="pa" data-cta="ਇਹ ਪੰਨਾ ਪੰਜਾਬੀ ਵਿੱਚ ਪੜ੍ਹੋ">ਪੰਜਾਬੀ <span class="lm-en">Punjabi</span></a></li><li><a href="/sa/" lang="sa" hreflang="sa" data-cta="एतत् पृष्ठं संस्कृतभाषया पठतु">संस्कृतम् <span class="lm-en">Sanskrit</span></a></li><li><a href="/sat/" lang="sat" hreflang="sat" data-cta="ᱱᱚᱶᱟ ᱥᱟᱦᱴᱟ ᱥᱟᱱᱛᱟᱲᱤ ᱯᱟᱹᱨᱥᱤ ᱛᱮ ᱯᱟᱲᱦᱟᱣ ᱢᱮ" aria-current="true">ᱥᱟᱱᱛᱟᱲᱤ <span class="lm-en">Santali</span></a></li><li><a href="/sd/" lang="sd" hreflang="sd" data-cta="هي صفحو سنڌي ۾ پڙهو">سنڌي <span class="lm-en">Sindhi</span></a></li><li><a href="/ta/" lang="ta" hreflang="ta" data-cta="இந்தப் பக்கத்தைத் தமிழில் படியுங்கள்">தமிழ் <span class="lm-en">Tamil</span></a></li><li><a href="/te/" lang="te" hreflang="te" data-cta="ఈ పేజీని తెలుగులో చదవండి">తెలుగు <span class="lm-en">Telugu</span></a></li><li><a href="/ur/" lang="ur" hreflang="ur" data-cta="یہ صفحہ اردو میں پڑھیں">اردو <span class="lm-en">Urdu</span></a></li></ul></details><!--/LANG-->
-      <a class="cart-btn nav-cart" href="/checkout/?lang=sat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 10.4a1.5 1.5 0 0 0 1.5 1.1h8.3a1.5 1.5 0 0 0 1.5-1.1L20.5 8H6"/><circle cx="9.5" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg><span class="nav-cart-label">ᱠᱟᱨᱴ</span><span class="cart-count" data-cart-count hidden></span></a><script type="module" src="/checkout/cart.js"></script>
-      <a class="btn btn-green nav-shop" href="/sat/#packs">ᱡᱚᱛᱚ ᱯᱮᱠ ᱧᱮᱞ ᱢᱮ</a>
-    </nav>
+      <!--CART--><a class="cart-btn nav-cart" href="/checkout/?lang=sat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 10.4a1.5 1.5 0 0 0 1.5 1.1h8.3a1.5 1.5 0 0 0 1.5-1.1L20.5 8H6"/><circle cx="9.5" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg><span class="nav-cart-label">ᱠᱟᱨᱴ</span><span class="cart-count" data-cart-count hidden></span></a><script type="module" src="/checkout/cart.js"></script><!--/CART-->
+      </div>
+    </div>
   </header>
 
-  <main class="container">
-    <section class="i18n-home">
-      <h1 class="eyebrow">ᱵᱷᱟᱨᱚᱛ ᱠᱷᱚᱱ ᱥᱟᱥᱟᱝ, ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ, ᱜᱩᱲ ᱟᱨ ᱠᱟᱡᱩ</h1>
-      <p class="i18n-wordmark"><span class="one">1</span>acrefarms<span class="tm">™</span></p>
-      <p class="i18n-motto" lang="en">Let the soil breathe again.</p>
-      <p class="pdp-lede">ᱟᱛᱳ ᱨᱮᱭᱟᱜ ᱫᱮᱥᱤ ᱥᱟᱥᱟᱝ, ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ, ᱜᱩᱲ ᱟᱨ ᱠᱟᱡᱩ, 540 g ᱯᱮᱠ ᱨᱮ, ᱱᱟᱨᱟᱥᱟᱨᱟᱣᱯᱮᱴ, ᱟᱱᱫᱷᱨᱚ ᱯᱨᱚᱫᱮᱥ ᱨᱮ ᱯᱮᱠ ᱟᱠᱟᱱ᱾ ᱟᱞᱮᱭᱟᱜ ᱯᱮᱠ ᱠᱚ Amazon.in ᱨᱮ ᱟᱠᱷᱨᱤᱧᱚᱜᱼᱟ᱾</p>
-      <div class="pdp-actions i18n-voice">
-          <a class="btn btn-voice" href="/o?src=web&amp;l=sat" target="_blank" rel="nofollow noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg><span>WhatsApp ᱨᱮ ᱣᱚᱭᱮᱥ ᱢᱮᱥᱮᱡ ᱛᱮ ᱚᱨᱰᱟᱨ ᱢᱮ</span></a>
+<main id="main" data-tpl-save="{amt} ᱠᱚᱢ" data-tpl-offer="ᱚᱯᱷᱚᱨ ᱜᱚᱱᱚᱝ" data-tpl-offer-sankranti-2027="ᱥᱟᱠᱨᱟᱫ ᱜᱚᱱᱚᱝ" data-tpl-prior="1 ᱡᱟᱱᱩᱣᱟᱨᱤ ᱞᱟᱦᱟ ᱨᱮᱱᱟᱜ 30 ᱢᱟᱦᱟᱸ ᱨᱮ ᱡᱚᱛᱚ ᱠᱷᱚᱱ ᱠᱚᱢ ᱜᱚᱱᱚᱝ {amt}">
+    <section class="cine" aria-labelledby="cine-h1">
+      <div class="vid" data-clips="hero" data-hero><picture><source media="(min-width: 760px)" srcset="/assets/home/p-hero-land.webp" width="1280" height="720" /><img class="poster" src="/assets/home/p-hero-port.webp" alt="ᱠᱷᱟᱴᱚ ᱫᱩᱦᱲᱟᱹ ᱫᱩᱦᱲᱟᱹ ᱪᱟᱞᱟᱜ ᱵᱷᱤᱰᱤᱭᱳ ᱨᱮ ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ, ᱟᱨᱟᱜ ᱢᱟᱨᱤᱪ, ᱠᱟᱡᱩ, ᱦᱮᱸᱫᱮ ᱨᱚᱝ ᱜᱩᱲ ᱟᱨ ᱛᱟᱞᱮ ᱫᱟᱨᱮ ᱠᱚ" width="720" height="1280" fetchpriority="high" decoding="async" /></picture><video muted playsinline loop preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video></div>
+      <div class="reel" aria-hidden="true">
+        <div class="reel-bars"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
+        <p class="reel-tag"><span class="reel-dot"></span><span class="reel-shots"><span class="is-on">ᱯᱟᱥᱩᱯᱩ · ᱯᱟᱞᱱᱟᱰᱩ ᱟᱨ ᱜᱩᱱᱴᱩᱨ</span><span>ᱠᱟᱨᱟᱢ · ᱜᱩᱱᱴᱩᱨ</span><span>ᱡᱤᱰᱤᱯᱟᱯᱯᱩ · ᱪᱤᱨᱟᱞᱟ ᱟᱨ ᱵᱟᱯᱟᱴᱞᱟ</span><span>ᱵᱮᱞᱞᱟᱢ · ᱪᱤᱛᱛᱩᱨ ᱟᱨ ᱟᱱᱟᱠᱟᱯᱟᱞᱞᱤ</span><span>ᱛᱟᱴᱤ ᱵᱮᱞᱞᱟᱢ · ᱜᱳᱫᱟᱵᱚᱨᱤ ᱰᱮᱞᱴᱟ</span></span></p>
+      </div>
+      <div class="cine-copy">
+        <p class="motto" translate="no">Let the soil <em>breathe</em> again.</p>
+        <h1 class="cine-h1" id="cine-h1">ᱟᱱᱫᱷᱨᱚ ᱯᱨᱚᱫᱮᱥ ᱠᱷᱚᱱ ᱥᱟᱥᱟᱝ, ᱢᱟᱨᱤᱪ, ᱜᱩᱲ ᱟᱨ ᱠᱟᱡᱩ᱾ 540 g ᱨᱮᱭᱟᱜ 7 ᱯᱮᱠ, ᱱᱟᱨᱟᱥᱟᱨᱟᱣᱯᱮᱴ ᱨᱮ ᱯᱮᱠ ᱟᱠᱟᱱ᱾</h1>
       </div>
     </section>
 
-    <section class="pdp-others" id="packs">
-      <h2>ᱟᱞᱮᱭᱟᱜ ᱯᱮᱠ ᱠᱚ</h2>
-      <div class="pdp-other-grid">
-        <a class="pdp-other" href="/sat/turmeric-powder/">
-          <img src="/assets/packs/turmeric-540g.jpg" alt="ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ (ᱯᱟᱥᱩᱯᱩ), 540 g" width="800" height="1122" loading="lazy" />
-          <span class="po-name">ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ (ᱯᱟᱥᱩᱯᱩ)</span>
-          <span class="po-te" lang="en">Turmeric Powder</span>
-          <span class="price-states"><span class="po-price" data-offer="web9-2026" data-from="2026-11-25T00:00:00+05:30" data-to="2026-12-25T00:00:00+05:30">MRP <s>₹396</s> <b>₹360</b> · 540&nbsp;g</span><span class="po-price" data-offer="sankranti-2027" data-from="2027-01-01T00:00:00+05:30" data-to="2027-01-18T00:00:00+05:30" hidden>ᱥᱟᱠᱨᱟᱫ ᱜᱚᱱᱚᱝ <b>₹324</b> · 540&nbsp;g<span class="po-prior">1 ᱡᱟᱱᱩᱣᱟᱨᱤ ᱞᱟᱦᱟ ᱨᱮᱱᱟᱜ 30 ᱢᱟᱦᱟᱸ ᱨᱮ ᱡᱚᱛᱚ ᱠᱷᱚᱱ ᱠᱚᱢ ᱜᱚᱱᱚᱝ ₹360 · <span lang="en">MRP</span> ₹396</span></span><span class="po-price mrp-only" hidden>MRP ₹396 · 540&nbsp;g</span></span>
-        </a>
-        <a class="pdp-other" href="/sat/hill-turmeric-powder/">
-          <img src="/assets/packs/hill-turmeric-540g.jpg" alt="ᱵᱩᱨᱩ ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ (ᱠᱚᱱᱰᱟ ᱯᱟᱥᱩᱯᱩ), 540 g" width="800" height="1122" loading="lazy" />
-          <span class="po-name">ᱵᱩᱨᱩ ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ (ᱠᱚᱱᱰᱟ ᱯᱟᱥᱩᱯᱩ)</span>
-          <span class="po-te" lang="en">Hill Turmeric Powder</span>
-          <span class="price-states"><span class="po-price" data-offer="web9-2026" data-from="2026-11-25T00:00:00+05:30" data-to="2026-12-25T00:00:00+05:30">MRP <s>₹495</s> <b>₹450</b> · 540&nbsp;g</span><span class="po-price" data-offer="sankranti-2027" data-from="2027-01-01T00:00:00+05:30" data-to="2027-01-18T00:00:00+05:30" hidden>ᱥᱟᱠᱨᱟᱫ ᱜᱚᱱᱚᱝ <b>₹405</b> · 540&nbsp;g<span class="po-prior">1 ᱡᱟᱱᱩᱣᱟᱨᱤ ᱞᱟᱦᱟ ᱨᱮᱱᱟᱜ 30 ᱢᱟᱦᱟᱸ ᱨᱮ ᱡᱚᱛᱚ ᱠᱷᱚᱱ ᱠᱚᱢ ᱜᱚᱱᱚᱝ ₹450 · <span lang="en">MRP</span> ₹495</span></span><span class="po-price mrp-only" hidden>MRP ₹495 · 540&nbsp;g</span></span>
-        </a>
-        <a class="pdp-other" href="/sat/sannam-chilli-powder/">
-          <img src="/assets/packs/sannam-540g.jpg" alt="ᱥᱟᱱᱱᱟᱢ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ (ᱥᱟᱱᱱᱟᱢ ᱠᱟᱨᱟᱢ), 540 g" width="800" height="1122" loading="lazy" />
-          <span class="po-name">ᱥᱟᱱᱱᱟᱢ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ (ᱥᱟᱱᱱᱟᱢ ᱠᱟᱨᱟᱢ)</span>
-          <span class="po-te" lang="en">Sannam Chilli Powder</span>
-          <span class="price-states"><span class="po-price" data-offer="web9-2026" data-from="2026-11-25T00:00:00+05:30" data-to="2026-12-25T00:00:00+05:30">MRP <s>₹495</s> <b>₹450</b> · 540&nbsp;g</span><span class="po-price" data-offer="sankranti-2027" data-from="2027-01-01T00:00:00+05:30" data-to="2027-01-18T00:00:00+05:30" hidden>ᱥᱟᱠᱨᱟᱫ ᱜᱚᱱᱚᱝ <b>₹405</b> · 540&nbsp;g<span class="po-prior">1 ᱡᱟᱱᱩᱣᱟᱨᱤ ᱞᱟᱦᱟ ᱨᱮᱱᱟᱜ 30 ᱢᱟᱦᱟᱸ ᱨᱮ ᱡᱚᱛᱚ ᱠᱷᱚᱱ ᱠᱚᱢ ᱜᱚᱱᱚᱝ ₹450 · <span lang="en">MRP</span> ₹495</span></span><span class="po-price mrp-only" hidden>MRP ₹495 · 540&nbsp;g</span></span>
-        </a>
-        <a class="pdp-other" href="/sat/teja-chilli-powder/">
-          <img src="/assets/packs/teja-540g.jpg" alt="ᱛᱮᱡᱟ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ (ᱛᱮᱡᱟ ᱠᱟᱨᱟᱢ), 540 g" width="800" height="1122" loading="lazy" />
-          <span class="po-name">ᱛᱮᱡᱟ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ (ᱛᱮᱡᱟ ᱠᱟᱨᱟᱢ)</span>
-          <span class="po-te" lang="en">Teja Chilli Powder</span>
-          <span class="price-states"><span class="po-price" data-offer="web9-2026" data-from="2026-11-25T00:00:00+05:30" data-to="2026-12-25T00:00:00+05:30">MRP <s>₹495</s> <b>₹450</b> · 540&nbsp;g</span><span class="po-price" data-offer="sankranti-2027" data-from="2027-01-01T00:00:00+05:30" data-to="2027-01-18T00:00:00+05:30" hidden>ᱥᱟᱠᱨᱟᱫ ᱜᱚᱱᱚᱝ <b>₹405</b> · 540&nbsp;g<span class="po-prior">1 ᱡᱟᱱᱩᱣᱟᱨᱤ ᱞᱟᱦᱟ ᱨᱮᱱᱟᱜ 30 ᱢᱟᱦᱟᱸ ᱨᱮ ᱡᱚᱛᱚ ᱠᱷᱚᱱ ᱠᱚᱢ ᱜᱚᱱᱚᱝ ₹450 · <span lang="en">MRP</span> ₹495</span></span><span class="po-price mrp-only" hidden>MRP ₹495 · 540&nbsp;g</span></span>
-        </a>
-        <a class="pdp-other" href="/sat/cane-jaggery/">
-          <img src="/assets/packs/cane-jaggery-540g.jpg" alt="ᱟᱸᱠ ᱜᱩᱲ (ᱪᱮᱨᱩᱠᱩ ᱵᱮᱞᱞᱟᱢ), 540 g" width="800" height="1122" loading="lazy" />
-          <span class="po-name">ᱟᱸᱠ ᱜᱩᱲ (ᱪᱮᱨᱩᱠᱩ ᱵᱮᱞᱞᱟᱢ)</span>
-          <span class="po-te" lang="en">Cane Jaggery</span>
-          <span class="po-price">MRP ₹234 · 540&nbsp;g</span>
-        </a>
-        <a class="pdp-other" href="/sat/palm-jaggery/">
-          <img src="/assets/packs/palm-jaggery-540g.jpg" alt="ᱛᱟᱞᱮ ᱜᱩᱲ (ᱛᱟᱴᱤ ᱵᱮᱞᱞᱟᱢ), 540 g" width="800" height="1122" loading="lazy" />
-          <span class="po-name">ᱛᱟᱞᱮ ᱜᱩᱲ (ᱛᱟᱴᱤ ᱵᱮᱞᱞᱟᱢ)</span>
-          <span class="po-te" lang="en">Palm Jaggery</span>
-          <span class="price-states"><span class="po-price" data-offer="web9-2026" data-from="2026-11-25T00:00:00+05:30" data-to="2026-12-25T00:00:00+05:30">MRP <s>₹495</s> <b>₹450</b> · 540&nbsp;g</span><span class="po-price" data-offer="sankranti-2027" data-from="2027-01-01T00:00:00+05:30" data-to="2027-01-18T00:00:00+05:30" hidden>ᱥᱟᱠᱨᱟᱫ ᱜᱚᱱᱚᱝ <b>₹405</b> · 540&nbsp;g<span class="po-prior">1 ᱡᱟᱱᱩᱣᱟᱨᱤ ᱞᱟᱦᱟ ᱨᱮᱱᱟᱜ 30 ᱢᱟᱦᱟᱸ ᱨᱮ ᱡᱚᱛᱚ ᱠᱷᱚᱱ ᱠᱚᱢ ᱜᱚᱱᱚᱝ ₹450 · <span lang="en">MRP</span> ₹495</span></span><span class="po-price mrp-only" hidden>MRP ₹495 · 540&nbsp;g</span></span>
-        </a>
-        <a class="pdp-other" href="/sat/cashew-kernels/">
-          <img src="/assets/packs/cashew-540g.jpg" alt="ᱠᱟᱡᱩ ᱵᱟᱫᱟᱢ (ᱡᱤᱰᱤᱯᱟᱯᱯᱩ), 540 g" width="800" height="1122" loading="lazy" />
-          <span class="po-name">ᱠᱟᱡᱩ ᱵᱟᱫᱟᱢ (ᱡᱤᱰᱤᱯᱟᱯᱯᱩ)</span>
-          <span class="po-te" lang="en">Cashew Kernels</span>
-          <span class="price-states"><span class="po-price" data-offer="web9-2026" data-from="2026-11-25T00:00:00+05:30" data-to="2026-12-25T00:00:00+05:30">MRP <s>₹891</s> <b>₹810</b> · 540&nbsp;g</span><span class="po-price" data-offer="sankranti-2027" data-from="2027-01-01T00:00:00+05:30" data-to="2027-01-18T00:00:00+05:30" hidden>ᱥᱟᱠᱨᱟᱫ ᱜᱚᱱᱚᱝ <b>₹729</b> · 540&nbsp;g<span class="po-prior">1 ᱡᱟᱱᱩᱣᱟᱨᱤ ᱞᱟᱦᱟ ᱨᱮᱱᱟᱜ 30 ᱢᱟᱦᱟᱸ ᱨᱮ ᱡᱚᱛᱚ ᱠᱷᱚᱱ ᱠᱚᱢ ᱜᱚᱱᱚᱝ ₹810 · <span lang="en">MRP</span> ₹891</span></span><span class="po-price mrp-only" hidden>MRP ₹891 · 540&nbsp;g</span></span>
-        </a>
-      </div><script>(function(){var f=function(){var n=Date.now(),m=location.search.match(/[?&]offerpreview=([\w-]+)/),d=document;if(m){var a=d.querySelector('[data-offer="'+m[1]+'"]');if(a)n=Date.parse(a.getAttribute('data-from'));}var on=function(e){return n>=Date.parse(e.getAttribute('data-from'))&&n<Date.parse(e.getAttribute('data-to'));};d.querySelectorAll('.price-states').forEach(function(g){var any=false;g.querySelectorAll('[data-offer]').forEach(function(e){var v=on(e);e.hidden=!v;any=any||v;});g.querySelectorAll('.mrp-only').forEach(function(e){e.hidden=any;});g.querySelectorAll('[data-when]').forEach(function(e){e.hidden=!on(e);});});};f();document.addEventListener('DOMContentLoaded',f);})();</script>
+    <section class="shelf" id="spices" aria-labelledby="shelf-h">
+      <div class="shelf-head">
+        <h2 id="shelf-h">ᱡᱚᱛᱚ 7 ᱯᱮᱠ <span aria-hidden="true">·</span> <span class="fd">ᱵᱤᱱᱟᱹ ᱜᱚᱱᱚᱝ ᱰᱮᱞᱤᱵᱷᱟᱨᱤ</span></h2>
+        <p class="shelf-note" aria-hidden="true"><span class="sn-g">ᱢᱤᱫ ᱢᱤᱫᱴᱟᱝ 540 g · </span>ᱥᱣᱟᱭᱤᱯ ᱢᱮ <span class="arr">→</span></p>
+      </div>
+      <ul class="rail" role="list">
+        <li class="pk" id="turmeric-powder" data-code="TURM" data-mrp="396" data-g="540">
+          <a class="pk-media" href="/sat/turmeric-powder/" tabindex="-1" aria-hidden="true">
+            <span class="vid" data-clips="turmeric" data-tile>
+              <picture><source media="(min-width: 760px)" srcset="/assets/home/t-turmeric-land.webp" width="336" height="384" /><img class="poster" src="/assets/home/t-turmeric-port.webp" alt="" width="336" height="384" decoding="async" /></picture>
+              <video muted playsinline loop preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+            </span>
+            <img class="pouch" src="/assets/home/pouch-TURM.webp" alt="" width="195" height="300" decoding="async" />
+            <span class="pk-save" data-save hidden></span>
+            <span class="pk-place">ᱯᱟᱞᱱᱟᱰᱩ · ᱜᱩᱱᱴᱩᱨ</span>
+          </a>
+          <div class="pk-body">
+            <h3 class="pk-name"><a href="/sat/turmeric-powder/">ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ</a></h3>
+            <p class="pk-te"><span lang="te">పసుపు</span> <span aria-hidden="true">·</span> 540&nbsp;g</p>
+            <p class="pk-price" data-price translate="no"><b><span class="inr">₹</span>396</b> <span class="mrp-l">M.R.P.</span></p>
+            <div class="pk-acts">
+                <a class="buy" href="/checkout/?lang=sat&amp;buy=TURM" rel="nofollow" aria-label="ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ: ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ (ᱯᱟᱥᱩᱯᱩ) 540 g">ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ</a>
+                <a class="add" href="/checkout/?lang=sat&amp;add=TURM" rel="nofollow" data-cart-add="TURM" data-added="ᱥᱮᱞᱮᱫ ᱮᱱᱟ" data-full="ᱯᱮᱨᱮᱡ ᱮᱱᱟ" aria-label="ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ (ᱯᱟᱥᱩᱯᱩ) ᱠᱟᱨᱴ ᱨᱮ ᱥᱮᱞᱮᱫ ᱢᱮ"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></a>
+              </div>
+          </div>
+        </li>
+        <li class="pk" id="hill-turmeric-powder" data-code="KPAS" data-mrp="495" data-g="540">
+          <a class="pk-media" href="/sat/hill-turmeric-powder/" tabindex="-1" aria-hidden="true">
+            <span class="vid" data-clips="hillhills" data-tile>
+              <picture><source media="(min-width: 760px)" srcset="/assets/home/t-hillhills-land.webp" width="336" height="384" /><img class="poster" src="/assets/home/t-hillhills-port.webp" alt="" width="336" height="384" decoding="async" /></picture>
+              <video muted playsinline loop preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+            </span>
+            <img class="pouch" src="/assets/home/pouch-KPAS.webp" alt="" width="195" height="300" decoding="async" />
+            <span class="pk-save" data-save hidden></span>
+            <span class="pk-place">ᱟᱨᱟᱠᱩ · ᱢᱟᱨᱮᱰᱩᱢᱤᱞᱞᱤ</span>
+          </a>
+          <div class="pk-body">
+            <h3 class="pk-name"><a href="/sat/hill-turmeric-powder/">ᱵᱩᱨᱩ ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ</a></h3>
+            <p class="pk-te"><span lang="te">కొండ పసుపు</span> <span aria-hidden="true">·</span> 540&nbsp;g</p>
+            <p class="pk-price" data-price translate="no"><b><span class="inr">₹</span>495</b> <span class="mrp-l">M.R.P.</span></p>
+            <div class="pk-acts">
+                <a class="buy" href="/checkout/?lang=sat&amp;buy=KPAS" rel="nofollow" aria-label="ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ: ᱵᱩᱨᱩ ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ (ᱠᱚᱱᱰᱟ ᱯᱟᱥᱩᱯᱩ) 540 g">ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ</a>
+                <a class="add" href="/checkout/?lang=sat&amp;add=KPAS" rel="nofollow" data-cart-add="KPAS" data-added="ᱥᱮᱞᱮᱫ ᱮᱱᱟ" data-full="ᱯᱮᱨᱮᱡ ᱮᱱᱟ" aria-label="ᱵᱩᱨᱩ ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ (ᱠᱚᱱᱰᱟ ᱯᱟᱥᱩᱯᱩ) ᱠᱟᱨᱴ ᱨᱮ ᱥᱮᱞᱮᱫ ᱢᱮ"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></a>
+              </div>
+          </div>
+        </li>
+        <li class="pk" id="sannam-chilli-powder" data-code="SANN" data-mrp="495" data-g="540">
+          <a class="pk-media" href="/sat/sannam-chilli-powder/" tabindex="-1" aria-hidden="true">
+            <span class="vid" data-clips="chillifield" data-tile>
+              <picture><source media="(min-width: 760px)" srcset="/assets/home/t-chillifield-land.webp" width="336" height="384" /><img class="poster" src="/assets/home/t-chillifield-port.webp" alt="" width="336" height="384" decoding="async" /></picture>
+              <video muted playsinline loop preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+            </span>
+            <img class="pouch" src="/assets/home/pouch-SANN.webp" alt="" width="195" height="300" decoding="async" />
+            <span class="pk-save" data-save hidden></span>
+            <span class="pk-tag">ᱛᱟᱞᱟ ᱡᱷᱟᱞ</span>
+            <span class="pk-place">ᱯᱟᱞᱱᱟᱰᱩ · ᱜᱩᱱᱴᱩᱨ</span>
+          </a>
+          <div class="pk-body">
+            <h3 class="pk-name"><a href="/sat/sannam-chilli-powder/">ᱥᱟᱱᱱᱟᱢ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ</a></h3>
+            <p class="pk-te"><span lang="te">సన్నం కారం</span> <span aria-hidden="true">·</span> 540&nbsp;g</p>
+            <p class="pk-price" data-price translate="no"><b><span class="inr">₹</span>495</b> <span class="mrp-l">M.R.P.</span></p>
+            <div class="pk-acts">
+                <a class="buy" href="/checkout/?lang=sat&amp;buy=SANN" rel="nofollow" aria-label="ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ: ᱥᱟᱱᱱᱟᱢ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ (ᱥᱟᱱᱱᱟᱢ ᱠᱟᱨᱟᱢ) 540 g">ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ</a>
+                <a class="add" href="/checkout/?lang=sat&amp;add=SANN" rel="nofollow" data-cart-add="SANN" data-added="ᱥᱮᱞᱮᱫ ᱮᱱᱟ" data-full="ᱯᱮᱨᱮᱡ ᱮᱱᱟ" aria-label="ᱥᱟᱱᱱᱟᱢ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ (ᱥᱟᱱᱱᱟᱢ ᱠᱟᱨᱟᱢ) ᱠᱟᱨᱴ ᱨᱮ ᱥᱮᱞᱮᱫ ᱢᱮ"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></a>
+              </div>
+          </div>
+        </li>
+        <li class="pk" id="teja-chilli-powder" data-code="TEJA" data-mrp="495" data-g="540">
+          <a class="pk-media" href="/sat/teja-chilli-powder/" tabindex="-1" aria-hidden="true">
+            <span class="vid" data-clips="chilliburst" data-tile>
+              <picture><source media="(min-width: 760px)" srcset="/assets/home/t-chilliburst-land.webp" width="336" height="384" /><img class="poster" src="/assets/home/t-chilliburst-port.webp" alt="" width="336" height="384" decoding="async" loading="lazy" /></picture>
+              <video muted playsinline loop preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+            </span>
+            <img class="pouch" src="/assets/home/pouch-TEJA.webp" alt="" width="195" height="300" decoding="async" loading="lazy" />
+            <span class="pk-save" data-save hidden></span>
+            <span class="pk-tag">ᱟᱹᱰᱤ ᱡᱷᱟᱞ</span>
+            <span class="pk-place">ᱯᱟᱞᱱᱟᱰᱩ · ᱜᱩᱱᱴᱩᱨ</span>
+          </a>
+          <div class="pk-body">
+            <h3 class="pk-name"><a href="/sat/teja-chilli-powder/">ᱛᱮᱡᱟ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ</a></h3>
+            <p class="pk-te"><span lang="te">తేజ కారం</span> <span aria-hidden="true">·</span> 540&nbsp;g</p>
+            <p class="pk-price" data-price translate="no"><b><span class="inr">₹</span>495</b> <span class="mrp-l">M.R.P.</span></p>
+            <div class="pk-acts">
+                <a class="buy" href="/checkout/?lang=sat&amp;buy=TEJA" rel="nofollow" aria-label="ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ: ᱛᱮᱡᱟ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ (ᱛᱮᱡᱟ ᱠᱟᱨᱟᱢ) 540 g">ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ</a>
+                <a class="add" href="/checkout/?lang=sat&amp;add=TEJA" rel="nofollow" data-cart-add="TEJA" data-added="ᱥᱮᱞᱮᱫ ᱮᱱᱟ" data-full="ᱯᱮᱨᱮᱡ ᱮᱱᱟ" aria-label="ᱛᱮᱡᱟ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ (ᱛᱮᱡᱟ ᱠᱟᱨᱟᱢ) ᱠᱟᱨᱴ ᱨᱮ ᱥᱮᱞᱮᱫ ᱢᱮ"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></a>
+              </div>
+          </div>
+        </li>
+        <li class="pk" id="cane-jaggery" data-code="CBEL" data-mrp="234" data-g="540">
+          <a class="pk-media" href="/sat/cane-jaggery/" tabindex="-1" aria-hidden="true">
+            <span class="vid" data-clips="jaggerydark" data-tile>
+              <picture><source media="(min-width: 760px)" srcset="/assets/home/t-jaggerydark-land.webp" width="336" height="384" /><img class="poster" src="/assets/home/t-jaggerydark-port.webp" alt="" width="336" height="384" decoding="async" loading="lazy" /></picture>
+              <video muted playsinline loop preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+            </span>
+            <img class="pouch" src="/assets/home/pouch-CBEL.webp" alt="" width="195" height="300" decoding="async" loading="lazy" />
+            <span class="pk-save" data-save hidden></span>
+            <span class="pk-tag">ᱦᱮᱸᱫᱮ ᱨᱚᱝ</span>
+            <span class="pk-place">ᱪᱤᱛᱛᱩᱨ · ᱟᱱᱟᱠᱟᱯᱟᱞᱞᱤ</span>
+          </a>
+          <div class="pk-body">
+            <h3 class="pk-name"><a href="/sat/cane-jaggery/">ᱟᱸᱠ ᱜᱩᱲ</a></h3>
+            <p class="pk-te"><span lang="te">చెరుకు బెల్లం</span> <span aria-hidden="true">·</span> 540&nbsp;g</p>
+            <p class="pk-price" data-price translate="no"><b><span class="inr">₹</span>234</b> <span class="mrp-l">M.R.P.</span></p>
+            <div class="pk-acts">
+                <a class="buy" href="/checkout/?lang=sat&amp;buy=CBEL" rel="nofollow" aria-label="ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ: ᱟᱸᱠ ᱜᱩᱲ (ᱪᱮᱨᱩᱠᱩ ᱵᱮᱞᱞᱟᱢ) 540 g">ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ</a>
+                <a class="add" href="/checkout/?lang=sat&amp;add=CBEL" rel="nofollow" data-cart-add="CBEL" data-added="ᱥᱮᱞᱮᱫ ᱮᱱᱟ" data-full="ᱯᱮᱨᱮᱡ ᱮᱱᱟ" aria-label="ᱟᱸᱠ ᱜᱩᱲ (ᱪᱮᱨᱩᱠᱩ ᱵᱮᱞᱞᱟᱢ) ᱠᱟᱨᱴ ᱨᱮ ᱥᱮᱞᱮᱫ ᱢᱮ"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></a>
+              </div>
+          </div>
+        </li>
+        <li class="pk" id="palm-jaggery" data-code="TBEL" data-mrp="495" data-g="540">
+          <a class="pk-media" href="/sat/palm-jaggery/" tabindex="-1" aria-hidden="true">
+            <span class="vid" data-clips="palmyra" data-tile>
+              <picture><source media="(min-width: 760px)" srcset="/assets/home/t-palmyra-land.webp" width="336" height="384" /><img class="poster" src="/assets/home/t-palmyra-port.webp" alt="" width="336" height="384" decoding="async" loading="lazy" /></picture>
+              <video muted playsinline loop preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+            </span>
+            <img class="pouch" src="/assets/home/pouch-TBEL.webp" alt="" width="195" height="300" decoding="async" loading="lazy" />
+            <span class="pk-save" data-save hidden></span>
+            <span class="pk-place">ᱜᱳᱫᱟᱵᱚᱨᱤ ᱰᱮᱞᱴᱟ</span>
+          </a>
+          <div class="pk-body">
+            <h3 class="pk-name"><a href="/sat/palm-jaggery/">ᱛᱟᱞᱮ ᱜᱩᱲ</a></h3>
+            <p class="pk-te"><span lang="te">తాటి బెల్లం</span> <span aria-hidden="true">·</span> 540&nbsp;g</p>
+            <p class="pk-price" data-price translate="no"><b><span class="inr">₹</span>495</b> <span class="mrp-l">M.R.P.</span></p>
+            <div class="pk-acts">
+                <a class="buy" href="/checkout/?lang=sat&amp;buy=TBEL" rel="nofollow" aria-label="ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ: ᱛᱟᱞᱮ ᱜᱩᱲ (ᱛᱟᱴᱤ ᱵᱮᱞᱞᱟᱢ) 540 g">ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ</a>
+                <a class="add" href="/checkout/?lang=sat&amp;add=TBEL" rel="nofollow" data-cart-add="TBEL" data-added="ᱥᱮᱞᱮᱫ ᱮᱱᱟ" data-full="ᱯᱮᱨᱮᱡ ᱮᱱᱟ" aria-label="ᱛᱟᱞᱮ ᱜᱩᱲ (ᱛᱟᱴᱤ ᱵᱮᱞᱞᱟᱢ) ᱠᱟᱨᱴ ᱨᱮ ᱥᱮᱞᱮᱫ ᱢᱮ"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></a>
+              </div>
+          </div>
+        </li>
+        <li class="pk" id="cashew-kernels" data-code="CASH" data-mrp="891" data-g="540">
+          <a class="pk-media" href="/sat/cashew-kernels/" tabindex="-1" aria-hidden="true">
+            <span class="vid" data-clips="cashew" data-tile>
+              <picture><source media="(min-width: 760px)" srcset="/assets/home/t-cashew-land.webp" width="336" height="384" /><img class="poster" src="/assets/home/t-cashew-port.webp" alt="" width="336" height="384" decoding="async" loading="lazy" /></picture>
+              <video muted playsinline loop preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+            </span>
+            <img class="pouch" src="/assets/home/pouch-CASH.webp" alt="" width="195" height="300" decoding="async" loading="lazy" />
+            <span class="pk-save" data-save hidden></span>
+            <span class="pk-tag">ᱥᱟᱵᱩᱛ</span>
+            <span class="pk-place">ᱪᱤᱨᱟᱞᱟ · ᱵᱟᱯᱟᱴᱞᱟ</span>
+          </a>
+          <div class="pk-body">
+            <h3 class="pk-name"><a href="/sat/cashew-kernels/">ᱠᱟᱡᱩ ᱵᱟᱫᱟᱢ</a></h3>
+            <p class="pk-te"><span lang="te">జీడిపప్పు</span> <span aria-hidden="true">·</span> 540&nbsp;g</p>
+            <p class="pk-price" data-price translate="no"><b><span class="inr">₹</span>891</b> <span class="mrp-l">M.R.P.</span></p>
+            <div class="pk-acts">
+                <a class="buy" href="/checkout/?lang=sat&amp;buy=CASH" rel="nofollow" aria-label="ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ: ᱠᱟᱡᱩ ᱵᱟᱫᱟᱢ (ᱡᱤᱰᱤᱯᱟᱯᱯᱩ) 540 g">ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ</a>
+                <a class="add" href="/checkout/?lang=sat&amp;add=CASH" rel="nofollow" data-cart-add="CASH" data-added="ᱥᱮᱞᱮᱫ ᱮᱱᱟ" data-full="ᱯᱮᱨᱮᱡ ᱮᱱᱟ" aria-label="ᱠᱟᱡᱩ ᱵᱟᱫᱟᱢ (ᱡᱤᱰᱤᱯᱟᱯᱯᱩ) ᱠᱟᱨᱴ ᱨᱮ ᱥᱮᱞᱮᱫ ᱢᱮ"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></a>
+              </div>
+          </div>
+        </li>
+      </ul>
     </section>
-    <section class="i18n-more"><a class="btn btn-wa" href="/sat/recipes/">ᱟᱞᱮᱭᱟᱜ ᱯᱮᱠ ᱥᱟᱶ ᱟᱱᱫᱷᱨᱚ ᱵᱮᱱᱟᱣ ᱦᱚᱨᱟ</a><a class="btn btn-wa" href="/sat/learn/">ᱞᱟᱹᱭ ᱥᱚᱫᱚᱨ</a></section>
+
+    <div class="ticker" role="region" aria-label="1acrefarms ᱠᱷᱚᱱ ᱚᱨᱰᱟᱨ ᱵᱟᱵᱚᱛ ᱵᱤᱵᱨᱚᱬ">
+      <div class="ticker-track">
+        <ul class="ticker-set" role="list"><li>FSSAI ᱞᱟᱭᱤᱥᱮᱱᱥ ᱯᱟᱣ ᱟᱠᱟᱱ · Lic. No. 10126999000699</li><li>ᱡᱚᱛᱚ ᱵᱷᱟᱨᱚᱛ ᱨᱮ ᱵᱤᱱᱟᱹ ᱜᱚᱱᱚᱝ ᱰᱮᱞᱤᱵᱷᱟᱨᱤ</li><li>MRP ᱠᱷᱚᱱ ᱡᱚᱠᱷᱚᱱ ᱦᱚᱸ ᱵᱟᱹᱲᱛᱤ ᱵᱟᱝ</li><li>ᱱᱟᱨᱟᱥᱟᱨᱟᱣᱯᱮᱴ, ᱯᱟᱞᱱᱟᱰᱩ ᱨᱮ ᱯᱮᱠ ᱟᱠᱟᱱ</li><li>Razorpay ᱛᱮ ᱨᱩᱠᱷᱤᱭᱟᱹ ᱪᱮᱠᱟᱣᱴ</li><li>ᱱᱚᱶᱟ ᱴᱷᱟᱶ ᱠᱚ ᱨᱮ ᱦᱚᱸ ᱧᱟᱢᱚᱜᱼᱟ: Amazon · Flipkart · Meesho · JioMart</li></ul>
+        <ul class="ticker-set" role="list" aria-hidden="true"><li>FSSAI ᱞᱟᱭᱤᱥᱮᱱᱥ ᱯᱟᱣ ᱟᱠᱟᱱ · Lic. No. 10126999000699</li><li>ᱡᱚᱛᱚ ᱵᱷᱟᱨᱚᱛ ᱨᱮ ᱵᱤᱱᱟᱹ ᱜᱚᱱᱚᱝ ᱰᱮᱞᱤᱵᱷᱟᱨᱤ</li><li>MRP ᱠᱷᱚᱱ ᱡᱚᱠᱷᱚᱱ ᱦᱚᱸ ᱵᱟᱹᱲᱛᱤ ᱵᱟᱝ</li><li>ᱱᱟᱨᱟᱥᱟᱨᱟᱣᱯᱮᱴ, ᱯᱟᱞᱱᱟᱰᱩ ᱨᱮ ᱯᱮᱠ ᱟᱠᱟᱱ</li><li>Razorpay ᱛᱮ ᱨᱩᱠᱷᱤᱭᱟᱹ ᱪᱮᱠᱟᱣᱴ</li><li>ᱱᱚᱶᱟ ᱴᱷᱟᱶ ᱠᱚ ᱨᱮ ᱦᱚᱸ ᱧᱟᱢᱚᱜᱼᱟ: Amazon · Flipkart · Meesho · JioMart</li></ul>
+      </div>
+    </div>
+
+    <section class="places" id="story" aria-labelledby="places-h">
+      <div class="places-in">
+        <div class="map-col">
+          <div class="map-sticky">
+            <p class="kicker">ᱚᱠᱟ ᱠᱷᱚᱱ ᱦᱮᱡᱚᱜᱼᱟ</p>
+            <h2 id="places-h">ᱡᱚᱛᱚ ᱯᱮᱠ ᱨᱮᱭᱟᱜ ᱢᱤᱫᱴᱟᱝ ᱴᱷᱟᱶ ᱢᱮᱱᱟᱜᱼᱟ᱾</h2>
+            <p class="lede">ᱮᱭᱟᱭᱴᱟᱝ ᱯᱮᱠ᱾ ᱢᱚᱬᱮᱴᱟᱝ ᱴᱷᱟᱶ᱾ <em>ᱢᱤᱫᱴᱟᱝ ᱯᱚᱱᱚᱛ᱾</em> ᱡᱚᱛᱚ ᱮᱭᱟᱭᱴᱟᱝ ᱜᱮ ᱱᱟᱨᱟᱥᱟᱨᱟᱣᱯᱮᱴ, ᱯᱟᱞᱱᱟᱰᱩ ᱨᱮ ᱯᱮᱠ ᱟᱠᱟᱱᱟ᱾</p>
+            <figure class="apmap" translate="no" dir="ltr">
+            <svg class="apmap-svg" viewBox="0 0 420 360" role="group" aria-labelledby="apmap-t">
+            <title id="apmap-t">Map of Andhra Pradesh showing the five places our packs come from</title>
+            <use href="#ap-shape" class="ap-land"/>
+            <use href="#ap-krishna" class="ap-river"/><use href="#ap-godavari" class="ap-river"/><use href="#ap-godavari2" class="ap-river"/>
+            <text class="ap-state" x="30" y="246">ANDHRA PRADESH</text>
+            <text class="ap-sea" x="296" y="268">Bay of Bengal</text>
+            <a class="pl" data-place="palnadu" href="#ch-palnadu" aria-label="1. Palnadu and Guntur: Turmeric · Sannam · Teja">
+            <line class="pl-lead" x1="150" y1="120" x2="172.5" y2="159.4"/>
+            <circle class="pl-halo" cx="142.6" cy="149.8" r="10"/><circle class="pl-dot" cx="142.6" cy="149.8" r="4.6"><title>Macherla</title></circle>
+            <circle class="pl-halo" cx="172.5" cy="159.4" r="10"/><circle class="pl-dot" cx="172.5" cy="159.4" r="4.6"><title>Narasaraopet</title></circle>
+            <circle class="pl-halo" cx="191.9" cy="155.7" r="10"/><circle class="pl-dot" cx="191.9" cy="155.7" r="4.6"><title>Guntur</title></circle>
+            <circle class="pl-badge" cx="150" cy="120" r="11"/><text class="pl-num" x="150" y="124.3" text-anchor="middle">1</text>
+            <text class="pl-label" x="136" y="124" text-anchor="end">Palnadu &amp; Guntur</text>
+            <text class="pl-sub" x="136" y="139" text-anchor="end">Turmeric · Sannam · Teja</text>
+            </a>
+            <a class="pl" data-place="hills" href="#ch-hills" aria-label="2. Araku and Maredumilli hills: Hill turmeric">
+            <line class="pl-lead" x1="262" y1="52" x2="256.1" y2="88.4"/>
+            <circle class="pl-halo" cx="314.0" cy="50.6" r="10"/><circle class="pl-dot" cx="314.0" cy="50.6" r="4.6"><title>Araku</title></circle>
+            <circle class="pl-halo" cx="256.1" cy="88.4" r="10"/><circle class="pl-dot" cx="256.1" cy="88.4" r="4.6"><title>Maredumilli</title></circle>
+            <circle class="pl-badge" cx="262" cy="52" r="11"/><text class="pl-num" x="262" y="56.3" text-anchor="middle">2</text>
+            <text class="pl-label" x="248" y="56" text-anchor="end">Araku &amp; Maredumilli hills</text>
+            <text class="pl-sub" x="248" y="71" text-anchor="end">Hill turmeric</text>
+            </a>
+            <a class="pl" data-place="cane" href="#ch-cane" aria-label="3. Chittoor and Anakapalli: Cane jaggery">
+            <line class="pl-lead" x1="146" y1="338" x2="125.1" y2="316.3"/>
+            <circle class="pl-halo" cx="125.1" cy="316.3" r="10"/><circle class="pl-dot" cx="125.1" cy="316.3" r="4.6"><title>Chittoor</title></circle>
+            <circle class="pl-halo" cx="320.4" cy="83.7" r="10"/><circle class="pl-dot" cx="320.4" cy="83.7" r="4.6"><title>Anakapalli</title></circle>
+            <circle class="pl-badge" cx="146" cy="338" r="11"/><text class="pl-num" x="146" y="342.3" text-anchor="middle">3</text>
+            <text class="pl-label" x="161" y="342" text-anchor="start">Chittoor &amp; Anakapalli</text>
+            <text class="pl-sub" x="161" y="357" text-anchor="start">Cane jaggery</text>
+            </a>
+            <a class="pl" data-place="delta" href="#ch-delta" aria-label="4. Godavari delta: Palm jaggery">
+            <line class="pl-lead" x1="302" y1="156" x2="270.4" y2="141.5"/>
+            <circle class="pl-halo" cx="270.4" cy="141.5" r="10"/><circle class="pl-dot" cx="270.4" cy="141.5" r="4.6"><title>Amalapuram</title></circle>
+            <circle class="pl-halo" cx="246.1" cy="143.5" r="10"/><circle class="pl-dot" cx="246.1" cy="143.5" r="4.6"><title>Bhimavaram</title></circle>
+            <circle class="pl-badge" cx="302" cy="156" r="11"/><text class="pl-num" x="302" y="160.3" text-anchor="middle">4</text>
+            <text class="pl-label" x="317" y="160" text-anchor="start">Godavari delta</text>
+            <text class="pl-sub" x="317" y="175" text-anchor="start">Palm jaggery</text>
+            </a>
+            <a class="pl" data-place="coast" href="#ch-coast" aria-label="5. Chirala, Bapatla and Vizag coast: Cashew kernels">
+            <line class="pl-lead" x1="214" y1="206" x2="189" y2="181"/>
+            <circle class="pl-halo" cx="187.7" cy="180.8" r="10"/><circle class="pl-dot" cx="187.7" cy="180.8" r="4.6"><title>Chirala</title></circle>
+            <circle class="pl-halo" cx="193.4" cy="176.5" r="10"/><circle class="pl-dot" cx="193.4" cy="176.5" r="4.6"><title>Bapatla</title></circle>
+            <circle class="pl-halo" cx="331.1" cy="83.9" r="10"/><circle class="pl-dot" cx="331.1" cy="83.9" r="4.6"><title>Visakhapatnam</title></circle>
+            <circle class="pl-badge" cx="214" cy="206" r="11"/><text class="pl-num" x="214" y="210.3" text-anchor="middle">5</text>
+            <text class="pl-label" x="229" y="210" text-anchor="start">Chirala, Bapatla &amp; Vizag coast</text>
+            <text class="pl-sub" x="229" y="225" text-anchor="start">Cashew kernels</text>
+            </a>
+            <g class="ap-pin"><rect x="168.0" y="154.9" width="9" height="9" rx="1.5" transform="rotate(45 172.5 159.4)"/><text x="162.5" y="181.4" text-anchor="end">Packed in Narasaraopet</text></g>
+            </svg>
+            </figure>
+            <ol class="legend" role="list" aria-hidden="true">
+            <li><a href="#ch-palnadu" tabindex="-1" data-place-link="palnadu"><span class="lg-n">1</span><span class="lg-t"><b>ᱯᱟᱞᱱᱟᱰᱩ ᱟᱨ ᱜᱩᱱᱴᱩᱨ</b><span>ᱥᱟᱥᱟᱝ · ᱥᱟᱱᱱᱟᱢ · ᱛᱮᱡᱟ</span></span><span class="lg-go">↓</span></a></li>
+            <li><a href="#ch-hills" tabindex="-1" data-place-link="hills"><span class="lg-n">2</span><span class="lg-t"><b>ᱟᱨᱟᱠᱩ ᱟᱨ ᱢᱟᱨᱮᱰᱩᱢᱤᱞᱞᱤ ᱵᱩᱨᱩ ᱠᱚ</b><span>ᱵᱩᱨᱩ ᱥᱟᱥᱟᱝ</span></span><span class="lg-go">↓</span></a></li>
+            <li><a href="#ch-cane" tabindex="-1" data-place-link="cane"><span class="lg-n">3</span><span class="lg-t"><b>ᱪᱤᱛᱛᱩᱨ ᱟᱨ ᱟᱱᱟᱠᱟᱯᱟᱞᱞᱤ</b><span>ᱟᱸᱠ ᱜᱩᱲ</span></span><span class="lg-go">↓</span></a></li>
+            <li><a href="#ch-delta" tabindex="-1" data-place-link="delta"><span class="lg-n">4</span><span class="lg-t"><b>ᱜᱳᱫᱟᱵᱚᱨᱤ ᱰᱮᱞᱴᱟ</b><span>ᱛᱟᱞᱮ ᱜᱩᱲ</span></span><span class="lg-go">↓</span></a></li>
+            <li><a href="#ch-coast" tabindex="-1" data-place-link="coast"><span class="lg-n">5</span><span class="lg-t"><b>ᱪᱤᱨᱟᱞᱟ, ᱵᱟᱯᱟᱴᱞᱟ ᱟᱨ ᱵᱤᱥᱟᱠᱷᱟᱯᱟᱴᱱᱟᱢ ᱥᱟᱢᱩᱫ ᱫᱷᱟᱨᱮ</b><span>ᱠᱟᱡᱩ ᱵᱟᱫᱟᱢ</span></span><span class="lg-go">↓</span></a></li>
+            </ol>
+            <p class="fine">ᱱᱚᱶᱟ ᱵᱷᱤᱰᱤᱭᱳ ᱠᱚ ᱫᱚ ᱡᱚᱛᱚ ᱴᱷᱟᱶ ᱨᱮᱭᱟᱜ ᱫᱟᱹᱭᱠᱟᱹ ᱪᱤᱛᱟᱹᱨ ᱠᱟᱱᱟ᱾</p>
+          </div>
+        </div>
+        <div class="chapters">
+          <article class="ch" id="ch-palnadu" data-place="palnadu" aria-labelledby="ch-palnadu-h">
+            <div class="vid" data-clips="chillifield,chilliburst,turmeric">
+              <picture><source media="(min-width: 760px)" srcset="/assets/home/p-chillifield-land.webp" width="1280" height="720" /><img class="poster" src="/assets/home/p-chillifield-port.webp" alt="ᱪᱮᱛᱟᱱ ᱠᱷᱚᱱ ᱧᱮᱞ ᱟᱠᱟᱱ: ᱠᱷᱮᱛ ᱨᱮ ᱡᱤᱞᱤᱧ ᱡᱤᱞᱤᱧ ᱥᱟᱨᱤ ᱛᱮ ᱨᱚᱦᱚᱲᱚᱜ ᱠᱟᱱ ᱟᱨᱟᱜ ᱢᱟᱨᱤᱪ" width="720" height="1280" loading="lazy" decoding="async" /></picture>
+              <video muted playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+            </div>
+            <svg class="minimap" viewBox="0 0 420 360" aria-hidden="true" focusable="false"><use href="#ap-shape" class="mm-land"/><g class="mm-dots"><circle cx="142.6" cy="149.8" r="15"/><circle cx="172.5" cy="159.4" r="15"/><circle cx="191.9" cy="155.7" r="15"/></g><g class="mm-pin"><rect x="168.0" y="154.9" width="9" height="9" rx="1.5" transform="rotate(45 172.5 159.4)"/></g></svg>
+            <div class="ch-copy">
+              <p class="ch-place"><span class="ch-n">01</span> ᱯᱟᱞᱱᱟᱰᱩ ᱟᱨ ᱜᱩᱱᱴᱩᱨ</p>
+              <h3 class="ch-super" id="ch-palnadu-h"><span>ᱢᱟᱨᱤᱪ ᱟᱨᱟᱜ,</span> <span>ᱥᱟᱥᱟᱝ ᱥᱚᱱᱟ ᱞᱮᱠᱟ᱾</span></h3>
+              <p class="ch-fact">ᱟᱞᱮᱭᱟᱜ ᱥᱟᱥᱟᱝ ᱟᱨ ᱟᱞᱮᱭᱟᱜ ᱥᱟᱱᱱᱟᱢ ᱟᱨ ᱛᱮᱡᱟ ᱢᱟᱨᱤᱪ ᱯᱟᱞᱱᱟᱰᱩ ᱠᱷᱚᱱ ᱦᱮᱡᱚᱜᱼᱟ, ᱚᱠᱟᱨᱮ ᱟᱞᱮ ᱯᱮᱠ ᱞᱮ ᱠᱟᱹᱢᱤᱭᱟ, ᱟᱨ ᱥᱩᱨ ᱨᱮ ᱢᱮᱱᱟᱜ ᱜᱩᱱᱴᱩᱨ ᱠᱷᱚᱱ᱾ ᱥᱤᱛᱩᱝ ᱨᱮ ᱨᱚᱦᱚᱲ ᱠᱟᱛᱮ ᱯᱤᱥᱟᱣ ᱟᱠᱟᱱ᱾</p>
+              <ul class="minis" role="list">
+              <li class="mini" data-code="TURM" data-mrp="396" data-g="540">
+                <img src="/assets/home/thumb-TURM.webp" alt="" width="56" height="56" loading="lazy" decoding="async" />
+                <div class="mini-txt">
+                  <p class="mini-name"><a href="/sat/turmeric-powder/">ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ</a></p>
+                  <p class="mini-te"><span lang="te">పసుపు</span> · ᱯᱟᱥᱩᱯᱩ · 540 g</p>
+                  <p class="mini-price" data-price translate="no"><b><span class="inr">₹</span>396</b> <span class="mrp-l">M.R.P.</span></p>
+                </div>
+                <div class="mini-acts">
+                <a class="buy" href="/checkout/?lang=sat&amp;buy=TURM" rel="nofollow" aria-label="ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ: ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ (ᱯᱟᱥᱩᱯᱩ) 540 g">ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ</a>
+                <a class="add" href="/checkout/?lang=sat&amp;add=TURM" rel="nofollow" data-cart-add="TURM" data-added="ᱥᱮᱞᱮᱫ ᱮᱱᱟ" data-full="ᱯᱮᱨᱮᱡ ᱮᱱᱟ" aria-label="ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ (ᱯᱟᱥᱩᱯᱩ) ᱠᱟᱨᱴ ᱨᱮ ᱥᱮᱞᱮᱫ ᱢᱮ"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></a>
+              </div>
+                <p class="also">ᱱᱚᱶᱟ ᱴᱷᱟᱶ ᱠᱚ ᱨᱮ ᱦᱚᱸ ᱧᱟᱢᱚᱜᱼᱟ: <a href="https://www.amazon.in/dp/B0HPX556NS" target="_blank" rel="noopener" aria-label="Amazon.in ᱨᱮ ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ (ᱯᱟᱥᱩᱯᱩ)">Amazon</a> <span aria-hidden="true">·</span> <a href="https://www.flipkart.com/product/p/itme?pid=SCMHTAZZ8AH5S6TT" target="_blank" rel="noopener" aria-label="Flipkart ᱨᱮ ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ (ᱯᱟᱥᱩᱯᱩ)">Flipkart</a> <span aria-hidden="true">·</span> <a href="https://www.meesho.com/1acrefarms-turmeric-powder-540-g-pasupu---sun-dried-stone-ground/p/ikq3kb" target="_blank" rel="noopener" aria-label="Meesho ᱨᱮ ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ (ᱯᱟᱥᱩᱯᱩ)">Meesho</a> <span aria-hidden="true">·</span> <a href="https://www.jiomart.com/product/1acrefarms-turmeric-powder-haldi-pasupu-540-g-mwoiqn-172041259" target="_blank" rel="noopener" aria-label="JioMart ᱨᱮ ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ (ᱯᱟᱥᱩᱯᱩ)">JioMart</a></p>
+              </li>
+              <li class="mini" data-code="SANN" data-mrp="495" data-g="540">
+                <img src="/assets/home/thumb-SANN.webp" alt="" width="56" height="56" loading="lazy" decoding="async" />
+                <div class="mini-txt">
+                  <p class="mini-name"><a href="/sat/sannam-chilli-powder/">ᱥᱟᱱᱱᱟᱢ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ</a></p>
+                  <p class="mini-te"><span lang="te">సన్నం కారం</span> · ᱥᱟᱱᱱᱟᱢ ᱠᱟᱨᱟᱢ · 540 g</p>
+                  <p class="mini-price" data-price translate="no"><b><span class="inr">₹</span>495</b> <span class="mrp-l">M.R.P.</span></p>
+                </div>
+                <div class="mini-acts">
+                <a class="buy" href="/checkout/?lang=sat&amp;buy=SANN" rel="nofollow" aria-label="ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ: ᱥᱟᱱᱱᱟᱢ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ (ᱥᱟᱱᱱᱟᱢ ᱠᱟᱨᱟᱢ) 540 g">ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ</a>
+                <a class="add" href="/checkout/?lang=sat&amp;add=SANN" rel="nofollow" data-cart-add="SANN" data-added="ᱥᱮᱞᱮᱫ ᱮᱱᱟ" data-full="ᱯᱮᱨᱮᱡ ᱮᱱᱟ" aria-label="ᱥᱟᱱᱱᱟᱢ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ (ᱥᱟᱱᱱᱟᱢ ᱠᱟᱨᱟᱢ) ᱠᱟᱨᱴ ᱨᱮ ᱥᱮᱞᱮᱫ ᱢᱮ"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></a>
+              </div>
+                <p class="also">ᱱᱚᱶᱟ ᱴᱷᱟᱶ ᱠᱚ ᱨᱮ ᱦᱚᱸ ᱧᱟᱢᱚᱜᱼᱟ: <a href="https://www.amazon.in/dp/B0HPY66QPX" target="_blank" rel="noopener" aria-label="Amazon.in ᱨᱮ ᱥᱟᱱᱱᱟᱢ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ (ᱥᱟᱱᱱᱟᱢ ᱠᱟᱨᱟᱢ)">Amazon</a> <span aria-hidden="true">·</span> <a href="https://www.flipkart.com/product/p/itme?pid=SCMHTAZY65H9MCDV" target="_blank" rel="noopener" aria-label="Flipkart ᱨᱮ ᱥᱟᱱᱱᱟᱢ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ (ᱥᱟᱱᱱᱟᱢ ᱠᱟᱨᱟᱢ)">Flipkart</a> <span aria-hidden="true">·</span> <a href="https://www.meesho.com/1acrefarms-sannam-red-chilli-powder-kaaram-540g-medium-heat/p/j6z4fp" target="_blank" rel="noopener" aria-label="Meesho ᱨᱮ ᱥᱟᱱᱱᱟᱢ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ (ᱥᱟᱱᱱᱟᱢ ᱠᱟᱨᱟᱢ)">Meesho</a> <span aria-hidden="true">·</span> <a href="https://www.jiomart.com/product/1acrefarms-sannam-red-chilli-powder-kaaram-lal-mirch-540-g-medium-heat-mwoiqo-172041261" target="_blank" rel="noopener" aria-label="JioMart ᱨᱮ ᱥᱟᱱᱱᱟᱢ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ (ᱥᱟᱱᱱᱟᱢ ᱠᱟᱨᱟᱢ)">JioMart</a></p>
+              </li>
+              <li class="mini" data-code="TEJA" data-mrp="495" data-g="540">
+                <img src="/assets/home/thumb-TEJA.webp" alt="" width="56" height="56" loading="lazy" decoding="async" />
+                <div class="mini-txt">
+                  <p class="mini-name"><a href="/sat/teja-chilli-powder/">ᱛᱮᱡᱟ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ</a></p>
+                  <p class="mini-te"><span lang="te">తేజ కారం</span> · ᱛᱮᱡᱟ ᱠᱟᱨᱟᱢ · 540 g</p>
+                  <p class="mini-price" data-price translate="no"><b><span class="inr">₹</span>495</b> <span class="mrp-l">M.R.P.</span></p>
+                </div>
+                <div class="mini-acts">
+                <a class="buy" href="/checkout/?lang=sat&amp;buy=TEJA" rel="nofollow" aria-label="ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ: ᱛᱮᱡᱟ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ (ᱛᱮᱡᱟ ᱠᱟᱨᱟᱢ) 540 g">ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ</a>
+                <a class="add" href="/checkout/?lang=sat&amp;add=TEJA" rel="nofollow" data-cart-add="TEJA" data-added="ᱥᱮᱞᱮᱫ ᱮᱱᱟ" data-full="ᱯᱮᱨᱮᱡ ᱮᱱᱟ" aria-label="ᱛᱮᱡᱟ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ (ᱛᱮᱡᱟ ᱠᱟᱨᱟᱢ) ᱠᱟᱨᱴ ᱨᱮ ᱥᱮᱞᱮᱫ ᱢᱮ"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></a>
+              </div>
+                <p class="also">ᱱᱚᱶᱟ ᱴᱷᱟᱶ ᱠᱚ ᱨᱮ ᱦᱚᱸ ᱧᱟᱢᱚᱜᱼᱟ: <a href="https://www.amazon.in/dp/B0HPXYLWDC" target="_blank" rel="noopener" aria-label="Amazon.in ᱨᱮ ᱛᱮᱡᱟ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ (ᱛᱮᱡᱟ ᱠᱟᱨᱟᱢ)">Amazon</a> <span aria-hidden="true">·</span> <a href="https://www.flipkart.com/product/p/itme?pid=SCMHTBYFAHWPPYPG" target="_blank" rel="noopener" aria-label="Flipkart ᱨᱮ ᱛᱮᱡᱟ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ (ᱛᱮᱡᱟ ᱠᱟᱨᱟᱢ)">Flipkart</a> <span aria-hidden="true">·</span> <a href="https://www.meesho.com/1acrefarms-teja-red-chilli-powder-kaaram-540g-extra-hot/p/j6z4fq" target="_blank" rel="noopener" aria-label="Meesho ᱨᱮ ᱛᱮᱡᱟ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ (ᱛᱮᱡᱟ ᱠᱟᱨᱟᱢ)">Meesho</a> <span aria-hidden="true">·</span> <a href="https://www.jiomart.com/product/1acrefarms-teja-red-chilli-powder-kaaram-lal-mirch-540-g-extra-hot-mwohos-172041197" target="_blank" rel="noopener" aria-label="JioMart ᱨᱮ ᱛᱮᱡᱟ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ (ᱛᱮᱡᱟ ᱠᱟᱨᱟᱢ)">JioMart</a></p>
+              </li>
+              </ul>
+            </div>
+          </article>
+          <article class="ch" id="ch-hills" data-place="hills" aria-labelledby="ch-hills-h">
+            <div class="vid" data-clips="hillhills">
+              <picture><source media="(min-width: 760px)" srcset="/assets/home/p-hillhills-land.webp" width="1280" height="720" /><img class="poster" src="/assets/home/p-hillhills-port.webp" alt="ᱦᱟᱹᱨᱭᱟᱹᱲ ᱵᱩᱨᱩ ᱟᱨ ᱠᱷᱮᱛ ᱪᱮᱛᱟᱱ ᱨᱮ ᱥᱮᱛᱟᱜ ᱨᱮᱭᱟᱜ ᱨᱤᱢᱤᱞ" width="720" height="1280" loading="lazy" decoding="async" /></picture>
+              <video muted playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+            </div>
+            <svg class="minimap" viewBox="0 0 420 360" aria-hidden="true" focusable="false"><use href="#ap-shape" class="mm-land"/><g class="mm-dots"><circle cx="314.0" cy="50.6" r="15"/><circle cx="256.1" cy="88.4" r="15"/></g><g class="mm-pin"><rect x="168.0" y="154.9" width="9" height="9" rx="1.5" transform="rotate(45 172.5 159.4)"/></g></svg>
+            <div class="ch-copy">
+              <p class="ch-place"><span class="ch-n">02</span> ᱟᱨᱟᱠᱩ ᱟᱨ ᱢᱟᱨᱮᱰᱩᱢᱤᱞᱞᱤ ᱵᱩᱨᱩ ᱠᱚ</p>
+              <h3 class="ch-super" id="ch-hills-h"><span>ᱥᱟᱥᱟᱝ</span> <span>ᱵᱩᱨᱩ ᱠᱚ ᱠᱷᱚᱱ᱾</span></h3>
+              <p class="ch-fact">ᱠᱚᱱᱰᱟ ᱯᱟᱥᱩᱯᱩ ᱤᱥᱴᱟᱨᱱ ᱜᱷᱟᱴ ᱨᱮᱭᱟᱜ ᱟᱨᱟᱠᱩ ᱟᱨ ᱢᱟᱨᱮᱰᱩᱢᱤᱞᱞᱤ ᱵᱩᱨᱩ ᱠᱚ ᱠᱷᱚᱱ ᱦᱮᱡᱚᱜᱼᱟ: ᱥᱟᱵᱩᱛ ᱵᱩᱨᱩ ᱥᱟᱥᱟᱝ ᱨᱮᱦᱮᱫ, ᱵᱟᱨᱤᱠ ᱦᱚᱞᱚᱝ ᱦᱟᱹᱵᱤᱡ ᱯᱤᱥᱟᱣ ᱟᱠᱟᱱ᱾</p>
+              <ul class="minis" role="list">
+              <li class="mini" data-code="KPAS" data-mrp="495" data-g="540">
+                <img src="/assets/home/thumb-KPAS.webp" alt="" width="56" height="56" loading="lazy" decoding="async" />
+                <div class="mini-txt">
+                  <p class="mini-name"><a href="/sat/hill-turmeric-powder/">ᱵᱩᱨᱩ ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ</a></p>
+                  <p class="mini-te"><span lang="te">కొండ పసుపు</span> · ᱠᱚᱱᱰᱟ ᱯᱟᱥᱩᱯᱩ · 540 g</p>
+                  <p class="mini-price" data-price translate="no"><b><span class="inr">₹</span>495</b> <span class="mrp-l">M.R.P.</span></p>
+                </div>
+                <div class="mini-acts">
+                <a class="buy" href="/checkout/?lang=sat&amp;buy=KPAS" rel="nofollow" aria-label="ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ: ᱵᱩᱨᱩ ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ (ᱠᱚᱱᱰᱟ ᱯᱟᱥᱩᱯᱩ) 540 g">ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ</a>
+                <a class="add" href="/checkout/?lang=sat&amp;add=KPAS" rel="nofollow" data-cart-add="KPAS" data-added="ᱥᱮᱞᱮᱫ ᱮᱱᱟ" data-full="ᱯᱮᱨᱮᱡ ᱮᱱᱟ" aria-label="ᱵᱩᱨᱩ ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ (ᱠᱚᱱᱰᱟ ᱯᱟᱥᱩᱯᱩ) ᱠᱟᱨᱴ ᱨᱮ ᱥᱮᱞᱮᱫ ᱢᱮ"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></a>
+              </div>
+                <p class="also">ᱱᱚᱶᱟ ᱴᱷᱟᱶ ᱠᱚ ᱨᱮ ᱦᱚᱸ ᱧᱟᱢᱚᱜᱼᱟ: <a href="https://www.amazon.in/dp/B0HPWYG3KW" target="_blank" rel="noopener" aria-label="Amazon.in ᱨᱮ ᱵᱩᱨᱩ ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ (ᱠᱚᱱᱰᱟ ᱯᱟᱥᱩᱯᱩ)">Amazon</a> <span aria-hidden="true">·</span> <a href="https://www.flipkart.com/product/p/itme?pid=SCMHTAZT4JV3MY3W" target="_blank" rel="noopener" aria-label="Flipkart ᱨᱮ ᱵᱩᱨᱩ ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ (ᱠᱚᱱᱰᱟ ᱯᱟᱥᱩᱯᱩ)">Flipkart</a> <span aria-hidden="true">·</span> <a href="https://www.meesho.com/1acrefarms-hill-turmeric-powder-540-g-konda-pasupu---araku--maredumilli/p/ikq3kc" target="_blank" rel="noopener" aria-label="Meesho ᱨᱮ ᱵᱩᱨᱩ ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ (ᱠᱚᱱᱰᱟ ᱯᱟᱥᱩᱯᱩ)">Meesho</a> <span aria-hidden="true">·</span> <a href="https://www.jiomart.com/product/1acrefarms-araku-hill-turmeric-powder-konda-pasupu-haldi-540-g-mwncxv-171838526" target="_blank" rel="noopener" aria-label="JioMart ᱨᱮ ᱵᱩᱨᱩ ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ (ᱠᱚᱱᱰᱟ ᱯᱟᱥᱩᱯᱩ)">JioMart</a></p>
+              </li>
+              </ul>
+            </div>
+          </article>
+          <article class="ch" id="ch-cane" data-place="cane" aria-labelledby="ch-cane-h">
+            <div class="vid" data-clips="jaggerydark">
+              <picture><source media="(min-width: 760px)" srcset="/assets/home/p-jaggerydark-land.webp" width="1280" height="720" /><img class="poster" src="/assets/home/p-jaggerydark-port.webp" alt="ᱠᱟᱴ ᱯᱟᱴᱟ ᱪᱮᱛᱟᱱ ᱨᱮ ᱜᱟᱲᱦᱟ ᱟᱨᱟᱜ-ᱵᱷᱩᱨᱩ ᱨᱚᱝ ᱟᱸᱠ ᱜᱩᱲ ᱨᱮᱭᱟᱜ ᱰᱟᱞᱟ ᱠᱚ" width="720" height="1280" loading="lazy" decoding="async" /></picture>
+              <video muted playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+            </div>
+            <svg class="minimap" viewBox="0 0 420 360" aria-hidden="true" focusable="false"><use href="#ap-shape" class="mm-land"/><g class="mm-dots"><circle cx="125.1" cy="316.3" r="15"/><circle cx="320.4" cy="83.7" r="15"/></g><g class="mm-pin"><rect x="168.0" y="154.9" width="9" height="9" rx="1.5" transform="rotate(45 172.5 159.4)"/></g></svg>
+            <div class="ch-copy">
+              <p class="ch-place"><span class="ch-n">03</span> ᱪᱤᱛᱛᱩᱨ ᱟᱨ ᱟᱱᱟᱠᱟᱯᱟᱞᱞᱤ</p>
+              <h3 class="ch-super" id="ch-cane-h"><span>ᱞᱟᱦᱟᱭ ᱛᱮ ᱚᱥᱚᱝ ᱟᱠᱟᱱ,</span> <span>ᱠᱷᱩᱞᱟᱹ ᱠᱟᱲᱟᱦᱤ ᱨᱮ᱾</span></h3>
+              <p class="ch-fact">ᱪᱤᱛᱛᱩᱨ ᱟᱨ ᱟᱱᱟᱠᱟᱯᱟᱞᱞᱤ ᱨᱮᱭᱟᱜ ᱟᱸᱠ ᱪᱟᱥ ᱚᱱᱪᱚᱞ ᱠᱷᱚᱱ ᱪᱮᱨᱩᱠᱩ ᱵᱮᱞᱞᱟᱢ᱾ ᱟᱸᱠ ᱨᱟᱥᱟ ᱠᱷᱩᱞᱟᱹ ᱠᱟᱲᱟᱦᱤ ᱨᱮ ᱚᱥᱚᱝ ᱠᱟᱛᱮ ᱠᱚᱢᱚᱜᱼᱟ, ᱡᱟᱦᱟᱸ ᱦᱟᱹᱵᱤᱡ ᱦᱮᱸᱫᱮ ᱨᱚᱝ ᱦᱩᱭ ᱠᱟᱛᱮ ᱠᱮᱴᱮᱡ ᱦᱩᱭᱩᱜ᱾</p>
+              <ul class="minis" role="list">
+              <li class="mini" data-code="CBEL" data-mrp="234" data-g="540">
+                <img src="/assets/home/thumb-CBEL.webp" alt="" width="56" height="56" loading="lazy" decoding="async" />
+                <div class="mini-txt">
+                  <p class="mini-name"><a href="/sat/cane-jaggery/">ᱟᱸᱠ ᱜᱩᱲ</a></p>
+                  <p class="mini-te"><span lang="te">చెరుకు బెల్లం</span> · ᱪᱮᱨᱩᱠᱩ ᱵᱮᱞᱞᱟᱢ · 540 g</p>
+                  <p class="mini-price" data-price translate="no"><b><span class="inr">₹</span>234</b> <span class="mrp-l">M.R.P.</span></p>
+                </div>
+                <div class="mini-acts">
+                <a class="buy" href="/checkout/?lang=sat&amp;buy=CBEL" rel="nofollow" aria-label="ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ: ᱟᱸᱠ ᱜᱩᱲ (ᱪᱮᱨᱩᱠᱩ ᱵᱮᱞᱞᱟᱢ) 540 g">ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ</a>
+                <a class="add" href="/checkout/?lang=sat&amp;add=CBEL" rel="nofollow" data-cart-add="CBEL" data-added="ᱥᱮᱞᱮᱫ ᱮᱱᱟ" data-full="ᱯᱮᱨᱮᱡ ᱮᱱᱟ" aria-label="ᱟᱸᱠ ᱜᱩᱲ (ᱪᱮᱨᱩᱠᱩ ᱵᱮᱞᱞᱟᱢ) ᱠᱟᱨᱴ ᱨᱮ ᱥᱮᱞᱮᱫ ᱢᱮ"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></a>
+              </div>
+                <p class="also">ᱱᱚᱶᱟ ᱴᱷᱟᱶ ᱠᱚ ᱨᱮ ᱦᱚᱸ ᱧᱟᱢᱚᱜᱼᱟ: <a href="https://www.amazon.in/dp/B0HPXK9M5X" target="_blank" rel="noopener" aria-label="Amazon.in ᱨᱮ ᱟᱸᱠ ᱜᱩᱲ (ᱪᱮᱨᱩᱠᱩ ᱵᱮᱞᱞᱟᱢ)">Amazon</a> <span aria-hidden="true">·</span> <a href="https://www.flipkart.com/product/p/itme?pid=JGRHTBYFGVDFCNH9" target="_blank" rel="noopener" aria-label="Flipkart ᱨᱮ ᱟᱸᱠ ᱜᱩᱲ (ᱪᱮᱨᱩᱠᱩ ᱵᱮᱞᱞᱟᱢ)">Flipkart</a> <span aria-hidden="true">·</span> <a href="https://www.meesho.com/1acrefarms-cane-jaggery-pack-of-2-x-540-g-cheruku-bellam-pieces-anakapalli-chittoor/p/itcmm6" target="_blank" rel="noopener" aria-label="Meesho ᱨᱮ ᱟᱸᱠ ᱜᱩᱲ (ᱪᱮᱨᱩᱠᱩ ᱵᱮᱞᱞᱟᱢ)">Meesho</a> <span aria-hidden="true">·</span> <a href="https://www.jiomart.com/product/1acrefarms-cane-jaggery-cheruku-bellam-gud-540-g-mwq7ue-172355013" target="_blank" rel="noopener" aria-label="JioMart ᱨᱮ ᱟᱸᱠ ᱜᱩᱲ (ᱪᱮᱨᱩᱠᱩ ᱵᱮᱞᱞᱟᱢ)">JioMart</a></p>
+              </li>
+              </ul>
+            </div>
+          </article>
+          <article class="ch" id="ch-delta" data-place="delta" aria-labelledby="ch-delta-h">
+            <div class="vid" data-clips="palmyra,palmyrasun">
+              <picture><source media="(min-width: 760px)" srcset="/assets/home/p-palmyra-land.webp" width="1280" height="720" /><img class="poster" src="/assets/home/p-palmyra-port.webp" alt="ᱥᱮᱛᱟᱜ ᱵᱮᱲᱟ ᱟᱛᱳ ᱨᱮᱭᱟᱜ ᱯᱩᱠᱷᱨᱤ ᱨᱮ ᱛᱟᱞᱮ ᱫᱟᱨᱮ ᱠᱚ ᱨᱮᱭᱟᱜ ᱪᱷᱟᱭᱟ" width="720" height="1280" loading="lazy" decoding="async" /></picture>
+              <video muted playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+            </div>
+            <svg class="minimap" viewBox="0 0 420 360" aria-hidden="true" focusable="false"><use href="#ap-shape" class="mm-land"/><g class="mm-dots"><circle cx="270.4" cy="141.5" r="15"/><circle cx="246.1" cy="143.5" r="15"/></g><g class="mm-pin"><rect x="168.0" y="154.9" width="9" height="9" rx="1.5" transform="rotate(45 172.5 159.4)"/></g></svg>
+            <div class="ch-copy">
+              <p class="ch-place"><span class="ch-n">04</span> ᱜᱳᱫᱟᱵᱚᱨᱤ ᱰᱮᱞᱴᱟ</p>
+              <h3 class="ch-super" id="ch-delta-h"><span>ᱪᱮᱫ ᱠᱷᱚᱱ ᱵᱮᱱᱟᱣ</span> <span>ᱛᱟᱞᱮ ᱨᱟᱥᱟ ᱠᱷᱚᱱ᱾</span></h3>
+              <p class="ch-fact">ᱛᱟᱴᱤ ᱵᱮᱞᱞᱟᱢ ᱫᱚ ᱛᱟᱞᱮ ᱫᱟᱨᱮ ᱨᱮᱭᱟᱜ ᱨᱟᱥᱟ ᱛᱮ ᱵᱮᱱᱟᱣᱚᱜᱼᱟ, ᱡᱟᱦᱟᱸ ᱫᱚ ᱜᱳᱫᱟᱵᱚᱨᱤ ᱰᱮᱞᱴᱟ ᱨᱮᱭᱟᱜ ᱯᱚᱱᱠᱷᱟ ᱞᱮᱠᱟᱱ ᱥᱟᱠᱟᱢ ᱟᱱ ᱩᱥᱩᱞ ᱫᱟᱨᱮ ᱠᱟᱱᱟ᱾</p>
+              <ul class="minis" role="list">
+              <li class="mini" data-code="TBEL" data-mrp="495" data-g="540">
+                <img src="/assets/home/thumb-TBEL.webp" alt="" width="56" height="56" loading="lazy" decoding="async" />
+                <div class="mini-txt">
+                  <p class="mini-name"><a href="/sat/palm-jaggery/">ᱛᱟᱞᱮ ᱜᱩᱲ</a></p>
+                  <p class="mini-te"><span lang="te">తాటి బెల్లం</span> · ᱛᱟᱴᱤ ᱵᱮᱞᱞᱟᱢ · 540 g</p>
+                  <p class="mini-price" data-price translate="no"><b><span class="inr">₹</span>495</b> <span class="mrp-l">M.R.P.</span></p>
+                </div>
+                <div class="mini-acts">
+                <a class="buy" href="/checkout/?lang=sat&amp;buy=TBEL" rel="nofollow" aria-label="ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ: ᱛᱟᱞᱮ ᱜᱩᱲ (ᱛᱟᱴᱤ ᱵᱮᱞᱞᱟᱢ) 540 g">ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ</a>
+                <a class="add" href="/checkout/?lang=sat&amp;add=TBEL" rel="nofollow" data-cart-add="TBEL" data-added="ᱥᱮᱞᱮᱫ ᱮᱱᱟ" data-full="ᱯᱮᱨᱮᱡ ᱮᱱᱟ" aria-label="ᱛᱟᱞᱮ ᱜᱩᱲ (ᱛᱟᱴᱤ ᱵᱮᱞᱞᱟᱢ) ᱠᱟᱨᱴ ᱨᱮ ᱥᱮᱞᱮᱫ ᱢᱮ"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></a>
+              </div>
+                <p class="also">ᱱᱚᱶᱟ ᱴᱷᱟᱶ ᱠᱚ ᱨᱮ ᱦᱚᱸ ᱧᱟᱢᱚᱜᱼᱟ: <a href="https://www.amazon.in/dp/B0HPX8DXT8" target="_blank" rel="noopener" aria-label="Amazon.in ᱨᱮ ᱛᱟᱞᱮ ᱜᱩᱲ (ᱛᱟᱴᱤ ᱵᱮᱞᱞᱟᱢ)">Amazon</a> <span aria-hidden="true">·</span> <a href="https://www.flipkart.com/product/p/itme?pid=JGRHTBYAHRQU6QZZ" target="_blank" rel="noopener" aria-label="Flipkart ᱨᱮ ᱛᱟᱞᱮ ᱜᱩᱲ (ᱛᱟᱴᱤ ᱵᱮᱞᱞᱟᱢ)">Flipkart</a> <span aria-hidden="true">·</span> <a href="https://www.meesho.com/1acrefarms-palm-jaggery-540-g-thati-bellam---palmyra-godavari-delta/p/ikq54z" target="_blank" rel="noopener" aria-label="Meesho ᱨᱮ ᱛᱟᱞᱮ ᱜᱩᱲ (ᱛᱟᱴᱤ ᱵᱮᱞᱞᱟᱢ)">Meesho</a> <span aria-hidden="true">·</span> <a href="https://www.jiomart.com/product/1acrefarms-palm-jaggery-palmyra-thati-bellam-karupatti-540-g-mwq5ph-172354856" target="_blank" rel="noopener" aria-label="JioMart ᱨᱮ ᱛᱟᱞᱮ ᱜᱩᱲ (ᱛᱟᱴᱤ ᱵᱮᱞᱞᱟᱢ)">JioMart</a></p>
+              </li>
+              </ul>
+            </div>
+          </article>
+          <article class="ch" id="ch-coast" data-place="coast" aria-labelledby="ch-coast-h">
+            <div class="vid" data-clips="cashew,cashewraw">
+              <picture><source media="(min-width: 760px)" srcset="/assets/home/p-cashew-land.webp" width="1280" height="720" /><img class="poster" src="/assets/home/p-cashew-port.webp" alt="ᱞᱟᱦᱟᱭ ᱛᱮ ᱧᱩᱨᱩᱜ ᱠᱟᱱ ᱥᱟᱵᱩᱛ ᱠᱟᱡᱩ ᱵᱟᱫᱟᱢ" width="720" height="1280" loading="lazy" decoding="async" /></picture>
+              <video muted playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+            </div>
+            <svg class="minimap" viewBox="0 0 420 360" aria-hidden="true" focusable="false"><use href="#ap-shape" class="mm-land"/><g class="mm-dots"><circle cx="187.7" cy="180.8" r="15"/><circle cx="193.4" cy="176.5" r="15"/><circle cx="331.1" cy="83.9" r="15"/></g><g class="mm-pin"><rect x="168.0" y="154.9" width="9" height="9" rx="1.5" transform="rotate(45 172.5 159.4)"/></g></svg>
+            <div class="ch-copy">
+              <p class="ch-place"><span class="ch-n">05</span> ᱪᱤᱨᱟᱞᱟ, ᱵᱟᱯᱟᱴᱞᱟ ᱟᱨ ᱵᱤᱥᱟᱠᱷᱟᱯᱟᱴᱱᱟᱢ ᱥᱟᱢᱩᱫ ᱫᱷᱟᱨᱮ</p>
+              <h3 class="ch-super" id="ch-coast-h"><span>ᱥᱟᱵᱩᱛ ᱠᱟᱡᱩ ᱵᱟᱫᱟᱢ</span> <span>ᱥᱟᱢᱩᱫ ᱫᱷᱟᱨᱮ ᱠᱷᱚᱱ᱾</span></h3>
+              <p class="ch-fact">ᱟᱱᱫᱷᱨᱚ ᱥᱟᱢᱩᱫ ᱫᱷᱟᱨᱮ ᱨᱮᱭᱟᱜ ᱠᱟᱡᱩ ᱪᱟᱥ ᱚᱱᱪᱚᱞ ᱠᱷᱚᱱ ᱡᱤᱰᱤᱯᱟᱯᱯᱩ᱾ ᱥᱟᱵᱩᱛ ᱠᱟᱡᱩ ᱵᱟᱫᱟᱢ, ᱥᱟᱫᱟ ᱟᱨ ᱵᱩᱞᱩᱝ ᱵᱟᱹᱱᱩᱜ᱾</p>
+              <ul class="minis" role="list">
+              <li class="mini" data-code="CASH" data-mrp="891" data-g="540">
+                <img src="/assets/home/thumb-CASH.webp" alt="" width="56" height="56" loading="lazy" decoding="async" />
+                <div class="mini-txt">
+                  <p class="mini-name"><a href="/sat/cashew-kernels/">ᱠᱟᱡᱩ ᱵᱟᱫᱟᱢ</a></p>
+                  <p class="mini-te"><span lang="te">జీడిపప్పు</span> · ᱡᱤᱰᱤᱯᱟᱯᱯᱩ · 540 g</p>
+                  <p class="mini-price" data-price translate="no"><b><span class="inr">₹</span>891</b> <span class="mrp-l">M.R.P.</span></p>
+                </div>
+                <div class="mini-acts">
+                <a class="buy" href="/checkout/?lang=sat&amp;buy=CASH" rel="nofollow" aria-label="ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ: ᱠᱟᱡᱩ ᱵᱟᱫᱟᱢ (ᱡᱤᱰᱤᱯᱟᱯᱯᱩ) 540 g">ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ</a>
+                <a class="add" href="/checkout/?lang=sat&amp;add=CASH" rel="nofollow" data-cart-add="CASH" data-added="ᱥᱮᱞᱮᱫ ᱮᱱᱟ" data-full="ᱯᱮᱨᱮᱡ ᱮᱱᱟ" aria-label="ᱠᱟᱡᱩ ᱵᱟᱫᱟᱢ (ᱡᱤᱰᱤᱯᱟᱯᱯᱩ) ᱠᱟᱨᱴ ᱨᱮ ᱥᱮᱞᱮᱫ ᱢᱮ"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></a>
+              </div>
+                <p class="also">ᱱᱚᱶᱟ ᱴᱷᱟᱶ ᱠᱚ ᱨᱮ ᱦᱚᱸ ᱧᱟᱢᱚᱜᱼᱟ: <a href="https://www.amazon.in/dp/B0HPY39Q6V" target="_blank" rel="noopener" aria-label="Amazon.in ᱨᱮ ᱠᱟᱡᱩ ᱵᱟᱫᱟᱢ (ᱡᱤᱰᱤᱯᱟᱯᱯᱩ)">Amazon</a> <span aria-hidden="true">·</span> <a href="https://www.flipkart.com/product/p/itme?pid=NDFHTAZGCQCNYDK8" target="_blank" rel="noopener" aria-label="Flipkart ᱨᱮ ᱠᱟᱡᱩ ᱵᱟᱫᱟᱢ (ᱡᱤᱰᱤᱯᱟᱯᱯᱩ)">Flipkart</a> <span aria-hidden="true">·</span> <a href="https://www.meesho.com/1acrefarms-cashew-nuts-kaju-jeedipappu-540g-whole-kernels-unsalted/p/j70kyi" target="_blank" rel="noopener" aria-label="Meesho ᱨᱮ ᱠᱟᱡᱩ ᱵᱟᱫᱟᱢ (ᱡᱤᱰᱤᱯᱟᱯᱯᱩ)">Meesho</a> <span aria-hidden="true">·</span> <a href="https://www.jiomart.com/product/1acrefarms-cashew-nuts-kaju-jeedipappu-540-g-whole-kernels-unsalted-mwncy3-171838533" target="_blank" rel="noopener" aria-label="JioMart ᱨᱮ ᱠᱟᱡᱩ ᱵᱟᱫᱟᱢ (ᱡᱤᱰᱤᱯᱟᱯᱯᱩ)">JioMart</a></p>
+              </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="kitchen" id="kitchen" aria-labelledby="kitchen-h">
+      <div class="kitchen-in">
+        <figure class="kitchen-hero">
+          <picture><source media="(min-width: 760px)" srcset="/assets/home/ammamma-fire-land.webp" width="1620" height="1080" /><img src="/assets/home/ammamma-fire-port.webp" alt="ᱥᱴᱤᱞ ᱦᱟᱸᱰᱤ ᱞᱟᱛᱟᱨ ᱨᱮᱭᱟᱜ ᱦᱟᱥᱟ ᱪᱩᱞᱦᱟ ᱨᱮ ᱥᱟᱱ ᱮᱢ ᱠᱟᱱ ᱛᱤ, ᱮᱠᱮᱞ ᱥᱮᱸᱜᱮᱞ ᱨᱮᱭᱟᱜ ᱢᱟᱨᱥᱟᱞ ᱛᱮ ᱧᱮᱞᱚᱜ ᱠᱟᱱ" width="1200" height="960" loading="lazy" decoding="async" /></picture>
+          <span class="kh-fire" aria-hidden="true"></span>
+        </figure>
+        <div class="kitchen-copy">
+          <h2 class="kicker" id="kitchen-h">ᱟᱢᱢᱟᱢᱢᱟ ᱨᱮᱭᱟᱜ ᱡᱚᱢᱟᱜ ᱵᱮᱱᱟᱣ ᱚᱲᱟᱜ <span aria-hidden="true">·</span> <span lang="te">అమ్మమ్మ వంటిల్లు</span></h2>
+          <p class="kitchen-lines">
+            <span>ᱥᱮᱛᱟᱜ ᱞᱟᱦᱟ ᱨᱮ ᱥᱮᱸᱜᱮᱞ ᱡᱚᱞ ᱟᱠᱟᱱ ᱠᱟᱴᱴᱮᱞᱟ ᱯᱚᱭᱭᱤ᱾</span>
+            <span>ᱛᱟᱠ ᱨᱮ ᱢᱮᱱᱟᱜ ᱥᱴᱤᱞ ᱰᱟᱵᱵᱟ᱾</span>
+            <span>ᱯᱟᱯᱯᱩ ᱨᱮ ᱢᱤᱫ ᱪᱤᱢᱴᱤ ᱯᱟᱥᱩᱯᱩ᱾</span>
+            <span>ᱠᱟᱭᱨᱟ ᱥᱟᱠᱟᱢ ᱨᱮ ᱵᱮᱞᱞᱟᱢ ᱯᱳᱝᱜᱟᱞᱤ᱾</span>
+            <span>ᱟᱞᱮ ᱡᱚᱢ ᱞᱟᱦᱟ ᱨᱮ ᱡᱚᱞ ᱟᱠᱟᱱ ᱫᱤᱭᱟ᱾</span>
+          </p>
+          <div class="kitchen-reels">
+            <div class="vid kr"><img class="poster" src="/assets/home/t-dabba-np1.webp" alt="ᱠᱟᱴ ᱴᱮᱵᱩᱞ ᱪᱮᱛᱟᱱ ᱨᱮ ᱢᱤᱫᱴᱟᱝ ᱥᱴᱤᱞ ᱢᱚᱥᱞᱟ ᱰᱟᱵᱵᱟ, ᱪᱮᱛᱟᱱ ᱠᱷᱚᱱ ᱧᱮᱞ ᱟᱠᱟᱱ, ᱢᱚᱥᱞᱟ ᱠᱟᱯ ᱠᱚ ᱡᱷᱤᱡ ᱟᱠᱟᱱ" width="480" height="600" loading="lazy" decoding="async" /></div>
+            <div class="vid kr" data-clips="kitchenleaf"><picture><source media="(min-width: 760px)" srcset="/assets/home/p-kitchenleaf-land.webp" width="1280" height="720" /><img class="poster" src="/assets/home/p-kitchenleaf-port.webp" alt="ᱠᱟᱭᱨᱟ ᱥᱟᱠᱟᱢ ᱨᱮ ᱮᱢ ᱟᱠᱟᱱ ᱡᱚᱢᱟᱜ" width="720" height="1280" loading="lazy" decoding="async" /></picture><video muted playsinline loop preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video></div>
+            <div class="vid kr kr-diya" data-clips="diya" data-phone-still><picture><source media="(min-width: 760px)" srcset="/assets/home/p-diya-land.webp" width="1280" height="720" /><img class="poster" src="/assets/home/p-diya-port.webp" alt="ᱡᱚᱞᱚᱜ ᱠᱟᱱ ᱦᱟᱥᱟ ᱫᱤᱭᱟ" width="720" height="1280" loading="lazy" decoding="async" /></picture><video muted playsinline loop preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video></div>
+          </div>
+          <a class="kitchen-cta" href="#recipes">ᱫᱩᱦᱲᱟᱹ ᱤᱥᱤᱱ ᱢᱮ <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cook" id="recipes" aria-labelledby="cook-h">
+      <div class="cook-head">
+        <div>
+          <p class="kicker kicker-ink">ᱡᱚᱢᱟᱜ ᱵᱮᱱᱟᱣ ᱦᱚᱨᱟ</p>
+          <h2 id="cook-h">ᱫᱩᱦᱲᱟᱹ ᱤᱥᱤᱱ ᱢᱮ᱾</h2>
+        </div>
+        <a class="more" href="/sat/recipes/">ᱡᱚᱛᱚ ᱵᱮᱱᱟᱣ ᱦᱚᱨᱟ <span aria-hidden="true">→</span></a>
+      </div>
+      <ul class="rc-rail" role="list">
+        <li class="rc"><a href="/sat/recipes/bellam-pongali/">
+          <span class="rc-k">ᱥᱟᱝᱠᱨᱟᱱᱛᱤ ᱨᱮᱭᱟᱜ ᱦᱮᱲᱮᱢ ᱡᱚᱢᱟᱜ</span>
+          <h3>ᱵᱮᱞᱞᱟᱢ ᱯᱳᱝᱜᱟᱞᱤ</h3>
+          <span class="rc-te" lang="te">బెల్లం పొంగలి</span>
+          <span class="rc-uses">ᱟᱸᱠ ᱜᱩᱲ + ᱠᱟᱡᱩ ᱵᱟᱫᱟᱢ ᱥᱟᱶ</span>
+          <span class="rc-foot"><span class="rc-packs"><img src="/assets/home/pouch-CBEL.webp" alt="" width="35" height="54" loading="lazy" decoding="async" /><img src="/assets/home/pouch-CASH.webp" alt="" width="35" height="54" loading="lazy" decoding="async" /></span><span class="rc-time">45 ᱢᱤᱱᱤᱴ</span></span>
+        </a></li>
+        <li class="rc"><a href="/sat/recipes/pasupu-annam/">
+          <span class="rc-k">ᱞᱟᱧᱪ ᱵᱟᱠᱥᱚ ᱫᱟᱠᱟ</span>
+          <h3>ᱯᱟᱥᱩᱯᱩ ᱟᱱᱱᱟᱢ</h3>
+          <span class="rc-te" lang="te">పసుపు అన్నం</span>
+          <span class="rc-uses">ᱵᱩᱨᱩ ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ + ᱠᱟᱡᱩ ᱵᱟᱫᱟᱢ ᱥᱟᱶ</span>
+          <span class="rc-foot"><span class="rc-packs"><img src="/assets/home/pouch-KPAS.webp" alt="" width="35" height="54" loading="lazy" decoding="async" /><img src="/assets/home/pouch-CASH.webp" alt="" width="35" height="54" loading="lazy" decoding="async" /></span><span class="rc-time">50 ᱢᱤᱱᱤᱴ</span></span>
+        </a></li>
+        <li class="rc"><a href="/sat/recipes/gongura-pachadi/">
+          <span class="rc-k">ᱟᱱᱫᱷᱨᱚ ᱪᱟᱴᱱᱤ</span>
+          <h3>ᱜᱳᱝᱜᱩᱨᱟ ᱯᱟᱪᱪᱟᱲᱤ</h3>
+          <span class="rc-te" lang="te">గోంగూర పచ్చడి</span>
+          <span class="rc-uses">ᱛᱮᱡᱟ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ ᱥᱟᱶ</span>
+          <span class="rc-foot"><span class="rc-packs"><img src="/assets/home/pouch-TEJA.webp" alt="" width="35" height="54" loading="lazy" decoding="async" /></span><span class="rc-time">45 ᱢᱤᱱᱤᱴ</span></span>
+        </a></li>
+        <li class="rc"><a href="/sat/recipes/tomato-pappu/">
+          <span class="rc-k">ᱡᱚᱛᱚ ᱫᱤᱱ ᱨᱮᱭᱟᱜ ᱫᱟᱞ</span>
+          <h3>ᱴᱟᱢᱟᱴᱟ ᱯᱟᱯᱯᱩ</h3>
+          <span class="rc-te" lang="te">టమాటో పప్పు</span>
+          <span class="rc-uses">ᱥᱟᱥᱟᱝ ᱦᱚᱞᱚᱝ + ᱥᱟᱱᱱᱟᱢ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ ᱥᱟᱶ</span>
+          <span class="rc-foot"><span class="rc-packs"><img src="/assets/home/pouch-TURM.webp" alt="" width="35" height="54" loading="lazy" decoding="async" /><img src="/assets/home/pouch-SANN.webp" alt="" width="35" height="54" loading="lazy" decoding="async" /></span><span class="rc-time">40 ᱢᱤᱱᱤᱴ</span></span>
+        </a></li>
+        <li class="rc"><a href="/sat/recipes/sunnundalu/">
+          <span class="rc-k">ᱟᱱᱫᱷᱨᱚ ᱦᱮᱲᱮᱢ ᱡᱚᱢᱟᱜ</span>
+          <h3>ᱥᱩᱱᱱᱩᱱᱰᱟᱞᱩ</h3>
+          <span class="rc-te" lang="te">సున్నుండలు</span>
+          <span class="rc-uses">ᱛᱟᱞᱮ ᱜᱩᱲ ᱥᱟᱶ</span>
+          <span class="rc-foot"><span class="rc-packs"><img src="/assets/home/pouch-TBEL.webp" alt="" width="35" height="54" loading="lazy" decoding="async" /></span><span class="rc-time">40 ᱢᱤᱱᱤᱴ</span></span>
+        </a></li>
+        <li class="rc"><a href="/sat/recipes/jeedipappu-pakodi/">
+          <span class="rc-k">ᱪᱟ ᱚᱠᱛᱚ ᱨᱮᱭᱟᱜ ᱦᱟᱞᱠᱟᱹ ᱡᱚᱢᱟᱜ</span>
+          <h3>ᱡᱤᱰᱤᱯᱟᱯᱯᱩ ᱯᱟᱠᱳᱲᱤ</h3>
+          <span class="rc-te" lang="te">జీడిపప్పు పకోడీ</span>
+          <span class="rc-uses">ᱠᱟᱡᱩ ᱵᱟᱫᱟᱢ + ᱥᱟᱱᱱᱟᱢ ᱢᱟᱨᱤᱪ ᱦᱚᱞᱚᱝ ᱥᱟᱶ</span>
+          <span class="rc-foot"><span class="rc-packs"><img src="/assets/home/pouch-CASH.webp" alt="" width="35" height="54" loading="lazy" decoding="async" /><img src="/assets/home/pouch-SANN.webp" alt="" width="35" height="54" loading="lazy" decoding="async" /></span><span class="rc-time">35 ᱢᱤᱱᱤᱴ</span></span>
+        </a></li>
+      </ul>
+    </section>
+
+    <section class="plain" id="facts" aria-labelledby="plain-h">
+      <div class="plain-in">
+        <p class="kicker kicker-ink">ᱟᱢ ᱚᱠᱟᱭ ᱴᱷᱮᱱ ᱠᱷᱚᱱ ᱠᱤᱨᱤᱧ ᱮᱫᱟᱢ</p>
+        <h2 id="plain-h">ᱥᱟᱯᱷᱟ ᱠᱟᱛᱷᱟ᱾</h2>
+        <ul class="plain-grid" role="list">
+          <li><img class="pf-logo" src="/assets/fssai-logo.svg" alt="FSSAI ᱞᱚᱜᱚ" width="56" height="28" loading="lazy" /><h3>FSSAI ᱞᱟᱭᱤᱥᱮᱱᱥ ᱯᱟᱣ ᱟᱠᱟᱱ</h3><p>Lic. No. 10126999000699</p></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l2-6h14l2 6"/><path d="M4 10v10h16V10"/><path d="M3 10h18"/><path d="M10 20v-5h4v5"/></svg><h3>ᱱᱟᱨᱟᱥᱟᱨᱟᱣᱯᱮᱴ ᱨᱮ ᱯᱮᱠ ᱟᱠᱟᱱ</h3><p>ᱫᱚᱠᱟᱱ 7, ᱯᱚᱱᱱᱟᱯᱟᱴᱤᱥ ᱦᱟᱭ ᱥᱴᱨᱤᱴ, ᱱᱟᱨᱟᱥᱟᱨᱟᱣᱯᱮᱴ᱾ ᱚᱛᱮ–ᱧᱩᱦᱩᱢ, ᱥᱮᱛᱟᱜ 9–ᱟᱭᱩᱵ 7 ᱦᱟᱹᱵᱤᱡ ᱦᱮᱡ ᱠᱟᱛᱮ ᱧᱮᱞ ᱢᱮ᱾</p></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17" cy="17.5" r="1.6"/></svg><h3>ᱵᱤᱱᱟᱹ ᱜᱚᱱᱚᱝ ᱰᱮᱞᱤᱵᱷᱟᱨᱤ</h3><p>ᱵᱷᱟᱨᱚᱛ ᱨᱮᱭᱟᱜ ᱡᱟᱦᱟᱸᱱ ᱴᱷᱟᱶ ᱨᱮ, ᱡᱚᱛᱚ ᱚᱨᱰᱟᱨ ᱨᱮ᱾</p></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 12.5 4H20v7.5L11.5 20z"/><circle cx="16" cy="8" r="1.4"/></svg><h3>MRP ᱠᱷᱚᱱ ᱡᱚᱠᱷᱚᱱ ᱦᱚᱸ ᱵᱟᱹᱲᱛᱤ ᱵᱟᱝ</h3><p>ᱯᱮᱠ ᱨᱮ ᱪᱷᱟᱯᱟ ᱟᱠᱟᱱ MRP ᱨᱮ GST ᱥᱮᱞᱮᱫ ᱢᱮᱱᱟᱜᱼᱟ᱾ ᱟᱢ ᱡᱚᱠᱷᱚᱱ ᱦᱚᱸ ᱵᱟᱹᱲᱛᱤ ᱵᱟᱝ ᱮᱢᱟ᱾</p></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.4"/></svg><h3>Razorpay ᱛᱮ ᱨᱩᱠᱷᱤᱭᱟᱹ ᱪᱮᱠᱟᱣᱴ</h3><p>UPI, ᱰᱮᱵᱤᱴ ᱥᱮ ᱠᱨᱮᱰᱤᱴ ᱠᱟᱨᱰ, ᱱᱮᱴ ᱵᱮᱝᱠᱤᱝ ᱥᱮ ᱣᱟᱞᱮᱴ᱾</p></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16l-1.5 12.5a1.5 1.5 0 0 1-1.5 1.5H7a1.5 1.5 0 0 1-1.5-1.5z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><h3>ᱚᱱᱞᱟᱭᱤᱱ ᱵᱟᱡᱟᱨ ᱨᱮ ᱦᱚᱸ</h3><p><a href="https://www.amazon.in/stores/page/50DF04FC-8BF5-4F2F-97C2-371C2DEB0A29" target="_blank" rel="noopener">Amazon.in ᱨᱮ ᱟᱞᱮᱭᱟᱜ ᱫᱚᱠᱟᱱ</a>, Flipkart, Meesho ᱟᱨ JioMart᱾</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="faq" id="faq" aria-labelledby="faq-h">
+      <div class="faq-in">
+        <div class="faq-head">
+          <p class="kicker kicker-ink">ᱰᱮᱞᱤᱵᱷᱟᱨᱤ ᱟᱨ ᱴᱟᱠᱟ ᱮᱢ</p>
+          <h2 id="faq-h">ᱚᱨᱰᱟᱨ ᱞᱟᱦᱟ ᱨᱮ᱾</h2>
+          <p class="faq-lede">“ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ” ᱛᱮ ᱟᱞᱮᱭᱟᱜ ᱪᱮᱠᱟᱣᱴ ᱡᱷᱤᱡᱚᱜᱼᱟ, ᱟᱨ ᱚᱱᱟ ᱯᱮᱠ ᱟᱢᱟᱜ ᱠᱟᱨᱴ ᱨᱮ ᱛᱟᱦᱮᱸᱱᱟ᱾ <span class="plus" aria-hidden="true">+</span><span class="vh">ᱯᱞᱟᱥ ᱵᱩᱛᱟᱢ</span> ᱛᱮ ᱟᱨᱦᱚᱸ ᱯᱮᱠ ᱥᱮᱞᱮᱫ ᱢᱮ ᱟᱨ ᱢᱤᱫ ᱫᱷᱟᱣ ᱜᱮ ᱴᱟᱠᱟ ᱮᱢ ᱢᱮ᱾</p>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>ᱤᱧ ᱴᱷᱮᱱ ᱛᱤᱱ ᱡᱚᱞᱫᱤ ᱥᱮᱴᱮᱨᱚᱜᱼᱟ?</summary>
+            <p>ᱟᱢ ᱴᱟᱠᱟ ᱮᱢ ᱠᱟᱛᱮ ᱦᱮᱡ ᱠᱟᱱ ᱠᱟᱹᱢᱤ ᱢᱟᱦᱟᱸ ᱨᱮ ᱟᱞᱮ ᱱᱟᱨᱟᱥᱟᱨᱟᱣᱯᱮᱴ ᱠᱷᱚᱱ ᱯᱮᱠ ᱠᱟᱛᱮ ᱞᱮ ᱠᱩᱞᱟ (ᱧᱩᱦᱩᱢ ᱫᱤᱱ ᱟᱨ ᱥᱤᱸᱜᱮ ᱫᱤᱱ ᱨᱮᱭᱟᱜ ᱚᱨᱰᱟᱨ ᱚᱛᱮ ᱫᱤᱱ ᱨᱮ ᱞᱮ ᱠᱩᱞᱟ)᱾ ᱠᱩᱞ ᱛᱟᱭᱚᱢ ᱥᱟᱫᱷᱟᱨᱚᱱ ᱛᱮ ᱟᱱᱫᱷᱨᱚ ᱯᱨᱚᱫᱮᱥ ᱟᱨ ᱛᱮᱞᱮᱝᱜᱟᱱᱟ ᱨᱮ 2–4 ᱢᱟᱦᱟᱸ, ᱵᱷᱟᱨᱚᱛ ᱨᱮᱭᱟᱜ ᱮᱴᱟᱜ ᱴᱷᱟᱶ ᱨᱮ 4–7 ᱢᱟᱦᱟᱸ, ᱟᱨ ᱩᱛᱛᱚᱨ-ᱯᱩᱨᱩᱵ, ᱡᱟᱢᱢᱩ ᱟᱨ ᱠᱟᱥᱢᱤᱨ, ᱞᱟᱫᱟᱠᱷ ᱟᱨ ᱫᱤᱯ ᱠᱚ ᱨᱮ 10 ᱢᱟᱦᱟᱸ ᱦᱟᱹᱵᱤᱡ ᱞᱟᱹᱜᱤᱫᱼᱟ᱾ ᱠᱩᱨᱤᱭᱟᱨ ᱨᱮᱭᱟᱜ ᱧᱩᱛᱩᱢ ᱟᱨ ᱴᱨᱮᱠᱤᱝ ᱞᱤᱝᱠ WhatsApp ᱥᱮ ᱤᱢᱮᱞ ᱛᱮ ᱧᱟᱢᱟᱢ᱾</p>
+          </details>
+          <details>
+            <summary>ᱰᱮᱞᱤᱵᱷᱟᱨᱤ ᱫᱚ ᱵᱤᱱᱟᱹ ᱜᱚᱱᱚᱝ ᱛᱮ ᱥᱮ?</summary>
+            <p>ᱦᱮᱸ, ᱵᱷᱟᱨᱚᱛ ᱨᱮᱭᱟᱜ ᱡᱟᱦᱟᱸᱱ ᱴᱷᱟᱶ ᱨᱮ, ᱡᱚᱛᱚ ᱚᱨᱰᱟᱨ ᱨᱮ᱾ ᱯᱮᱠ ᱨᱮ ᱪᱷᱟᱯᱟ ᱟᱠᱟᱱ MRP ᱠᱷᱚᱱ ᱟᱢ ᱡᱚᱠᱷᱚᱱ ᱦᱚᱸ ᱵᱟᱹᱲᱛᱤ ᱵᱟᱝ ᱮᱢᱟ, ᱟᱨ ᱚᱱᱟ ᱨᱮ GST ᱥᱮᱞᱮᱫ ᱢᱮᱱᱟᱜᱼᱟ᱾ ᱰᱮᱞᱤᱵᱷᱟᱨᱤ, ᱯᱮᱠᱤᱝ ᱥᱮ ᱴᱟᱠᱟ ᱮᱢ ᱨᱮᱭᱟᱜ ᱡᱟᱦᱟᱱ ᱜᱚᱱᱚᱝ ᱵᱟᱹᱱᱩᱜᱼᱟ᱾</p>
+          </details>
+          <details>
+            <summary>ᱪᱮᱫ ᱞᱮᱠᱟ ᱴᱟᱠᱟ ᱮᱢ ᱦᱩᱭᱩᱜᱼᱟ? ᱰᱮᱞᱤᱵᱷᱟᱨᱤ ᱚᱠᱛᱚ ᱨᱮ ᱱᱚᱜᱚᱫ ᱴᱟᱠᱟ ᱮᱢ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱥᱮ?</summary>
+            <p>ᱚᱱᱞᱟᱭᱤᱱ, ᱟᱞᱮᱭᱟᱜ ᱪᱮᱠᱟᱣᱴ ᱥᱟᱦᱴᱟ ᱨᱮ, Razorpay ᱦᱚᱛᱮᱛᱮ: UPI, ᱰᱮᱵᱤᱴ ᱥᱮ ᱠᱨᱮᱰᱤᱴ ᱠᱟᱨᱰ, ᱱᱮᱴ ᱵᱮᱝᱠᱤᱝ ᱥᱮ ᱣᱟᱞᱮᱴ᱾ ᱱᱚᱸᱰᱮ ᱚᱨᱰᱟᱨ ᱨᱮ ᱢᱟᱲᱟᱝ ᱜᱮ ᱴᱟᱠᱟ ᱮᱢ ᱞᱟᱹᱠᱛᱤᱭᱟ, ᱚᱱᱟᱛᱮ ᱱᱤᱛᱚᱜ ᱫᱚ ᱟᱞᱮᱭᱟᱜ ᱣᱮᱵᱥᱟᱭᱤᱴ ᱨᱮ ᱰᱮᱞᱤᱵᱷᱟᱨᱤ ᱚᱠᱛᱚ ᱨᱮ ᱱᱚᱜᱚᱫ ᱴᱟᱠᱟ ᱮᱢ ᱵᱟᱹᱱᱩᱜᱼᱟ᱾ ᱟᱞᱮᱭᱟᱜ ᱯᱮᱠ ᱠᱚ Amazon.in, Flipkart, Meesho ᱟᱨ JioMart ᱨᱮ ᱦᱚᱸ ᱧᱟᱢᱚᱜᱼᱟ, ᱚᱸᱰᱮ ᱚᱱᱟ ᱵᱟᱡᱟᱨ ᱨᱮᱭᱟᱜ ᱟᱡᱟᱜ ᱴᱟᱠᱟ ᱮᱢ ᱦᱚᱨᱟ ᱠᱚ ᱞᱟᱹᱜᱩ ᱦᱩᱭᱩᱜᱼᱟ᱾</p>
+          </details>
+          <details>
+            <summary>ᱡᱩᱫᱤ ᱯᱮᱠ ᱠᱷᱟᱨᱟᱯ ᱛᱮ ᱥᱮᱴᱮᱨᱚᱜ ᱠᱷᱟᱱ ᱪᱮᱫ ᱦᱩᱭᱩᱜᱼᱟ?</summary>
+            <p>WhatsApp ᱥᱮ ᱤᱢᱮᱞ ᱛᱮ ᱟᱞᱮ ᱴᱷᱮᱱ ᱪᱤᱛᱟᱹᱨ ᱥᱮ ᱵᱷᱤᱰᱤᱭᱳ ᱠᱩᱞ ᱢᱮ; ᱰᱮᱞᱤᱵᱷᱟᱨᱤ ᱛᱟᱭᱚᱢ 48 ᱜᱷᱚᱱᱴᱟ ᱵᱷᱤᱛᱤᱨ ᱨᱮ ᱠᱩᱞ ᱞᱮᱠᱷᱟᱱ ᱵᱮᱥ ᱦᱩᱭᱩᱜᱼᱟ᱾ ᱟᱢ ᱡᱟᱦᱟᱸ ᱞᱮᱠᱟ ᱠᱷᱚᱡᱚᱜ ᱠᱟᱱᱟ, ᱵᱤᱱᱟᱹ ᱜᱚᱱᱚᱝ ᱛᱮ ᱵᱚᱫᱚᱞ ᱯᱮᱠ ᱞᱮ ᱠᱩᱞᱟ ᱥᱮ ᱯᱩᱨᱟᱹ ᱴᱟᱠᱟ ᱞᱮ ᱨᱩᱣᱟᱹᱲᱟ᱾</p>
+          </details>
+          <details>
+            <summary>WhatsApp ᱨᱮ ᱚᱨᱰᱟᱨ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱥᱮ?</summary>
+            <p>ᱦᱮᱸ, ᱴᱮᱠᱥᱴ ᱥᱮ ᱣᱚᱭᱮᱥ ᱢᱮᱥᱮᱡ ᱛᱮ᱾ ᱟᱞᱮ MRP ᱞᱮᱠᱟᱛᱮ ᱟᱢᱟᱜ ᱡᱚᱛᱚ ᱜᱚᱱᱚᱝ, ᱵᱤᱱᱟᱹ ᱜᱚᱱᱚᱝ ᱰᱮᱞᱤᱵᱷᱟᱨᱤ ᱥᱟᱶ, ᱟᱨ ᱟᱞᱮᱭᱟᱜ ᱪᱮᱠᱟᱣᱴ ᱥᱟᱦᱴᱟ ᱨᱮ ᱴᱟᱠᱟ ᱮᱢ ᱞᱟᱹᱜᱤᱫ ᱢᱤᱫᱴᱟᱝ ᱞᱤᱝᱠ ᱞᱮ ᱠᱩᱞᱟ᱾ <a href="/o?src=web&amp;l=sat" target="_blank" rel="nofollow noopener">WhatsApp ᱨᱮ ᱣᱚᱭᱮᱥ ᱢᱮᱥᱮᱡ ᱛᱮ ᱚᱨᱰᱟᱨ ᱢᱮ</a>᱾</p>
+          </details>
+          <p class="faq-more"><a href="/policies.html#shipping">ᱠᱩᱞ, ᱨᱩᱣᱟᱹᱲ ᱟᱨ ᱴᱟᱠᱟ ᱨᱩᱣᱟᱹᱲ ᱨᱮᱭᱟᱜ ᱯᱩᱨᱟᱹ ᱵᱤᱵᱨᱚᱬ</a></p>
+        </div>
+      </div>
+    </section>
     <p class="i18n-note">ᱤᱝᱞᱤᱥ ᱠᱷᱚᱱ ᱛᱚᱨᱡᱚᱢᱟ ᱦᱩᱭ ᱟᱠᱟᱱᱟ᱾ ᱡᱟᱦᱟᱱ ᱵᱷᱩᱞ ᱧᱮᱞᱚᱜ ᱠᱟᱱᱟ? <a href="https://wa.me/917899929779" target="_blank" rel="noopener">ᱟᱞᱮ ᱴᱷᱮᱱ WhatsApp ᱠᱩᱞ ᱢᱮ</a></p>
   </main>
 
@@ -235,6 +729,13 @@
     <p class="footer-legal"><b>ᱜᱨᱟᱦᱚᱠ ᱜᱚᱲᱚ ᱟᱨ ᱱᱟᱞᱤᱥ ᱚᱯᱷᱤᱥᱟᱨ:</b> <span lang="en" dir="ltr">Bhargava Reddy Medikonda</span>, ᱢᱟᱞᱤᱠ &middot; <a href="tel:+917899929779"><span lang="en" dir="ltr">+91&nbsp;78999&nbsp;29779</span></a> (ᱠᱚᱞ ᱥᱮ WhatsApp) &middot; <a href="mailto:1acrefarmsindia@gmail.com"><span lang="en" dir="ltr">1acrefarmsindia@gmail.com</span></a></p>
     <p class="footer-base">© 2026 <span lang="en" dir="ltr">Bhargava Reddy Medikonda</span>, ᱮᱠᱮᱞ ᱢᱟᱞᱤᱠ, <span lang="en" dir="ltr">1acrefarms</span> ᱧᱩᱛᱩᱢ ᱛᱮ ᱠᱤᱨᱤᱧ ᱟᱠᱷᱨᱤᱧ ᱠᱟᱱᱟᱭ &middot; 1acrefarms.co.in &middot; GSTIN 37BHKPR3386Q1Z8 &middot; FSSAI Reg. No. (packing unit) 20126161000590 &middot; FSSAI Lic. No. 10126999000699 &middot; Made in India</p>
   </footer>
+
+  <div class="buybar" id="buybar" aria-hidden="true" inert>
+    <a class="bb-shop" href="#spices"><span aria-hidden="true">&uarr;</span> ᱡᱚᱛᱚ 7 ᱯᱮᱠ</a>
+    <a class="bb-cart" href="/checkout/?lang=sat">ᱠᱟᱨᱴ <span class="cart-count" data-cart-count hidden></span></a>
+  </div>
+
+  <script src="/app.js"></script>
 <!-- I18N:BANNER -->
 <script>
 (function () {

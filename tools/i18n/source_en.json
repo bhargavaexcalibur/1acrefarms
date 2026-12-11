@@ -555,6 +555,26 @@
   "en": "⟦#1⟧ · ⟦#2⟧ · Andhra Kodi Kura · Andhra Chicken Curry",
   "note": "text on /recipes/andhra-kodi-kura/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
  },
+ "seg.132ce498b42c": {
+  "en": "Made with",
+  "note": "text on /recipes/andhra-kodi-kura/"
+ },
+ "seg.c8b586859786": {
+  "en": "Teja Chilli Powder",
+  "note": "text on /recipes/andhra-kodi-kura/"
+ },
+ "seg.106a84ecbe86": {
+  "en": "⟦#1⟧ · Teja Kaaram",
+  "note": "text on /recipes/andhra-kodi-kura/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.98aa5831422e": {
+  "en": "Free delivery",
+  "note": "text on /recipes/andhra-kodi-kura/"
+ },
+ "seg.cc83dde48fe2": {
+  "en": "See the pack",
+  "note": "text on /recipes/andhra-kodi-kura/"
+ },
  "seg.91bce9460ade": {
   "en": "Kodi kura is the chicken curry that fills Andhra homes on a Sunday afternoon: bone-in chicken marinated in chilli and turmeric, cooked down in a gravy of deep-golden onions and tomatoes, and finished with garam masala. It goes to the table with hot rice, and the leftovers with dosa or chapati at night.",
   "note": "text on /recipes/andhra-kodi-kura/"
@@ -671,28 +691,12 @@
   "en": "2 tbsp chopped coriander leaves",
   "note": "text on /recipes/andhra-kodi-kura/"
  },
- "seg.132ce498b42c": {
-  "en": "Made with",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.c8b586859786": {
-  "en": "Teja Chilli Powder",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.106a84ecbe86": {
-  "en": "⟦#1⟧ · Teja Kaaram",
-  "note": "text on /recipes/andhra-kodi-kura/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
- },
  "seg.f14decb68b96": {
   "en": "MRP ₹495 · 540 g",
   "note": "text on /recipes/andhra-kodi-kura/"
  },
  "seg.5ff7431ccbb1": {
   "en": "Buy on Amazon",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.cc83dde48fe2": {
-  "en": "See the pack",
   "note": "text on /recipes/andhra-kodi-kura/"
  },
  "seg.df14f9098720": {
@@ -737,6 +741,14 @@
  },
  "seg.3a7ecf1759a7": {
   "en": "Hill turmeric or turmeric",
+  "note": "text on /recipes/andhra-kodi-kura/"
+ },
+ "seg.1976a5b935bb": {
+  "en": "Guide · kitchen words",
+  "note": "text on /recipes/andhra-kodi-kura/"
+ },
+ "seg.ad593aa38d05": {
+  "en": "Telugu kitchen words",
   "note": "text on /recipes/andhra-kodi-kura/"
  },
  "seg.88306943fea7": {
@@ -875,58 +887,6 @@
   "en": "More recipes",
   "note": "text on /recipes/andhra-kodi-kura/"
  },
- "seg.83ffe3c3550f": {
-  "en": "Palm Jaggery Coffee",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.02c2c8d3100e": {
-  "en": "With Palm Jaggery · 20 minutes",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.42df0348ff9d": {
-  "en": "Bellam Paramannam",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.900c7db66546": {
-  "en": "With Cane Jaggery · serves 4",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.41725cbdbc4e": {
-  "en": "Chimmili for Nagula Chavithi",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.daa76710a9e7": {
-  "en": "With Cane Jaggery · makes about 12",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.07191606cd75": {
-  "en": "Warm Pasupu Paalu",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.9b5f05abcc1f": {
-  "en": "With Turmeric Powder · 5 minutes",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.f7a42e389759": {
-  "en": "Bellam Atukulu",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.8f5ac7fa88b5": {
-  "en": "With Palm Jaggery · serves 2",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.7a8fd878927c": {
-  "en": "Bellam Pongali",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.c936951c4e44": {
-  "en": "Andhra Chepala Pulusu",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.4aea49ab18ed": {
-  "en": "With Turmeric Powder · serves 4",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
  "seg.f2ac274f61bb": {
   "en": "Gongura Mamsam",
   "note": "text on /recipes/andhra-kodi-kura/"
@@ -943,84 +903,8 @@
   "en": "With Teja Chilli Powder · serves 6",
   "note": "text on /recipes/andhra-kodi-kura/"
  },
- "seg.ffbe1980cacd": {
-  "en": "Kodi Guddu Pulusu",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.a9d9ae629b3c": {
-  "en": "With Sannam Chilli Powder · serves 4",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.14cef8ee4309": {
-  "en": "Gutti Vankaya Kura",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.395769a31aba": {
-  "en": "Jeedipappu Pakodi",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.d79331776a3e": {
-  "en": "With Cashew Kernels · serves 4",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.f8e6388a2ddd": {
-  "en": "Jeedipappu Upma",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.51c2e5c6e0f3": {
-  "en": "With Cashew Kernels · serves 3",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.9d9b85baad03": {
-  "en": "Kobbari Undalu",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.35450cfdcdd8": {
-  "en": "With Cane Jaggery · 30 minutes",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
  "seg.608762e277dd": {
   "en": "Kodi Vepudu",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.f05b163fc8d1": {
-  "en": "Nimmakaya Pulihora",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.95eb5844411b": {
-  "en": "Pasupu Annam",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.cc5b02ddf172": {
-  "en": "With Hill Turmeric Powder · serves 4",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.cef31bddbdfc": {
-  "en": "Ragi Java",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.52bfb256902b": {
-  "en": "Royyala Iguru",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.4a52cbe098a6": {
-  "en": "Sunnundalu",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.a80d99fe2e7e": {
-  "en": "With Palm Jaggery · 40 minutes",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.2237e6a617ab": {
-  "en": "Tomato Pachadi",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.f151f27465de": {
-  "en": "With Sannam Chilli Powder · makes about 1½ cups",
-  "note": "text on /recipes/andhra-kodi-kura/"
- },
- "seg.5207eec4ec45": {
-  "en": "Tomato Pappu",
   "note": "text on /recipes/andhra-kodi-kura/"
  },
  "seg.6d80d40e5ff1": {
@@ -1031,12 +915,28 @@
   "en": "With Teja Chilli Powder · makes about ¾ cup",
   "note": "text on /recipes/andhra-kodi-kura/"
  },
+ "seg.07191606cd75": {
+  "en": "Warm Pasupu Paalu",
+  "note": "text on /recipes/andhra-kodi-kura/"
+ },
+ "seg.9b5f05abcc1f": {
+  "en": "With Turmeric Powder · 5 minutes",
+  "note": "text on /recipes/andhra-kodi-kura/"
+ },
+ "seg.c936951c4e44": {
+  "en": "Andhra Chepala Pulusu",
+  "note": "text on /recipes/andhra-kodi-kura/"
+ },
+ "seg.4aea49ab18ed": {
+  "en": "With Turmeric Powder · serves 4",
+  "note": "text on /recipes/andhra-kodi-kura/"
+ },
  "seg.39e2ef7a56ee": {
   "en": "All recipes",
   "note": "text on /recipes/andhra-kodi-kura/"
  },
- "seg.dcb6c98b640e": {
-  "en": "ఆంధ్రా కోడి కూర. The Andhra Sunday chicken curry: chicken marinated in Teja chilli powder and turmeric powder, cooked in a deep onion-tomato gravy with garam masala.",
+ "seg.3956ef7c667a": {
+  "en": "Andhra kodi kura, the Sunday chicken curry: chicken marinated in Teja chilli powder and turmeric, cooked in a deep onion-tomato gravy with garam masala. Serves 4.",
   "note": "Google description on /recipes/andhra-kodi-kura/"
  },
  "seg.49ffbe38c150": {
@@ -1047,44 +947,16 @@
   "en": "Breadcrumb",
   "note": "image description / label on /recipes/andhra-kodi-kura/"
  },
- "seg.979d83e76a0e": {
-  "en": "Andhra Kodi Kura: the recipe card from 1acrefarms, with ingredients and method",
-  "note": "image description / label on /recipes/andhra-kodi-kura/"
- },
  "seg.ef9179c0bfa9": {
   "en": "Teja Chilli Powder 540 g pack",
   "note": "image description / label on /recipes/andhra-kodi-kura/"
  },
+ "seg.979d83e76a0e": {
+  "en": "Andhra Kodi Kura: the recipe card from 1acrefarms, with ingredients and method",
+  "note": "image description / label on /recipes/andhra-kodi-kura/"
+ },
  "seg.bb2ab610d782": {
   "en": "Turmeric Powder 540 g pack",
-  "note": "image description / label on /recipes/andhra-kodi-kura/"
- },
- "seg.89c376daa720": {
-  "en": "Palm Jaggery Coffee recipe card",
-  "note": "image description / label on /recipes/andhra-kodi-kura/"
- },
- "seg.152f87349f83": {
-  "en": "Bellam Paramannam recipe card",
-  "note": "image description / label on /recipes/andhra-kodi-kura/"
- },
- "seg.b03e4d3b1c23": {
-  "en": "Chimmili for Nagula Chavithi recipe card",
-  "note": "image description / label on /recipes/andhra-kodi-kura/"
- },
- "seg.c46e50533990": {
-  "en": "Warm Pasupu Paalu recipe card",
-  "note": "image description / label on /recipes/andhra-kodi-kura/"
- },
- "seg.6a0d4200f978": {
-  "en": "Bellam Atukulu recipe card",
-  "note": "image description / label on /recipes/andhra-kodi-kura/"
- },
- "seg.7007521f7777": {
-  "en": "Bellam Pongali recipe card",
-  "note": "image description / label on /recipes/andhra-kodi-kura/"
- },
- "seg.614acb6b2408": {
-  "en": "Andhra Chepala Pulusu recipe card",
   "note": "image description / label on /recipes/andhra-kodi-kura/"
  },
  "seg.7e09e8b1b1f2": {
@@ -1095,60 +967,20 @@
   "en": "Gongura Pachadi recipe card",
   "note": "image description / label on /recipes/andhra-kodi-kura/"
  },
- "seg.5d7c1a05fefa": {
-  "en": "Kodi Guddu Pulusu recipe card",
-  "note": "image description / label on /recipes/andhra-kodi-kura/"
- },
- "seg.492499417d20": {
-  "en": "Gutti Vankaya Kura recipe card",
-  "note": "image description / label on /recipes/andhra-kodi-kura/"
- },
- "seg.13daab31c50c": {
-  "en": "Jeedipappu Pakodi recipe card",
-  "note": "image description / label on /recipes/andhra-kodi-kura/"
- },
- "seg.bdf92d4c1e7d": {
-  "en": "Jeedipappu Upma recipe card",
-  "note": "image description / label on /recipes/andhra-kodi-kura/"
- },
- "seg.5e2064c58b7d": {
-  "en": "Kobbari Undalu recipe card",
-  "note": "image description / label on /recipes/andhra-kodi-kura/"
- },
  "seg.f706a47f3037": {
   "en": "Kodi Vepudu recipe card",
   "note": "image description / label on /recipes/andhra-kodi-kura/"
  },
- "seg.6d061d2a1070": {
-  "en": "Nimmakaya Pulihora recipe card",
-  "note": "image description / label on /recipes/andhra-kodi-kura/"
- },
- "seg.f8b32aa2c9c3": {
-  "en": "Pasupu Annam recipe card",
-  "note": "image description / label on /recipes/andhra-kodi-kura/"
- },
- "seg.d09ee5349b4f": {
-  "en": "Ragi Java recipe card",
-  "note": "image description / label on /recipes/andhra-kodi-kura/"
- },
- "seg.f8d64a6b1540": {
-  "en": "Royyala Iguru recipe card",
-  "note": "image description / label on /recipes/andhra-kodi-kura/"
- },
- "seg.662218830215": {
-  "en": "Sunnundalu recipe card",
-  "note": "image description / label on /recipes/andhra-kodi-kura/"
- },
- "seg.2ead8e51ea84": {
-  "en": "Tomato Pachadi recipe card",
-  "note": "image description / label on /recipes/andhra-kodi-kura/"
- },
- "seg.cac9cd8f66c3": {
-  "en": "Tomato Pappu recipe card",
-  "note": "image description / label on /recipes/andhra-kodi-kura/"
- },
  "seg.944d3662e7f4": {
   "en": "Vellulli Kaaram recipe card",
+  "note": "image description / label on /recipes/andhra-kodi-kura/"
+ },
+ "seg.c46e50533990": {
+  "en": "Warm Pasupu Paalu recipe card",
+  "note": "image description / label on /recipes/andhra-kodi-kura/"
+ },
+ "seg.614acb6b2408": {
+  "en": "Andhra Chepala Pulusu recipe card",
   "note": "image description / label on /recipes/andhra-kodi-kura/"
  },
  "seg.658e9121910e": {
@@ -1191,6 +1023,10 @@
   "en": "1 cup hot water",
   "note": "search-engine data on /recipes/andhra-kodi-kura/"
  },
+ "seg.f7a42e389759": {
+  "en": "Bellam Atukulu",
+  "note": "text on /recipes/bellam-atukulu/"
+ },
  "seg.c473a3556357": {
   "en": "Andhra sweet · serves 2 · 10 minutes",
   "note": "text on /recipes/bellam-atukulu/"
@@ -1201,6 +1037,14 @@
  },
  "seg.b6b19d4f12bb": {
   "en": "⟦#1⟧ · ⟦#2⟧ · Bellam Atukulu · Gud Wale Pohe",
+  "note": "text on /recipes/bellam-atukulu/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.557b912961c2": {
+  "en": "Palm Jaggery",
+  "note": "text on /recipes/bellam-atukulu/"
+ },
+ "seg.488632412643": {
+  "en": "⟦#1⟧ · Thati Bellam",
   "note": "text on /recipes/bellam-atukulu/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
  },
  "seg.c9c11f5b43da": {
@@ -1269,14 +1113,6 @@
  },
  "seg.5f1854fd1277": {
   "en": "6–8 cashews, optional ⟦1⟧fried golden in ghee⟦/1⟧",
-  "note": "text on /recipes/bellam-atukulu/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
- },
- "seg.557b912961c2": {
-  "en": "Palm Jaggery",
-  "note": "text on /recipes/bellam-atukulu/"
- },
- "seg.488632412643": {
-  "en": "⟦#1⟧ · Thati Bellam",
   "note": "text on /recipes/bellam-atukulu/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
  },
  "seg.0a94735294ba": {
@@ -1387,24 +1223,92 @@
   "en": "It recalls the story of Kuchela, who brought a handful of poha to his friend Krishna as his only gift.",
   "note": "text on /recipes/bellam-atukulu/"
  },
- "seg.5080241b3883": {
-  "en": "బెల్లం అటుకులు. Andhra bellam atukulu: thick poha tossed in warm Thati Bellam palm jaggery syrup with coconut, cardamom and ghee. A 10-minute sweet, with tips and FAQs.",
+ "seg.83ffe3c3550f": {
+  "en": "Palm Jaggery Coffee",
+  "note": "text on /recipes/bellam-atukulu/"
+ },
+ "seg.02c2c8d3100e": {
+  "en": "With Palm Jaggery · 20 minutes",
+  "note": "text on /recipes/bellam-atukulu/"
+ },
+ "seg.cef31bddbdfc": {
+  "en": "Ragi Java",
+  "note": "text on /recipes/bellam-atukulu/"
+ },
+ "seg.8f5ac7fa88b5": {
+  "en": "With Palm Jaggery · serves 2",
+  "note": "text on /recipes/bellam-atukulu/"
+ },
+ "seg.4a52cbe098a6": {
+  "en": "Sunnundalu",
+  "note": "text on /recipes/bellam-atukulu/"
+ },
+ "seg.a80d99fe2e7e": {
+  "en": "With Palm Jaggery · 40 minutes",
+  "note": "text on /recipes/bellam-atukulu/"
+ },
+ "seg.41725cbdbc4e": {
+  "en": "Chimmili for Nagula Chavithi",
+  "note": "text on /recipes/bellam-atukulu/"
+ },
+ "seg.daa76710a9e7": {
+  "en": "With Cane Jaggery · makes about 12",
+  "note": "text on /recipes/bellam-atukulu/"
+ },
+ "seg.7a8fd878927c": {
+  "en": "Bellam Pongali",
+  "note": "text on /recipes/bellam-atukulu/"
+ },
+ "seg.900c7db66546": {
+  "en": "With Cane Jaggery · serves 4",
+  "note": "text on /recipes/bellam-atukulu/"
+ },
+ "seg.9d9b85baad03": {
+  "en": "Kobbari Undalu",
+  "note": "text on /recipes/bellam-atukulu/"
+ },
+ "seg.35450cfdcdd8": {
+  "en": "With Cane Jaggery · 30 minutes",
+  "note": "text on /recipes/bellam-atukulu/"
+ },
+ "seg.8c8a38ec6cd3": {
+  "en": "Bellam atukulu in 10 minutes: thick poha tossed in warm palm jaggery syrup with coconut, cardamom and ghee. A quick Andhra sweet that serves 2.",
   "note": "Google description on /recipes/bellam-atukulu/"
  },
  "seg.4239bed21420": {
   "en": "Bellam Atukulu (Sweet Poha with Palm Jaggery) · 1acrefarms",
   "note": "share preview text on /recipes/bellam-atukulu/"
  },
- "seg.8dafb14d8ade": {
-  "en": "Bellam Atukulu: the recipe card from 1acrefarms, with ingredients and method",
-  "note": "image description / label on /recipes/bellam-atukulu/"
- },
  "seg.6569bdd75e36": {
   "en": "Palm Jaggery 540 g pack",
   "note": "image description / label on /recipes/bellam-atukulu/"
  },
- "seg.30f365757f7b": {
-  "en": "Andhra Kodi Kura recipe card",
+ "seg.8dafb14d8ade": {
+  "en": "Bellam Atukulu: the recipe card from 1acrefarms, with ingredients and method",
+  "note": "image description / label on /recipes/bellam-atukulu/"
+ },
+ "seg.89c376daa720": {
+  "en": "Palm Jaggery Coffee recipe card",
+  "note": "image description / label on /recipes/bellam-atukulu/"
+ },
+ "seg.d09ee5349b4f": {
+  "en": "Ragi Java recipe card",
+  "note": "image description / label on /recipes/bellam-atukulu/"
+ },
+ "seg.662218830215": {
+  "en": "Sunnundalu recipe card",
+  "note": "image description / label on /recipes/bellam-atukulu/"
+ },
+ "seg.b03e4d3b1c23": {
+  "en": "Chimmili for Nagula Chavithi recipe card",
+  "note": "image description / label on /recipes/bellam-atukulu/"
+ },
+ "seg.7007521f7777": {
+  "en": "Bellam Pongali recipe card",
+  "note": "image description / label on /recipes/bellam-atukulu/"
+ },
+ "seg.5e2064c58b7d": {
+  "en": "Kobbari Undalu recipe card",
   "note": "image description / label on /recipes/bellam-atukulu/"
  },
  "seg.f365b17eb48c": {
@@ -1437,6 +1341,14 @@
  },
  "seg.d04209f30de4": {
   "en": "⟦#1⟧ · ⟦#2⟧ · Bellam Pongali · Gud Wala Meetha Pongal",
+  "note": "text on /recipes/bellam-pongali/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.be6d7e2d558e": {
+  "en": "Cane Jaggery",
+  "note": "text on /recipes/bellam-pongali/"
+ },
+ "seg.059427bf3bd5": {
+  "en": "⟦#1⟧ · Cheruku Bellam",
   "note": "text on /recipes/bellam-pongali/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
  },
  "seg.b79702dac541": {
@@ -1513,14 +1425,6 @@
  },
  "seg.c9f89d999d7a": {
   "en": "a pinch of edible camphor (pacha karpooram) ⟦1⟧optional; a very small pinch⟦/1⟧",
-  "note": "text on /recipes/bellam-pongali/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
- },
- "seg.be6d7e2d558e": {
-  "en": "Cane Jaggery",
-  "note": "text on /recipes/bellam-pongali/"
- },
- "seg.059427bf3bd5": {
-  "en": "⟦#1⟧ · Cheruku Bellam",
   "note": "text on /recipes/bellam-pongali/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
  },
  "seg.b468afe021cf": {
@@ -1659,24 +1563,56 @@
   "en": "Yes. Use the same amount of grated palm jaggery (thati bellam). The pongali turns darker and tastes deeper and slightly smoky.",
   "note": "text on /recipes/bellam-pongali/"
  },
- "seg.978f1b90a63e": {
-  "en": "బెల్లం పొంగలి. Bellam pongali for Sankranti: rice and roasted moong dal cooked soft, sweetened with cane jaggery and finished with ghee-fried cashews. Serves 4.",
+ "seg.42df0348ff9d": {
+  "en": "Bellam Paramannam",
+  "note": "text on /recipes/bellam-pongali/"
+ },
+ "seg.395769a31aba": {
+  "en": "Jeedipappu Pakodi",
+  "note": "text on /recipes/bellam-pongali/"
+ },
+ "seg.d79331776a3e": {
+  "en": "With Cashew Kernels · serves 4",
+  "note": "text on /recipes/bellam-pongali/"
+ },
+ "seg.f8e6388a2ddd": {
+  "en": "Jeedipappu Upma",
+  "note": "text on /recipes/bellam-pongali/"
+ },
+ "seg.51c2e5c6e0f3": {
+  "en": "With Cashew Kernels · serves 3",
+  "note": "text on /recipes/bellam-pongali/"
+ },
+ "seg.2861938c418a": {
+  "en": "Bellam pongali for Sankranti: rice and roasted moong dal cooked soft, sweetened with cane jaggery and finished with ghee-fried cashews. Serves 4 in 45 minutes.",
   "note": "Google description on /recipes/bellam-pongali/"
  },
  "seg.5f4a98f6c870": {
   "en": "Bellam Pongali (Jaggery Sweet Pongal) · 1acrefarms",
   "note": "share preview text on /recipes/bellam-pongali/"
  },
- "seg.ad0644e2314c": {
-  "en": "Bellam Pongali: the recipe card from 1acrefarms, with ingredients and method",
-  "note": "image description / label on /recipes/bellam-pongali/"
- },
  "seg.37a4d7618df9": {
   "en": "Cane Jaggery 540 g pack",
   "note": "image description / label on /recipes/bellam-pongali/"
  },
+ "seg.ad0644e2314c": {
+  "en": "Bellam Pongali: the recipe card from 1acrefarms, with ingredients and method",
+  "note": "image description / label on /recipes/bellam-pongali/"
+ },
  "seg.5b89ddedfe04": {
   "en": "Cashew Kernels 540 g pack",
+  "note": "image description / label on /recipes/bellam-pongali/"
+ },
+ "seg.152f87349f83": {
+  "en": "Bellam Paramannam recipe card",
+  "note": "image description / label on /recipes/bellam-pongali/"
+ },
+ "seg.13daab31c50c": {
+  "en": "Jeedipappu Pakodi recipe card",
+  "note": "image description / label on /recipes/bellam-pongali/"
+ },
+ "seg.bdf92d4c1e7d": {
+  "en": "Jeedipappu Upma recipe card",
   "note": "image description / label on /recipes/bellam-pongali/"
  },
  "seg.36fc986c4713": {
@@ -1931,8 +1867,24 @@
   "en": "About 40 g, a lemon-sized ball, soaked in 2 cups of warm water. Use a little less if you add tomato or raw mango.",
   "note": "text on /recipes/chepala-pulusu/"
  },
- "seg.03c44db05afe": {
-  "en": "చేపల పులుసు. Godavari-style fish curry: fish simmered in a tangy tamarind gravy with onions, our turmeric and Sannam chilli powder. Serves 4, with tips and FAQs.",
+ "seg.f05b163fc8d1": {
+  "en": "Nimmakaya Pulihora",
+  "note": "text on /recipes/chepala-pulusu/"
+ },
+ "seg.5207eec4ec45": {
+  "en": "Tomato Pappu",
+  "note": "text on /recipes/chepala-pulusu/"
+ },
+ "seg.ffbe1980cacd": {
+  "en": "Kodi Guddu Pulusu",
+  "note": "text on /recipes/chepala-pulusu/"
+ },
+ "seg.a9d9ae629b3c": {
+  "en": "With Sannam Chilli Powder · serves 4",
+  "note": "text on /recipes/chepala-pulusu/"
+ },
+ "seg.9a2228b1dab5": {
+  "en": "Chepala pulusu, Godavari-style fish curry: fish simmered in a tangy tamarind gravy with onions, turmeric and Sannam chilli powder. Serves 4 in 60 minutes.",
   "note": "Google description on /recipes/chepala-pulusu/"
  },
  "seg.d8b8fe1085c2": {
@@ -1945,6 +1897,22 @@
  },
  "seg.2aa804fbf5dd": {
   "en": "Sannam Chilli Powder 540 g pack",
+  "note": "image description / label on /recipes/chepala-pulusu/"
+ },
+ "seg.6d061d2a1070": {
+  "en": "Nimmakaya Pulihora recipe card",
+  "note": "image description / label on /recipes/chepala-pulusu/"
+ },
+ "seg.cac9cd8f66c3": {
+  "en": "Tomato Pappu recipe card",
+  "note": "image description / label on /recipes/chepala-pulusu/"
+ },
+ "seg.30f365757f7b": {
+  "en": "Andhra Kodi Kura recipe card",
+  "note": "image description / label on /recipes/chepala-pulusu/"
+ },
+ "seg.5d7c1a05fefa": {
+  "en": "Kodi Guddu Pulusu recipe card",
   "note": "image description / label on /recipes/chepala-pulusu/"
  },
  "seg.8e92fb467bff": {
@@ -2143,8 +2111,8 @@
   "en": "Nagula Chavithi falls on Friday, 13 November 2026, in Karthika masam, a few days after Deepavali. Chimmili, chalimidi and milk are among the offerings made at the snake anthill (putta) that morning.",
   "note": "text on /recipes/chimmili/"
  },
- "seg.a2d7a97cf16a": {
-  "en": "నాగుల చవితికి నువ్వుల చిమ్మిలి. Chimmili for Nagula Chavithi: roasted sesame and cane jaggery shaped into small balls. Step-by-step method, tips and FAQs. Makes about 12 and keeps a week.",
+ "seg.a8f01a87adba": {
+  "en": "Nuvvula chimmili for Nagula Chavithi: roasted sesame and cane jaggery with cardamom, shaped into about 12 balls in 30 minutes. Keeps a week.",
   "note": "Google description on /recipes/chimmili/"
  },
  "seg.3575fc10db16": {
@@ -2153,6 +2121,10 @@
  },
  "seg.3753ebc4b29f": {
   "en": "Chimmili for Nagula Chavithi: the recipe card from 1acrefarms, with ingredients and method",
+  "note": "image description / label on /recipes/chimmili/"
+ },
+ "seg.6a0d4200f978": {
+  "en": "Bellam Atukulu recipe card",
   "note": "image description / label on /recipes/chimmili/"
  },
  "seg.372e93dfdf4d": {
@@ -2351,8 +2323,8 @@
   "en": "Use 1 tsp Teja chilli powder or swap in Sannam chilli powder, and use 2 green chillies. Keep some heat, as it balances the sourness of the gongura.",
   "note": "text on /recipes/gongura-mamsam/"
  },
- "seg.df5186f8f459": {
-  "en": "గోంగూర మాంసం. Gongura mutton, the Guntur way: mutton cooked with Teja chilli powder and turmeric powder, then simmered with sour sorrel leaves till thick.",
+ "seg.233d0a8b1def": {
+  "en": "Gongura mamsam (gongura mutton), the Guntur way: mutton cooked with Teja chilli powder and turmeric, then simmered with sour gongura leaves. Serves 4, 80 minutes.",
   "note": "Google description on /recipes/gongura-mamsam/"
  },
  "seg.ba26416f3fd1": {
@@ -2587,8 +2559,24 @@
   "en": "About 2 weeks in the fridge in a dry glass jar, if the leaves were dried well and you always use a dry spoon. Outside the fridge, eat it within 2–3 days.",
   "note": "text on /recipes/gongura-pachadi/"
  },
- "seg.a8b7816171d1": {
-  "en": "గోంగూర పచ్చడి. Gongura pachadi the Guntur way: sorrel leaves fried down, ground with roasted spices, garlic and Teja chilli powder, then tempered. Serves 6.",
+ "seg.52bfb256902b": {
+  "en": "Royyala Iguru",
+  "note": "text on /recipes/gongura-pachadi/"
+ },
+ "seg.cc5b02ddf172": {
+  "en": "With Hill Turmeric Powder · serves 4",
+  "note": "text on /recipes/gongura-pachadi/"
+ },
+ "seg.2237e6a617ab": {
+  "en": "Tomato Pachadi",
+  "note": "text on /recipes/gongura-pachadi/"
+ },
+ "seg.f151f27465de": {
+  "en": "With Sannam Chilli Powder · makes about 1½ cups",
+  "note": "text on /recipes/gongura-pachadi/"
+ },
+ "seg.2b3d4c85fd6a": {
+  "en": "Gongura pachadi, the Guntur way: sorrel leaves fried down, ground with roasted spices, garlic and Teja chilli powder, then tempered. Serves 6 in 45 minutes.",
   "note": "Google description on /recipes/gongura-pachadi/"
  },
  "seg.0f19ba49c232": {
@@ -2597,6 +2585,14 @@
  },
  "seg.de566b9f7c3e": {
   "en": "Gongura Pachadi: the recipe card from 1acrefarms, with ingredients and method",
+  "note": "image description / label on /recipes/gongura-pachadi/"
+ },
+ "seg.f8d64a6b1540": {
+  "en": "Royyala Iguru recipe card",
+  "note": "image description / label on /recipes/gongura-pachadi/"
+ },
+ "seg.2ead8e51ea84": {
+  "en": "Tomato Pachadi recipe card",
   "note": "image description / label on /recipes/gongura-pachadi/"
  },
  "seg.28c6cf78bca9": {
@@ -2799,8 +2795,12 @@
   "en": "Pulusu is a thinner, tangy tamarind gravy made to mix with rice. A regular egg curry is usually built on onion and tomato, with no tamarind and a thicker masala.",
   "note": "text on /recipes/guddu-pulusu/"
  },
- "seg.4f1d5bbdf5db": {
-  "en": "కోడి గుడ్డు పులుసు. Kodi guddu pulusu, Andhra egg curry: boiled eggs simmered in a tangy tamarind-onion gravy coloured with Sannam chilli powder and turmeric. Serves 4.",
+ "seg.14cef8ee4309": {
+  "en": "Gutti Vankaya Kura",
+  "note": "text on /recipes/guddu-pulusu/"
+ },
+ "seg.f10b93be3917": {
+  "en": "Kodi guddu pulusu, the Andhra egg curry: boiled eggs simmered in a tangy tamarind-onion gravy with Sannam chilli powder and turmeric. Serves 4 in 50 minutes.",
   "note": "Google description on /recipes/guddu-pulusu/"
  },
  "seg.24e368a0d7e4": {
@@ -2809,6 +2809,10 @@
  },
  "seg.583485fac40c": {
   "en": "Kodi Guddu Pulusu: the recipe card from 1acrefarms, with ingredients and method",
+  "note": "image description / label on /recipes/guddu-pulusu/"
+ },
+ "seg.492499417d20": {
+  "en": "Gutti Vankaya Kura recipe card",
   "note": "image description / label on /recipes/guddu-pulusu/"
  },
  "seg.e189d93bffd8": {
@@ -3015,8 +3019,8 @@
   "en": "The stalk was removed or the cross was cut all the way through. Keep the stalk on, stop the slit about a quarter from the top and turn them gently.",
   "note": "text on /recipes/gutti-vankaya-kura/"
  },
- "seg.d09cc87e5fde": {
-  "en": "గుత్తి వంకాయ కూర. Small brinjals stuffed with roasted peanut, sesame and coconut, ground with Sannam chilli powder and turmeric powder, then slow-cooked in oil.",
+ "seg.f8960e979086": {
+  "en": "Gutti vankaya kura: small brinjals stuffed with roasted peanut, sesame and coconut ground with Sannam chilli powder and turmeric, slow-cooked in oil. Serves 4.",
   "note": "Google description on /recipes/gutti-vankaya-kura/"
  },
  "seg.e6d2d516a538": {
@@ -3075,6 +3079,10 @@
   "en": "With Hill Turmeric Powder ⟦#1⟧",
   "note": "text on /recipes/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
  },
+ "seg.95eb5844411b": {
+  "en": "Pasupu Annam",
+  "note": "text on /recipes/"
+ },
  "seg.fc733acf6fc9": {
   "en": "With Sannam Chilli Powder ⟦#1⟧",
   "note": "text on /recipes/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
@@ -3099,13 +3107,17 @@
   "en": "ఆంధ్ర వంటకాలు · Andhra Recipes | 1acrefarms",
   "note": "browser tab / Google title; keep ' | 1acrefarms' at the end on /recipes/"
  },
- "seg.abf934285521": {
-  "en": "ఆంధ్ర వంటకాలు. Andhra home recipes with 1acrefarms chilli powder, turmeric, jaggery and cashew: kodi kura, gongura mamsam, chepala pulusu, pulihora, pappu, paramannam and more.",
+ "seg.c010b8a9da87": {
+  "en": "Andhra home recipes with their Telugu names, step by step: kodi kura, gongura mamsam, chepala pulusu, pulihora, pappu, paramannam, chimmili and more.",
   "note": "Google description on /recipes/"
  },
  "seg.580be3c9d6b6": {
   "en": "Recipes · 1acrefarms",
   "note": "share preview text on /recipes/"
+ },
+ "seg.f8b32aa2c9c3": {
+  "en": "Pasupu Annam recipe card",
+  "note": "image description / label on /recipes/"
  },
  "seg.5fd655ec9c39": {
   "en": "Tea-time snack · serves 4",
@@ -3295,8 +3307,8 @@
   "en": "About 4–5 days in an airtight jar, as long as it cools completely before it goes in.",
   "note": "text on /recipes/jeedipappu-pakodi/"
  },
- "seg.62c3aa71c55a": {
-  "en": "జీడిపప్పు పకోడీ. Crisp cashew pakodi with whole cashews from our Jeedipappu pack, besan, rice flour and Sannam chilli powder. Step-by-step method, tips and FAQs.",
+ "seg.90262f8cf8a9": {
+  "en": "Jeedipappu pakodi (cashew pakoda): whole cashews in a besan and rice flour batter with Sannam chilli powder, fried crisp. Serves 4 in 35 minutes.",
   "note": "Google description on /recipes/jeedipappu-pakodi/"
  },
  "seg.06e78e85877a": {
@@ -3531,8 +3543,8 @@
   "en": "Fry them in the ghee first and lift them out, then stir them in at the end. Added early, they turn soft in the upma.",
   "note": "text on /recipes/kaju-upma/"
  },
- "seg.8b57b24af158": {
-  "en": "జీడిపప్పు ఉప్మా. Andhra rava upma with Jeedipappu cashews fried golden in ghee, a soft and quick morning tiffin. Step-by-step method, tips and FAQs. Serves 3.",
+ "seg.7bc25e855410": {
+  "en": "Jeedipappu upma: Andhra rava upma with cashews fried golden in ghee, a soft morning tiffin. Serves 3 in 25 minutes, with tips and FAQs.",
   "note": "Google description on /recipes/kaju-upma/"
  },
  "seg.5eecbe415597": {
@@ -3723,8 +3735,8 @@
   "en": "About 3 days in an airtight container at room temperature, and up to a week in the fridge.",
   "note": "text on /recipes/kobbari-undalu/"
  },
- "seg.0156a887ba6f": {
-  "en": "కొబ్బరి ఉండలు. Andhra kobbari undalu: grated coconut cooked with Cheruku Bellam cane jaggery, cardamom and ghee, then rolled into laddus. Step-by-step method, tips and FAQs.",
+ "seg.19d02a33f989": {
+  "en": "Kobbari undalu (coconut jaggery laddu): grated coconut cooked with cane jaggery, cardamom and ghee, rolled into about 14 laddus in 30 minutes.",
   "note": "Google description on /recipes/kobbari-undalu/"
  },
  "seg.bb9590a78439": {
@@ -3923,8 +3935,8 @@
   "en": "Use 1 tsp Teja chilli powder, or swap in Sannam chilli powder, and slit only 2 green chillies. The cashews and curry leaves keep the flavour full.",
   "note": "text on /recipes/kodi-vepudu/"
  },
- "seg.1af4fbb646e3": {
-  "en": "కోడి వేపుడు. Andhra chicken fry: chicken in Teja chilli powder and turmeric powder, fried dry with curry leaves, green chillies, a roasted masala and our cashews.",
+ "seg.0d8e67db179c": {
+  "en": "Kodi vepudu, the Andhra chicken fry: chicken in Teja chilli powder and turmeric, fried dry with curry leaves, green chillies, a roasted masala and cashews. Serves 4.",
   "note": "Google description on /recipes/kodi-vepudu/"
  },
  "seg.7d4fa4de956c": {
@@ -4123,8 +4135,8 @@
   "en": "About 3 tbsp, the juice of 2 medium lemons. Add it slowly and taste, because lemons vary in sourness.",
   "note": "text on /recipes/nimmakaya-pulihora/"
  },
- "seg.2d3c4d5f7608": {
-  "en": "నిమ్మకాయ పులిహోర. Andhra lemon rice: cooled rice tossed with a peanut and dal tempering, our turmeric powder and lemon juice. Step-by-step method, tips and FAQs.",
+ "seg.3ceac73299e3": {
+  "en": "Nimmakaya pulihora (Andhra lemon rice): cooled rice tossed with a peanut and dal tempering, turmeric powder and lemon juice. Serves 4, with tips and FAQs.",
   "note": "Google description on /recipes/nimmakaya-pulihora/"
  },
  "seg.a6f13e97318a": {
@@ -4339,8 +4351,8 @@
   "en": "Yes. Dissolve 1 tsp instant coffee in 2 tbsp hot water, use it in place of the decoction and follow the same steps.",
   "note": "text on /recipes/palm-jaggery-coffee/"
  },
- "seg.08ada9e6791e": {
-  "en": "తాటి బెల్లం కాఫీ. Palm jaggery coffee (thati bellam coffee), the Andhra way: filter decoction, hot milk and grated palm jaggery stirred in off the heat. Step-by-step method, tips and FAQs.",
+ "seg.cfbb12f81253": {
+  "en": "Thati bellam coffee, the Andhra way: 1–2 tsp grated palm jaggery stirred into 1 cup hot milk and 2 tbsp filter decoction, off the heat. Makes 1 tumbler.",
   "note": "Google description on /recipes/palm-jaggery-coffee/"
  },
  "seg.8a9f25c7f197": {
@@ -4527,8 +4539,8 @@
   "en": "Stir in a few spoons of warm milk, off the heat, until it loosens. It thickens as it cools, so stop when it is a little thinner than you want.",
   "note": "text on /recipes/paramannam/"
  },
- "seg.8b09026bfd65": {
-  "en": "బెల్లం పరమాన్నం. Bellam paramannam for Diwali: rice slow-cooked in milk and sweetened with cane jaggery off the heat, finished with ghee-fried cashews. Step-by-step method, tips and FAQs. Serves 4.",
+ "seg.1372c14cebc3": {
+  "en": "Bellam paramannam (gud wali kheer): ½ cup rice cooked soft in 4 cups milk, then ¾ cup cane jaggery stirred in off the heat, with ghee-fried cashews. Serves 4.",
   "note": "Google description on /recipes/paramannam/"
  },
  "seg.07511b65bfa7": {
@@ -4557,6 +4569,14 @@
  },
  "seg.bea68001f34a": {
   "en": "⟦#1⟧ · ⟦#2⟧ · Pasupu Annam · Haldi Wale Chawal",
+  "note": "text on /recipes/pasupu-annam/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.c1f7f3a42c29": {
+  "en": "Hill Turmeric Powder",
+  "note": "text on /recipes/pasupu-annam/"
+ },
+ "seg.19ef1ef93a26": {
+  "en": "⟦#1⟧ · Konda Pasupu",
   "note": "text on /recipes/pasupu-annam/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
  },
  "seg.8922ef1e3767": {
@@ -4601,14 +4621,6 @@
  },
  "seg.399f19de4e13": {
   "en": "1 tbsp ghee (optional) ⟦1⟧stirred in at the end⟦/1⟧",
-  "note": "text on /recipes/pasupu-annam/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
- },
- "seg.c1f7f3a42c29": {
-  "en": "Hill Turmeric Powder",
-  "note": "text on /recipes/pasupu-annam/"
- },
- "seg.19ef1ef93a26": {
-  "en": "⟦#1⟧ · Konda Pasupu",
   "note": "text on /recipes/pasupu-annam/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
  },
  "seg.afe3b0737680": {
@@ -4727,20 +4739,20 @@
   "en": "Yes. Leftover rice with separate grains works well. Break up any lumps with your fingers before tossing it in the tempering.",
   "note": "text on /recipes/pasupu-annam/"
  },
- "seg.720281a9dc26": {
-  "en": "పసుపు అన్నం. Pasupu annam, Andhra turmeric rice: cooked rice tossed in a mustard, chana dal and curry leaf tempering with hill turmeric powder and fried cashews. Serves 4.",
+ "seg.90921eacee9a": {
+  "en": "Pasupu annam, Andhra turmeric rice: cooked rice tossed in a mustard, chana dal and curry leaf tempering with hill turmeric powder and fried cashews. Serves 4.",
   "note": "Google description on /recipes/pasupu-annam/"
  },
  "seg.990c8e1c30cf": {
   "en": "Pasupu Annam (Andhra Turmeric Rice) · 1acrefarms",
   "note": "share preview text on /recipes/pasupu-annam/"
  },
- "seg.a5bf108c0e27": {
-  "en": "Pasupu Annam: the recipe card from 1acrefarms, with ingredients and method",
-  "note": "image description / label on /recipes/pasupu-annam/"
- },
  "seg.e5c4e88b0420": {
   "en": "Hill Turmeric Powder 540 g pack",
+  "note": "image description / label on /recipes/pasupu-annam/"
+ },
+ "seg.a5bf108c0e27": {
+  "en": "Pasupu Annam: the recipe card from 1acrefarms, with ingredients and method",
   "note": "image description / label on /recipes/pasupu-annam/"
  },
  "seg.e0ad74a373f1": {
@@ -4919,8 +4931,8 @@
   "en": "Either works, 1 tsp grated per cup. Palm jaggery tastes deeper and slightly smoky; cane jaggery is lighter and more like caramel.",
   "note": "text on /recipes/pasupu-paalu/"
  },
- "seg.bf09ae159f00": {
-  "en": "పసుపు పాలు. Pasupu paalu (haldi doodh): warm milk simmered with turmeric and a pinch of pepper, sweetened with jaggery off the heat. Step-by-step method, tips and FAQs.",
+ "seg.6dceb77dbad1": {
+  "en": "Pasupu paalu (haldi doodh) in 5 minutes: 1 cup milk simmered with ¼ tsp turmeric powder and a pinch of pepper, then 1 tsp jaggery stirred in off the heat.",
   "note": "Google description on /recipes/pasupu-paalu/"
  },
  "seg.d61c2bf097f8": {
@@ -5107,8 +5119,8 @@
   "en": "They are the same drink with different names. Ragi java is the Telugu name; ragi malt is what it is often called in shops and on menus.",
   "note": "text on /recipes/ragi-java/"
  },
- "seg.708e3c523d72": {
-  "en": "రాగి జావ. Sweet ragi java, the Andhra way: ragi flour cooked in water till glossy, loosened with milk and sweetened with Thati Bellam palm jaggery. Method and tips.",
+ "seg.bec6e72e83e3": {
+  "en": "Ragi java (sweet ragi malt), the Andhra way: ragi flour cooked in water till glossy, loosened with milk and sweetened with palm jaggery. Serves 2 in 17 minutes.",
   "note": "Google description on /recipes/ragi-java/"
  },
  "seg.ad592e87c26e": {
@@ -5303,8 +5315,8 @@
   "en": "Yes. Thaw them in the fridge, drain them well and pat them dry before rubbing with turmeric and salt. Frozen prawns release more water, so cook the masala a little longer.",
   "note": "text on /recipes/royyala-iguru/"
  },
- "seg.0484ea984ed7": {
-  "en": "రొయ్యల ఇగురు. Royyala iguru, the coastal Andhra prawn roast: prawns cooked down in onion masala with hill turmeric powder and fiery Teja chilli powder. Serves 4.",
+ "seg.58cab2d2212d": {
+  "en": "Royyala iguru, the coastal Andhra prawn roast: prawns cooked down in onion masala with hill turmeric powder and Teja chilli powder. Serves 4 in 45 minutes.",
   "note": "Google description on /recipes/royyala-iguru/"
  },
  "seg.9396f3e649a6": {
@@ -5491,8 +5503,8 @@
   "en": "Both are made in Andhra. White skinless urad dal gives smooth, light brown laddus; black urad dal with skin gives darker, grainier ones.",
   "note": "text on /recipes/sunnundalu/"
  },
- "seg.d8e8e5770555": {
-  "en": "సున్నుండలు. Andhra sunnundalu: roasted urad dal ground with Thati Bellam palm jaggery and bound with hot ghee into laddus. Step-by-step method, tips and FAQs.",
+ "seg.60b825a016a3": {
+  "en": "Sunnundalu (urad dal laddu): roasted urad dal ground with palm jaggery and bound with hot ghee into 15 laddus in 40 minutes, with tips and FAQs.",
   "note": "Google description on /recipes/sunnundalu/"
  },
  "seg.9357798f39be": {
@@ -5703,8 +5715,8 @@
   "en": "About 4 days in the fridge in a clean, dry jar, as long as the tomatoes were cooked down well and you use a dry spoon.",
   "note": "text on /recipes/tomato-pachadi/"
  },
- "seg.de4e2a65c3ae": {
-  "en": "టమాటా పచ్చడి. Andhra tomato pachadi: tomatoes cooked down with turmeric powder, ground coarse with Sannam chilli powder, garlic and tamarind, then tempered.",
+ "seg.3ce9c32456c2": {
+  "en": "Andhra tomato pachadi: tomatoes cooked down with turmeric, ground coarse with Sannam chilli powder, garlic and tamarind, then tempered. Serves 4 in 40 minutes.",
   "note": "Google description on /recipes/tomato-pachadi/"
  },
  "seg.d7963c993ac4": {
@@ -5919,8 +5931,8 @@
   "en": "Some tomatoes are very sour. Simmer the dal a few more minutes and stir in a pinch of jaggery or a spoon of extra mashed dal to balance it.",
   "note": "text on /recipes/tomato-pappu/"
  },
- "seg.7b91fd1a3bc3": {
-  "en": "టమాటో పప్పు. Andhra tomato dal: toor dal cooked soft with tomatoes and green chillies, our turmeric and Sannam chilli powder, and a garlic tempering. Serves 4.",
+ "seg.d496301bf9c4": {
+  "en": "Tomato pappu (Andhra tomato dal): toor dal cooked soft with tomatoes, green chillies, turmeric and Sannam chilli powder, with a garlic tempering. Serves 4.",
   "note": "Google description on /recipes/tomato-pappu/"
  },
  "seg.c7ecd8c9934d": {
@@ -6115,8 +6127,8 @@
   "en": "Yes. Roast about 20 dried red chillies in a few drops of oil until crisp, cool and grind them before adding the garlic.",
   "note": "text on /recipes/vellulli-kaaram/"
  },
- "seg.c5afa85ab56d": {
-  "en": "వెల్లుల్లి కారం. Andhra garlic chilli podi: roasted coriander and cumin pounded with garlic, salt and Teja chilli powder. Mix with hot rice and ghee, or idli and dosa.",
+ "seg.ee98a27a6b4c": {
+  "en": "Vellulli kaaram (Andhra garlic chilli podi): roasted coriander and cumin pounded with garlic, salt and Teja chilli powder. For hot rice and ghee, or idli and dosa.",
   "note": "Google description on /recipes/vellulli-kaaram/"
  },
  "seg.5a3c1bf438cc": {
@@ -6367,8 +6379,8 @@
   "en": "చెరుకు బెల్లం vs తాటి బెల్లం · Cane vs Palm Jaggery | 1acrefarms",
   "note": "browser tab / Google title; keep ' | 1acrefarms' at the end on /learn/cane-vs-palm-jaggery/"
  },
- "seg.cc8e1c430f7e": {
-  "en": "చెరుకు బెల్లం, తాటి బెల్లం తేడా. Cane jaggery (cheruku bellam) vs palm jaggery (thati bellam): what each is made from, how they differ, which to use, and how to store them.",
+ "seg.df1f163249d6": {
+  "en": "Thati bellam is palm jaggery, from palmyra sap; cheruku bellam is cane jaggery, from sugarcane juice. How they differ, which to use where, and how to store them.",
   "note": "Google description on /learn/cane-vs-palm-jaggery/"
  },
  "seg.dcb8aea65da2": {
@@ -6699,8 +6711,8 @@
   "en": "జీడిపప్పు గ్రేడ్లు · Cashew Grades W180, W240, W320 | 1acrefarms",
   "note": "browser tab / Google title; keep ' | 1acrefarms' at the end on /learn/cashew-grades-explained/"
  },
- "seg.77c97eebed00": {
-  "en": "జీడిపప్పు గ్రేడ్‌లు అంటే ఏమిటి? What cashew grades W180, W240, W320 and W450 mean, kernels per pound and per kg, SW, splits and pieces, and which grade to use.",
+ "seg.4dd781b667b7": {
+  "en": "What cashew grades W180, W240, W320 and W450 mean: kernels per pound and per kg, SW, splits, LWP and pieces, and which grade to use.",
   "note": "Google description on /learn/cashew-grades-explained/"
  },
  "seg.aa6460d44b70": {
@@ -7027,8 +7039,8 @@
   "en": "కారం కల్తీ · Chilli Powder Adulteration Test | 1acrefarms",
   "note": "browser tab / Google title; keep ' | 1acrefarms' at the end on /learn/chilli-powder-adulteration-test/"
  },
- "seg.20f494d041fc": {
-  "en": "కారం కల్తీని ఇంట్లోనే ఎలా గుర్తించాలి. How to check chilli powder at home: the water glass, rub and iodine tests, what they miss, and when you need a lab.",
+ "seg.d950ca68d020": {
+  "en": "How to check chilli powder at home: the water glass, rub and iodine tests, what they miss, and when you need a lab.",
   "note": "Google description on /learn/chilli-powder-adulteration-test/"
  },
  "seg.cf3eac803a81": {
@@ -7339,8 +7351,8 @@
   "en": "కొండ పసుపు vs మైదాన పసుపు · Hill vs Plains Turmeric | 1acrefarms",
   "note": "browser tab / Google title; keep ' | 1acrefarms' at the end on /learn/hill-turmeric-vs-turmeric/"
  },
- "seg.71bf7490dd33": {
-  "en": "కొండ పసుపు, మైదాన పసుపు మధ్య తేడా. Konda pasupu (hill turmeric) vs plains turmeric: where each grows, how each is dried, what curcumin is, cooking and storage.",
+ "seg.6be54da39477": {
+  "en": "Konda pasupu (hill turmeric) vs plains turmeric: where each grows, how each is dried, what curcumin is, cooking and storage.",
   "note": "Google description on /learn/hill-turmeric-vs-turmeric/"
  },
  "seg.4e013e66158c": {
@@ -7385,6 +7397,14 @@
  },
  "seg.fd3f8f40b3f8": {
   "en": "What W180, W240 and W320 mean, kernels per kg, and which grade suits which dish. With a Telugu section.",
+  "note": "text on /learn/"
+ },
+ "seg.9005ba6a95b0": {
+  "en": "Telugu kitchen words in other Indian languages",
+  "note": "text on /learn/"
+ },
+ "seg.99477dc83a9e": {
+  "en": "20 everyday Telugu kitchen words, with their names in other Indian languages and in English.",
   "note": "text on /learn/"
  },
  "seg.336c642e2ba5": {
@@ -7675,13 +7695,273 @@
   "en": "సన్నం కారం vs తేజ కారం · Sannam vs Teja Chilli | 1acrefarms",
   "note": "browser tab / Google title; keep ' | 1acrefarms' at the end on /learn/sannam-vs-teja-chilli/"
  },
- "seg.beaa945936e8": {
-  "en": "సన్నం కారం, తేజ కారం మధ్య తేడా. Sannam (S4) vs Teja (S17) chilli powder: what each is, heat and colour, the Guntur chilli yard, which to use, and storage.",
+ "seg.f22a8c67fda9": {
+  "en": "Sannam (S4) vs Teja (S17) chilli powder: what each is, heat and colour, the Guntur chilli yard, which to use, and storage.",
   "note": "Google description on /learn/sannam-vs-teja-chilli/"
  },
  "seg.15d3cc0a28f8": {
   "en": "Sannam or Teja chilli powder: which to use · 1acrefarms",
   "note": "share preview text on /learn/sannam-vs-teja-chilli/"
+ },
+ "seg.6153a1d8c8fa": {
+  "en": "Telugu kitchens have their own words for everyday things: pasupu, bellam, gongura, atukulu. Cook from a Telugu recipe in another state, or shop for Andhra staples far from home, and you need the local word, or at least the English one.",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.7b5729488778": {
+  "en": "Below are 20 of these words, each with its names in English, Hindi, Tamil, Kannada, Malayalam and Marathi, in each language's script and in Latin letters. Every name is backed by at least two published sources, such as dictionaries and government food and spice lists, listed at the end.",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.6745b42a3187": {
+  "en": "⟦1⟧Two of the words⟦/1⟧Pasupu and thati bellam, turmeric powder and palm jaggery, as our packs.",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.0fa95b018531": {
+  "en": "Pasupu (turmeric) is haldi in Hindi, arishina in Kannada, manjal in Tamil and Malayalam, and halad in Marathi. Thati bellam is palm jaggery: taad ka gud in Hindi, karupatti in Tamil and taale bella in Kannada. Gongura is ambadi in Marathi and pundi in Kannada, atukulu (poha) is avalakki in Kannada, and vellulli (garlic) is lahsun in Hindi. The cards below give 20 words in six languages.",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.6f0b39a3d97c": {
+  "en": "The 20 words",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.8473fce9ec2c": {
+  "en": "Each card gives the word in Telugu script and in Latin letters, then its English name and its names in Hindi, Tamil, Kannada, Malayalam and Marathi, each in its own script with a common Latin spelling. Where a language has more than one common name, the card gives the main ones.",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.588ae47775ee": {
+  "en": "Spices and seasonings",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.f795fe9e2bce": {
+  "en": "Turmeric",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.c9e6b253fc34": {
+  "en": "Hindi",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.86c2b6275f07": {
+  "en": "Tamil",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.c3ed665577f9": {
+  "en": "Kannada",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.c730df3afaaa": {
+  "en": "Malayalam",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.6bb4b981fc36": {
+  "en": "Marathi",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.a486a8622cb5": {
+  "en": "Kannada spells it both ways, ⟦#1⟧ and ⟦#2⟧.",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.152a5035bf6b": {
+  "en": "Pack",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.1dcda804c96d": {
+  "en": "Recipe",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.66da695a5b58": {
+  "en": "Hill turmeric",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.9356bb12ea44": {
+  "en": "Konda is Telugu for hill. We found no separate everyday word for hill turmeric in these five languages: it is turmeric, the same plant, grown in hill country, so each language uses its word for turmeric, above. Our pack pages in these languages say hill turmeric word for word: ⟦#1⟧ (Hindi), ⟦#2⟧ (Tamil), ⟦#3⟧ (Kannada), ⟦#4⟧ (Malayalam) and ⟦#5⟧ (Marathi).",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.bf073fae640d": {
+  "en": "Guide",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.7e78d9c84924": {
+  "en": "Red chilli powder",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.c2b8661383ec": {
+  "en": "Kaaram also means a hot taste. In Tamil, ⟦#1⟧ ⟦#2⟧ is chilli powder mixed with other spices, so plain chilli powder is milagai thool. Our Marathi pack pages say ⟦#3⟧ ⟦#4⟧.",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.364d8c0e3791": {
+  "en": "Garlic",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.2af04b891674": {
+  "en": "Tamarind",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.c514b79fff6b": {
+  "en": "Fenugreek seeds",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.35cef8d075b6": {
+  "en": "Fenugreek leaves are ⟦#1⟧ ⟦#2⟧ in Telugu.",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.dbbfa5de892e": {
+  "en": "Mustard seeds",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.acf2b6a878f0": {
+  "en": "Cumin seeds",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.763d621ccd05": {
+  "en": "Curry leaves",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.585d36129309": {
+  "en": "Jaggery, nuts, seeds and coconut",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.41bc512b363d": {
+  "en": "Jaggery",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.d7925923fce6": {
+  "en": "Two kinds follow: cheruku bellam, made from sugarcane juice, and thati bellam, made from the sap of the palmyra palm.",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.6079dfcfe5e6": {
+  "en": "Cane jaggery",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.ce5a03769261": {
+  "en": "In all five languages the everyday word for jaggery usually means cane jaggery, so cane jaggery is mostly called just that. Hindi spells it out as ⟦#1⟧ ⟦#2⟧. Our pack pages say sugarcane jaggery: ⟦#3⟧ (Hindi), ⟦#4⟧ (Tamil), ⟦#5⟧ (Kannada), ⟦#6⟧ (Malayalam) and ⟦#7⟧ (Marathi).",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.d8a9d994b22a": {
+  "en": "Palm jaggery (palmyra jaggery)",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.bd3b35dcbf4d": {
+  "en": "Jaggery made by boiling down the sap of the palmyra palm. In Malayalam, ⟦#1⟧ ⟦#2⟧ can mean palm jaggery or jaggery in general, and our Malayalam pack page says ⟦#3⟧ ⟦#4⟧. We found no separate Marathi name in dictionaries; our Marathi pack page describes it as ⟦#5⟧ ⟦#6⟧, palmyra jaggery.",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.aa16a6fc1708": {
+  "en": "Cashew nuts (cashew kernels)",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.1e2bef730f5e": {
+  "en": "Pappu after a nut's name means the kernel taken out of its shell.",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.bf27965102f5": {
+  "en": "Sesame seeds (gingelly)",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.3a0f02a0558a": {
+  "en": "Coconut",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.957714a39e1d": {
+  "en": "⟦#1⟧ ⟦#2⟧ is dried coconut (copra): ⟦#3⟧ ⟦#4⟧ in Tamil. In Kannada, ⟦#5⟧ ⟦#6⟧ itself means dried coconut.",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.3f18aa993fa8": {
+  "en": "Grains, dal, greens and vegetables",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.f8dd5f870895": {
+  "en": "Flattened rice (beaten rice, poha)",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.19a62a5fa5ed": {
+  "en": "Finger millet",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.ba15a9baaf9f": {
+  "en": "The grain is also called ⟦#1⟧ ⟦#2⟧ in Telugu.",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.bb209c579843": {
+  "en": "Dal: split pulses, and the dish made with them",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.ccf4ba00c02a": {
+  "en": "⟦#1⟧ ⟦#2⟧, the dal in tomato pappu, is toor dal: ⟦#3⟧ ⟦#4⟧ in Hindi and ⟦#5⟧ ⟦#6⟧ in Tamil.",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.82d098bd1062": {
+  "en": "Roselle or sorrel leaves",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.9e7ff4428fd3": {
+  "en": "Gongura comes from two related Hibiscus plants, roselle (Hibiscus sabdariffa) and kenaf (Hibiscus cannabinus), and the names above are tied to one or both of them. Grown for fibre, the same plants are called mesta.",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.952ec9a03cdd": {
+  "en": "Brinjal (eggplant, aubergine)",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.142bb7570938": {
+  "en": "What is gongura called in Marathi?",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.f586282c65bb": {
+  "en": "Ambadi (अंबाडी). Gongura is the leaf of roselle and kenaf, two related Hibiscus plants. It is patwa in Hindi, pundi in Kannada and pulichai keerai in Tamil.",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.6844b45c43b2": {
+  "en": "What is thati bellam called in English?",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.0153a3e88762": {
+  "en": "Palm jaggery: jaggery made by boiling down the sap of the palmyra palm. It is karupatti or panai vellam in Tamil, taale bella in Kannada and taad ka gud in Hindi.",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.aac07b91eb5e": {
+  "en": "What is pasupu called in Hindi?",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.8508fcc9d19a": {
+  "en": "Haldi (हल्दी), which is turmeric. Pasupu is arishina in Kannada, manjal in Tamil and Malayalam, and halad in Marathi.",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.8be0d7d505d3": {
+  "en": "What is atukulu called in Kannada?",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.c0a10a193e61": {
+  "en": "Avalakki (ಅವಲಕ್ಕಿ). Atukulu is flattened rice, also called beaten rice or poha: poha in Hindi, pohe in Marathi and aval in Tamil and Malayalam.",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.b552019f0b79": {
+  "en": "What is vellulli called in Hindi?",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.873bb45a9c09": {
+  "en": "Lahsun (लहसुन), which is garlic. Vellulli is bellulli in Kannada, poondu in Tamil, veluthulli in Malayalam and lasun in Marathi.",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.1172a33fbb8d": {
+  "en": "Three of the words",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.87346009c5fd": {
+  "en": "Pasupu, thati bellam and jeedipappu, as our packs. Each word card links to its pack or recipe.",
+  "note": "text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.10d0b77ca819": {
+  "en": "Telugu Food Words in Hindi, Tamil, Kannada, Marathi | 1acrefarms",
+  "note": "browser tab / Google title; keep ' | 1acrefarms' at the end on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.b7bd312a8a24": {
+  "en": "What pasupu, bellam, thati bellam, gongura, atukulu and 15 more Telugu kitchen words are called in English, Hindi, Tamil, Kannada, Malayalam and Marathi.",
+  "note": "Google description on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.fe24bb9bdef7": {
+  "en": "Telugu kitchen words in other Indian languages · 1acrefarms",
+  "note": "share preview text on /learn/telugu-food-words-in-indian-languages/"
+ },
+ "seg.c240f5760ea8": {
+  "en": "Words on this page",
+  "note": "image description / label on /learn/telugu-food-words-in-indian-languages/"
  },
  "seg.4bddab09b9f2": {
   "en": "⟦#1⟧ · ⟦#2⟧ · Pasupu · Haldi",
@@ -8015,16 +8295,8 @@
   "en": "Araku & Maredumilli hills",
   "note": "text on the home page"
  },
- "seg.66da695a5b58": {
-  "en": "Hill turmeric",
-  "note": "text on the home page"
- },
  "seg.245d0fa7118f": {
   "en": "Chittoor & Anakapalli",
-  "note": "text on the home page"
- },
- "seg.6079dfcfe5e6": {
-  "en": "Cane jaggery",
   "note": "text on the home page"
  },
  "seg.5c8eac919600": {
@@ -8078,10 +8350,6 @@
  "seg.4a90e04e2b3e": {
   "en": "⟦1⟧02⟦/1⟧ Araku & Maredumilli hills",
   "note": "text on the home page; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
- },
- "seg.f795fe9e2bce": {
-  "en": "Turmeric",
-  "note": "text on the home page"
  },
  "seg.e14501d3281c": {
   "en": "from the hills.",
@@ -8273,10 +8541,6 @@
  },
  "seg.68d030c9cb80": {
   "en": "Shop 7, Ponnapati’s Hi Street, Narasaraopet. Walk in Mon–Sat, 9 am–7 pm.",
-  "note": "text on the home page"
- },
- "seg.98aa5831422e": {
-  "en": "Free delivery",
   "note": "text on the home page"
  },
  "seg.c20c796cca13": {

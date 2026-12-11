@@ -11420,6 +11420,466 @@
    "src": "Telugu kitchen words",
    "t": "தெலுங்கு சமையலறைச் சொற்கள்",
    "back": "Telugu kitchen words"
+  },
+  "seg.3956ef7c667a": {
+   "src": "Andhra kodi kura, the Sunday chicken curry: chicken marinated in Teja chilli powder and turmeric, cooked in a deep onion-tomato gravy with garam masala. Serves 4.",
+   "t": "ஆந்திர கோடி கூரா, ஞாயிற்றுக்கிழமைக் கோழிக் குழம்பு: தேஜா மிளகாய் தூள், மஞ்சளில் ஊறவைத்த கோழியை, கரம் மசாலா சேர்த்த அடர்த்தியான வெங்காய-தக்காளி கிரேவியில் சமைப்பது. 4 பேருக்கு.",
+   "back": "Andhra kodi koora, Sunday chicken curry: chicken marinated in Teja chilli powder and turmeric, cooked in a thick onion-tomato gravy with garam masala added. For 4 people."
+  },
+  "seg.8c8a38ec6cd3": {
+   "src": "Bellam atukulu in 10 minutes: thick poha tossed in warm palm jaggery syrup with coconut, cardamom and ghee. A quick Andhra sweet that serves 2.",
+   "t": "10 நிமிடத்தில் பெல்லம் அடுகுலு: தடிமனான அவலை சூடான பனை வெல்லப் பாகில் தேங்காய், ஏலக்காய், நெய்யுடன் புரட்டுவது. 2 பேருக்கான விரைவான ஆந்திர இனிப்பு.",
+   "back": "Bellam atukulu in 10 minutes: thick flattened rice (aval) tossed in hot palm jaggery syrup with coconut, cardamom and ghee. A quick Andhra sweet for 2 people."
+  },
+  "seg.2861938c418a": {
+   "src": "Bellam pongali for Sankranti: rice and roasted moong dal cooked soft, sweetened with cane jaggery and finished with ghee-fried cashews. Serves 4 in 45 minutes.",
+   "t": "சங்கராந்திக்கு பெல்லம் பொங்கலி: அரிசியும் வறுத்த பாசிப் பருப்பும் மென்மையாக வேகவைத்து, கரும்பு வெல்லத்தால் இனிப்பாக்கி, நெய்யில் வறுத்த முந்திரியுடன் முடிப்பது. 45 நிமிடத்தில் 4 பேருக்கு.",
+   "back": "Bellam pongali for Sankranti: rice and roasted moong dal cooked soft, sweetened with sugarcane jaggery, and finished with cashews fried in ghee. For 4 people in 45 minutes."
+  },
+  "seg.9a2228b1dab5": {
+   "src": "Chepala pulusu, Godavari-style fish curry: fish simmered in a tangy tamarind gravy with onions, turmeric and Sannam chilli powder. Serves 4 in 60 minutes.",
+   "t": "சேபல புலுசு, கோதாவரி பாணி மீன் குழம்பு: வெங்காயம், மஞ்சள், சன்னம் மிளகாய் தூளுடன் புளிப்பான புளிக் குழம்பில் கொதிக்கவைத்த மீன். 60 நிமிடத்தில் 4 பேருக்கு.",
+   "back": "Chepala pulusu, Godavari-style fish curry: fish simmered in a sour tamarind gravy with onion, turmeric and Sannam chilli powder. For 4 people in 60 minutes."
+  },
+  "seg.a8f01a87adba": {
+   "src": "Nuvvula chimmili for Nagula Chavithi: roasted sesame and cane jaggery with cardamom, shaped into about 12 balls in 30 minutes. Keeps a week.",
+   "t": "நாகுல சவிதிக்கு நுவ்வுல சிம்மிலி: வறுத்த எள்ளும் கரும்பு வெல்லமும் ஏலக்காயுடன், 30 நிமிடத்தில் சுமார் 12 உருண்டைகளாகப் பிடிப்பது. ஒரு வாரம் வரை இருக்கும்.",
+   "back": "Nuvvula chimmili for Nagula Chavithi: roasted sesame and sugarcane jaggery with cardamom, shaped into about 12 balls in 30 minutes. Keeps for up to a week."
+  },
+  "seg.233d0a8b1def": {
+   "src": "Gongura mamsam (gongura mutton), the Guntur way: mutton cooked with Teja chilli powder and turmeric, then simmered with sour gongura leaves. Serves 4, 80 minutes.",
+   "t": "குண்டூர் பாணியில் கோங்குரா மாம்சம் (கோங்குரா மட்டன்): தேஜா மிளகாய் தூள், மஞ்சளுடன் வேகவைத்த மட்டனை, பிறகு புளிப்பான கோங்குரா இலைகளுடன் கொதிக்கவைப்பது. 4 பேருக்கு, 80 நிமிடம்.",
+   "back": "Gongura mamsam (gongura mutton) in Guntur style: mutton cooked with Teja chilli powder and turmeric, then simmered with sour gongura leaves. For 4 people, 80 minutes."
+  },
+  "seg.2b3d4c85fd6a": {
+   "src": "Gongura pachadi, the Guntur way: sorrel leaves fried down, ground with roasted spices, garlic and Teja chilli powder, then tempered. Serves 6 in 45 minutes.",
+   "t": "குண்டூர் பாணியில் கோங்குரா பச்சடி: புளிச்சைக் கீரையை வதக்கி, வறுத்த மசாலா, பூண்டு, தேஜா மிளகாய் தூளுடன் அரைத்து, தாளிப்பது. 45 நிமிடத்தில் 6 பேருக்கு.",
+   "back": "Gongura pachadi in Guntur style: pulichai keerai sauteed, ground with roasted spices, garlic and Teja chilli powder, and tempered. For 6 people in 45 minutes."
+  },
+  "seg.f10b93be3917": {
+   "src": "Kodi guddu pulusu, the Andhra egg curry: boiled eggs simmered in a tangy tamarind-onion gravy with Sannam chilli powder and turmeric. Serves 4 in 50 minutes.",
+   "t": "கோடி குட்டு புலுசு, ஆந்திர முட்டைக் குழம்பு: சன்னம் மிளகாய் தூள், மஞ்சளுடன் புளிப்பான புளி-வெங்காயக் குழம்பில் கொதிக்கவைத்த அவித்த முட்டைகள். 50 நிமிடத்தில் 4 பேருக்கு.",
+   "back": "Kodi guddu pulusu, Andhra egg curry: boiled eggs simmered in a sour tamarind-onion gravy with Sannam chilli powder and turmeric. For 4 people in 50 minutes."
+  },
+  "seg.f8960e979086": {
+   "src": "Gutti vankaya kura: small brinjals stuffed with roasted peanut, sesame and coconut ground with Sannam chilli powder and turmeric, slow-cooked in oil. Serves 4.",
+   "t": "குத்தி வங்காய கூரா: வறுத்த வேர்க்கடலை, எள், தேங்காயை சன்னம் மிளகாய் தூள், மஞ்சளுடன் அரைத்து அடைத்த சிறிய கத்தரிக்காய்கள், எண்ணெயில் மெதுவாகச் சமைத்தவை. 4 பேருக்கு.",
+   "back": "Gutti vankaya koora: small brinjals stuffed with roasted peanuts, sesame and coconut ground with Sannam chilli powder and turmeric, cooked slowly in oil. For 4 people."
+  },
+  "seg.c010b8a9da87": {
+   "src": "Andhra home recipes with their Telugu names, step by step: kodi kura, gongura mamsam, chepala pulusu, pulihora, pappu, paramannam, chimmili and more.",
+   "t": "தெலுங்குப் பெயர்களுடன் ஆந்திர வீட்டுச் சமையல் குறிப்புகள், படிப்படியாக: கோடி கூரா, கோங்குரா மாம்சம், சேபல புலுசு, புளிஹோரா, பப்பு, பரமான்னம், சிம்மிலி மற்றும் பல.",
+   "back": "Andhra home cooking recipes with Telugu names, step by step: kodi koora, gongura mamsam, chepala pulusu, pulihora, pappu, paramannam, chimmili and many more."
+  },
+  "seg.90262f8cf8a9": {
+   "src": "Jeedipappu pakodi (cashew pakoda): whole cashews in a besan and rice flour batter with Sannam chilli powder, fried crisp. Serves 4 in 35 minutes.",
+   "t": "ஜீடிபப்பு பக்கோடி (முந்திரி பக்கோடா): கடலை மாவு, அரிசி மாவு, சன்னம் மிளகாய் தூள் சேர்த்த மாவில் முழு முந்திரியைத் தோய்த்து மொறுமொறுப்பாகப் பொரிப்பது. 35 நிமிடத்தில் 4 பேருக்கு.",
+   "back": "Jeedipappu pakodi (cashew pakoda): whole cashews dipped in a batter with gram flour, rice flour and Sannam chilli powder, and fried crisp. For 4 people in 35 minutes."
+  },
+  "seg.7bc25e855410": {
+   "src": "Jeedipappu upma: Andhra rava upma with cashews fried golden in ghee, a soft morning tiffin. Serves 3 in 25 minutes, with tips and FAQs.",
+   "t": "ஜீடிபப்பு உப்மா: நெய்யில் பொன்னிறமாக வறுத்த முந்திரியுடன் ஆந்திர ரவா உப்மா, மென்மையான காலை டிஃபன். 25 நிமிடத்தில் 3 பேருக்கு, குறிப்புகளும் கேள்வி-பதில்களும் உள்ளன.",
+   "back": "Jeedipappu upma: Andhra rava upma with cashews fried golden in ghee, a soft morning tiffin. For 3 people in 25 minutes, with tips and questions and answers."
+  },
+  "seg.19d02a33f989": {
+   "src": "Kobbari undalu (coconut jaggery laddu): grated coconut cooked with cane jaggery, cardamom and ghee, rolled into about 14 laddus in 30 minutes.",
+   "t": "கொப்பரி உண்டலு (தேங்காய் வெல்ல லட்டு): துருவிய தேங்காயை கரும்பு வெல்லம், ஏலக்காய், நெய்யுடன் வேகவைத்து, 30 நிமிடத்தில் சுமார் 14 லட்டுகளாக உருட்டுவது.",
+   "back": "Kobbari undalu (coconut jaggery laddu): grated coconut cooked with sugarcane jaggery, cardamom and ghee, rolled into about 14 laddus in 30 minutes."
+  },
+  "seg.0d8e67db179c": {
+   "src": "Kodi vepudu, the Andhra chicken fry: chicken in Teja chilli powder and turmeric, fried dry with curry leaves, green chillies, a roasted masala and cashews. Serves 4.",
+   "t": "கோடி வேபுடு, ஆந்திர சிக்கன் வறுவல்: தேஜா மிளகாய் தூள், மஞ்சளில் ஊறிய கோழியை கறிவேப்பிலை, பச்சை மிளகாய், வறுத்த மசாலா, முந்திரியுடன் உலர வறுப்பது. 4 பேருக்கு.",
+   "back": "Kodi vepudu, Andhra chicken fry: chicken marinated in Teja chilli powder and turmeric, dry-fried with curry leaves, green chillies, roasted spices and cashews. For 4 people."
+  },
+  "seg.3ceac73299e3": {
+   "src": "Nimmakaya pulihora (Andhra lemon rice): cooled rice tossed with a peanut and dal tempering, turmeric powder and lemon juice. Serves 4, with tips and FAQs.",
+   "t": "நிம்மகாய புளிஹோரா (ஆந்திர எலுமிச்சை சாதம்): ஆறிய சாதத்தை வேர்க்கடலை, பருப்புத் தாளிப்பு, மஞ்சள் தூள், எலுமிச்சைச் சாற்றுடன் கலப்பது. 4 பேருக்கு, குறிப்புகளும் கேள்வி-பதில்களும் உள்ளன.",
+   "back": "Nimmakaya pulihora (Andhra lemon rice): cooled rice mixed with peanuts, a dal tempering, turmeric powder and lemon juice. For 4 people, with tips and questions and answers."
+  },
+  "seg.cfbb12f81253": {
+   "src": "Thati bellam coffee, the Andhra way: 1–2 tsp grated palm jaggery stirred into 1 cup hot milk and 2 tbsp filter decoction, off the heat. Makes 1 tumbler.",
+   "t": "ஆந்திர பாணியில் தாட்டி பெல்லம் காபி: அடுப்பிலிருந்து இறக்கிய பின், 1 கப் சூடான பாலிலும் 2 டேபிள்ஸ்பூன் ஃபில்டர் டிகாக்ஷனிலும் 1–2 டீஸ்பூன் துருவிய பனை வெல்லம் கலப்பது. 1 டம்ளர் வரும்.",
+   "back": "Thati bellam coffee in Andhra style: after taking it off the stove, mixing 1–2 teaspoons of grated palm jaggery into 1 cup of hot milk and 2 tablespoons of filter decoction. Makes 1 tumbler."
+  },
+  "seg.1372c14cebc3": {
+   "src": "Bellam paramannam (gud wali kheer): ½ cup rice cooked soft in 4 cups milk, then ¾ cup cane jaggery stirred in off the heat, with ghee-fried cashews. Serves 4.",
+   "t": "பெல்லம் பரமான்னம் (குட் வாலி கீர்): ½ கப் அரிசியை 4 கப் பாலில் மென்மையாக வேகவைத்து, அடுப்பிலிருந்து இறக்கிய பின் ¾ கப் கரும்பு வெல்லம் கலந்து, நெய்யில் வறுத்த முந்திரியுடன். 4 பேருக்கு.",
+   "back": "Bellam paramannam (gud wali kheer): ½ cup rice cooked soft in 4 cups of milk, ¾ cup sugarcane jaggery mixed in after taking it off the stove, with cashews fried in ghee. For 4 people."
+  },
+  "seg.90921eacee9a": {
+   "src": "Pasupu annam, Andhra turmeric rice: cooked rice tossed in a mustard, chana dal and curry leaf tempering with hill turmeric powder and fried cashews. Serves 4.",
+   "t": "பசுபு அன்னம், ஆந்திர மஞ்சள் சாதம்: கடுகு, கடலைப் பருப்பு, கறிவேப்பிலைத் தாளிப்பில் மலை மஞ்சள் தூள், வறுத்த முந்திரியுடன் புரட்டிய சாதம். 4 பேருக்கு.",
+   "back": "Pasupu annam, Andhra turmeric rice: rice tossed in a tempering of mustard, chana dal and curry leaves, with hill turmeric powder and roasted cashews. For 4 people."
+  },
+  "seg.6dceb77dbad1": {
+   "src": "Pasupu paalu (haldi doodh) in 5 minutes: 1 cup milk simmered with ¼ tsp turmeric powder and a pinch of pepper, then 1 tsp jaggery stirred in off the heat.",
+   "t": "5 நிமிடத்தில் பசுபு பாலு (ஹல்தி தூத்): 1 கப் பாலை ¼ டீஸ்பூன் மஞ்சள் தூள், ஒரு சிட்டிகை மிளகுடன் கொதிக்கவைத்து, அடுப்பிலிருந்து இறக்கிய பின் 1 டீஸ்பூன் வெல்லம் கலப்பது.",
+   "back": "Pasupu palu (haldi doodh) in 5 minutes: 1 cup of milk boiled with ¼ teaspoon turmeric powder and a pinch of pepper, and 1 teaspoon jaggery mixed in after taking it off the stove."
+  },
+  "seg.bec6e72e83e3": {
+   "src": "Ragi java (sweet ragi malt), the Andhra way: ragi flour cooked in water till glossy, loosened with milk and sweetened with palm jaggery. Serves 2 in 17 minutes.",
+   "t": "ஆந்திர பாணியில் ராகி ஜாவா (இனிப்பு ராகி கூழ்): ராகி மாவைத் தண்ணீரில் பளபளப்பாகும் வரை வேகவைத்து, பால் சேர்த்து நீர்க்கச் செய்து, பனை வெல்லத்தால் இனிப்பாக்குவது. 17 நிமிடத்தில் 2 பேருக்கு.",
+   "back": "Ragi java in Andhra style (sweet ragi porridge): ragi flour cooked in water until glossy, thinned with milk, and sweetened with palm jaggery. For 2 people in 17 minutes."
+  },
+  "seg.58cab2d2212d": {
+   "src": "Royyala iguru, the coastal Andhra prawn roast: prawns cooked down in onion masala with hill turmeric powder and Teja chilli powder. Serves 4 in 45 minutes.",
+   "t": "ரொய்யல இகுரு, கடலோர ஆந்திர இறால் வறுவல்: மலை மஞ்சள் தூள், தேஜா மிளகாய் தூளுடன் வெங்காய மசாலாவில் சுண்டவைத்த இறால். 45 நிமிடத்தில் 4 பேருக்கு.",
+   "back": "Royyala iguru, coastal Andhra prawn fry: prawns cooked down in an onion masala with hill turmeric powder and Teja chilli powder. For 4 people in 45 minutes."
+  },
+  "seg.60b825a016a3": {
+   "src": "Sunnundalu (urad dal laddu): roasted urad dal ground with palm jaggery and bound with hot ghee into 15 laddus in 40 minutes, with tips and FAQs.",
+   "t": "சுன்னுண்டலு (உளுந்து லட்டு): வறுத்த உளுத்தம் பருப்பைப் பனை வெல்லத்துடன் அரைத்து, சூடான நெய் சேர்த்து 40 நிமிடத்தில் 15 லட்டுகளாகப் பிடிப்பது; குறிப்புகளும் கேள்வி-பதில்களும் உள்ளன.",
+   "back": "Sunnundalu (urad laddu): roasted urad dal ground with palm jaggery, hot ghee added, and shaped into 15 laddus in 40 minutes; with tips and questions and answers."
+  },
+  "seg.3ce9c32456c2": {
+   "src": "Andhra tomato pachadi: tomatoes cooked down with turmeric, ground coarse with Sannam chilli powder, garlic and tamarind, then tempered. Serves 4 in 40 minutes.",
+   "t": "ஆந்திர டமாட்டா பச்சடி: மஞ்சளுடன் சுண்டவைத்த தக்காளியை சன்னம் மிளகாய் தூள், பூண்டு, புளியுடன் கொரகொரப்பாக அரைத்து, தாளிப்பது. 40 நிமிடத்தில் 4 பேருக்கு.",
+   "back": "Andhra tomato pachadi: tomatoes cooked down with turmeric, coarsely ground with Sannam chilli powder, garlic and tamarind, and tempered. For 4 people in 40 minutes."
+  },
+  "seg.d496301bf9c4": {
+   "src": "Tomato pappu (Andhra tomato dal): toor dal cooked soft with tomatoes, green chillies, turmeric and Sannam chilli powder, with a garlic tempering. Serves 4.",
+   "t": "டமாட்டா பப்பு (ஆந்திர தக்காளிப் பருப்பு): தக்காளி, பச்சை மிளகாய், மஞ்சள், சன்னம் மிளகாய் தூளுடன் மென்மையாக வேகவைத்த துவரம் பருப்பு, பூண்டுத் தாளிப்புடன். 4 பேருக்கு.",
+   "back": "Tomato pappu (Andhra tomato dal): toor dal cooked soft with tomato, green chilli, turmeric and Sannam chilli powder, with a garlic tempering. For 4 people."
+  },
+  "seg.ee98a27a6b4c": {
+   "src": "Vellulli kaaram (Andhra garlic chilli podi): roasted coriander and cumin pounded with garlic, salt and Teja chilli powder. For hot rice and ghee, or idli and dosa.",
+   "t": "வெல்லுல்லி காரம் (ஆந்திர பூண்டு மிளகாய்ப் பொடி): வறுத்த மல்லியும் சீரகமும் பூண்டு, உப்பு, தேஜா மிளகாய் தூளுடன் இடித்தது. சூடான சாதம்-நெய்யுடன், அல்லது இட்லி, தோசையுடன்.",
+   "back": "Vellulli karam (Andhra garlic chilli powder): roasted coriander and cumin pounded with garlic, salt and Teja chilli powder. With hot rice and ghee, or with idli and dosa."
+  },
+  "seg.df1f163249d6": {
+   "src": "Thati bellam is palm jaggery, from palmyra sap; cheruku bellam is cane jaggery, from sugarcane juice. How they differ, which to use where, and how to store them.",
+   "t": "தாட்டி பெல்லம் என்பது பனை வெல்லம், பனைப் பதநீரில் செய்வது; செருகு பெல்லம் என்பது கரும்பு வெல்லம், கரும்புச் சாற்றில் செய்வது. இரண்டும் எப்படி வேறுபடுகின்றன, எதை எங்கே பயன்படுத்துவது, எப்படிச் சேமிப்பது.",
+   "back": "Thati bellam is palm jaggery, made from palm sap (padaneer); cheruku bellam is sugarcane jaggery, made from sugarcane juice. How the two differ, which to use where, and how to store them."
+  },
+  "seg.4dd781b667b7": {
+   "src": "What cashew grades W180, W240, W320 and W450 mean: kernels per pound and per kg, SW, splits, LWP and pieces, and which grade to use.",
+   "t": "W180, W240, W320, W450 முந்திரி கிரேடுகளின் பொருள்: ஒரு பவுண்டுக்கும் ஒரு கிலோவுக்கும் எத்தனை பருப்புகள், SW, ஸ்பிளிட்ஸ், LWP, துண்டுகள், எந்த கிரேடைப் பயன்படுத்துவது.",
+   "back": "The meaning of the cashew grades W180, W240, W320, W450: how many kernels per pound and per kilo, SW, splits, LWP, pieces, which grade to use."
+  },
+  "seg.d950ca68d020": {
+   "src": "How to check chilli powder at home: the water glass, rub and iodine tests, what they miss, and when you need a lab.",
+   "t": "வீட்டிலேயே மிளகாய் தூளைச் சோதிப்பது எப்படி: தண்ணீர் டம்ளர், தேய்ப்பு, அயோடின் சோதனைகள், அவை எதைக் கண்டுபிடிக்காது, எப்போது ஆய்வகம் தேவை.",
+   "back": "How to test chilli powder at home: the water glass, rub and iodine tests, what they do not detect, and when a lab is needed."
+  },
+  "seg.6be54da39477": {
+   "src": "Konda pasupu (hill turmeric) vs plains turmeric: where each grows, how each is dried, what curcumin is, cooking and storage.",
+   "t": "கொண்ட பசுபு (மலை மஞ்சள்) vs சமவெளி மஞ்சள்: ஒவ்வொன்றும் எங்கே விளைகிறது, எப்படிக் காயவைக்கப்படுகிறது, குர்குமின் என்றால் என்ன, சமையல், சேமிப்பு.",
+   "back": "Konda pasupu (hill turmeric) vs plains turmeric: where each grows, how it is dried, what curcumin is, cooking, storage."
+  },
+  "seg.f22a8c67fda9": {
+   "src": "Sannam (S4) vs Teja (S17) chilli powder: what each is, heat and colour, the Guntur chilli yard, which to use, and storage.",
+   "t": "சன்னம் (S4) vs தேஜா (S17) மிளகாய் தூள்: ஒவ்வொன்றும் என்ன, காரமும் நிறமும், குண்டூர் மிளகாய் யார்டு, எதைப் பயன்படுத்துவது, சேமிப்பு.",
+   "back": "Sannam (S4) vs Teja (S17) chilli powder: what each is, heat and colour, the Guntur chilli yard, which to use, storage."
+  },
+  "seg.6153a1d8c8fa": {
+   "src": "Telugu kitchens have their own words for everyday things: pasupu, bellam, gongura, atukulu. Cook from a Telugu recipe in another state, or shop for Andhra staples far from home, and you need the local word, or at least the English one.",
+   "t": "தெலுங்கு சமையலறைகளில் அன்றாடப் பொருட்களுக்குத் தனிச் சொற்கள் உண்டு: பசுபு, பெல்லம், கோங்குரா, அடுகுலு. வேறு மாநிலத்தில் தெலுங்கு சமையல் குறிப்பைப் பார்த்துச் சமைக்கும்போதோ, ஊரை விட்டுத் தொலைவில் ஆந்திர அன்றாடப் பொருட்களை வாங்கும்போதோ, அந்த ஊர்ச் சொல் தேவைப்படும்; குறைந்தது ஆங்கிலச் சொல்லாவது தேவை.",
+   "back": "Telugu kitchens have their own words for everyday items: pasupu, bellam, gongura, atukulu. When you cook from a Telugu recipe in another state, or buy Andhra everyday items far from home, you need that place's word; at least the English word is needed."
+  },
+  "seg.7b5729488778": {
+   "src": "Below are 20 of these words, each with its names in English, Hindi, Tamil, Kannada, Malayalam and Marathi, in each language's script and in Latin letters. Every name is backed by at least two published sources, such as dictionaries and government food and spice lists, listed at the end.",
+   "t": "கீழே இவற்றில் 20 சொற்கள் உள்ளன. ஒவ்வொன்றுக்கும் ஆங்கிலம், இந்தி, தமிழ், கன்னடம், மலையாளம், மராத்தி பெயர்கள், அந்தந்த மொழியின் எழுத்திலும் ஆங்கில எழுத்திலும் உள்ளன. ஒவ்வொரு பெயருக்கும் அகராதிகள், அரசின் உணவு மற்றும் மசாலாப் பட்டியல்கள் போன்ற குறைந்தது இரண்டு வெளியிடப்பட்ட ஆதாரங்கள் உண்டு; அவை பக்கத்தின் இறுதியில் உள்ளன.",
+   "back": "Below are 20 of these words. For each, the English, Hindi, Tamil, Kannada, Malayalam and Marathi names are given, in that language's script and in English letters. Each name has at least two published sources, such as dictionaries and government food and spice lists; they are at the end of the page."
+  },
+  "seg.6745b42a3187": {
+   "src": "⟦1⟧Two of the words⟦/1⟧Pasupu and thati bellam, turmeric powder and palm jaggery, as our packs.",
+   "t": "⟦1⟧சொற்களில் இரண்டு⟦/1⟧பசுபுவும் தாட்டி பெல்லமும், அதாவது மஞ்சள் தூளும் பனை வெல்லமும், எங்கள் பாக்கெட்டுகளாக.",
+   "back": "⟦1⟧Two of the words⟦/1⟧Pasupu and thati bellam, that is turmeric powder and palm jaggery, as our packets."
+  },
+  "seg.0fa95b018531": {
+   "src": "Pasupu (turmeric) is haldi in Hindi, arishina in Kannada, manjal in Tamil and Malayalam, and halad in Marathi. Thati bellam is palm jaggery: taad ka gud in Hindi, karupatti in Tamil and taale bella in Kannada. Gongura is ambadi in Marathi and pundi in Kannada, atukulu (poha) is avalakki in Kannada, and vellulli (garlic) is lahsun in Hindi. The cards below give 20 words in six languages.",
+   "t": "பசுபுவை (மஞ்சள்) இந்தியில் ஹல்தி, கன்னடத்தில் அரிஷினா, தமிழிலும் மலையாளத்திலும் மஞ்சள், மராத்தியில் ஹளத் என்பார்கள். தாட்டி பெல்லம் என்பது பனை வெல்லம்: இந்தியில் தாட் கா குட், தமிழில் கருப்பட்டி, கன்னடத்தில் தாளே பெல்லா. கோங்குராவை மராத்தியில் அம்பாடி, கன்னடத்தில் புண்டி என்பார்கள்; அடுகுலு (போஹா) கன்னடத்தில் அவலக்கி; வெல்லுல்லி (பூண்டு) இந்தியில் லஹ்சுன். கீழே உள்ள அட்டைகள் 20 சொற்களை ஆறு மொழிகளில் தருகின்றன.",
+   "back": "Pasupu (turmeric) is called haldi in Hindi, arishina in Kannada, manjal in Tamil and Malayalam, and halad in Marathi. Thati bellam is palm jaggery: taad ka gud in Hindi, karupatti in Tamil, taale bella in Kannada. Gongura is called ambadi in Marathi and pundi in Kannada; atukulu (poha) is avalakki in Kannada; vellulli (garlic) is lahsun in Hindi. The cards below give 20 words in six languages."
+  },
+  "seg.6f0b39a3d97c": {
+   "src": "The 20 words",
+   "t": "20 சொற்கள்",
+   "back": "20 words"
+  },
+  "seg.8473fce9ec2c": {
+   "src": "Each card gives the word in Telugu script and in Latin letters, then its English name and its names in Hindi, Tamil, Kannada, Malayalam and Marathi, each in its own script with a common Latin spelling. Where a language has more than one common name, the card gives the main ones.",
+   "t": "ஒவ்வொரு அட்டையிலும் சொல் தெலுங்கு எழுத்திலும் ஆங்கில எழுத்திலும் இருக்கும்; அதன் பின் அதன் ஆங்கிலப் பெயரும், இந்தி, தமிழ், கன்னடம், மலையாளம், மராத்தி பெயர்களும் இருக்கும், ஒவ்வொன்றும் அதன் சொந்த எழுத்தில், பொதுவான ஆங்கில எழுத்துக்கூட்டலுடன். ஒரு மொழியில் ஒன்றுக்கு மேற்பட்ட பொதுவான பெயர்கள் இருந்தால், முக்கியமானவற்றை அட்டை தருகிறது.",
+   "back": "On each card the word is in Telugu script and in English letters; after it come its English name and the Hindi, Tamil, Kannada, Malayalam and Marathi names, each in its own script, with a common English spelling. If a language has more than one common name, the card gives the main ones."
+  },
+  "seg.588ae47775ee": {
+   "src": "Spices and seasonings",
+   "t": "மசாலாப் பொருட்களும் சுவையூட்டிகளும்",
+   "back": "Spices and seasonings"
+  },
+  "seg.c9e6b253fc34": {
+   "src": "Hindi",
+   "t": "இந்தி",
+   "back": "Hindi"
+  },
+  "seg.86c2b6275f07": {
+   "src": "Tamil",
+   "t": "தமிழ்",
+   "back": "Tamil"
+  },
+  "seg.c3ed665577f9": {
+   "src": "Kannada",
+   "t": "கன்னடம்",
+   "back": "Kannada"
+  },
+  "seg.c730df3afaaa": {
+   "src": "Malayalam",
+   "t": "மலையாளம்",
+   "back": "Malayalam"
+  },
+  "seg.6bb4b981fc36": {
+   "src": "Marathi",
+   "t": "மராத்தி",
+   "back": "Marathi"
+  },
+  "seg.a486a8622cb5": {
+   "src": "Kannada spells it both ways, ⟦#1⟧ and ⟦#2⟧.",
+   "t": "கன்னடத்தில் இதை ⟦#1⟧ என்றும் ⟦#2⟧ என்றும் இரண்டு விதமாக எழுதுவார்கள்.",
+   "back": "In Kannada this is written in two ways, as ⟦#1⟧ and as ⟦#2⟧."
+  },
+  "seg.152a5035bf6b": {
+   "src": "Pack",
+   "t": "பாக்கெட்",
+   "back": "Packet"
+  },
+  "seg.1dcda804c96d": {
+   "src": "Recipe",
+   "t": "சமையல் குறிப்பு",
+   "back": "Recipe"
+  },
+  "seg.9356bb12ea44": {
+   "src": "Konda is Telugu for hill. We found no separate everyday word for hill turmeric in these five languages: it is turmeric, the same plant, grown in hill country, so each language uses its word for turmeric, above. Our pack pages in these languages say hill turmeric word for word: ⟦#1⟧ (Hindi), ⟦#2⟧ (Tamil), ⟦#3⟧ (Kannada), ⟦#4⟧ (Malayalam) and ⟦#5⟧ (Marathi).",
+   "t": "தெலுங்கில் கொண்ட என்றால் மலை. இந்த ஐந்து மொழிகளிலும் மலை மஞ்சளுக்குத் தனியான அன்றாடச் சொல் எதையும் நாங்கள் காணவில்லை: இது மஞ்சள்தான், அதே செடி, மலைப் பகுதியில் விளைவது; எனவே ஒவ்வொரு மொழியும் மேலே உள்ள மஞ்சளுக்கான தன் சொல்லையே பயன்படுத்துகிறது. இந்த மொழிகளில் உள்ள எங்கள் பாக்கெட் பக்கங்கள் மலை மஞ்சள் என்பதைச் சொல்லுக்குச் சொல் அப்படியே சொல்கின்றன: ⟦#1⟧ (இந்தி), ⟦#2⟧ (தமிழ்), ⟦#3⟧ (கன்னடம்), ⟦#4⟧ (மலையாளம்), ⟦#5⟧ (மராத்தி).",
+   "back": "In Telugu, konda means hill. In these five languages we found no separate everyday word for hill turmeric: it is just turmeric, the same plant, grown in a hill area; so each language uses its own word for turmeric given above. Our packet pages in these languages say hill turmeric word for word: ⟦#1⟧ (Hindi), ⟦#2⟧ (Tamil), ⟦#3⟧ (Kannada), ⟦#4⟧ (Malayalam), ⟦#5⟧ (Marathi)."
+  },
+  "seg.bf073fae640d": {
+   "src": "Guide",
+   "t": "வழிகாட்டி",
+   "back": "Guide"
+  },
+  "seg.7e78d9c84924": {
+   "src": "Red chilli powder",
+   "t": "சிவப்பு மிளகாய் தூள்",
+   "back": "Red chilli powder"
+  },
+  "seg.c2b8661383ec": {
+   "src": "Kaaram also means a hot taste. In Tamil, ⟦#1⟧ ⟦#2⟧ is chilli powder mixed with other spices, so plain chilli powder is milagai thool. Our Marathi pack pages say ⟦#3⟧ ⟦#4⟧.",
+   "t": "காரம் என்ற சொல்லுக்குக் காரச் சுவை என்ற பொருளும் உண்டு. தமிழில் ⟦#1⟧ ⟦#2⟧ என்பது மற்ற மசாலாக்களுடன் கலந்த மிளகாய் தூள்; எனவே வெறும் மிளகாய் தூளை மிளகாய்த்தூள் என்றே சொல்கிறோம். எங்கள் மராத்தி பாக்கெட் பக்கங்கள் ⟦#3⟧ ⟦#4⟧ என்று சொல்கின்றன.",
+   "back": "The word karam also means spicy taste. In Tamil, ⟦#1⟧ ⟦#2⟧ is chilli powder mixed with other spices; so we call plain chilli powder milagai thool. Our Marathi packet pages say ⟦#3⟧ ⟦#4⟧."
+  },
+  "seg.364d8c0e3791": {
+   "src": "Garlic",
+   "t": "பூண்டு",
+   "back": "Garlic"
+  },
+  "seg.2af04b891674": {
+   "src": "Tamarind",
+   "t": "புளி",
+   "back": "Tamarind"
+  },
+  "seg.c514b79fff6b": {
+   "src": "Fenugreek seeds",
+   "t": "வெந்தயம்",
+   "back": "Fenugreek"
+  },
+  "seg.35cef8d075b6": {
+   "src": "Fenugreek leaves are ⟦#1⟧ ⟦#2⟧ in Telugu.",
+   "t": "வெந்தயக் கீரையைத் தெலுங்கில் ⟦#1⟧ ⟦#2⟧ என்பார்கள்.",
+   "back": "Fenugreek leaves are called ⟦#1⟧ ⟦#2⟧ in Telugu."
+  },
+  "seg.dbbfa5de892e": {
+   "src": "Mustard seeds",
+   "t": "கடுகு",
+   "back": "Mustard"
+  },
+  "seg.acf2b6a878f0": {
+   "src": "Cumin seeds",
+   "t": "சீரகம்",
+   "back": "Cumin"
+  },
+  "seg.763d621ccd05": {
+   "src": "Curry leaves",
+   "t": "கறிவேப்பிலை",
+   "back": "Curry leaves"
+  },
+  "seg.585d36129309": {
+   "src": "Jaggery, nuts, seeds and coconut",
+   "t": "வெல்லம், கொட்டைப்பருப்புகள், விதைகள், தேங்காய்",
+   "back": "Jaggery, nuts, seeds, coconut"
+  },
+  "seg.41bc512b363d": {
+   "src": "Jaggery",
+   "t": "வெல்லம்",
+   "back": "Jaggery"
+  },
+  "seg.d7925923fce6": {
+   "src": "Two kinds follow: cheruku bellam, made from sugarcane juice, and thati bellam, made from the sap of the palmyra palm.",
+   "t": "அடுத்து இரண்டு வகைகள்: கரும்புச் சாற்றில் செய்யும் செருகு பெல்லம், பனை மரத்தின் பதநீரில் செய்யும் தாட்டி பெல்லம்.",
+   "back": "Next, two kinds: cheruku bellam, made from sugarcane juice, and thati bellam, made from the sap of the palm tree."
+  },
+  "seg.ce5a03769261": {
+   "src": "In all five languages the everyday word for jaggery usually means cane jaggery, so cane jaggery is mostly called just that. Hindi spells it out as ⟦#1⟧ ⟦#2⟧. Our pack pages say sugarcane jaggery: ⟦#3⟧ (Hindi), ⟦#4⟧ (Tamil), ⟦#5⟧ (Kannada), ⟦#6⟧ (Malayalam) and ⟦#7⟧ (Marathi).",
+   "t": "ஐந்து மொழிகளிலும் வெல்லத்துக்கான அன்றாடச் சொல் பொதுவாகக் கரும்பு வெல்லத்தையே குறிக்கும்; எனவே கரும்பு வெல்லத்தைப் பெரும்பாலும் அந்தச் சொல்லாலேயே அழைக்கிறார்கள். இந்தியில் அதை விரித்து ⟦#1⟧ ⟦#2⟧ என்று சொல்வார்கள். எங்கள் பாக்கெட் பக்கங்கள் கரும்பு வெல்லம் என்றே சொல்கின்றன: ⟦#3⟧ (இந்தி), ⟦#4⟧ (தமிழ்), ⟦#5⟧ (கன்னடம்), ⟦#6⟧ (மலையாளம்), ⟦#7⟧ (மராத்தி).",
+   "back": "In all five languages the everyday word for jaggery usually means sugarcane jaggery; so sugarcane jaggery is mostly called by that word itself. In Hindi it is spelled out as ⟦#1⟧ ⟦#2⟧. Our packet pages say sugarcane jaggery: ⟦#3⟧ (Hindi), ⟦#4⟧ (Tamil), ⟦#5⟧ (Kannada), ⟦#6⟧ (Malayalam), ⟦#7⟧ (Marathi)."
+  },
+  "seg.d8a9d994b22a": {
+   "src": "Palm jaggery (palmyra jaggery)",
+   "t": "பனை வெல்லம் (பனைமர வெல்லம்)",
+   "back": "Palm jaggery (palm tree jaggery)"
+  },
+  "seg.bd3b35dcbf4d": {
+   "src": "Jaggery made by boiling down the sap of the palmyra palm. In Malayalam, ⟦#1⟧ ⟦#2⟧ can mean palm jaggery or jaggery in general, and our Malayalam pack page says ⟦#3⟧ ⟦#4⟧. We found no separate Marathi name in dictionaries; our Marathi pack page describes it as ⟦#5⟧ ⟦#6⟧, palmyra jaggery.",
+   "t": "பனை மரத்தின் பதநீரைக் காய்ச்சிச் சுண்டவைத்துச் செய்யும் வெல்லம். மலையாளத்தில் ⟦#1⟧ ⟦#2⟧ என்பது பனை வெல்லத்தையோ பொதுவாக வெல்லத்தையோ குறிக்கலாம்; எங்கள் மலையாள பாக்கெட் பக்கம் ⟦#3⟧ ⟦#4⟧ என்று சொல்கிறது. அகராதிகளில் தனியான மராத்திப் பெயர் எதையும் நாங்கள் காணவில்லை; எங்கள் மராத்தி பாக்கெட் பக்கம் அதை ⟦#5⟧ ⟦#6⟧, அதாவது பனைமர வெல்லம், என்று விவரிக்கிறது.",
+   "back": "Jaggery made by boiling and reducing the sap of the palm tree. In Malayalam, ⟦#1⟧ ⟦#2⟧ can mean palm jaggery or jaggery in general; our Malayalam packet page says ⟦#3⟧ ⟦#4⟧. We found no separate Marathi name in dictionaries; our Marathi packet page describes it as ⟦#5⟧ ⟦#6⟧, that is, palm tree jaggery."
+  },
+  "seg.aa16a6fc1708": {
+   "src": "Cashew nuts (cashew kernels)",
+   "t": "முந்திரி (முந்திரிப் பருப்பு)",
+   "back": "Cashew (cashew nut)"
+  },
+  "seg.1e2bef730f5e": {
+   "src": "Pappu after a nut's name means the kernel taken out of its shell.",
+   "t": "ஒரு கொட்டையின் பெயருக்குப் பின் வரும் பப்பு என்பது ஓட்டிலிருந்து எடுத்த பருப்பைக் குறிக்கும்.",
+   "back": "Pappu coming after the name of a nut means the kernel taken out of the shell."
+  },
+  "seg.bf27965102f5": {
+   "src": "Sesame seeds (gingelly)",
+   "t": "எள் (ஜிஞ்சிலி)",
+   "back": "Sesame (gingelly)"
+  },
+  "seg.3a0f02a0558a": {
+   "src": "Coconut",
+   "t": "தேங்காய்",
+   "back": "Coconut"
+  },
+  "seg.957714a39e1d": {
+   "src": "⟦#1⟧ ⟦#2⟧ is dried coconut (copra): ⟦#3⟧ ⟦#4⟧ in Tamil. In Kannada, ⟦#5⟧ ⟦#6⟧ itself means dried coconut.",
+   "t": "⟦#1⟧ ⟦#2⟧ என்பது உலர்ந்த தேங்காய் (கொப்பரை): தமிழில் ⟦#3⟧ ⟦#4⟧. கன்னடத்தில் ⟦#5⟧ ⟦#6⟧ என்றாலே உலர்ந்த தேங்காய்தான்.",
+   "back": "⟦#1⟧ ⟦#2⟧ is dried coconut (copra): in Tamil ⟦#3⟧ ⟦#4⟧. In Kannada, ⟦#5⟧ ⟦#6⟧ by itself means dried coconut."
+  },
+  "seg.3f18aa993fa8": {
+   "src": "Grains, dal, greens and vegetables",
+   "t": "தானியங்கள், பருப்பு, கீரைகள், காய்கறிகள்",
+   "back": "Grains, dal, greens, vegetables"
+  },
+  "seg.f8dd5f870895": {
+   "src": "Flattened rice (beaten rice, poha)",
+   "t": "தட்டையாக்கிய அரிசி (இடித்த அரிசி, போஹா)",
+   "back": "Flattened rice (beaten rice, poha)"
+  },
+  "seg.19a62a5fa5ed": {
+   "src": "Finger millet",
+   "t": "கேழ்வரகு",
+   "back": "Finger millet"
+  },
+  "seg.ba15a9baaf9f": {
+   "src": "The grain is also called ⟦#1⟧ ⟦#2⟧ in Telugu.",
+   "t": "தெலுங்கில் இந்தத் தானியத்தை ⟦#1⟧ ⟦#2⟧ என்றும் சொல்வார்கள்.",
+   "back": "In Telugu this grain is also called ⟦#1⟧ ⟦#2⟧."
+  },
+  "seg.bb209c579843": {
+   "src": "Dal: split pulses, and the dish made with them",
+   "t": "பருப்பு: உடைத்த பருப்பு வகைகளும், அவற்றால் செய்யும் உணவும்",
+   "back": "Dal: split pulses, and the food made from them"
+  },
+  "seg.ccf4ba00c02a": {
+   "src": "⟦#1⟧ ⟦#2⟧, the dal in tomato pappu, is toor dal: ⟦#3⟧ ⟦#4⟧ in Hindi and ⟦#5⟧ ⟦#6⟧ in Tamil.",
+   "t": "டமாட்டா பப்புவில் சேர்க்கும் பருப்பான ⟦#1⟧ ⟦#2⟧ என்பது துவரம் பருப்பு: இந்தியில் ⟦#3⟧ ⟦#4⟧, தமிழில் ⟦#5⟧ ⟦#6⟧.",
+   "back": "⟦#1⟧ ⟦#2⟧, the dal added to tomato pappu, is toor dal: ⟦#3⟧ ⟦#4⟧ in Hindi, ⟦#5⟧ ⟦#6⟧ in Tamil."
+  },
+  "seg.82d098bd1062": {
+   "src": "Roselle or sorrel leaves",
+   "t": "ரோசெல் அல்லது சோரல் இலைகள்",
+   "back": "Roselle or sorrel leaves"
+  },
+  "seg.9e7ff4428fd3": {
+   "src": "Gongura comes from two related Hibiscus plants, roselle (Hibiscus sabdariffa) and kenaf (Hibiscus cannabinus), and the names above are tied to one or both of them. Grown for fibre, the same plants are called mesta.",
+   "t": "கோங்குரா இரண்டு தொடர்புடைய செம்பருத்தி இனச் செடிகளிலிருந்து வருகிறது: ரோசெல் (Hibiscus sabdariffa), கெனாஃப் (Hibiscus cannabinus). மேலே உள்ள பெயர்கள் இவற்றில் ஒன்றோடோ இரண்டோடுமோ தொடர்புடையவை. நாருக்காக வளர்க்கும்போது இதே செடிகளை மேஸ்தா என்கிறார்கள்.",
+   "back": "Gongura comes from two related hibiscus-family plants: roselle (Hibiscus sabdariffa) and kenaf (Hibiscus cannabinus). The names above relate to one or both of these. When grown for fibre, the same plants are called mesta."
+  },
+  "seg.952ec9a03cdd": {
+   "src": "Brinjal (eggplant, aubergine)",
+   "t": "கத்தரிக்காய் (எக்ப்ளான்ட், ஆபர்ஜின்)",
+   "back": "Brinjal (eggplant, aubergine)"
+  },
+  "seg.142bb7570938": {
+   "src": "What is gongura called in Marathi?",
+   "t": "மராத்தியில் கோங்குராவை என்னவென்று அழைக்கிறார்கள்?",
+   "back": "What is gongura called in Marathi?"
+  },
+  "seg.f586282c65bb": {
+   "src": "Ambadi (अंबाडी). Gongura is the leaf of roselle and kenaf, two related Hibiscus plants. It is patwa in Hindi, pundi in Kannada and pulichai keerai in Tamil.",
+   "t": "அம்பாடி (अंबाडी). கோங்குரா என்பது ரோசெல், கெனாஃப் என்ற இரண்டு தொடர்புடைய செம்பருத்தி இனச் செடிகளின் இலை. இந்தியில் பட்வா, கன்னடத்தில் புண்டி, தமிழில் புளிச்சைக் கீரை.",
+   "back": "Ambadi (अंबाडी). Gongura is the leaf of two related hibiscus-family plants, roselle and kenaf. In Hindi patwa, in Kannada pundi, in Tamil pulichai keerai."
+  },
+  "seg.6844b45c43b2": {
+   "src": "What is thati bellam called in English?",
+   "t": "தாட்டி பெல்லத்தை ஆங்கிலத்தில் என்னவென்று அழைக்கிறார்கள்?",
+   "back": "What is thati bellam called in English?"
+  },
+  "seg.0153a3e88762": {
+   "src": "Palm jaggery: jaggery made by boiling down the sap of the palmyra palm. It is karupatti or panai vellam in Tamil, taale bella in Kannada and taad ka gud in Hindi.",
+   "t": "Palm jaggery (பாம் ஜாகரி): பனை மரத்தின் பதநீரைக் காய்ச்சிச் சுண்டவைத்துச் செய்யும் வெல்லம். தமிழில் கருப்பட்டி அல்லது பனை வெல்லம், கன்னடத்தில் தாளே பெல்லா, இந்தியில் தாட் கா குட்.",
+   "back": "Palm jaggery (paam jaagari): jaggery made by boiling and reducing the sap of the palm tree. In Tamil karupatti or panai vellam, in Kannada taale bella, in Hindi taad ka gud."
+  },
+  "seg.aac07b91eb5e": {
+   "src": "What is pasupu called in Hindi?",
+   "t": "பசுபுவை இந்தியில் என்னவென்று அழைக்கிறார்கள்?",
+   "back": "What is pasupu called in Hindi?"
+  },
+  "seg.8508fcc9d19a": {
+   "src": "Haldi (हल्दी), which is turmeric. Pasupu is arishina in Kannada, manjal in Tamil and Malayalam, and halad in Marathi.",
+   "t": "ஹல்தி (हल्दी), அதாவது மஞ்சள். பசுபுவை கன்னடத்தில் அரிஷினா, தமிழிலும் மலையாளத்திலும் மஞ்சள், மராத்தியில் ஹளத் என்பார்கள்.",
+   "back": "Haldi (हल्दी), that is, turmeric. Pasupu is called arishina in Kannada, manjal in Tamil and Malayalam, and halad in Marathi."
+  },
+  "seg.8be0d7d505d3": {
+   "src": "What is atukulu called in Kannada?",
+   "t": "அடுகுலுவை கன்னடத்தில் என்னவென்று அழைக்கிறார்கள்?",
+   "back": "What is atukulu called in Kannada?"
+  },
+  "seg.c0a10a193e61": {
+   "src": "Avalakki (ಅವಲಕ್ಕಿ). Atukulu is flattened rice, also called beaten rice or poha: poha in Hindi, pohe in Marathi and aval in Tamil and Malayalam.",
+   "t": "அவலக்கி (ಅವಲಕ್ಕಿ). அடுகுலு என்பது தட்டையாக்கிய அரிசி; இடித்த அரிசி அல்லது போஹா என்றும் சொல்வார்கள்: இந்தியில் போஹா, மராத்தியில் போஹே, தமிழிலும் மலையாளத்திலும் அவல்.",
+   "back": "Avalakki (ಅವಲಕ್ಕಿ). Atukulu is flattened rice; it is also called beaten rice or poha: poha in Hindi, pohe in Marathi, aval in Tamil and Malayalam."
+  },
+  "seg.b552019f0b79": {
+   "src": "What is vellulli called in Hindi?",
+   "t": "வெல்லுல்லியை இந்தியில் என்னவென்று அழைக்கிறார்கள்?",
+   "back": "What is vellulli called in Hindi?"
+  },
+  "seg.873bb45a9c09": {
+   "src": "Lahsun (लहसुन), which is garlic. Vellulli is bellulli in Kannada, poondu in Tamil, veluthulli in Malayalam and lasun in Marathi.",
+   "t": "லஹ்சுன் (लहसुन), அதாவது பூண்டு. வெல்லுல்லியை கன்னடத்தில் பெள்ளுள்ளி, தமிழில் பூண்டு, மலையாளத்தில் வெளுத்துள்ளி, மராத்தியில் லசூண் என்பார்கள்.",
+   "back": "Lahsun (लहसुन), that is, garlic. Vellulli is called bellulli in Kannada, poondu in Tamil, veluthulli in Malayalam, and lasun in Marathi."
+  },
+  "seg.1172a33fbb8d": {
+   "src": "Three of the words",
+   "t": "சொற்களில் மூன்று",
+   "back": "Three of the words"
+  },
+  "seg.87346009c5fd": {
+   "src": "Pasupu, thati bellam and jeedipappu, as our packs. Each word card links to its pack or recipe.",
+   "t": "பசுபு, தாட்டி பெல்லம், ஜீடிபப்பு: எங்கள் பாக்கெட்டுகளாக. ஒவ்வொரு சொல் அட்டையிலும் அதன் பாக்கெட் அல்லது சமையல் குறிப்புக்கான இணைப்பு உள்ளது.",
+   "back": "Pasupu, thati bellam, jeedipappu: as our packets. Each word card has a link to its packet or recipe."
+  },
+  "seg.10d0b77ca819": {
+   "src": "Telugu Food Words in Hindi, Tamil, Kannada, Marathi | 1acrefarms",
+   "t": "இந்தி, தமிழ், கன்னடம், மராத்தியில் தெலுங்கு உணவுச் சொற்கள் | 1acrefarms",
+   "back": "Telugu food words in Hindi, Tamil, Kannada, Marathi | 1acrefarms"
+  },
+  "seg.b7bd312a8a24": {
+   "src": "What pasupu, bellam, thati bellam, gongura, atukulu and 15 more Telugu kitchen words are called in English, Hindi, Tamil, Kannada, Malayalam and Marathi.",
+   "t": "பசுபு, பெல்லம், தாட்டி பெல்லம், கோங்குரா, அடுகுலு மற்றும் இன்னும் 15 தெலுங்கு சமையலறைச் சொற்களை ஆங்கிலம், இந்தி, தமிழ், கன்னடம், மலையாளம், மராத்தியில் என்னவென்று அழைக்கிறார்கள்.",
+   "back": "What pasupu, bellam, thati bellam, gongura, atukulu and 15 more Telugu kitchen words are called in English, Hindi, Tamil, Kannada, Malayalam and Marathi."
+  },
+  "seg.fe24bb9bdef7": {
+   "src": "Telugu kitchen words in other Indian languages · 1acrefarms",
+   "t": "பிற இந்திய மொழிகளில் தெலுங்கு சமையலறைச் சொற்கள் · 1acrefarms",
+   "back": "Telugu kitchen words in other Indian languages · 1acrefarms"
+  },
+  "seg.c240f5760ea8": {
+   "src": "Words on this page",
+   "t": "இந்தப் பக்கத்தில் உள்ள சொற்கள்",
+   "back": "The words on this page"
   }
  }
 }
