@@ -1084,10 +1084,52 @@ GTIN = {"TURM": "8908032868006", "KPAS": "8908032868013", "SANN": "8908032868020
 # Google product taxonomy ids (checked against taxonomy-with-ids.en-US.txt, 21-11-2026):
 # 1529 Seasonings & Spices > Herbs & Spices; 503734 Cooking & Baking Ingredients > Sugar & Sweeteners; 433 Nuts & Seeds.
 GOOGLE_CATEGORY = {"TURM": 1529, "KPAS": 1529, "SANN": 1529, "TEJA": 1529, "CBEL": 503734, "TBEL": 503734, "CASH": 433}
-# Main feed image = the real studio photo of the pouch front (Veduka, 13-11), not the flat label art on the pages.
+# Main feed image (11-12-2026, SEO audit M2): the photographed pouch front cut out on plain white, the same file the pack page's
+# "Full pack label" section shows (tools/label.json front = /assets/packs/gallery/<slug>/00-front.jpg, square, 1537-1600 px;
+# a camera photo, only the backdrop replaced, no text added). Google wants a plain background with the product filling most
+# of the frame. The studio photo of the pouch (Veduka, 13-11; dark counter) and the gallery follow as additional images.
 POUCH_PHOTO = {"TURM": "turmeric", "KPAS": "hill-turmeric", "SANN": "sannam-chilli", "TEJA": "teja-chilli",
                "CBEL": "cane-jaggery", "TBEL": "palm-jaggery", "CASH": "cashew"}
+FEED_MAIN_MIN_PX = 800
+# Shopping titles (feed only; the pages keep seo_title()). Brand + product + the common names people type (Telugu and
+# Hindi, in Latin letters: Telugu is not a Merchant Center feed language) + size, inside the first ~70 characters Google
+# shows, then the settled origin words. English / Latin script only; claim-filtered in merchant_feed().
+FEED_TITLE = {
+    "TURM": "1acrefarms Turmeric Powder (Haldi, Pasupu) 540 g – Grown in Palnadu & Guntur, Andhra Pradesh",
+    "KPAS": "1acrefarms Hill Turmeric Powder (Konda Pasupu, Pahadi Haldi) 540 g – Araku & Maredumilli Hills",
+    "SANN": "1acrefarms Sannam Red Chilli Powder (Sannam Kaaram, Lal Mirch) 540 g – Grown in Palnadu & Guntur",
+    "TEJA": "1acrefarms Teja Red Chilli Powder (Teja Kaaram, Lal Mirch) 540 g, Extra Hot – Grown in Palnadu & Guntur",
+    "CBEL": "1acrefarms Cane Jaggery (Cheruku Bellam, Gud) 540 g – Dark, Slow-Boiled, Chittoor & Anakapalli",
+    "TBEL": "1acrefarms Palm Jaggery (Thati Bellam, Taad Gud) 540 g – Palmyra Jaggery, Godavari Delta",
+    "CASH": "1acrefarms Cashew Kernels, Whole & Unsalted (Jeedipappu, Kaju) 540 g – Andhra Coast",
+}
 MERCHANT_FEED = ROOT / "merchant-feed.xml"
+
+
+def feed_title(p):
+    """The Shopping title; stops the build if it drifts from the pack (size, Telugu name, brand) or leaves Latin script."""
+    t = FEED_TITLE.get(p["code"], "")
+    size = f"{p['g']} g"
+    if not t.startswith("1acrefarms ") or size not in t[:70] or p["local"].lower() not in t.lower() \
+            or not re.fullmatch(r"[\x20-\x7e–]+", t) or len(t) > 150:
+        sys.exit(f"merchant feed: FEED_TITLE[{p['code']}] must start with the brand, carry {p['local']!r} and {size!r} in the "
+                 f"first 70 characters, stay in Latin script and under 150 characters: {t!r}")
+    return t
+
+
+def feed_images(p):
+    """[main, additional...]: the white-background front cut-out first (when present and >= FEED_MAIN_MIN_PX), then the
+    studio pouch photo and the gallery."""
+    code = p["code"]
+    pouch = f"{SITE}/assets/brand/br/1acrefarms-{POUCH_PHOTO[code]}-pouch.jpg"
+    gal = [SITE + r["src"] for r in GALLERY.get(code, [])]
+    front = (LABEL_PHOTOS.get(code) or {}).get("front") or {}
+    ok = front.get("src") and (ROOT / front["src"].lstrip("/")).exists() and min(front.get("w", 0), front.get("h", 0)) >= FEED_MAIN_MIN_PX
+    if not ok:
+        print(f"WARNING merchant feed: {code} has no front cut-out of {FEED_MAIN_MIN_PX}+ px in tools/label.json; "
+              "main image = the studio pouch photo")
+        return [pouch] + gal
+    return [SITE + front["src"], pouch] + [u for u in gal if u != SITE + front["src"]]
 
 
 def gtin_ok(g):
@@ -1121,10 +1163,9 @@ def feed_item(p):
     """One <item> for Merchant Center (plain facts; the claim filters run on it in merchant_feed())."""
     code = p["code"]
     x = lambda t: html.escape(str(t), quote=False)
-    title = f"1acrefarms {p['name']} ({p['local']}) {p['g']} g"
+    title = feed_title(p)
     desc = f"{text_of(p['lede'])} Ingredients: {text_of(p['ingredients'])} Net quantity: {p['g']} g."
-    imgs = [f"{SITE}/assets/brand/br/1acrefarms-{POUCH_PHOTO[code]}-pouch.jpg"] + \
-           [SITE + r["src"] for r in GALLERY.get(code, [])]
+    imgs = feed_images(p)
     # RSS 2.0 item: title, link and description are plain RSS elements (no g: prefix); everything else is g: (Google
     # answer 160589). maximum_retail_price is India-only and shown in free listings; our price IS the MRP.
     lines = [f"<g:id>1AF-{code}-{p['g']:04d}</g:id>", f"<title>{x(title)}</title>", f"<description>{x(desc)}</description>",
