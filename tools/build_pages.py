@@ -1199,6 +1199,11 @@ def footer(live):
 {REVIEW_LINE}{FOOTER_ADDR}{FOOTER_CARE}{footer_base()}  </footer>"""
 
 
+# Large image previews in Google results (and Discover) for every indexable page: the pack pages, the home (index.html,
+# hand-kept head), the recipe and guide pages and their hubs (build_recipes.head) and the 22 language copies
+# (build_i18n.head; the language recipe/guide pages copy the English head). Never on a noindex page (checkout, /o, 404).
+ROBOTS_META = '  <meta name="robots" content="max-image-preview:large" />'
+
 HEAD_ASSETS = """  <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,600&family=Noto+Sans+Telugu:wght@500;600&family=Noto+Sans+Devanagari:wght@500;600&display=swap" rel="stylesheet" />
@@ -1249,6 +1254,7 @@ def page(p, live, facts, guides=(), recipes=()):
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{html.escape(seo_title(p), quote=False)}</title>
   <meta name="description" content="{html.escape(page_desc(p), quote=True)}" />
+{ROBOTS_META}
   <link rel="canonical" href="{url}" />
   <meta property="og:type" content="product" />
   <meta property="og:site_name" content="1acrefarms" />

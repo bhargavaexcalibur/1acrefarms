@@ -613,6 +613,7 @@ def head(title, desc, url, og_type, og_title, og_image, ld):
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{e(title)}</title>
   <meta name="description" content="{e(desc)}" />
+{bp.ROBOTS_META}
   <link rel="canonical" href="{url}" />
   <meta property="og:type" content="{og_type}" />
   <meta property="og:site_name" content="1acrefarms" />
