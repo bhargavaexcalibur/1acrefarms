@@ -3,3 +3,6 @@ docs/
 .claude/
 assets/1acrefarms-logo-*.png
 .venv/
+
+# Python bytecode (never commit)
+__pycache__/
