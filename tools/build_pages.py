@@ -1204,6 +1204,92 @@ def merchant_feed(live):
     print(f"wrote merchant-feed.xml with {len(items)} items")
 
 
+# /llms.txt (llmstxt.org; AI search audit 11-12-2026): a plain-fact map of the site for AI assistants and agent tools.
+# Generated with every build from the same PACKS / catalogue / marketplace / footer / policy data as the pages, so it
+# cannot drift from them. No prices (they change by date with the website offers). The merchant feed's claim filters run
+# on the whole file and stop the build on a hit. English only; not listed in sitemap.xml.
+LLMS_TXT = ROOT / "llms.txt"
+
+
+def llms_txt(live):
+    import build_recipes as br  # lazy, as in merchant_feed()
+    import build_guides as bg
+    import build_i18n as bi
+
+    def plain(s):
+        return re.sub(r"\s+", " ", text_of(s).replace("\xa0", " ")).strip()
+
+    def md(s):  # link text: no brackets inside [ ]
+        return plain(s).replace("[", "(").replace("]", ")")
+
+    terms = seller_terms()
+    grams = sorted({p["g"] for p in live})
+    size = f"{grams[0]} g each" if len(grams) == 1 else "in " + ", ".join(f"{g} g" for g in grams) + " packs"
+    markets = [MARKET_NAMES[m] for m in MARKET_NAMES if any(MARKETS.get(m, {}).get(p["code"]) for p in live)]
+    elsewhere = (["Amazon.in"] if any(amazon_link(p) for p in live) else []) + markets
+    also = ", ".join(elsewhere[:-1]) + (" and " if len(elsewhere) > 1 else "") + elsewhere[-1] if elsewhere else ""
+    names = [p["name"] for p in live]
+    packs_list = ", ".join(names[:-1]) + " and " + names[-1] if len(names) > 1 else names[0]
+    here = any(direct(p) for p in live)
+    order = ((f"Order on {SITE}/ with free delivery anywhere in India" + (f", or on {also}." if also else "."))
+             if here else (f"Order on {also}." if also else ""))
+    gstin = re.search(r"GSTIN (\w+)", footer_base()).group(1)
+    lic = [f"FSSAI Reg. No. (packing unit) {FSSAI_REG}"] + ([f"{FSSAI_ECOM_LIC_LABEL} {FSSAI_ECOM_LIC}"] if FSSAI_ECOM_LIC else [])
+    out = ["# 1acrefarms", "",
+           f"> 1acrefarms is a food brand from Narasaraopet, Palnadu district, Andhra Pradesh, India. It sells {len(live)} packs, "
+           f"{size}: {packs_list}, each from a named place in Andhra Pradesh and all packed in Narasaraopet. {order}", "",
+           "Plain facts from the website and the printed packs (this file is written by the site build).", "",
+           '- Brand name: 1acrefarms, written as one word (people also type "1 acre farms").']
+    if here:
+        out.append(f"- Ordering on the website: {plain(SHIP_HERE_INTRO)}")
+        out.append(f"- Dispatch and delivery: {plain(terms['delivery'])}")
+        out.append(f"- Cancellation, returns and refunds: {plain(terms['returns'])}")
+    out += [f"- Customer care (call or WhatsApp): {plain(CARE_PHONE)}; email {CARE_EMAIL}.",
+            f"- Walk-in shop: {plain(SHOP_ADDRESS)} ({ADDR_LABELS['hours']}).",
+            f"- Registered office: {plain(OFFICE_ADDRESS)}.",
+            f"- Licences: {'; '.join(lic)}; GSTIN {gstin}.", "",
+            f"## Packs ({size})", ""]
+    for p in live:
+        url = f"{SITE}/{p['slug']}/"
+        buy = ([f"[1acrefarms.co.in]({url})"] if direct(p) else []) + \
+              ([f"[Amazon.in]({amazon_link(p)})"] if amazon_link(p) else [])
+        for m, name in MARKET_NAMES.items():
+            u = MARKETS.get(m, {}).get(p["code"])
+            if u:
+                n = re.search(r"pack-of-(\d+)", u)
+                buy.append(f"[{name}{f' (pack of {n.group(1)})' if n else ''}]({u})")
+        out.append(f"- [{md(p['name'])} ({md(p['local'])}, {p['te']})]({url}): {plain(p['origin'])}. {plain(p['lede'])} "
+                   f"Net weight {p['g']} g." + (f" Order: {', '.join(buy)}." if buy else " Not available to order online yet."))
+    out += ["", "## Buyer guides", "", f"- [All guides]({SITE}/learn/)"]
+    out += [f"- [{md(g['name'])}]({SITE}/learn/{g['slug']}/)" for g in bg.GUIDES]
+    out += ["", "## Recipes (Andhra and Telugu home cooking with our packs)", "", f"- [All recipes]({SITE}/recipes/)"]
+    out += [f"- [{md(r['name'])} ({md(r['gloss'])})]({SITE}/recipes/{r['slug']}/)" for r in br.RECIPES]
+    langs, _ = bi.plan(live)
+    out += ["", "## Other languages", "",
+            f"The home page and pack pages are also published in {len(langs)} Indian languages, with the recipes and guides "
+            "that are translated so far:", ""]
+    out += [f"- [{bi.LANG[c]['english']} ({bi.LANG[c]['native']})]({SITE}/{c}/)" for c in langs]
+    out += ["", "## Policies", "",
+            f"- [Shipping and delivery]({SITE}/policies.html#shipping)",
+            f"- [Cancellation, returns and refunds]({SITE}/policies.html#returns)",
+            f"- [Payment]({SITE}/policies.html#payment)",
+            f"- [Privacy]({SITE}/policies.html#privacy)",
+            f"- [Terms of sale]({SITE}/policies.html#terms)",
+            f"- [Seller details and grievance officer]({SITE}/policies.html#seller)",
+            "", "## Optional", "", f"- [Our Amazon.in store]({AMAZON_STORE})"]
+    social = re.findall(r'<a href="([^"]+)" aria-label="1acrefarms on (\w+)"', SOCIAL)  # the footer's profile links
+    out += [f"- [{name}]({u})" for u, name in social]
+    text = "\n".join(out) + "\n"
+    for rx in (BANNED, br.CLAIMS, bg.RISKY):
+        hit = rx.search(text)
+        if hit:
+            sys.exit(f"llms.txt: claim word {hit.group(0)!r} near {text[max(0, hit.start() - 60):hit.end() + 60]!r}")
+    if "₹" in text or re.search(r"\bMRP\s*\d|\bRs\.?\s*\d|\bINR\s*\d", text):
+        sys.exit("llms.txt: a price slipped in (prices change by date; keep them on the pages only)")
+    LLMS_TXT.write_text(text, encoding="utf-8")
+    print(f"wrote llms.txt ({len(text.encode('utf-8'))} bytes, {len(live)} packs)")
+
+
 # "Also on" line under the buy buttons (Bhargava 22-11-2026: "Add JioMart and Meesho"): our listings on other
 # marketplaces, for buyers who prefer them (JioMart and Meesho offer cash on delivery; this site is prepaid). Our own
 # checkout stays first. Which packs are live where comes from Shiva's docs/marketing/channels_live.json (<m>_live +
@@ -1583,6 +1669,7 @@ def main():
     build_home.check()  # claim words, MRPs = catalogue.json, slugs, licence, dark jaggery only, ids, files
     build_checkout.build(live)  # /checkout/: the page, its modules (lib/) and its strings (i18n/), hidden until live
     merchant_feed(live)  # /merchant-feed.xml for Google Merchant Center (free listings)
+    llms_txt(live)  # /llms.txt: the plain-fact site map for AI assistants (same data, same claim filters)
     # sitemap last: each URL's lastmod comes from its finished page (see lastmod())
     extra = build_recipes.sitemap_rows() + build_guides.sitemap_rows() + build_i18n.sitemap_rows(live)
     (ROOT / "sitemap.xml").write_text(sitemap(live, extra), encoding="utf-8")
