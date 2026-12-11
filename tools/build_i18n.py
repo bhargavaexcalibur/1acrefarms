@@ -214,6 +214,12 @@ UI = {
     "ui.voice_prefill": (bp.VOICE_LABELS["voice_prefill"], "the first WhatsApp message a customer sends us, already typed in for "
                          "them, in the customer's own voice: the polite everyday greeting of this language (Namaste where "
                          "that is what people say) and 'I want to order.' Short and plain"),
+    # Caption under the finished-dish photo on a recipe page (SEO audit R4, 11-12-2026): English in
+    # build_recipes.DISH_NOTE; OPTIONAL (shown in English, marked as English, until a language's line passes).
+    "ui.dish_photo": (br.DISH_NOTE, "small caption under a photo of a finished dish on a recipe page: the photo shows "
+                      "what the dish looks like, it is not a photo of our own cooking (a stock photo). Use the short "
+                      "caption this language's newspapers put under such a picture ('representative image'); two or three "
+                      "words; no word meaning real, genuine, sample of our product, or our own"),
 }
 PACK_FIELDS = {
     "name": "the product name in this language (the H1 and in lists); keep it short",
@@ -346,7 +352,7 @@ OPTIONAL = {"ui.amazon", "ui.incl_tax", "ui.store", "ui.review", "ui.addr_shop",
             "ui.legal_name", "ui.add_to_cart", "ui.buy_now", "ui.free_delivery", "ui.cart", "ui.cart_added",
             "ui.cart_full", "ui.voice_order", "ui.voice_prefill"} | {f"ui.g_{k}" for k in bp.GALLERY_LABELS} | {"ui.also_on", "ui.offer", "ui.label_title", "ui.label_note", "ui.g_front", "ui.offer_sankranti", "ui.prior_30", "ui.sankranti_bar", "ui.sankranti_order_by", "ui.h_skip", "ui.h_bar_off", "ui.h_bar_pct", "ui.h_free", "ui.h_nav_packs",
              "ui.h_nav_places", "ui.h_nav_kitchen", "ui.h_shop", "ui.h_all7", "ui.h_save", "ui.h_offer_price", "ui.h_added",
-             "ui.h_full", "ui.h_aria_buy", "ui.h_aria_add", "ui.h_aria_on"}  # newer strings: English is shown until translated
+             "ui.h_full", "ui.h_aria_buy", "ui.h_aria_add", "ui.h_aria_on", "ui.dish_photo"}  # newer strings: English is shown until translated
 OPTIONAL |= set(bc.strings_en())  # every checkout page string (co.<key>)
 PAGE_UI = [k for k in UI if not k.startswith("ui.l_") and k not in OPTIONAL] + ["ui.see_pack"]
 HOME_UI = [k for k in UI if k not in OPTIONAL]
@@ -1145,6 +1151,8 @@ def content_page(code, t, base, english):
     """A recipe or guide page (or their hub) in this language, from the English page."""
     L = LANG[code]
     page = ip.translate(clean(english), lambda s: t[ip.key_of(s)], lambda s: x(code, s))
+    # the caption under a recipe's dish photo is not one of the page's pieces (i18n_pages.SKIP_CLASSES): OPTIONAL key
+    page = page.replace(br.DISH_NOTE_HTML, f'<figcaption class="rcp-dish-note">{opt(code, t, "ui.dish_photo")}</figcaption>')
     page = page.replace('<html lang="en-IN">', f'<html lang="{code}" dir="{L["dir"]}">', 1)
     page = page.replace('\n  <meta property="og:locale" content="en_IN" />', og_locale(code), 1)
     page = page.replace('"inLanguage": "en-IN"', f'"inLanguage": "{code}"')

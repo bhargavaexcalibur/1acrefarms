@@ -789,19 +789,22 @@ VIDEOS_JSON = ROOT / "assets" / "video" / "videos.json"  # {name: {"secs", "date
 VIDEOS = json.loads(VIDEOS_JSON.read_text(encoding="utf-8")) if VIDEOS_JSON.exists() else {}
 
 
-def video_html(name, cls):
-    """A muted, click-to-play video with its poster frame; no text, so language pages need no new strings."""
+def video_html(name, cls, poster=None):
+    """A muted, click-to-play video with its poster frame; no text, so language pages need no new strings.
+    poster: another picture for the poster (a recipe's finished-dish photo, 16:9), else the video's own frame."""
     if name not in VIDEOS:
         return ""
-    return (f'<video class="{cls}" src="/assets/video/{name}.mp4" poster="/assets/video/{name}.jpg" '
+    poster = poster or f"/assets/video/{name}.jpg"
+    return (f'<video class="{cls}" src="/assets/video/{name}.mp4" poster="{poster}" '
             f'width="960" height="540" controls muted playsinline preload="none"></video>' + youtube_link(name))
 
 
-def video_ld(name, title, desc):
-    """schema.org VideoObject (title and description reuse strings the page already has)."""
+def video_ld(name, title, desc, thumb=None):
+    """schema.org VideoObject (title and description reuse strings the page already has); thumb: the full URL of
+    another thumbnail (the same picture as video_html's poster), else the video's own frame."""
     v = VIDEOS[name]
     return {"@type": "VideoObject", "name": title, "description": desc,
-            "thumbnailUrl": [f"{SITE}/assets/video/{name}.jpg"], "contentUrl": f"{SITE}/assets/video/{name}.mp4",
+            "thumbnailUrl": [thumb or f"{SITE}/assets/video/{name}.jpg"], "contentUrl": f"{SITE}/assets/video/{name}.mp4",
             "uploadDate": v["date"] + ("T00:00:00+05:30" if len(v["date"]) == 10 else ""), "duration": f"PT{round(v['secs'])}S"}
 
 

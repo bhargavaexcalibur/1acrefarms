@@ -40,6 +40,14 @@ CALENDAR = SOCIAL / "month_2026-11" / "calendar_2026-10-22_to_11-24.json"
 RECIPE_SPECS = SOCIAL / "recipes" / "specs.json"  # recipe cards for tools/recipes/*.json (make_recipe_cards.py)
 MORE = ROOT / "tools" / "recipes"  # one JSON file per recipe, same fields as below (lists for tuples)
 IMG_LIMIT = 400_000  # bytes, per recipe image
+# A photo of the finished dish (SEO audit R4, 11-12-2026; tools/make_recipe_dish_photos.py). A recipe that has one shows
+# it at the top of the page and uses it as its Recipe image, og:image and video poster; the text card moves below
+# "In short". The caption says it is a representative photo: a stock picture of the dish, not of our own cooking.
+# The caption is not cut into the page's translated pieces (i18n_pages.SKIP_CLASSES has rcp-dish-note): the language
+# pages swap in the OPTIONAL key ui.dish_photo (build_i18n.content_page), so it never holds a language page back.
+DISH_TAGS = ("16x9", "4x3", "1x1")  # Google recipe results: the finished dish in these three shapes
+DISH_NOTE = "Representative photo"
+DISH_NOTE_HTML = f'<figcaption class="rcp-dish-note">{DISH_NOTE}</figcaption>'
 
 # Stricter than build_pages.BANNED: claim words in English, Telugu and Hindi, plus any health,
 # benefit or remedy talk. Run over the whole generated page (text, meta tags and JSON-LD).
@@ -519,6 +527,45 @@ def png_size(path):
     return struct.unpack(">II", head[16:24])
 
 
+def jpeg_size(path):
+    """(width, height) from a JPEG's frame header."""
+    data = path.read_bytes()
+    if data[:2] != b"\xff\xd8":
+        sys.exit(f"{path} is not a JPEG")
+    i = 2
+    while i + 9 < len(data):
+        if data[i] != 0xFF:
+            i += 1
+            continue
+        marker = data[i + 1]
+        if marker in (0xC0, 0xC1, 0xC2):
+            h, w = struct.unpack(">HH", data[i + 5:i + 9])
+            return w, h
+        if marker in (0xD8, 0x01) or 0xD0 <= marker <= 0xD7:
+            i += 2
+            continue
+        i += 2 + struct.unpack(">H", data[i + 2:i + 4])[0]
+    sys.exit(f"{path}: no frame header")
+
+
+def dish(r):
+    """The recipe's finished-dish photo set, or None while it has only the text card:
+    {"base": "/assets/recipes/<slug>-dish", "w": hero width, "h": hero height}."""
+    d = ROOT / "assets" / "recipes"
+    files = [d / f"{r['slug']}-dish-{t}.jpg" for t in DISH_TAGS + ("hero",)] + [d / f"{r['slug']}-dish-hero.webp"]
+    have = [f for f in files if f.exists()]
+    if not have:
+        return None
+    if len(have) != len(files):
+        sys.exit(f"{r['slug']}: dish photo set incomplete, missing "
+                 f"{[f.name for f in files if f not in have]}; run tools/make_recipe_dish_photos.py {r['slug']}")
+    big = [f.name for f in files if f.stat().st_size > IMG_LIMIT]
+    if big:
+        sys.exit(f"{r['slug']}: over {IMG_LIMIT // 1000} KB: {big}")
+    w, h = jpeg_size(d / f"{r['slug']}-dish-hero.jpg")
+    return {"base": f"/assets/recipes/{r['slug']}-dish", "w": w, "h": h}
+
+
 def refresh_image(r):
     """Copy the post's feed.png render to /assets/recipes/<slug>.png (when docs/ is here and newer)."""
     dst = ROOT / "assets" / "recipes" / f"{r['slug']}.png"
@@ -650,18 +697,28 @@ def published(r):
     return known[r["slug"]]
 
 
+def recipe_images(r):
+    """Recipe `image`: the finished dish in 16:9, 4:3 and 1:1 (tools/make_recipe_dish_photos.py); the text cards are not
+    "the completed dish", so they leave this list once a photo exists (they stay on the page). Until then: the card in
+    16:9, 4:3 and 1:1 (tools/make_recipe_wide_cards.py), then the 4:5 card."""
+    d = dish(r)
+    if d:
+        return [f"{SITE}{d['base']}-{t}.jpg" for t in DISH_TAGS]
+    return [f"{SITE}/assets/recipes/{r['slug']}-{t}.jpg" for t in ("16x9", "4x3", "1x1")
+            if (ROOT / "assets" / "recipes" / f"{r['slug']}-{t}.jpg").exists()] + [f"{SITE}/assets/recipes/{r['slug']}.png"]
+
+
 def recipe_ld(r, url):
     prep, cook, total = r["times"]
     names = [r["gloss"], r["te"], r["hi"], r["sa"], r["te_tr"], r["hi_tr"]] + r["alt"]
+    d = dish(r)
     return {
         "@type": "Recipe",
         "@id": url + "#recipe",
         "name": r["name"],
         "alternateName": list(dict.fromkeys(n for n in names if n != r["name"])),
         "description": r["intro"][0],
-        # 16:9, 4:3 and 1:1 (Google recipe results) from tools/make_recipe_wide_cards.py, then the 4:5 card
-        "image": [f"{SITE}/assets/recipes/{r['slug']}-{t}.jpg" for t in ("16x9", "4x3", "1x1")
-                  if (ROOT / "assets" / "recipes" / f"{r['slug']}-{t}.jpg").exists()] + [f"{SITE}/assets/recipes/{r['slug']}.png"],
+        "image": recipe_images(r),
         "author": {"@type": "Organization", "@id": f"{SITE}/#business", "name": "1acrefarms", "url": f"{SITE}/"},
         "datePublished": published(r),
         "recipeCuisine": "Andhra / Telugu",
@@ -674,7 +731,8 @@ def recipe_ld(r, url):
         "recipeIngredient": items(r),
         "recipeInstructions": [{"@type": "HowToStep", "position": i, "text": s, "url": f"{url}#step-{i}"}
                                for i, s in enumerate(r["steps"], 1)],
-        **({"video": bp.video_ld(f"recipe-{r['slug']}", r["name"], r["intro"][0])}
+        **({"video": bp.video_ld(f"recipe-{r['slug']}", r["name"], r["intro"][0],
+                                 thumb=f"{SITE}{d['base']}-16x9.jpg" if d else None)}
            if f"recipe-{r['slug']}" in bp.VIDEOS else {}),
     }
 
@@ -792,8 +850,37 @@ def bullets(lines):
 
 
 def video(r):
-    tag = bp.video_html(f"recipe-{r['slug']}", "rcp-video")
+    d = dish(r)
+    tag = bp.video_html(f"recipe-{r['slug']}", "rcp-video", poster=f"{d['base']}-16x9.jpg" if d else None)
     return f"\n      {tag}\n" if tag else ""
+
+
+def card_figure(r, img, cls="rcp-card", lazy=""):
+    """The text recipe card. Same alt and caption wherever it sits: the caption pieces are translated already."""
+    return f"""        <figure class="{cls}">
+          <img src="{img}" alt="{e(r['name'])}: the recipe card from 1acrefarms, with ingredients and method" width="{r['_w']}" height="{r['_h']}"{lazy} />
+          <figcaption><span>The recipe card</span>Save it or send it to family. <a href="{img}">Open full size</a></figcaption>
+        </figure>"""
+
+
+def hero_figure(r, img):
+    """The finished-dish photo when the recipe has one (alt = the recipe's name, already a translated piece), else the card."""
+    d = dish(r)
+    if not d:
+        return card_figure(r, img)
+    b, w, h = d["base"], d["w"], d["h"]
+    return f"""        <figure class="rcp-dish">
+          <picture><source type="image/webp" srcset="{b}-hero.webp" width="{w}" height="{h}" /><img src="{b}-hero.jpg" alt="{e(r['name'])}" width="{w}" height="{h}" decoding="async" /></picture>
+          {DISH_NOTE_HTML}
+        </figure>"""
+
+
+def card_after_quick(r, img):
+    """With a dish photo at the top, the card sits just after "In short"."""
+    if not dish(r):
+        return ""
+    fig = card_figure(r, img, "rcp-card rcp-card-after", ' loading="lazy"')
+    return "\n" + "\n".join(line[2:] for line in fig.split("\n")) + "\n"  # two spaces less: it sits in <article>
 
 
 def recipe_page(r, live):
@@ -815,8 +902,10 @@ def recipe_page(r, live):
             <p>{e(a)}</p>
           </div>""" for q, a in r["faq"])
     more = "\n".join(tile(q) for q in related(r))
+    d = dish(r)
+    og_image = f"{SITE}{d['base']}-16x9.jpg" if d else f"{SITE}{img}"
     return head(r["title"], r["desc"], url, "article", f"{r['name']} ({r['gloss']}) · 1acrefarms",
-                f"{SITE}{img}", ld) + f"""
+                og_image, ld) + f"""
 <body class="pdp-page rcp-page">
 {bp.HEADER}
 
@@ -836,10 +925,7 @@ def recipe_page(r, live):
 {facts}
           </ul>{note}
         </div>
-        <figure class="rcp-card">
-          <img src="{img}" alt="{e(r['name'])}: the recipe card from 1acrefarms, with ingredients and method" width="{r['_w']}" height="{r['_h']}" />
-          <figcaption><span>The recipe card</span>Save it or send it to family. <a href="{img}">Open full size</a></figcaption>
-        </figure>
+{hero_figure(r, img)}
       </header>
 {video(r)}
       <section class="rcp-quick" aria-label="In short">
@@ -848,7 +934,7 @@ def recipe_page(r, live):
         <p class="pdp-lang" lang="te">{r['te_line']} {r['te_more']}</p>
         <p class="pdp-lang" lang="hi">{r['hi_line']} {r['hi_more']}</p>
       </section>
-
+{card_after_quick(r, img)}
       <div class="rcp-body">
         <section class="rcp-section rcp-ingredients">
           <h2>Ingredients <span class="rcp-yield">{r['yields'][0].lower()} {r['yields'][1].lower()}</span></h2>

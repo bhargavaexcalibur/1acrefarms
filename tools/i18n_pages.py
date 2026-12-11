@@ -28,7 +28,8 @@ INLINE = {"a", "span", "strong", "em", "b", "i", "bdi", "small", "s", "br", "img
 VOID = {"img", "br", "meta", "link", "input", "hr", "source", "path", "circle", "rect", "line", "ellipse",
         "polygon", "polyline", "use", "stop"}
 SKIP_TAGS = {"script", "style"}
-SKIP_CLASSES = {"gd-sources"}  # citations stay as published
+SKIP_CLASSES = {"gd-sources",  # citations stay as published
+                "rcp-dish-note"}  # "Representative photo" under a recipe's dish photo: build_i18n swaps in ui.dish_photo
 WORDS = re.compile(r"[A-Za-z]{2,}")
 TOKEN = re.compile(r"<!--.*?-->|<[^>]+>|[^<]+", re.S)
 MARK = re.compile(r"⟦/?#?\d+⟧")

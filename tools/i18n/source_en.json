@@ -303,6 +303,10 @@
   "en": "Namaste, I want to order.",
   "note": "the first WhatsApp message a customer sends us, already typed in for them, in the customer's own voice: the polite everyday greeting of this language (Namaste where that is what people say) and 'I want to order.' Short and plain"
  },
+ "ui.dish_photo": {
+  "en": "Representative photo",
+  "note": "small caption under a photo of a finished dish on a recipe page: the photo shows what the dish looks like, it is not a photo of our own cooking (a stock photo). Use the short caption this language's newspapers put under such a picture ('representative image'); two or three words; no word meaning real, genuine, sample of our product, or our own"
+ },
  "pack.TURM.name": {
   "en": "Turmeric Powder (Pasupu)",
   "note": "the product name in this language (the H1 and in lists); keep it short; the bracket is the Telugu name, keep or adapt"

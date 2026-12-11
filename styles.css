@@ -516,6 +516,12 @@ svg.veg-mark { display: inline-block; vertical-align: middle; margin: -2px 4px 0
 .rcp-card figcaption { margin-top: 12px; font-size: 0.8rem; color: var(--ink-soft); line-height: 1.5; }
 .rcp-card figcaption span { display: block; font-size: 0.6rem; text-transform: uppercase; letter-spacing: .14em; font-weight: 600; color: var(--gold); margin-bottom: 2px; }
 .rcp-card figcaption a, .rcp-also a, .rcp-pack-links a, .rcp-all a { color: var(--green); text-decoration: underline; text-underline-offset: 2px; }
+/* finished-dish photo at the top of a recipe page (tools/make_recipe_dish_photos.py); the text card then sits after "In short" */
+.rcp-dish picture { display: block; }
+.rcp-dish img { display: block; width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; border-radius: var(--radius-lg); box-shadow: 0 10px 26px rgba(30,40,22,.12); }
+.rcp-dish figcaption { margin-top: 8px; font-size: 0.72rem; color: var(--ink-faint); }
+.rcp-card.rcp-card-after { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 18px; align-items: end; max-width: 560px; margin: 22px 0 8px; }
+.rcp-card-after figcaption { margin-top: 0; }
 .rcp-quick { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 22px 26px; margin-bottom: 8px; }
 .rcp-quick .eyebrow { margin-bottom: 8px; }
 .rcp-quick p { max-width: 52em; }
@@ -574,12 +580,14 @@ svg.veg-mark { display: inline-block; vertical-align: middle; margin: -2px 4px 0
 @media (max-width: 900px) {
   .rcp-hero { grid-template-columns: 1fr; gap: 30px; padding-top: 18px; }
   .rcp-card { max-width: 380px; }
+  .rcp-dish { max-width: 560px; }
   .rcp-body { display: block; }
   .rcp-aside { position: static; max-width: 460px; }
 }
 @media (max-width: 560px) {
   .rcp-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .rcp-quick { padding: 18px; }
+  .rcp-card.rcp-card-after { grid-template-columns: 120px minmax(0, 1fr); gap: 14px; }
   .rcp-two { grid-template-columns: 1fr; gap: 22px; }
   .rcp-grid { grid-template-columns: repeat(2, 1fr); gap: 20px 14px; }
 }
