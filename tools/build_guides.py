@@ -59,6 +59,244 @@ WATER_GLASS_SVG = """<svg class="gd-glasses" viewBox="0 0 340 236" role="img" ar
             <text x="255" y="218" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1f2419">Strong yellow</text>
           </svg>"""
 
+# ---------- Telugu kitchen words in five other languages (/learn/telugu-food-words-in-indian-languages/) ----------
+# Bhargava approved this page on 11-12-2026. Why: Search Console (90 days) showed 164 "<Telugu word> in <language>"
+# searches ("gongura in marathi", "pasupu in kannada", "thati bellam in english", "vellulli in hindi", ...) with 2,355
+# impressions and 2 clicks, and no page answered them.
+# Facts: every name is backed by at least two independent published sources, checked on 11-12-2026 (codes below; the
+# guide's "sources" lists them). A name with fewer than two is left out, and the card's note says so where it matters.
+#   IFCT  NIN (ICMR) Indian Food Composition Tables 2017, food names in Indian languages
+#   SB    Spices Board India spice catalogue, "Indian Name of Spices"
+#   WP    the Wikipedia article in that language (interlanguage link) · WT  English Wiktionary translation tables
+#   MG    McGregor, Oxford Hindi-English Dictionary · TL  Tamil Lexicon (University of Madras) · KT  Kittel, Kannada-English
+#   AL    Alar Kannada-English dictionary (V. Krishna) · GD  Gundert, Malayalam-English · MW  Molesworth, Marathi-English
+#   BR    Brown, Telugu-English · VP  Vikaspedia (C-DAC, Government of India) · news: Aaj Tak, Amar Ujala, Zee News,
+#         Vikatan, TV9 Kannada, Prajavani, Malayala Manorama, Kerala Kaumudi, Lokmat, eSakal, Andhra Jyothy, TV9 Telugu
+# Names in other scripts sit in lang spans (lang="xx" for the script, lang="xx-Latn" for the Latin spelling), so the
+# language pages (tools/i18n_pages.py) keep them as they are and translate only the English around them.
+GW_LANGS = (("hi", "Hindi"), ("ta", "Tamil"), ("kn", "Kannada"), ("ml", "Malayalam"), ("mr", "Marathi"))
+
+
+def gw(code, native, latin=None):
+    """A name in its own script, then its common Latin spelling."""
+    tr = f' <span class="gw-tr" lang="{code}-Latn">{latin}</span>' if latin else ""
+    return f'<span lang="{code}">{native}</span>{tr}'
+
+
+# id, Telugu (script, Latin), English, {lang: [(script, Latin), ...]}, note (trusted HTML or ""), links [url, ...]
+GW_GROUPS = [
+    ("spices", "Spices and seasonings", [
+        dict(id="pasupu", te="పసుపు", tr="pasupu", en="Turmeric",
+             # hi IFCT SB WP WT MG · ta IFCT SB WP WT TL · kn ಅರಿಶಿನ WT (SB/IFCT Latin), ಅರಿಸಿನ WP KT WT · ml IFCT SB WP WT GD
+             # mr IFCT SB WP WT MW
+             names=dict(hi=[("हल्दी", "haldi")], ta=[("மஞ்சள்", "manjal")],
+                        kn=[("ಅರಿಶಿನ", "arishina"), ("ಅರಿಸಿನ", "arisina")], ml=[("മഞ്ഞൾ", "manjal")],
+                        mr=[("हळद", "halad")]),
+             note="Kannada spells it both ways, " + gw("kn", "ಅರಿಶಿನ") + " and " + gw("kn", "ಅರಿಸಿನ") + ".",
+             links=["/turmeric-powder/", "/recipes/pasupu-paalu/"]),
+        dict(id="konda-pasupu", te="కొండ పసుపు", tr="konda pasupu", en="Hill turmeric",
+             names={},
+             note="Konda is Telugu for hill. We found no separate everyday word for hill turmeric in these five "
+                  "languages: it is turmeric, the same plant, grown in hill country, so each language uses its word "
+                  "for turmeric, above. Our pack pages in these languages say hill turmeric word for word: "
+                  + gw("hi", "पहाड़ी हल्दी") + " (Hindi), " + gw("ta", "மலை மஞ்சள்") + " (Tamil), "
+                  + gw("kn", "ಬೆಟ್ಟದ ಅರಿಶಿನ") + " (Kannada), " + gw("ml", "മലയോര മഞ്ഞൾ") + " (Malayalam) and "
+                  + gw("mr", "डोंगरी हळद") + " (Marathi).",
+             links=["/hill-turmeric-powder/", "/recipes/pasupu-annam/", "/learn/hill-turmeric-vs-turmeric/"]),
+        # te కారం పొడి WP label, Andhra Jyothy, TV9 Telugu · hi Aaj Tak, Amar Ujala (मिर्च: MG SB) · ta Vikatan, TL (மிளகாய்
+        # chilli + தூள் powder) · kn TV9 Kannada, Prajavani (ಮೆಣಸಿನಕಾಯಿ: AL WP SB) · ml Manorama, Kerala Kaumudi, WP label
+        # · mr तिखट WP MW
+        dict(id="karam", te="కారం", tr="kaaram, karam", en="Red chilli powder",
+             names=dict(hi=[("लाल मिर्च पाउडर", "lal mirch powder")], ta=[("மிளகாய்த்தூள்", "milagai thool")],
+                        kn=[("ಮೆಣಸಿನ ಪುಡಿ", "menasina pudi")], ml=[("മുളകുപൊടി", "mulakupodi")],
+                        mr=[("तिखट", "tikhat")]),
+             note="Kaaram also means a hot taste. In Tamil, " + gw("ta", "மிளகாய்ப்பொடி", "milagai podi")
+                  + " is chilli powder mixed with other spices, so plain chilli powder is milagai thool. Our Marathi "
+                  "pack pages say " + gw("mr", "मिरची पावडर", "mirchi powder") + ".",
+             links=["/sannam-chilli-powder/", "/teja-chilli-powder/", "/recipes/andhra-kodi-kura/"]),
+        # hi IFCT SB WP WT MG · ta பூண்டு IFCT WT TL, வெள்ளைப்பூண்டு WP TL SB · kn IFCT SB WP WT AL · ml WP WT · mr WP WT MW
+        dict(id="vellulli", te="వెల్లుల్లి", tr="vellulli", en="Garlic",
+             names=dict(hi=[("लहसुन", "lahsun")], ta=[("பூண்டு", "poondu"), ("வெள்ளைப்பூண்டு", "vellai poondu")],
+                        kn=[("ಬೆಳ್ಳುಳ್ಳಿ", "bellulli")], ml=[("വെളുത്തുള്ളി", "veluthulli")], mr=[("लसूण", "lasun")]),
+             note="", links=["/recipes/vellulli-kaaram/"]),
+        # hi IFCT SB WP WT MG · ta IFCT SB WP WT TL · kn ಹುಣಸೆ WP WT KT AL, ಹುಣಸೆಹಣ್ಣು KT IFCT · ml പുളി IFCT SB WP WT,
+        # വാളൻപുളി SB WT · mr IFCT WP WT MW
+        dict(id="chintapandu", te="చింతపండు", tr="chintapandu", en="Tamarind",
+             names=dict(hi=[("इमली", "imli")], ta=[("புளி", "puli")],
+                        kn=[("ಹುಣಸೆಹಣ್ಣು", "hunase hannu"), ("ಹುಣಸೆ", "hunase")],
+                        ml=[("പുളി", "puli"), ("വാളൻപുളി", "valanpuli")], mr=[("चिंच", "chinch")]),
+             note="", links=["/recipes/chepala-pulusu/"]),
+        # hi IFCT SB WP WT MG · ta IFCT SB WP WT TL · kn ಮೆಂತ್ಯ SB AL, ಮೆಂತೆ IFCT WP WT · ml IFCT SB WP WT GD
+        # · mr IFCT WP WT MW · మెంతి కూర IFCT, WP alias
+        dict(id="menthulu", te="మెంతులు", tr="menthulu", en="Fenugreek seeds",
+             names=dict(hi=[("मेथी", "methi")], ta=[("வெந்தயம்", "vendhayam")],
+                        kn=[("ಮೆಂತ್ಯ", "menthya"), ("ಮೆಂತೆ", "menthe")], ml=[("ഉലുവ", "uluva")],
+                        mr=[("मेथी", "methi")]),
+             note="Fenugreek leaves are " + gw("te", "మెంతి కూర", "menthi kura") + " in Telugu.",
+             links=["/recipes/tomato-pachadi/"]),
+        # hi राई IFCT SB WT MG, सरसों WT MG · ta IFCT SB WP WT TL · kn SB IFCT WT KT · ml IFCT SB WP WT · mr IFCT WT MW
+        dict(id="avalu", te="ఆవాలు", tr="avalu", en="Mustard seeds",
+             names=dict(hi=[("राई", "rai"), ("सरसों", "sarson")], ta=[("கடுகு", "kadugu")],
+                        kn=[("ಸಾಸಿವೆ", "sasive")], ml=[("കടുക്", "kaduku")], mr=[("मोहरी", "mohari")]),
+             note="", links=["/recipes/nimmakaya-pulihora/"]),
+        # hi IFCT SB WP WT MG · ta IFCT SB WP WT TL · kn IFCT SB WP WT KT · ml IFCT SB WP WT · mr IFCT WP WT MW
+        dict(id="jeelakarra", te="జీలకర్ర", tr="jeelakarra", en="Cumin seeds",
+             names=dict(hi=[("जीरा", "jeera")], ta=[("சீரகம்", "seeragam")], kn=[("ಜೀರಿಗೆ", "jeerige")],
+                        ml=[("ജീരകം", "jeerakam")], mr=[("जिरे", "jire")]),
+             note="", links=["/recipes/kodi-vepudu/"]),
+        # hi कढ़ी पत्ता WT Zee News, मीठा नीम WP SB Zee News Amar Ujala · ta IFCT SB WT TL · kn IFCT SB WT AL · ml IFCT SB WT
+        # · mr कढीपत्ता Lokmat eSakal, कढीलिंब WP Lokmat
+        dict(id="karivepaku", te="కరివేపాకు", tr="karivepaku", en="Curry leaves",
+             names=dict(hi=[("कढ़ी पत्ता", "kadhi patta"), ("मीठा नीम", "meetha neem")],
+                        ta=[("கறிவேப்பிலை", "kariveppilai")], kn=[("ಕರಿಬೇವು", "karibevu")],
+                        ml=[("കറിവേപ്പില", "kariveppila")],
+                        mr=[("कढीपत्ता", "kadhipatta"), ("कढीलिंब", "kadhilimb")]),
+             note="", links=["/recipes/guddu-pulusu/"]),
+    ]),
+    ("sweet", "Jaggery, nuts, seeds and coconut", [
+        # hi IFCT WP WT MG · ta WP WT TL · kn IFCT WP WT KT · ml WP WT · mr IFCT WP WT MW
+        dict(id="bellam", te="బెల్లం", tr="bellam", en="Jaggery",
+             names=dict(hi=[("गुड़", "gud")], ta=[("வெல்லம்", "vellam")], kn=[("ಬೆಲ್ಲ", "bella")],
+                        ml=[("ശർക്കര", "sharkkara")], mr=[("गूळ", "gul")]),
+             note="Two kinds follow: cheruku bellam, made from sugarcane juice, and thati bellam, made from the sap "
+                  "of the palmyra palm.",
+             links=["/cane-jaggery/", "/palm-jaggery/", "/recipes/bellam-pongali/"]),
+        # FSSAI "cane jaggery"; plain word = cane: hi WP (गुड़ article), TL, kn WP, ml WP, MW, mr WP
+        dict(id="cheruku-bellam", te="చెరుకు బెల్లం", tr="cheruku bellam", en="Cane jaggery",
+             names=dict(hi=[("गुड़", "gud")], ta=[("வெல்லம்", "vellam")], kn=[("ಬೆಲ್ಲ", "bella")],
+                        ml=[("ശർക്കര", "sharkkara")], mr=[("गूळ", "gul")]),
+             note="In all five languages the everyday word for jaggery usually means cane jaggery, so cane jaggery "
+                  "is mostly called just that. Hindi spells it out as "
+                  + gw("hi", "ईख का गुड़", "eekh ka gud") + ". Our pack pages say sugarcane jaggery: "
+                  + gw("hi", "गन्ने का गुड़") + " (Hindi), " + gw("ta", "கரும்பு வெல்லம்") + " (Tamil), "
+                  + gw("kn", "ಕಬ್ಬಿನ ಬೆಲ್ಲ") + " (Kannada), " + gw("ml", "കരിമ്പ് ശർക്കര") + " (Malayalam) and "
+                  + gw("mr", "उसाचा गूळ") + " (Marathi).",
+             links=["/cane-jaggery/", "/recipes/paramannam/", "/learn/cane-vs-palm-jaggery/"]),
+        # en TL AL (jaggery from palmyra sap) · hi ताड़ का गुड़ WP (गुड़ article), Tarla Dalal (ताड़ गुड़) · ta கருப்பட்டி TL WP,
+        # பனை வெல்லம் TL WP · kn KT AL · ml കരിപ്പെട്ടി WP GD (കരിപ്പട്ടി, "coarse palmyra-sugar") TL · mr none found (MW, WP)
+        # Refute pass: ചക്കര is palm sugar in WP and GD but plain jaggery in WT, so it moved from the cell to the note.
+        dict(id="thati-bellam", te="తాటి బెల్లం", tr="thati bellam", en="Palm jaggery (palmyra jaggery)",
+             names=dict(hi=[("ताड़ का गुड़", "taad ka gud")],
+                        ta=[("கருப்பட்டி", "karupatti"), ("பனை வெல்லம்", "panai vellam")],
+                        kn=[("ತಾಳೆ ಬೆಲ್ಲ", "taale bella")],
+                        ml=[("കരിപ്പെട്ടി", "karippetti")]),
+             note="Jaggery made by boiling down the sap of the palmyra palm. In Malayalam, "
+                  + gw("ml", "ചക്കര", "chakkara") + " can mean palm jaggery or jaggery in general, and our Malayalam "
+                  "pack page says " + gw("ml", "പനംചക്കര", "panamchakkara") + ". We found no separate Marathi name "
+                  "in dictionaries; our Marathi pack page describes it as " + gw("mr", "ताडाचा गूळ", "tadacha gul")
+                  + ", palmyra jaggery.",
+             links=["/palm-jaggery/", "/recipes/palm-jaggery-coffee/", "/learn/cane-vs-palm-jaggery/"]),
+        # te BR (pappu = kernel) IFCT · hi IFCT WP WT MG · ta முந்திரிப் பருப்பு IFCT WP alias, முந்திரி WP WT TL
+        # · kn ಗೋಡಂಬಿ WP AL, ಗೇರುಬೀಜ IFCT AL · ml WP (കശുമാവ് article) IFCT · mr IFCT WP WT MW
+        dict(id="jeedipappu", te="జీడిపప్పు", tr="jeedipappu", en="Cashew nuts (cashew kernels)",
+             names=dict(hi=[("काजू", "kaju")], ta=[("முந்திரிப் பருப்பு", "mundiri paruppu"), ("முந்திரி", "mundiri")],
+                        kn=[("ಗೋಡಂಬಿ", "godambi"), ("ಗೇರುಬೀಜ", "geru beeja")], ml=[("കശുവണ്ടി", "kashuvandi")],
+                        mr=[("काजू", "kaju")]),
+             note="Pappu after a nut's name means the kernel taken out of its shell.",
+             links=["/cashew-kernels/", "/recipes/jeedipappu-pakodi/", "/learn/cashew-grades-explained/"]),
+        # hi IFCT WP WT · ta எள் WP WT TL, எள்ளு TL IFCT · kn WP WT KT · ml IFCT WP WT · mr IFCT WP MW
+        dict(id="nuvvulu", te="నువ్వులు", tr="nuvvulu", en="Sesame seeds (gingelly)",
+             names=dict(hi=[("तिल", "til")], ta=[("எள்", "el"), ("எள்ளு", "ellu")], kn=[("ಎಳ್ಳು", "ellu")], ml=[("എള്ള്", "ellu")],
+                        mr=[("तीळ", "teel")]),
+             note="", links=["/recipes/chimmili/"]),
+        # hi IFCT WP label WT MG · ta IFCT WP label WT TL · kn IFCT WP label WT · ml IFCT WP label WT · mr IFCT MW
+        # · endu kobbari IFCT; கொப்பரை WP IFCT TL; ಕೊಬ್ಬರಿ = dried coconut KT AL
+        dict(id="kobbari", te="కొబ్బరి", tr="kobbari", en="Coconut",
+             names=dict(hi=[("नारियल", "nariyal")], ta=[("தேங்காய்", "thengai")], kn=[("ತೆಂಗಿನಕಾಯಿ", "tenginakai")],
+                        ml=[("തേങ്ങ", "thenga")], mr=[("नारळ", "naral")]),
+             note=gw("te", "ఎండు కొబ్బరి", "endu kobbari") + " is dried coconut (copra): "
+                  + gw("ta", "கொப்பரை", "kopparai") + " in Tamil. In Kannada, " + gw("kn", "ಕೊಬ್ಬರಿ", "kobbari")
+                  + " itself means dried coconut.",
+             links=["/recipes/kobbari-undalu/"]),
+    ]),
+    ("grains", "Grains, dal, greens and vegetables", [
+        # hi IFCT WT (पोहा) · ta IFCT WP TL · kn IFCT WP AL · ml IFCT WP GD · mr IFCT WP MW
+        dict(id="atukulu", te="అటుకులు", tr="atukulu", en="Flattened rice (beaten rice, poha)",
+             names=dict(hi=[("पोहा", "poha")], ta=[("அவல்", "aval")], kn=[("ಅವಲಕ್ಕಿ", "avalakki")],
+                        ml=[("അവൽ", "aval")], mr=[("पोहे", "pohe")]),
+             note="", links=["/recipes/bellam-atukulu/"]),
+        # te రాగులు WP BR · hi रागी IFCT WP WT MG, मड़ुआ WT WP alias · ta கேழ்வரகு IFCT WP WT TL, கேப்பை TL WP alias
+        # · kn WP WT KT · ml മുത്താറി WP WT GD, പഞ്ഞപ്പുല്ല് WT IFCT · mr WP WT MW
+        dict(id="ragi", te="రాగి", tr="ragi (ragulu)", en="Finger millet",
+             names=dict(hi=[("रागी", "ragi"), ("मड़ुआ", "madua")], ta=[("கேழ்வரகு", "kezhvaragu"), ("கேப்பை", "keppai")],
+                        kn=[("ರಾಗಿ", "ragi")], ml=[("മുത്താറി", "muthari"), ("പഞ്ഞപ്പുല്ല്", "panjappullu")],
+                        mr=[("नाचणी", "nachni")]),
+             note="The grain is also called " + gw("te", "రాగులు", "ragulu") + " in Telugu.",
+             links=["/recipes/ragi-java/"]),
+        # hi WP WT MG · ta WP TL · kn KT AL · ml WP label WT GD · mr WT MW · kandi pappu IFCT + WP aliases
+        dict(id="pappu", te="పప్పు", tr="pappu", en="Dal: split pulses, and the dish made with them",
+             names=dict(hi=[("दाल", "dal")], ta=[("பருப்பு", "paruppu")], kn=[("ಬೇಳೆ", "bele")],
+                        ml=[("പരിപ്പ്", "parippu")], mr=[("डाळ", "dal")]),
+             note=gw("te", "కంది పప్పు", "kandi pappu") + ", the dal in tomato pappu, is toor dal: "
+                  + gw("hi", "अरहर दाल", "arhar dal") + " in Hindi and " + gw("ta", "துவரம் பருப்பு", "thuvaram paruppu")
+                  + " in Tamil.",
+             links=["/recipes/tomato-pappu/"]),
+        # en IFCT (roselle leaves), MG VP (red sorrel) · hi पटवा MG IFCT (pitwa) Flowers of India, लाल अम्बाड़ी VP Flowers
+        # of India · ta TL WP IFCT · kn ಪುಂಡಿ WP IFCT AL · ml പുളിവെണ്ട WP VP, മത്തിപ്പുളി WP VP · mr WP IFCT MW
+        dict(id="gongura", te="గోంగూర", tr="gongura", en="Roselle or sorrel leaves",
+             names=dict(hi=[("पटवा", "patwa"), ("लाल अम्बाड़ी", "lal ambari")], ta=[("புளிச்சைக்கீரை", "pulichai keerai")],
+                        kn=[("ಪುಂಡಿ", "pundi")], ml=[("പുളിവെണ്ട", "pulivenda"), ("മത്തിപ്പുളി", "mathippuli")],
+                        mr=[("अंबाडी", "ambadi")]),
+             note="Gongura comes from two related Hibiscus plants, roselle (Hibiscus sabdariffa) and kenaf "
+                  "(Hibiscus cannabinus), and the names above are tied to one or both of them. Grown for fibre, "
+                  "the same plants are called mesta.",
+             links=["/recipes/gongura-pachadi/", "/recipes/gongura-mamsam/"]),
+        # hi IFCT WP WT MG · ta IFCT WT · kn ಬದನೆಕಾಯಿ AL (IFCT ಬದನೆ), ಬದನೆ WP WT KT IFCT · ml IFCT WT · mr IFCT WP WT MW
+        dict(id="vankaya", te="వంకాయ", tr="vankaya", en="Brinjal (eggplant, aubergine)",
+             names=dict(hi=[("बैंगन", "baingan")], ta=[("கத்தரிக்காய்", "kathirikkai")],
+                        kn=[("ಬದನೆಕಾಯಿ", "badanekai"), ("ಬದನೆ", "badane")], ml=[("വഴുതനങ്ങ", "vazhuthananga")],
+                        mr=[("वांगे", "vange")]),
+             note="", links=["/recipes/gutti-vankaya-kura/"]),
+    ]),
+]
+GW_WORDS = [w for _, _, ws in GW_GROUPS for w in ws]
+
+
+def gw_link(url):
+    """'Pack', 'Recipe' or 'Guide' and the page's own name, for a word card's links."""
+    slug = url.strip("/").split("/")[-1]
+    if url.startswith("/recipes/"):
+        r = next(r for r in br.RECIPES if r["slug"] == slug)
+        return "Recipe", r["name"]
+    if url.startswith("/learn/"):
+        return "Guide", {"hill-turmeric-vs-turmeric": "Hill turmeric or turmeric",
+                         "cane-vs-palm-jaggery": "Cane jaggery or palm jaggery",
+                         "cashew-grades-explained": "Cashew grades explained"}[slug]
+    p = next(p for p in bp.PACKS if p["slug"] == slug)
+    return "Pack", p["name"]
+
+
+def gw_card(w):
+    rows = "\n".join(f"""                <div class="gw-row"><dt>{label}</dt><dd>{' · '.join(f'<span class="gw-name">{gw(code, n, t)}</span>' for n, t in w['names'][code])}</dd></div>"""
+                     for code, label in GW_LANGS if w["names"].get(code))
+    langs = f"""
+              <dl class="gw-langs">
+{rows}
+              </dl>""" if rows else ""
+    note = f"""
+              <p class="gw-note">{w['note']}</p>""" if w["note"] else ""
+    links = " ".join(f'<span class="gw-link"><span class="gw-kind">{kind}</span> <a href="{u}">{name}</a></span>'
+                     for u in w["links"] for kind, name in [gw_link(u)])
+    return f"""            <article class="gw-card" id="{w['id']}">
+              <h3 class="gw-head">{gw('te', w['te'], w['tr'])}</h3>
+              <p class="gw-en">{e(w['en'])}</p>{langs}{note}
+              <p class="gw-links">{links}</p>
+            </article>"""
+
+
+def gw_section(words):
+    return '            <div class="gw-list">\n' + "\n".join(gw_card(w) for w in words) + "\n            </div>"
+
+
+def gw_index():
+    chips = "\n".join(f'              <a href="#{w["id"]}"><span lang="te-Latn">{w["tr"].split(" (")[0].split(",")[0]}</span></a>'
+                      for w in GW_WORDS)
+    return f"""            <nav class="gw-index" aria-label="Words on this page">
+{chips}
+            </nav>
+            <p>Each card gives the word in Telugu script and in Latin letters, then its English name and its names in Hindi, Tamil, Kannada, Malayalam and Marathi, each in its own script with a common Latin spelling. Where a language has more than one common name, the card gives the main ones.</p>"""
+
+
 # Fields
 #   packs     the pack box (packs_label, packs_note) and the pack pages that link back to this guide
 #   figure    svg (inline drawing) or packs (the pack photos, side by side), with label + caption
@@ -930,6 +1168,123 @@ GUIDES = [
             ("Jacob and Sobhana, Qualitative and organoleptic evaluation of immature cashew kernels under "
              "storage, Journal of Horticultural Sciences 16(2), 2021",
              "https://doi.org/10.24154/jhs.v16i2.990"),
+        ],
+    ),
+    dict(
+        slug="telugu-food-words-in-indian-languages",
+        name="Telugu kitchen words in other Indian languages",
+        short="Telugu kitchen words",
+        names='<span lang="te">పసుపు</span> · <span lang="hi">हल्दी</span> · <span lang="sa">हरिद्रा</span> · '
+              '<span lang="ta">மஞ்சள்</span> · <span lang="kn">ಅರಿಶಿನ</span> · <span lang="ml">മഞ്ഞൾ</span> · '
+              '<span lang="mr">हळद</span>',
+        eyebrow="Guide · kitchen words",
+        title="Telugu Food Words in Hindi, Tamil, Kannada, Marathi | 1acrefarms",
+        desc="What pasupu, bellam, thati bellam, gongura, atukulu and 15 more Telugu kitchen words are called in "
+             "English, Hindi, Tamil, Kannada, Malayalam and Marathi.",
+        published="2026-12-11",
+        tile_line="20 everyday Telugu kitchen words, with their names in other Indian languages and in English.",
+        intro=[
+            "Telugu kitchens have their own words for everyday things: pasupu, bellam, gongura, atukulu. Cook "
+            "from a Telugu recipe in another state, or shop for Andhra staples far from home, and you need the "
+            "local word, or at least the English one.",
+            "Below are 20 of these words, each with its names in English, Hindi, Tamil, Kannada, Malayalam and "
+            "Marathi, in each language's script and in Latin letters. Every name is backed by at least two "
+            "published sources, such as dictionaries and government food and spice lists, listed at the end.",
+        ],
+        quick="Pasupu (turmeric) is haldi in Hindi, arishina in Kannada, manjal in Tamil and Malayalam, and halad "
+              "in Marathi. Thati bellam is palm jaggery: taad ka gud in Hindi, karupatti in Tamil and taale bella "
+              "in Kannada. Gongura is ambadi in Marathi and pundi in Kannada, atukulu (poha) is avalakki in "
+              "Kannada, and vellulli (garlic) is lahsun in Hindi. The cards below give 20 words in six languages.",
+        te_line="పసుపును హిందీలో హల్దీ, కన్నడలో అరిశిన, తమిళ, మలయాళ భాషల్లో మంజళ్, మరాఠీలో హళద్ అంటారు. "
+                "తాటి బెల్లాన్ని హిందీలో తాడ్ కా గుడ్, తమిళంలో కరుప్పట్టి, కన్నడలో తాళె బెల్ల అంటారు. గోంగూరను "
+                "మరాఠీలో అంబాడీ, కన్నడలో పుండి అంటారు. ఈ పేజీలో 20 తెలుగు వంట పదాల పేర్లు ఆరు భాషల్లో ఉన్నాయి.",
+        hi_line="पसुपु यानी हल्दी; इसे कन्नड़ में अरिशिन, तमिल और मलयालम में मंजल और मराठी में हळद कहते हैं। "
+                "ताटि बेल्लम यानी ताड़ का गुड़, जिसे तमिल में करुप्पट्टी और कन्नड़ में ताळे बेल्ल कहते हैं। "
+                "गोंगूरा को हिंदी में पटवा और मराठी में अंबाडी कहते हैं। अटुकुलु यानी पोहा, और वेल्लुल्लि यानी लहसुन।",
+        figure=dict(
+            packs=["turmeric-powder", "palm-jaggery"],
+            label="Two of the words",
+            caption="Pasupu and thati bellam, turmeric powder and palm jaggery, as our packs."),
+        packs=["turmeric-powder", "palm-jaggery", "cashew-kernels"],
+        packs_label="Three of the words",
+        packs_note="Pasupu, thati bellam and jeedipappu, as our packs. Each word card links to its pack or recipe.",
+        sections=[
+            ("words", "The 20 words", gw_index()),
+        ] + [(gid, head, gw_section(words)) for gid, head, words in GW_GROUPS],
+        faq=[
+            ("What is gongura called in Marathi?",
+             "Ambadi (अंबाडी). Gongura is the leaf of roselle and kenaf, two related Hibiscus plants. It is patwa "
+             "in Hindi, pundi in Kannada and pulichai keerai in Tamil."),
+            ("What is thati bellam called in English?",
+             "Palm jaggery: jaggery made by boiling down the sap of the palmyra palm. It is karupatti or panai "
+             "vellam in Tamil, taale bella in Kannada and taad ka gud in Hindi."),
+            ("What is pasupu called in Hindi?",
+             "Haldi (हल्दी), which is turmeric. Pasupu is arishina in Kannada, manjal in Tamil and Malayalam, and "
+             "halad in Marathi."),
+            ("What is atukulu called in Kannada?",
+             "Avalakki (ಅವಲಕ್ಕಿ). Atukulu is flattened rice, also called beaten rice or poha: poha in Hindi, pohe "
+             "in Marathi and aval in Tamil and Malayalam."),
+            ("What is vellulli called in Hindi?",
+             "Lahsun (लहसुन), which is garlic. Vellulli is bellulli in Kannada, poondu in Tamil, veluthulli in "
+             "Malayalam and lasun in Marathi."),
+        ],
+        sources=[
+            ("NIN (ICMR), Hyderabad: Indian Food Composition Tables 2017, food names in Indian languages",
+             "https://nin.res.in/ebooks/IFCT2017.pdf"),
+            ("Spices Board India: spice catalogue, Indian names of turmeric, chilli, garlic, tamarind, fenugreek, "
+             "mustard, cumin and curry leaf",
+             "https://www.indianspices.com/spices-development/spice-catalogue.html"),
+            ("McGregor: The Oxford Hindi-English Dictionary (Digital Dictionaries of South Asia)",
+             "https://dsal.uchicago.edu/dictionaries/mcgregor/"),
+            ("Tamil Lexicon, University of Madras (Digital Dictionaries of South Asia)",
+             "https://dsal.uchicago.edu/dictionaries/tamil-lex/"),
+            ("Kittel: A Kannada-English Dictionary (Digital Dictionaries of South Asia)",
+             "https://dsal.uchicago.edu/dictionaries/kittel/"),
+            ("V. Krishna: Alar, a Kannada-English dictionary",
+             "https://alar.ink/"),
+            ("Gundert: A Malayalam and English Dictionary (Digital Dictionaries of South Asia)",
+             "https://dsal.uchicago.edu/dictionaries/gundert/"),
+            ("Molesworth: A Dictionary, Marathi and English (Digital Dictionaries of South Asia)",
+             "https://dsal.uchicago.edu/dictionaries/molesworth/"),
+            ("Brown: A Telugu-English Dictionary (Digital Dictionaries of South Asia)",
+             "https://dsal.uchicago.edu/dictionaries/brown/"),
+            ("Wiktionary: English entries with translations, for example jaggery",
+             "https://en.wiktionary.org/wiki/jaggery"),
+            ("Wikipedia, Hindi: गुड़ (jaggery), on cane jaggery and ताड़ का गुड़",
+             "https://hi.wikipedia.org/wiki/%E0%A4%97%E0%A5%81%E0%A4%A1%E0%A4%BC"),
+            ("Wikipedia, Malayalam: ചക്കര (palm jaggery)",
+             "https://ml.wikipedia.org/wiki/%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%B0"),
+            ("Wikipedia, Malayalam: പുളിവെണ്ട (roselle)",
+             "https://ml.wikipedia.org/wiki/%E0%B4%AA%E0%B5%81%E0%B4%B3%E0%B4%BF%E0%B4%B5%E0%B5%86%E0%B4%A3%E0%B5%8D%E0%B4%9F"),
+            ("Vikaspedia (C-DAC, Government of India): പുളിവെണ്ട (roselle), in Malayalam",
+             "https://ml.vikaspedia.in/agriculture/d1cd48d35d15d43d37d3f/d2ad41d33d3fd35d46d23d4dd1f"),
+            ("Vikaspedia: Mesta, package of practices",
+             "https://en.vikaspedia.in/viewcontent/agriculture/crop-production/package-of-practices/commercial-crops/mesta?lgn=en"),
+            ("Tarla Dalal: palm jaggery glossary, in Hindi",
+             "https://www.tarladalal.com/glossary-palm-jaggery-karuppatti-hindi-2622i"),
+            ("FSSAI: Food Products Standards regulations, chapter 2.8 (sweetening agents), 2.8.4 Gur or jaggery "
+             "and Cane jaggery or cane gur",
+             "https://www.fssai.gov.in/upload/uploadfiles/files/Chapter%202_8%20(Sweetening%20agents%20including%20Honey).pdf"),
+            ("Aaj Tak: लाल मिर्च पाउडर (red chilli powder), Hindi",
+             "https://www.aajtak.in/visualstories/food/red-chilli-powder-adulteration-brick-powder-soap-powder-lal-mirch-mein-milavat-lbsv-49413-15-07-2023"),
+            ("Amar Ujala: मिर्च पाउडर (chilli powder), Hindi",
+             "https://www.amarujala.com/rajasthan/didwana-kuchaman-food-department-seizes-535-kg-of-adulterated-chilli-powder-2026-08-21"),
+            ("Aval Vikatan: மிளகாய்த்தூள் (chilli powder), Tamil",
+             "https://www.vikatan.com/food/complete-guidance-about-adulteration-in-food"),
+            ("Daily Thanthi: மிளகாய்த்தூள் (chilli powder), Tamil",
+             "https://www.dailythanthi.com/News/State/increasing-adulteration-in-food-products-975747"),
+            ("TV9 Kannada: ಮೆಣಸಿನ ಪುಡಿ (chilli powder), Kannada",
+             "https://tv9kannada.com/lifestyle/kitchen-hacks-is-your-chilly-powder-adulterated-here-is-how-to-check-it-kannada-news-siu-981403.html"),
+            ("Prajavani: ಮೆಣಸಿನ ಪುಡಿ (chilli powder), Kannada",
+             "https://www.prajavani.net/explainer/olanota/olanota-explainer-about-food-adulteration-2995992"),
+            ("Malayala Manorama: മുളകുപൊടി (chilli powder), Malayalam",
+             "https://www.manoramaonline.com/pachakam/features/2023/09/04/how-to-check-for-adulteration-in-red-chilli-powder.html"),
+            ("Kerala Kaumudi: മുളകുപൊടി (chilli powder), Malayalam",
+             "https://keralakaumudi.com/lifestyle/food/ways-to-find-out-adulteration-in-chilly-powder-1755594"),
+            ("Andhra Jyothy: కారం పొడి (chilli powder), Telugu",
+             "https://www.andhrajyothy.com/2026/lifestyle/food/tips-to-identify-adulterated-red-chilli-powder-at-home-sj-1535141.html"),
+            ("eSakal: कढीपत्ता (curry leaves), Marathi",
+             "https://www.esakal.com/ampstories/web-story/curry-leaves-chutney-recipe-kadhipatta-chutney-recipe-how-to-make-at-home-15-days-storage-tips-vsb99"),
         ],
     ),
 ]
