@@ -433,7 +433,7 @@ GUIDES = [
               '<span lang="hi">गन्ने का गुड़</span> · <span lang="hi">ताड़ का गुड़</span> · '
               '<span lang="sa">इक्षुगुडः</span> · <span lang="sa">तालगुडः</span>',
         eyebrow="Guide · jaggery",
-        title="చెరుకు బెల్లం vs తాటి బెల్లం · Cane vs Palm Jaggery | 1acrefarms",
+        title="Thati Bellam vs Cheruku Bellam: Palm vs Cane Jaggery · తాటి బెల్లం, చెరుకు బెల్లం | 1acrefarms",
         desc="Thati bellam is palm jaggery, from palmyra sap; cheruku bellam is cane jaggery, from sugarcane juice. How they differ, which to use where, and how to store them.",
         published="2026-10-31",
         modified="2026-11-07",  # Sanskrit names beside the Telugu heading
@@ -540,7 +540,7 @@ GUIDES = [
               '<span lang="hi">पहाड़ी हल्दी</span> · <span lang="hi">हल्दी</span> · '
               '<span lang="sa">गिरिहरिद्राचूर्णम्</span> · <span lang="sa">हरिद्राचूर्णम्</span> · Konda Pasupu · Pasupu',
         eyebrow="Guide · turmeric",
-        title="కొండ పసుపు vs మైదాన పసుపు · Hill vs Plains Turmeric | 1acrefarms",
+        title="Konda Pasupu vs Turmeric: Hill vs Plains Turmeric · కొండ పసుపు | 1acrefarms",
         desc="Konda pasupu (hill turmeric) vs plains turmeric: where each grows, how each is dried, what curcumin is, cooking and storage.",
         published="2026-11-09",
         tile_line="Where each grows, how it is dried, what curcumin is, and how to compare two. With a Telugu section.",
@@ -700,7 +700,7 @@ GUIDES = [
               '<span lang="sa">सन्नम-रक्तमरिचचूर्णम्</span> · <span lang="sa">तेजा-रक्तमरिचचूर्णम्</span> · '
               'Kaaram · Lal mirch',
         eyebrow="Guide · chilli powder",
-        title="కారం కల్తీ · Chilli Powder Adulteration Test | 1acrefarms",
+        title="Chilli Powder Adulteration Test at Home (Kaaram) · కారం కల్తీ | 1acrefarms",
         desc="How to check chilli powder at home: the water glass, rub and iodine tests, what they miss, and when you need a lab.",
         published="2026-11-09",
         tile_line="The water glass, the rub test, the iodine test, and when you need a lab. With a Telugu section.",
@@ -874,7 +874,7 @@ GUIDES = [
               '<span lang="sa">सन्नम-रक्तमरिचचूर्णम्</span> · <span lang="sa">तेजा-रक्तमरिचचूर्णम्</span> · '
               'Sannam Kaaram · Teja Kaaram',
         eyebrow="Guide · chilli",
-        title="సన్నం కారం vs తేజ కారం · Sannam vs Teja Chilli | 1acrefarms",
+        title="Sannam vs Teja Chilli Powder (S4 vs S17) · సన్నం కారం, తేజ కారం | 1acrefarms",
         desc="Sannam (S4) vs Teja (S17) chilli powder: what each is, heat and colour, the Guntur chilli yard, which to use, and storage.",
         published="2026-11-14",
         tile_line="What S4 and S17 mean, how heat and colour are measured, and which to use where. "
@@ -1016,7 +1016,7 @@ GUIDES = [
         names='<span lang="te">జీడిపప్పు</span> · <span lang="hi">काजू</span> · <span lang="sa">काजूतकम्</span> · '
               'Jeedipappu · Kaju',
         eyebrow="Guide · cashew",
-        title="జీడిపప్పు గ్రేడ్లు · Cashew Grades W180, W240, W320 | 1acrefarms",
+        title="Cashew Grades Explained: W180, W240, W320, W450 · జీడిపప్పు | 1acrefarms",
         desc="What cashew grades W180, W240, W320 and W450 mean: kernels per pound and per kg, SW, splits, LWP and pieces, and which grade to use.",
         published="2026-11-14",
         tile_line="What W180, W240 and W320 mean, kernels per kg, and which grade suits which dish. With a "

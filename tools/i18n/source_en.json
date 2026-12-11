@@ -3103,8 +3103,8 @@
   "en": "With Cashew Kernels ⟦#1⟧",
   "note": "text on /recipes/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
  },
- "seg.a8de1ad0af66": {
-  "en": "ఆంధ్ర వంటకాలు · Andhra Recipes | 1acrefarms",
+ "seg.c9b9be9cc256": {
+  "en": "Andhra Recipes: Kura, Pachadi, Pulusu and Sweets · ఆంధ్ర వంటకాలు | 1acrefarms",
   "note": "browser tab / Google title; keep ' | 1acrefarms' at the end on /recipes/"
  },
  "seg.c010b8a9da87": {
@@ -6375,8 +6375,8 @@
   "en": "Our jaggery",
   "note": "text on /learn/cane-vs-palm-jaggery/"
  },
- "seg.43cbc6f0cd63": {
-  "en": "చెరుకు బెల్లం vs తాటి బెల్లం · Cane vs Palm Jaggery | 1acrefarms",
+ "seg.abfe37e96424": {
+  "en": "Thati Bellam vs Cheruku Bellam: Palm vs Cane Jaggery · తాటి బెల్లం, చెరుకు బెల్లం | 1acrefarms",
   "note": "browser tab / Google title; keep ' | 1acrefarms' at the end on /learn/cane-vs-palm-jaggery/"
  },
  "seg.df1f163249d6": {
@@ -6707,8 +6707,8 @@
   "en": "Our pack holds whole, plain, unsalted cashew kernels, packed in Narasaraopet.",
   "note": "text on /learn/cashew-grades-explained/"
  },
- "seg.9d7d9aeff7e7": {
-  "en": "జీడిపప్పు గ్రేడ్లు · Cashew Grades W180, W240, W320 | 1acrefarms",
+ "seg.ac1f2de704a7": {
+  "en": "Cashew Grades Explained: W180, W240, W320, W450 · జీడిపప్పు | 1acrefarms",
   "note": "browser tab / Google title; keep ' | 1acrefarms' at the end on /learn/cashew-grades-explained/"
  },
  "seg.4dd781b667b7": {
@@ -7035,8 +7035,8 @@
   "en": "Both are grown in Palnadu and Guntur and packed in Narasaraopet.",
   "note": "text on /learn/chilli-powder-adulteration-test/"
  },
- "seg.3ed867d1961c": {
-  "en": "కారం కల్తీ · Chilli Powder Adulteration Test | 1acrefarms",
+ "seg.62c5af63f544": {
+  "en": "Chilli Powder Adulteration Test at Home (Kaaram) · కారం కల్తీ | 1acrefarms",
   "note": "browser tab / Google title; keep ' | 1acrefarms' at the end on /learn/chilli-powder-adulteration-test/"
  },
  "seg.d950ca68d020": {
@@ -7347,8 +7347,8 @@
   "en": "Both packs list one ingredient, turmeric (Curcuma longa), and name where it was grown.",
   "note": "text on /learn/hill-turmeric-vs-turmeric/"
  },
- "seg.1adc349b6e08": {
-  "en": "కొండ పసుపు vs మైదాన పసుపు · Hill vs Plains Turmeric | 1acrefarms",
+ "seg.696b4156ec6c": {
+  "en": "Konda Pasupu vs Turmeric: Hill vs Plains Turmeric · కొండ పసుపు | 1acrefarms",
   "note": "browser tab / Google title; keep ' | 1acrefarms' at the end on /learn/hill-turmeric-vs-turmeric/"
  },
  "seg.6be54da39477": {
@@ -7691,8 +7691,8 @@
   "en": "Air slowly breaks down its red pigments, and light and warmth speed this up. Keep the pack zipped shut, out of the light and away from the stove.",
   "note": "text on /learn/sannam-vs-teja-chilli/"
  },
- "seg.1ca1108ab6c4": {
-  "en": "సన్నం కారం vs తేజ కారం · Sannam vs Teja Chilli | 1acrefarms",
+ "seg.67272afcd63f": {
+  "en": "Sannam vs Teja Chilli Powder (S4 vs S17) · సన్నం కారం, తేజ కారం | 1acrefarms",
   "note": "browser tab / Google title; keep ' | 1acrefarms' at the end on /learn/sannam-vs-teja-chilli/"
  },
  "seg.f22a8c67fda9": {
@@ -9106,5 +9106,181 @@
  "co.grievanceNote": {
   "en": "We acknowledge every complaint within 48 hours, give it a complaint number (for example 1AF-C-0001) that you can quote at any time to check its status, and resolve it within one month.",
   "note": "checkout page: how we handle a complaint (Indian consumer law); keep 48, 1AF-C-0001 and every number"
+ },
+ "ui.in_short": {
+  "en": "In short",
+  "note": "label above a short answer box on a pack page"
+ },
+ "ui.questions": {
+  "en": "Questions",
+  "note": "heading of the questions section on a pack page"
+ },
+ "qa.4a1a83e7a01e": {
+  "en": "Pasupu (పసుపు) is turmeric; in Hindi, haldi (हल्दी). Our turmeric powder is grown in Palnadu and Guntur, sun-dried, stone-ground and packed in Narasaraopet, Andhra Pradesh, in 540 g packs.",
+  "note": "short answer box on the Turmeric Powder pack page; keep the Telugu and Hindi words in brackets as written"
+ },
+ "qa.ff329963a19d": {
+  "en": "Where does our turmeric powder come from?",
+  "note": "a question on a pack page"
+ },
+ "qa.9937800126d1": {
+  "en": "It is grown in Palnadu and Guntur, Andhra Pradesh, then sun-dried, stone-ground and packed in Narasaraopet.",
+  "note": "the answer to a question on a pack page"
+ },
+ "qa.7154616d178c": {
+  "en": "How should I store turmeric powder?",
+  "note": "a question on a pack page"
+ },
+ "qa.38bf35d6e360": {
+  "en": "Keep it in a cool, dry place, use a dry spoon and keep the zip shut after use. The packed-on and use-by dates are printed on each pouch (see Pack details).",
+  "note": "the answer to a question on a pack page"
+ },
+ "qa.30b73e3d6f4c": {
+  "en": "How is turmeric different from hill turmeric (konda pasupu)?",
+  "note": "a question on a pack page"
+ },
+ "qa.7af3fab955d5": {
+  "en": "Hill turmeric (konda pasupu) grows in hill country, such as the Eastern Ghats around Araku. Plains turmeric grows on farmland in districts such as Guntur. Both are boiled, dried and ground, and FSSAI holds both to the same standard. Cook with both the same way.",
+  "note": "the answer to a question on a pack page"
+ },
+ "qa.7572fe85555b": {
+  "en": "Konda pasupu (కొండ పసుపు) is hill turmeric: konda is Telugu for hill and pasupu for turmeric. Ours comes from the Araku and Maredumilli hills: whole hill turmeric fingers, packed as fine powder in Narasaraopet, Andhra Pradesh, in 540 g packs.",
+  "note": "short answer box on the Hill Turmeric Powder pack page; keep the Telugu and Hindi words in brackets as written"
+ },
+ "qa.58b5030d96cf": {
+  "en": "Where does our hill turmeric powder come from?",
+  "note": "a question on a pack page"
+ },
+ "qa.d1488bb0cdf7": {
+  "en": "From the Araku and Maredumilli hills of Andhra Pradesh. Whole hill turmeric fingers are packed as fine powder in Narasaraopet.",
+  "note": "the answer to a question on a pack page"
+ },
+ "qa.648fdcb824f6": {
+  "en": "How should I store hill turmeric powder?",
+  "note": "a question on a pack page"
+ },
+ "qa.e77a7e6d1c62": {
+  "en": "How is konda pasupu different from ordinary turmeric?",
+  "note": "a question on a pack page"
+ },
+ "qa.0762062e0907": {
+  "en": "Sannam kaaram (సన్నం కారం) is Sannam chilli powder. Sannam is Telugu for thin, and the chilli is traded as the S4 type. Ours is made from whole sun-dried Sannam chillies grown in Palnadu and Guntur, packed as fine powder in Narasaraopet, Andhra Pradesh, in 540 g packs.",
+  "note": "short answer box on the Sannam Chilli Powder pack page; keep the Telugu and Hindi words in brackets as written"
+ },
+ "qa.ae4a990761f3": {
+  "en": "Where does our Sannam chilli powder come from?",
+  "note": "a question on a pack page"
+ },
+ "qa.8654f55c752c": {
+  "en": "From whole sun-dried Sannam chillies grown in Palnadu and Guntur, Andhra Pradesh, packed as fine powder in Narasaraopet.",
+  "note": "the answer to a question on a pack page"
+ },
+ "qa.22ce889eae68": {
+  "en": "How should I store Sannam chilli powder?",
+  "note": "a question on a pack page"
+ },
+ "qa.6b9429492cd5": {
+  "en": "Sannam or Teja chilli powder: how are they different?",
+  "note": "a question on a pack page"
+ },
+ "qa.a3302a5faee9": {
+  "en": "Sannam is Telugu for thin, and the chilli is traded as the S4 type; Teja (S17) is a hybrid. Both are grown around Guntur and sold at its Mirchi Yard. Use Sannam chilli powder for everyday curries, pulusu, pappu and tomato pachadi, and Teja when you want a dish extra hot; our Teja pack is marked extra hot, so start with less.",
+  "note": "the answer to a question on a pack page"
+ },
+ "qa.7ede53a35a6a": {
+  "en": "Teja kaaram (తేజ కారం) is Teja chilli powder. Teja, also known as S17, is a hybrid chilli. Ours is extra hot: Teja chillies grown in Palnadu and Guntur, sun-dried and stone-ground, packed in Narasaraopet, Andhra Pradesh, in 540 g packs.",
+  "note": "short answer box on the Teja Chilli Powder pack page; keep the Telugu and Hindi words in brackets as written"
+ },
+ "qa.fe570c2b1404": {
+  "en": "Where does our Teja chilli powder come from?",
+  "note": "a question on a pack page"
+ },
+ "qa.6930459da0e6": {
+  "en": "From Teja chillies grown in Palnadu and Guntur, Andhra Pradesh, sun-dried, stone-ground and packed in Narasaraopet.",
+  "note": "the answer to a question on a pack page"
+ },
+ "qa.d55653c43573": {
+  "en": "How should I store Teja chilli powder?",
+  "note": "a question on a pack page"
+ },
+ "qa.970de76155ae": {
+  "en": "Teja or Sannam chilli powder: how are they different?",
+  "note": "a question on a pack page"
+ },
+ "qa.9399e9a61030": {
+  "en": "Cheruku bellam (చెరుకు బెల్లం) is cane jaggery, boiled-down sugarcane juice; in Hindi, gud (गन्ने का गुड़). Ours is dark, slow-boiled village desi cane jaggery from the Chittoor and Anakapalli cane belts, packed in Narasaraopet, Andhra Pradesh, in 540 g packs.",
+  "note": "short answer box on the Cane Jaggery pack page; keep the Telugu and Hindi words in brackets as written"
+ },
+ "qa.b09359b8fca2": {
+  "en": "Where does our cane jaggery come from?",
+  "note": "a question on a pack page"
+ },
+ "qa.0cfe0fedc735": {
+  "en": "From the Chittoor and Anakapalli cane belts of Andhra Pradesh: dark, slow-boiled village desi cane jaggery, packed in Narasaraopet.",
+  "note": "the answer to a question on a pack page"
+ },
+ "qa.1a7be3b626a0": {
+  "en": "How should I store cane jaggery?",
+  "note": "a question on a pack page"
+ },
+ "qa.8db2c627c26e": {
+  "en": "Jaggery takes in moisture from the air and turns sticky, so once the pack is open keep it in an airtight jar in a cool, dry place. If it sets hard, grate it. The packed-on and use-by dates are printed on each pouch (see Pack details).",
+  "note": "the answer to a question on a pack page"
+ },
+ "qa.03dac783e85f": {
+  "en": "How is cheruku bellam different from thati bellam (palm jaggery)?",
+  "note": "a question on a pack page"
+ },
+ "qa.1de1159bec3e": {
+  "en": "Cane jaggery (cheruku bellam) is boiled-down sugarcane juice with a mellow, caramel sweetness: the one for payasam, pongal and chimmili. Palm jaggery (thati bellam) is boiled-down palmyra sap, darker and deeper in taste: a favourite in filter coffee and tea. You can swap one for the other gram for gram; start with a little less palm jaggery.",
+  "note": "the answer to a question on a pack page"
+ },
+ "qa.8d9426f2f838": {
+  "en": "Thati bellam (తాటి బెల్లం) is palm jaggery, boiled-down palmyra sap; in Tamil it is also called karupatti. Ours comes from the Godavari delta and is packed in Narasaraopet, Andhra Pradesh, in 540 g packs.",
+  "note": "short answer box on the Palm Jaggery pack page; keep the Telugu and Hindi words in brackets as written"
+ },
+ "qa.b39dd169bf26": {
+  "en": "Where does our palm jaggery come from?",
+  "note": "a question on a pack page"
+ },
+ "qa.94420dc94993": {
+  "en": "From the Godavari delta, made from palmyra sap, and packed in Narasaraopet, Andhra Pradesh.",
+  "note": "the answer to a question on a pack page"
+ },
+ "qa.4e7a829ed31d": {
+  "en": "How should I store palm jaggery?",
+  "note": "a question on a pack page"
+ },
+ "qa.274b92f9bcc8": {
+  "en": "How is thati bellam different from cheruku bellam (cane jaggery)?",
+  "note": "a question on a pack page"
+ },
+ "qa.2a7d33597d71": {
+  "en": "Jeedipappu (జీడిపప్పు) is cashew kernels; in Hindi, kaju (काजू). Ours are whole, plain, unsalted kernels from the Chirala, Bapatla and Vizag coast, packed in Narasaraopet, Andhra Pradesh, in 540 g packs.",
+  "note": "short answer box on the Cashew Kernels pack page; keep the Telugu and Hindi words in brackets as written"
+ },
+ "qa.d5ba375b5c87": {
+  "en": "Where do our cashew kernels come from?",
+  "note": "a question on a pack page"
+ },
+ "qa.ecd76952d2d2": {
+  "en": "From the Chirala, Bapatla and Vizag coast of Andhra Pradesh: whole, plain, unsalted kernels, packed in Narasaraopet.",
+  "note": "the answer to a question on a pack page"
+ },
+ "qa.ef4e4a4c3845": {
+  "en": "How should I store cashew kernels?",
+  "note": "a question on a pack page"
+ },
+ "qa.b955154d1d9f": {
+  "en": "Keep them in a cool, dry place and keep the zip shut after use. The packed-on and use-by dates are printed on each pouch (see Pack details).",
+  "note": "the answer to a question on a pack page"
+ },
+ "qa.c483b70ac280": {
+  "en": "What do W180, W240 and W320 mean on cashews?",
+  "note": "a question on a pack page"
+ },
+ "qa.57fd01088ac5": {
+  "en": "In a grade such as W320, W means white whole kernels and the number is how many kernels make a pound (454 g): W320 is 300 to 320 kernels a pound. A smaller number means bigger kernels, and W180 is the biggest grade listed.",
+  "note": "the answer to a question on a pack page"
  }
 }

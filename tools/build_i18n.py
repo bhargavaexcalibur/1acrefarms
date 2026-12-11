@@ -234,6 +234,56 @@ def plain(s):
     return re.sub(r"\s+", " ", bp.text_of(s)).strip()
 
 
+# Pack page "In short" + three questions on the 22 language pack pages (SEO audit 11-12-2026, AI answers). A
+# language-neutral subset of the English pack Q&A (build_pages.PACK_QA): the answer box, where it comes from, how to
+# store it, and how it differs from its sibling pack. Left out here: the names-in-other-languages, recipes and where-to-buy
+# answers (built from changing lists and links, so their translations would go stale). Keys are "qa." + a hash of the
+# English, so text shared by packs is translated once. OPTIONAL as a block: shown only once every line passes.
+QA_LABELS = {"ui.in_short": ("In short", "label above a short answer box on a pack page"),
+             "ui.questions": ("Questions", "heading of the questions section on a pack page")}
+QA_DATES = "The packed-on and use-by dates are printed on each pouch (see Pack details)."
+
+
+def qa_key(text):
+    return "qa." + ip.key_of(text).split(".", 1)[1]
+
+
+def pack_qa_texts(p):
+    """(quick, [(question, answer)]) in English for a language pack page, or None for a pack without PACK_QA."""
+    qa = bp.PACK_QA.get(p["code"])
+    if not qa:
+        return None
+    eng = qa["english"].split(" (")[0]
+    verb = "do" if qa.get("it") == "them" else "does"
+    quick = qa["quick"].format(TE=p["te"], HI=p["hi"], G=p["g"])
+    return quick, [(f"Where {verb} our {eng} come from?", qa["origin"]),
+                   (f"How should I store {eng}?", qa["store"] + " " + QA_DATES),
+                   (qa["diff_q"], qa["diff_a"])]
+
+
+def pack_qa_block(code, t, p):
+    """(in_short_html, questions_html, faq_ld or None) for a language pack page; empty until every line is translated."""
+    r = pack_qa_texts(p)
+    if not r:
+        return "", "", None
+    quick, items = r
+    texts = [quick] + [s for pair in items for s in pair]
+    if not all(qa_key(s) in t for s in texts) or not all(k in t for k in QA_LABELS):
+        return "", "", None
+    tr = lambda s: t[qa_key(s)]  # noqa: E731
+    qs = "\n".join(f"""      <div class="rcp-qa">
+        <h3>{x(code, tr(q))}</h3>
+        <p>{x(code, tr(a))}</p>
+      </div>""" for q, a in items)
+    url = f"{SITE}/{code}/{p['slug']}/"
+    ld = {"@type": "FAQPage", "@id": url + "#faq", "inLanguage": code, "about": {"@id": url + "#product"},
+          "mainEntity": [{"@type": "Question", "name": tr(q), "acceptedAnswer": {"@type": "Answer", "text": tr(a)}}
+                         for q, a in items]}
+    return (f'\n        <div class="pdp-quick">\n          <p class="eyebrow">{x(code, t["ui.in_short"])}</p>\n'
+            f'          <p>{x(code, tr(quick))}</p>\n        </div>',
+            f'\n\n    <section class="pdp-faq" id="faq">\n      <h2>{x(code, t["ui.questions"])}</h2>\n{qs}\n    </section>', ld)
+
+
 def source():
     """Every English string to translate: {key: (text, note)}."""
     out = dict(UI)
@@ -252,6 +302,16 @@ def source():
     # the checkout page (/checkout/): co.<key>, all OPTIONAL; written to /checkout/i18n/<lang>.json by build_checkout
     for key, row in bc.strings_en().items():
         out.setdefault(key, row)
+    # pack page In short + questions (OPTIONAL as a block; see pack_qa_block)
+    out.update(QA_LABELS)
+    for p in bp.PACKS:
+        r = pack_qa_texts(p)
+        if r:
+            quick, items = r
+            out.setdefault(qa_key(quick), (quick, f"short answer box on the {p['name']} pack page; keep the Telugu and Hindi words in brackets as written"))
+            for q, a in items:
+                out.setdefault(qa_key(q), (q, "a question on a pack page"))
+                out.setdefault(qa_key(a), (a, "the answer to a question on a pack page"))
     return out
 
 
@@ -866,6 +926,9 @@ def pack_page(code, t, p, packs, facts):
     price = (bp.offer_price_block(p, mrp_row, upp_for, offer_words(code, t)) + f"""
         <p class="tax">{opt(code, t, 'ui.incl_tax')}</p>{bp.free_line(p, opt(code, t, 'ui.free_delivery'))}""") if bp.shows_price(p) else ""
     status = "" if bp.amazon_link(p) or bp.direct(p) else f'\n        <p class="pdp-status">{opt(code, t, "ui.not_online")}</p>'
+    quick_html, faq_html, faq_ld = pack_qa_block(code, t, p)
+    if faq_ld:
+        ld["@graph"].append(faq_ld)
     return head(code, t[k + ".title"], desc, url, "product", f"{SITE}/assets/packs/{p['pack']}",
                 json.dumps(ld, ensure_ascii=False, indent=2)) + f"""
 <body class="pdp-page i18n-page">
@@ -888,7 +951,7 @@ def pack_page(code, t, p, packs, facts):
         <ul class="pdp-facts">
           <li><span>{x(code, t['ui.f_from'])}</span>{x(code, t[k + '.origin'])}</li>
           <li><span>{x(code, t['ui.f_pack'])}</span>{x(code, t[k + '.note'])}</li>
-        </ul>
+        </ul>{quick_html}
       </div>
     </section>{full_label(code, t, p)}
 
@@ -920,7 +983,7 @@ def pack_page(code, t, p, packs, facts):
         <h2>Nutritional information</h2>
         {bp.nutrition(p, facts)}
       </div>
-    </section>
+    </section>{faq_html}
 
     <section class="pdp-others">
       <h2>{x(code, t['ui.other_packs'])}</h2>
@@ -1147,10 +1210,64 @@ def localize(page, code, local):
     return SITE_PATH.sub(fix, page)
 
 
+# Hand-written <title>s for the language recipe pages with the most impressions (Search Console 90 days, audit R11,
+# 11-12-2026). They lead with the Latin words people type ("gongura in marathi", "chimmili recipe in telugu") and reuse
+# local names from our approved translations (og:title / H1) or the recipe's hi_tr. (code, base) -> (title, English gloss);
+# the gloss runs through the same claim filters as a back-translation.
+TITLE_OVERRIDES = {
+    ("mr", "/recipes/gongura-pachadi/"): ("Gongura in Marathi: अंबाडी · आंध्रची अंबाडीच्या पानांची चटणी | 1acrefarms",
+                                          "Gongura in Marathi: ambadi · Andhra ambadi leaf chutney"),
+    ("bn", "/recipes/tomato-pachadi/"): ("অন্ধ্রের টমেটোর চাটনি রেসিপি (টমেটো পাচ্চাডি) | 1acrefarms",
+                                         "Andhra tomato chutney recipe (tomato pachadi)"),
+    ("hi", "/recipes/paramannam/"): ("Paramannam in Hindi: गुड़ वाली चावल की खीर (बेल्लम परमान्नम) | 1acrefarms",
+                                     "Paramannam in Hindi: rice kheer with jaggery (bellam paramannam)"),
+    ("te", "/recipes/paramannam/"): ("బెల్లం పరమాన్నం తయారీ విధానం · Paramannam Recipe in Telugu | 1acrefarms",
+                                     "How to make bellam paramannam · Paramannam Recipe in Telugu"),
+    ("te", "/recipes/chimmili/"): ("చిమ్మిలి తయారీ విధానం · Chimmili Recipe in Telugu | 1acrefarms",
+                                   "How to make chimmili · Chimmili Recipe in Telugu"),
+    ("te", "/recipes/ragi-java/"): ("రాగి జావ తయారీ విధానం · Ragi Java, Ragi Malt Recipe in Telugu | 1acrefarms",
+                                    "How to make ragi java · Ragi Java, Ragi Malt Recipe in Telugu"),
+    ("te", "/recipes/palm-jaggery-coffee/"): ("తాటి బెల్లం కాఫీ తయారీ విధానం · Thati Bellam Coffee Recipe | 1acrefarms",
+                                              "How to make palm jaggery coffee · Thati Bellam Coffee Recipe"),
+    ("hi", "/recipes/chimmili/"): ("Chimmili in Hindi: तिल-गुड़ के लड्डू (चिम्मिली) रेसिपी | 1acrefarms",
+                                   "Chimmili in Hindi: sesame-jaggery laddu (chimmili) recipe"),
+    ("hi", "/recipes/ragi-java/"): ("Ragi Java in Hindi: मीठा रागी दलिया (रागी जावा) रेसिपी | 1acrefarms",
+                                    "Ragi Java in Hindi: sweet ragi porridge (ragi java) recipe"),
+    ("mr", "/recipes/ragi-java/"): ("Ragi Java in Marathi: नाचणीची गोड पेज (रागी जावा) पाककृती | 1acrefarms",
+                                    "Ragi Java in Marathi: sweet nachni porridge (ragi java) recipe"),
+    ("kn", "/recipes/ragi-java/"): ("Ragi Java in Kannada: ಸಿಹಿ ರಾಗಿ ಗಂಜಿ (ರಾಗಿ ಜಾವ) ರೆಸಿಪಿ | 1acrefarms",
+                                    "Ragi Java in Kannada: sweet ragi porridge (ragi java) recipe"),
+    ("kn", "/recipes/paramannam/"): ("ಬೆಲ್ಲದ ಪರಮಾನ್ನ ರೆಸಿಪಿ · Paramannam in Kannada | 1acrefarms",
+                                     "Jaggery paramannam recipe · Paramannam in Kannada"),
+    ("hi", "/recipes/bellam-atukulu/"): ("Bellam Atukulu in Hindi: ताड़ के गुड़ वाले मीठे पोहे रेसिपी | 1acrefarms",
+                                         "Bellam Atukulu in Hindi: sweet poha with palm jaggery recipe"),
+    ("hi", "/recipes/vellulli-kaaram/"): ("Vellulli Kaaram in Hindi: लहसुन की सूखी चटनी रेसिपी | 1acrefarms",
+                                          "Vellulli Kaaram in Hindi: dry garlic chutney recipe"),
+}
+
+
+def title_override(code, base, page):
+    """page with its hand-written <title> (TITLE_OVERRIDES) when there is one; the title and its gloss pass the claim filters."""
+    row = TITLE_OVERRIDES.get((code, base))
+    if not row:
+        return page
+    title, gloss = row
+    for rx in (br.CLAIMS, bg.RISKY):
+        for txt in (title, gloss):
+            hit = rx.search(txt)
+            if hit:
+                sys.exit(f"TITLE_OVERRIDES {code}{base}: claim word {hit.group(0)!r}")
+    if not title.endswith(" | 1acrefarms"):
+        sys.exit(f"TITLE_OVERRIDES {code}{base}: title must end with ' | 1acrefarms'")
+    return re.sub(r"(<title>)(.*?)(</title>)", lambda m: m.group(1) + html.escape(title, quote=False) + m.group(3), page,
+                  count=1, flags=re.S)
+
+
 def content_page(code, t, base, english):
     """A recipe or guide page (or their hub) in this language, from the English page."""
     L = LANG[code]
     page = ip.translate(clean(english), lambda s: t[ip.key_of(s)], lambda s: x(code, s))
+    page = title_override(code, base, page)
     # the caption under a recipe's dish photo is not one of the page's pieces (i18n_pages.SKIP_CLASSES): OPTIONAL key
     page = page.replace(br.DISH_NOTE_HTML, f'<figcaption class="rcp-dish-note">{opt(code, t, "ui.dish_photo")}</figcaption>')
     page = page.replace('<html lang="en-IN">', f'<html lang="{code}" dir="{L["dir"]}">', 1)

@@ -1025,7 +1025,7 @@ def hub_page(live):
 {tiles}
       </div>""")
     desc = ("Andhra home recipes with their Telugu names, step by step: kodi kura, gongura mamsam, chepala pulusu, pulihora, pappu, paramannam, chimmili and more.")
-    return head("ఆంధ్ర వంటకాలు · Andhra Recipes | 1acrefarms", desc, url, "website",
+    return head("Andhra Recipes: Kura, Pachadi, Pulusu and Sweets · ఆంధ్ర వంటకాలు | 1acrefarms", desc, url, "website",
                 "Recipes · 1acrefarms", f"{SITE}/assets/og-image.jpg", ld) + f"""
 <body class="pdp-page rcp-page">
 {bp.HEADER}

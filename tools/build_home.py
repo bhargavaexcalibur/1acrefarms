@@ -206,6 +206,22 @@ for slug, *_ in RECIPES:
     assert (ROOT / "recipes" / slug / "index.html").exists(), slug
 
 
+def guides_row():
+    """Buyer guides under the recipe rail (SEO audit T8, 11-12-2026: the guides had almost no internal links and two had
+    zero impressions). Link text = each guide's H1 (build_guides.GUIDES name), so the language homes reuse the guide
+    pages' approved translations."""
+    import build_guides as bg  # lazy: build_guides imports build_pages
+    items = "\n".join(f'          <li><a href="{UP}learn/{g["slug"]}/">{html.escape(g["name"], quote=False)}</a></li>'
+                      for g in bg.GUIDES if (ROOT / "learn" / g["slug"] / "index.html").exists())
+    return f'''
+      <div class="gd-row">
+        <p class="kicker kicker-ink">Guides</p>
+        <ul class="gd-list" role="list">
+{items}
+        </ul>
+      </div>'''
+
+
 def recipe(r):
     slug, eyebrow, name, te, packs, mins = r
     uses = " + ".join(PACKS[c]["name"] for c in packs)
@@ -438,7 +454,7 @@ def render():
       </div>
       <ul class="rc-rail" role="list">
 {recipes}
-      </ul>
+      </ul>{guides_row()}
     </section>
 
     <section class="plain" id="facts" aria-labelledby="plain-h">
