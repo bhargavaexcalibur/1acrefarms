@@ -44,6 +44,39 @@ PHOTOS = {
                      {"16x9": (0.5, 0.487), "4x3": (1.0, 0.5), "1x1": (1.0, 0.5)}),
     "kobbari-undalu": ("A_ce141f9e-3390-4d1c-b407-4cb8ff55b581.jpg",        # coconut balls on a wooden dish
                        {"16x9": (0.5, 0.48), "4x3": (0.495, 0.5), "1x1": (0.495, 0.5)}),
+    # 11-12-2026 batch 2 (Bhargava: "also start the 19 recipe dish photos"; picks by Narada, real photos, Envato)
+    "andhra-kodi-kura": ("A_6e5e398d-bd87-4adf-9c45-5a998a86f578.jpg",  # clay bowl of chicken curry
+                        {"16x9": (0.5, 0.45), "4x3": (0.48, 0.47), "1x1": (0.48, 0.47)}),
+    "chepala-pulusu": ("A_df58d743-429c-4b0b-9eb4-08b9794674bb.jpg",  # fish steaks in red gravy, black pan
+                      {"16x9": (0.5, 0.5), "4x3": (0.45, 0.5), "1x1": (0.42, 0.5)}),
+    "gongura-mamsam": ("D_a3b8c826-c6c1-4cc2-bae9-40d44f2365e3.jpg",  # dark mutton curry in a kadai (stand-in: no gongura curry on Envato)
+                      {"16x9": (0.5, 0.55), "4x3": (0.5, 0.55), "1x1": (0.5, 0.55)}),
+    "guddu-pulusu": ("A_66f84b36-1df7-45ab-9902-382c318b382e.jpg",  # halved boiled eggs in red gravy (portrait)
+                    {"16x9": (0.5, 0.47), "4x3": (0.45, 0.47), "1x1": (0.43, 0.47)}),
+    "gutti-vankaya-kura": ("A_a88598be-e3d5-4fe0-a7ff-6c5880515012.jpg",  # small stuffed brinjals in a brass pan
+                          {"16x9": (0.5, 0.48), "4x3": (0.48, 0.48), "1x1": (0.47, 0.48)}),
+    "jeedipappu-pakodi": ("A_1b7fbc7e-b8ff-4bc2-8642-18e508a5b677.jpg",  # batter-fried cashews on a steel plate
+                         {"16x9": (0.5, 0.5), "4x3": (0.55, 0.5), "1x1": (0.56, 0.52)}),
+    "kaju-upma": ("A_29553cf8-1669-4544-8544-4c0aac64a366.jpg",  # rava upma on a green plate
+                 {"16x9": (0.5, 0.45), "4x3": (0.42, 0.45), "1x1": (0.4, 0.45)}),
+    "kodi-vepudu": ("A_41eb7c4a-d044-4794-9da3-232ad268d058.jpg",  # chicken fry with curry leaves, white plate
+                   {"16x9": (0.5, 0.48), "4x3": (0.45, 0.48), "1x1": (0.43, 0.48)}),
+    "nimmakaya-pulihora": ("A_110de375-2f2c-480e-b1fc-7056949f7121.jpg",  # yellow rice with peanuts and curry leaf, clay bowl
+                          {"16x9": (0.5, 0.45), "4x3": (0.45, 0.45), "1x1": (0.45, 0.45)}),
+    "pasupu-annam": ("A_1b719dee-2b78-49ae-a73a-8716b7f8380b.jpg",  # plain yellow turmeric rice, white bowl
+                    {"16x9": (0.5, 0.5), "4x3": (0.45, 0.5), "1x1": (0.45, 0.5)}),
+    "ragi-java": ("A_a34aecc5-b043-4070-b179-7a2e8f8fdff8.jpg",  # ragi dish with ragi flour and grains around (portrait)
+                 {"16x9": (0.5, 0.55), "4x3": (0.5, 0.5), "1x1": (0.5, 0.5)}),
+    "royyala-iguru": ("B_8cac53f1-bf4a-436b-9f76-0e62bb869b5a.jpg",  # prawns in red masala, white bowl
+                     {"16x9": (0.5, 0.45), "4x3": (0.42, 0.45), "1x1": (0.4, 0.45)}),
+    "sunnundalu": ("A_3e2fa6a3-6853-4307-b164-3f8194bcf21a.jpg",  # golden laddus on a silver tray
+                  {"16x9": (0.5, 0.5), "4x3": (0.53, 0.52), "1x1": (0.55, 0.55)}),
+    "tomato-pachadi": ("A_c7efd7a1-1725-4901-aca7-a5aa454a386c.jpg",  # tomato chutney with curry leaves and mustard
+                      {"16x9": (0.5, 0.5), "4x3": (0.5, 0.5), "1x1": (0.5, 0.5)}),
+    "tomato-pappu": ("A_925274d7-f408-48aa-aef9-83ba6bd6ff4c.jpg",  # dal with red-chilli tempering, red bowl
+                    {"16x9": (0.5, 0.48), "4x3": (0.5, 0.48), "1x1": (0.5, 0.48)}),
+    "vellulli-kaaram": ("A_12befcd7-6303-46f9-afed-57fcd759bd7d.jpg",  # red garlic-chilli podi in a clay pot with garlic
+                       {"16x9": (0.5, 0.45), "4x3": (0.5, 0.45), "1x1": (0.5, 0.45)}),
 }
 SIZES = {"16x9": (1600, 900), "4x3": (1200, 900), "1x1": (1200, 1200), "hero": (960, 720)}
 
