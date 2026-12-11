@@ -8,7 +8,8 @@ list of packs, prices and what can be ordered here):
 1. build(): writes /checkout/, the real checkout page, from the hidden test page checkout-test/ (index.html,
    checkout.js, checkout.css, cart.js; edit those, never the copies):
      /checkout/index.html          noindex and not in sitemap.xml while CHECKOUT_LIVE = False; linked from nowhere then
-     /checkout/checkout.js, cart.js imports pointed at ./lib/
+     /checkout/checkout.js, cart.js imports pointed at ./lib/ (first, the source checkout.js's GTIN line is refreshed
+                                   from build_pages.GTIN, for Google Customer Reviews)
      /checkout/lib/*.js            the PURE shared modules of the Worker (prices, form rules, GST, seller, cart, delivery
                                    dates) and catalogue.js (generated from catalogue.json). Never server-only code or
                                    config: the build stops if a copied module imports anything else.
@@ -154,9 +155,31 @@ def lib_js(name):
     return f"// {GEN.format(src='checkout-worker/src/' + name)}\n" + src
 
 
+# Google Customer Reviews (checkout.js gcrOptIn): the code -> GTIN map is ONE line of checkout-test/checkout.js, kept equal
+# to build_pages.GTIN (the merchant feed's EAN-13s) by every build, like app.js's AMAZON line.
+GTIN_LINE_RE = re.compile(r"^const GTIN = .*$", re.M)
+
+
+def refresh_gtin_line():
+    f = SRC_PAGE / "checkout.js"
+    bad = [c for c, r in bp.CATALOGUE.items() if r["sellable"] and not bp.gtin_ok(bp.GTIN.get(c))]
+    if bad:
+        fail(f"no valid GTIN in build_pages.GTIN for {', '.join(bad)} (sold on /checkout/)")
+    gtins = {c: bp.GTIN[c] for c in bp.CATALOGUE if bp.gtin_ok(bp.GTIN.get(c))}
+    line = f"const GTIN = {json.dumps(gtins)}; // EAN-13 on each pack; written by tools/build_pages.py from its GTIN table"
+    src = f.read_text(encoding="utf-8")
+    new, n = GTIN_LINE_RE.subn(lambda _: line, src)
+    if n != 1:
+        fail("checkout-test/checkout.js: the 'const GTIN = ' line was not found exactly once")
+    if new != src:
+        f.write_text(new, encoding="utf-8")
+        print("checkout-test/checkout.js GTIN line refreshed")
+
+
 def build(live=None):
     """Write /checkout/ (and remove anything else in it)."""
     is_live = bp.CHECKOUT_LIVE
+    refresh_gtin_line()  # before checkout.js is copied below
     doc = json.loads(bp.CATALOGUE_JSON.read_text(encoding="utf-8"))
     files = {
         "index.html": page_html(is_live),

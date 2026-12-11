@@ -78,7 +78,8 @@ const FIELDS = ["name", "phone", "email", "address", "city", "state", "pin"];
 
 // ---------------------------------------------------------------------------------------------
 // State: the cart (shared with the product pages and the home page), the PIN and the language are remembered on this
-// device (localStorage, CART_KEY); name, phone and address are not.
+// device (localStorage, CART_KEY); name, phone and address are not. The e-mail of the order being paid stays in this
+// tab only (sessionStorage) until the success screen, for Google Customer Reviews after a redirect (gcrKeep).
 // ---------------------------------------------------------------------------------------------
 let cart = {};
 let savedPin = "";
@@ -407,6 +408,7 @@ async function pay() {
       }
     }
     status(null);
+    gcrKeep(data.orderId, v.value.email); // for Google Customer Reviews after a redirect (see gcrOptIn)
     if (data.gateway === "razorpay") await openRazorpay(data, v.value);
     else if (data.gateway === "cashfree") await openCashfree(data);
     else if (data.gateway === "phonepe") await openPhonePe(data);
@@ -505,17 +507,17 @@ async function verify(body, { closedWithError = false } = {}) {
 const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
 // The Worker sends the window (from the stored PIN, state and payment time). Fallback: the same function on the
 // form's own PIN and state, if they are still on the page (a PhonePe redirect clears them).
-function deliveryLine(delivery) {
-  let w = delivery && ISO_DAY.test(delivery.from) && ISO_DAY.test(delivery.to) ? delivery : null;
-  if (!w) {
-    const v = validateCustomer(formValues()).value;
-    w = expectedDelivery({ paidAt: Date.now(), pin: v.pin, state: v.state });
-  }
-  return w ? h("successDelivery", { from: esc(day(w.from)), to: esc(day(w.to)) }) : "";
+function deliveryWindow(delivery) {
+  if (delivery && ISO_DAY.test(delivery.from) && ISO_DAY.test(delivery.to)) return delivery;
+  const v = validateCustomer(formValues()).value;
+  return expectedDelivery({ paidAt: Date.now(), pin: v.pin, state: v.state });
 }
+const deliveryLine = (w) => (w ? h("successDelivery", { from: esc(day(w.from)), to: esc(day(w.to)) }) : "");
 
 function success(orderId, delivery) {
-  const when = deliveryLine(delivery);
+  const w = deliveryWindow(delivery);
+  const when = deliveryLine(w);
+  const codes = Object.keys(cart); // the packs of this order, before the cart is emptied (for Google Customer Reviews)
   cart = {};
   pending = null;
   save();
@@ -525,6 +527,63 @@ function success(orderId, delivery) {
     body: h("successBody", { id: `<code>${esc(orderId)}</code>` }),
     extra: [when && `<b>${when}</b>`, h("successKeep")],
   });
+  try { gcrOptIn(orderId, w, codes); } catch { /* never let Google's survey box touch the success screen */ }
+}
+
+// ---------------------------------------------------------------------------------------------
+// Google Customer Reviews (GCR): Merchant Center 5914358093, owner's go 11-12-2026. After a PAID live order only,
+// Google's own box asks the buyer whether Google may e-mail a short survey about this purchase (policies.html
+// #privacy). platform.js is loaded here and nowhere else: never before payment, never on a failed or cancelled one,
+// never for a test order (1AF-T-...). Docs: support.google.com/merchants/answer/7106244 (opt-in module, languages)
+// and /answer/7519329 (products / GTIN). Google's language list has no Telugu or other Indian language (11-12-2026),
+// so the box is in English. The e-mail: the form's, or (back from a PhonePe or Cashfree redirect, which clears the
+// form) the one this tab kept in sessionStorage just before the payment window opened (gcrKeep), removed here. No
+// valid e-mail or no delivery date = no box. Any failure is swallowed: the success screen never depends on Google.
+// ---------------------------------------------------------------------------------------------
+const GCR_MERCHANT_ID = 5914358093;
+const GCR_JS = "https://apis.google.com/js/platform.js";
+const GCR_KEY = "oneacre_gcr_v1"; // sessionStorage (this tab only): { orderId, email, codes } of the order being paid
+const GTIN = {"TURM": "8908032868006", "KPAS": "8908032868013", "SANN": "8908032868020", "TEJA": "8908032868037", "CBEL": "8908032868044", "TBEL": "8908032868051", "CASH": "8908032868068"}; // EAN-13 on each pack; written by tools/build_pages.py from its GTIN table
+const okEmail = (e) => typeof e === "string" && e !== "" && !validateCustomer({ email: e }).errors.some((x) => x.field === "email");
+
+function gcrKeep(orderId, email) {
+  try { sessionStorage.setItem(GCR_KEY, JSON.stringify({ orderId, email, codes: items().map((i) => i.code) })); } catch { /* storage off: no box after a redirect */ }
+}
+
+function gcrTake(orderId) {
+  try {
+    const r = JSON.parse(sessionStorage.getItem(GCR_KEY) || "null");
+    sessionStorage.removeItem(GCR_KEY);
+    return r && r.orderId === orderId ? r : null;
+  } catch { return null; }
+}
+
+function gcrOptIn(orderId, w, cartCodes) {
+  const kept = gcrTake(orderId);
+  if (!/^1AF-W-/.test(String(orderId)) || !w || !ISO_DAY.test(w.to || "")) return;
+  const v = validateCustomer(formValues()).value;
+  const email = okEmail(kept?.email) ? kept.email : okEmail(v.email) ? v.email : "";
+  if (!email) return; // never guessed
+  const codes = Array.isArray(kept?.codes) && kept.codes.length ? kept.codes : cartCodes;
+  const gtins = [...new Set(codes.map((c) => GTIN[c]).filter((g) => /^\d{13}$/.test(g || "")))];
+  const opts = {
+    merchant_id: GCR_MERCHANT_ID,
+    order_id: String(orderId),
+    email,
+    delivery_country: "IN",
+    estimated_delivery_date: w.to, // the last day of our delivery window
+    opt_in_style: "CENTER_DIALOG",
+    ...(gtins.length ? { products: gtins.map((gtin) => ({ gtin })) } : {}),
+  };
+  window.___gcfg = { ...(window.___gcfg || {}), lang: "en" };
+  window.oneacreGcrOptIn = () => {
+    try {
+      window.gapi.load("surveyoptin", () => {
+        try { window.gapi.surveyoptin.render(opts); } catch { /* Google's box failed: nothing else changes */ }
+      });
+    } catch { /* gapi missing */ }
+  };
+  loadScript(`${GCR_JS}?onload=oneacreGcrOptIn`).catch(() => { /* blocked or offline: no box */ });
 }
 
 // ---------------------------------------------------------------------------------------------
