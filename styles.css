@@ -534,6 +534,15 @@ svg.veg-mark { display: inline-block; vertical-align: middle; margin: -2px 4px 0
 .rcp-faq { max-width: 42em; }
 .rcp-qa { padding: 14px 0; border-top: 1px solid var(--hairline); }
 .rcp-qa h3 { font-size: 1rem; margin-bottom: 4px; letter-spacing: -0.01em; }
+/* above-the-fold "Made with <pack>" line on recipe pages (tools/build_recipes.made_top): separators from CSS, not text */
+.rcp-made-top { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 12px 0 16px; padding: 8px 12px; border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--surface); max-width: 36em; font-size: 0.9rem; }
+.rcp-made-top .rmt-img { flex: none; line-height: 0; }
+.rcp-made-top .rmt-img img { width: 34px; height: auto; border-radius: 3px; }
+.rcp-made-top .eyebrow { margin: 0; }
+.rcp-made-top .po-name { font-weight: 600; color: var(--ink); }
+.rcp-made-top .po-te, .rcp-made-top .rmt-g { color: var(--ink-soft); }
+.rcp-made-top .rmt-free { color: var(--green); font-weight: 500; }
+.rcp-made-top .rmt-go { margin-left: auto; font-weight: 600; color: var(--green); text-decoration: underline; text-underline-offset: 2px; }
 .rcp-made { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 20px 22px; box-shadow: var(--shadow); }
 .rcp-made .eyebrow { margin-bottom: 6px; }
 .rcp-pack { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 16px; align-items: center; padding: 12px 0; }

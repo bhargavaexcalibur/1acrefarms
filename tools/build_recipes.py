@@ -727,6 +727,42 @@ def made_with(r):
         </div>"""
 
 
+def made_top(r):
+    """Above-the-fold "Made with" line for the recipe's main pack (SEO audit R3, 11-12-2026): today the pack box sits
+    after the ingredients, 3-4 screens down on a phone. Built ONLY from pieces the language files already translate
+    ("Made with", the pack name, its Telugu/Sanskrit/local-name line, the image alt, "Free delivery", "See the pack"),
+    with nothing but whitespace between the elements, so i18n_pages cuts each element as its own existing piece and the
+    22 language copies need no new string; the separators come from CSS. No price here: prices stay in the box below
+    (bp.shows_price and the dated offer blocks)."""
+    p = PACK_BY_SLUG[r["packs"][0]]
+    free = '\n            <span class="rmt-free">Free delivery</span>' if bp.direct(p) else ""
+    return f"""
+          <p class="rcp-made-top">
+            <a class="rmt-img" href="/{p['slug']}/"><img src="/assets/packs/{p['pack']}" alt="{p['name']} {p['g']} g pack" width="800" height="1122" decoding="async" /></a>
+            <span class="eyebrow">Made with</span>
+            <a class="po-name" href="/{p['slug']}/">{p['name']}</a>
+            <a class="po-te" href="/{p['slug']}/"><span lang="te">{p['te']}</span> · <span lang="sa">{p['sa']}</span> · {p['local']}</a>
+            <span class="rmt-g">{p['g']} g</span>{free}
+            <a class="rmt-go" href="/{p['slug']}/">See the pack</a>
+          </p>"""
+
+
+def related(r, n=6):
+    """'More recipes' on a recipe page (SEO audit R6, 11-12-2026): 6 related recipes instead of all of them, so each page
+    stays about its own dish (a 23-tile grid made every page rank weakly for every dish). Same main pack first, then
+    recipes sharing any pack, then the same category; then (so every page shows 6: paramannam had only 3) recipes whose
+    main pack is in the same shelf section (jaggery / spices / nuts), then the rest in list order. The hub /recipes/
+    keeps every tile."""
+    same_main = [q for q in RECIPES if q is not r and q["packs"][0] == r["packs"][0]]
+    shares = [q for q in RECIPES if q is not r and q not in same_main and set(q["packs"]) & set(r["packs"])]
+    same_cat = [q for q in RECIPES if q is not r and q not in same_main + shares and q["category"] == r["category"]]
+    picked = same_main + shares + same_cat
+    section = PACK_BY_SLUG[r["packs"][0]]["section"]
+    same_section = [q for q in RECIPES if q is not r and q not in picked and PACK_BY_SLUG[q["packs"][0]]["section"] == section]
+    rest = [q for q in RECIPES if q is not r and q not in picked + same_section]
+    return (picked + same_section + rest)[:n]
+
+
 def tile(r):
     p = PACK_BY_SLUG[r["packs"][0]]
     label, shown, _ = r["yields"]
@@ -778,7 +814,7 @@ def recipe_page(r, live):
             <h3>{e(q)}</h3>
             <p>{e(a)}</p>
           </div>""" for q, a in r["faq"])
-    more = "\n".join(tile(q) for q in RECIPES if q is not r)
+    more = "\n".join(tile(q) for q in related(r))
     return head(r["title"], r["desc"], url, "article", f"{r['name']} ({r['gloss']}) · 1acrefarms",
                 f"{SITE}{img}", ld) + f"""
 <body class="pdp-page rcp-page">
@@ -792,7 +828,7 @@ def recipe_page(r, live):
         <div class="rcp-hero-text">
           <p class="eyebrow">{e(r['eyebrow'])}</p>
           <h1>{e(r['name'])} <span class="pdp-local">({e(r['gloss'])})</span></h1>
-          <p class="pdp-names"><span lang="te">{r['te']}</span> · <span lang="hi">{r['hi']}</span> · <span lang="sa">{r['sa']}</span> · {e(r['te_tr'])} · {e(r['hi_tr'])}</p>
+          <p class="pdp-names"><span lang="te">{r['te']}</span> · <span lang="hi">{r['hi']}</span> · <span lang="sa">{r['sa']}</span> · {e(r['te_tr'])} · {e(r['hi_tr'])}</p>{made_top(r)}
           <div class="rcp-intro">
 {intro}
           </div>
