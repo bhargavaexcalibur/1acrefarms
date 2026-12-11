@@ -585,7 +585,7 @@ PACKS = [
          te_line="పల్నాడు, గుంటూరు పసుపు. ఎండలో ఆరబెట్టి, రాతి తిరగలిలో పట్టిన పొడి. నరసరావుపేటలో ప్యాక్ చేసినది.",
          hi_line="पलनाडु और गुंटूर की हल्दी, धूप में सुखाकर पत्थर की चक्की में पिसी। नरसरावपेट में पैक।",
          uses=TURMERIC_USES),
-    dict(code="KPAS", seo_en="Hill Turmeric Powder (Konda Pasupu)", slug="hill-turmeric-powder", section="spices", crumb="Turmeric",
+    dict(code="KPAS", seo_en="Hill Turmeric Powder (Konda Pasupu, Araku) 540 g", slug="hill-turmeric-powder", section="spices", crumb="Turmeric",
          name="Hill Turmeric Powder", local="Konda Pasupu", te="కొండ పసుపు", hi="पहाड़ी हल्दी", sa="गिरिहरिद्राचूर्णम्", hi_tr="Pahadi Haldi",
          note="Whole hill turmeric fingers, packed as fine powder", origin="Araku &amp; Maredumilli hills",
          pack="hill-turmeric-540g.jpg", by="mfd", shelf=9, use_by=12, ingredients="Turmeric (Curcuma longa).",
@@ -598,7 +598,7 @@ PACKS = [
          te_line="అరకు, మారేడుమిల్లి కొండల నుంచి కొండ పసుపు. కొండ పసుపు కొమ్ములను నరసరావుపేటలో మెత్తని పొడిగా ప్యాక్ చేస్తాం.",
          hi_line="अरकू और मारेडुमिल्ली की पहाड़ियों से पहाड़ी हल्दी। साबुत पहाड़ी हल्दी, नरसरावपेट में बारीक पाउडर के रूप में पैक।",
          uses=["Use it wherever you use turmeric: dal, sambar, curries and pulihora."] + TURMERIC_USES[1:]),
-    dict(code="SANN", seo_en="Sannam Chilli Powder 540 g", slug="sannam-chilli-powder", section="spices", crumb="Chilli",
+    dict(code="SANN", seo_en="Sannam Chilli Powder (Sannam Kaaram) 540 g", slug="sannam-chilli-powder", section="spices", crumb="Chilli",
          live_from=dt.date(2026, 10, 31),
          name="Sannam Chilli Powder", local="Sannam Kaaram", te="సన్నం కారం", hi="सन्नम मिर्च पाउडर", sa="सन्नम-रक्तमरिचचूर्णम्", hi_tr="Lal Mirch",
          note="Whole sun-dried chillies, packed as fine powder", origin="Grown in Palnadu &amp; Guntur",
@@ -613,7 +613,7 @@ PACKS = [
          hi_line="पलनाडु और गुंटूर में उगी सन्नम मिर्च। धूप में सूखी साबुत मिर्च, बारीक पाउडर के रूप में पैक।",
          uses=["Use in curries, chutneys, podis and pickles.", "Add it to hot oil on a low flame.",
                "Use a dry spoon and keep the zip shut after use."]),
-    dict(code="TEJA", seo_en="Teja Chilli Powder (Extra Hot) 540 g", slug="teja-chilli-powder", section="spices", crumb="Chilli",
+    dict(code="TEJA", seo_en="Teja Chilli Powder, Extra Hot (Teja Kaaram) 540 g", slug="teja-chilli-powder", section="spices", crumb="Chilli",
          live_from=dt.date(2026, 10, 31),
          name="Teja Chilli Powder", local="Teja Kaaram", te="తేజ కారం", hi="तेजा मिर्च पाउडर", sa="तेजा-रक्तमरिचचूर्णम्", hi_tr="Lal Mirch",
          note="Extra hot · sun-dried · stone-ground", origin="Grown in Palnadu &amp; Guntur",
@@ -628,7 +628,7 @@ PACKS = [
          hi_line="पलनाडु और गुंटूर की तेजा मिर्च का पाउडर। बहुत तीखा। धूप में सुखाकर पत्थर की चक्की में पिसा।",
          uses=["A little goes a long way: start with less than you would of milder chilli powder.",
                "Use in curries, chutneys, podis and pickles.", "Use a dry spoon and keep the zip shut after use."]),
-    dict(code="CBEL", seo_en="Cheruku Bellam (Cane Jaggery) 540 g", slug="cane-jaggery", section="jaggery", crumb="Jaggery",
+    dict(code="CBEL", seo_en="Cheruku Bellam (Cane Jaggery, Gud) 540 g", slug="cane-jaggery", section="jaggery", crumb="Jaggery",
          name="Cane Jaggery", local="Cheruku Bellam", te="చెరుకు బెల్లం", hi="गन्ने का गुड़", sa="इक्षुगुडः", hi_tr="Gud",
          note="Village desi · dark · slow-boiled", origin="Chittoor &amp; Anakapalli cane belts",
          pack="cane-jaggery-540g.jpg", by="packed", shelf=9, use_by=12, ingredients="Sugarcane jaggery.",
@@ -642,7 +642,7 @@ PACKS = [
          hi_line="चित्तूर और अनकापल्ली का गन्ने का गुड़। गहरे रंग का, धीमी आँच पर पकाया गाँव का गुड़। नरसरावपेट में पैक।",
          uses=["Sweeten payasam, pongal, chikki and laddu.", "Stir a little into tea, coffee or panakam.",
                JAGGERY_TIP]),
-    dict(code="TBEL", seo_en="Thati Bellam (Palm Jaggery) 540 g", slug="palm-jaggery", section="jaggery", crumb="Jaggery",
+    dict(code="TBEL", seo_en="Thati Bellam (Palm Jaggery, Karupatti) 540 g", slug="palm-jaggery", section="jaggery", crumb="Jaggery",
          name="Palm Jaggery", local="Thati Bellam", te="తాటి బెల్లం", hi="ताड़ का गुड़", sa="तालगुडः", hi_tr="Taad Gud",
          note="Village desi · palmyra sap", origin="From the Godavari delta",
          pack="palm-jaggery-540g.jpg", by="packed", shelf=9, use_by=12, ingredients="Palmyra palm jaggery.",
@@ -654,7 +654,7 @@ PACKS = [
          te_line="గోదావరి డెల్టా నుంచి తాటి బెల్లం, తాటి నీరాతో చేసినది. నరసరావుపేటలో ప్యాక్ చేసినది.",
          hi_line="गोदावरी डेल्टा से ताड़ का गुड़, ताड़ के रस से बना। नरसरावपेट में पैक।",
          uses=["Make palm jaggery coffee or tea.", "Sweeten payasam, paramannam and sunnundalu.", JAGGERY_TIP]),
-    dict(code="CASH", seo_en="Jeedipappu (Cashew Kernels) 540 g", slug="cashew-kernels", section="nuts", crumb="Nuts",
+    dict(code="CASH", seo_en="Jeedipappu (Cashew Nuts, Kaju) 540 g", slug="cashew-kernels", section="nuts", crumb="Nuts",
          live_from=dt.date(2026, 10, 31),
          name="Cashew Kernels", local="Jeedipappu", te="జీడిపప్పు", hi="काजू", sa="काजूतकम्", hi_tr="Kaju",
          note="Whole kernels · plain · unsalted", origin="Chirala · Bapatla · Vizag coast",
@@ -706,10 +706,12 @@ def order_btn(p, buy_label="Buy on Amazon", store_label="Our Amazon store", lang
 
 
 def seo_title(p):
-    """The English pack page's <title> and og:title: Telugu, then Sanskrit, then English (Bhargava 05-11-2026:
-    "wherever there is Telugu there should be Sanskrit"; titles past 64 characters accepted on 06-11).
+    """The English pack page's <title> and og:title: English name first (what searchers type, inside the ~60 characters
+    Google shows), then "Buy Online", Telugu and Sanskrit (Bhargava 05-11-2026: "wherever there is Telugu there should
+    be Sanskrit"; titles past 64 characters accepted on 06-11; English-first order approved 11-12-2026, "fix the titles",
+    after Search Console showed Telugu-name searches at positions 2-10 with almost no clicks).
     English pages only: the language pages keep their translated pack.<CODE>.title (p['title'])."""
-    return f"{p['te']} · {p['sa']} · {p['seo_en']} | 1acrefarms"
+    return f"{p['seo_en']} · Buy Online · {p['te']} · {p['sa']} | 1acrefarms"
 
 
 def page_desc(p):
