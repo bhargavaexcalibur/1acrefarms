@@ -851,24 +851,15 @@ SHIPPING_LD = {
 #   returns; a damaged, leaking, wrong, missing or faulty pack gets a free replacement or a full refund (a problem reported
 #   later is still put right; quality problems up to the best-before date); usually we do not need the pack back,
 #   and if we do we collect it at our cost. Merchant Center: "I accept returns for defective products only", free.
-#   schema.org has no "defective only" category, so the truthful encoding is:
-#     itemCondition DamagedCondition     only damaged / faulty packs qualify (so no change-of-mind returns of good packs)
-#     MerchantReturnUnlimitedWindow      policies.html sets no deadline for reporting a problem ("ideally within 48 hours")
-#     returnFees + itemDefectReturnFees  FreeReturn (the customer never pays return shipping)
-#     refundType                         FullRefund or ExchangeRefund (a replacement), as the customer prefers
-#     returnMethod                       KeepProduct (usually) or ReturnByMail (a pickup we arrange and pay for)
-#   Not MerchantReturnNotPermitted: it would hide the free replacement / refund. Not a 30-day FiniteReturnWindow: a number
-#   policies.html never states, and "free 30-day returns" would read as change-of-mind returns.
+#   schema.org has no "defective only" category. Reviewer decision 11-12-2026: MerchantReturnNotPermitted, the
+#   literal reading of policies.html for a food pack (no change-of-mind returns), as grocery sellers show it. The
+#   free replacement / refund for a damaged or wrong pack stays on the page and in Merchant Center ("defective only",
+#   which wins on Shopping). An UnlimitedWindow + FreeReturn encoding risked Google printing "Free returns", which
+#   shoppers would read as change-of-mind returns.
 RETURN_POLICY_LD = {
     "@type": "MerchantReturnPolicy",
     "applicableCountry": "IN",
-    "returnPolicyCountry": "IN",
-    "returnPolicyCategory": "https://schema.org/MerchantReturnUnlimitedWindow",
-    "itemCondition": "https://schema.org/DamagedCondition",
-    "returnFees": "https://schema.org/FreeReturn",
-    "itemDefectReturnFees": "https://schema.org/FreeReturn",
-    "refundType": ["https://schema.org/FullRefund", "https://schema.org/ExchangeRefund"],
-    "returnMethod": ["https://schema.org/KeepProduct", "https://schema.org/ReturnByMail"],
+    "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
     "merchantReturnLink": f"{SITE}/policies.html#returns",
 }
 # the policies.html wording these two blocks rest on (checked in main() while any pack is sold here)
