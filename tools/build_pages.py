@@ -827,6 +827,56 @@ def pack_videos_ld(p):
     return {"subjectOf": lds[0] if len(lds) == 1 else lds} if lds else {}
 
 
+# Delivery and returns in the Product markup, on OUR offer only (a pack sold on this website; an Amazon.in offer follows
+# Amazon's terms). The figures are policies.html#shipping / #returns = seller.js TERMS = the Merchant Center account
+# settings (those win on Shopping; this markup is what Google and AI answers read from the page itself). main() stops
+# the build if policies.html stops carrying them.
+# shippingDetails: free (₹0), anywhere in India, handling 1 day (we ship the next working day after payment), transit
+#   2-10 days. policies.html gives 2-4 days for Andhra Pradesh and Telangana, 4-7 for the rest of India and up to 10 for
+#   the North-East, J&K, Ladakh and the islands. Merchant Center splits these by postal-code zone; Google reads
+#   postal-code / region destinations in this markup for a few countries only, so one India-wide node has to cover the
+#   slowest zone: 2-10, never a promise shorter than policies.html.
+SHIP_TRANSIT = (2, 10)
+SHIPPING_LD = {
+    "@type": "OfferShippingDetails",
+    "shippingRate": {"@type": "MonetaryAmount", "value": 0, "currency": "INR"},
+    "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"},
+    "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "handlingTime": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 1, "unitCode": "DAY"},
+        "transitTime": {"@type": "QuantitativeValue", "minValue": SHIP_TRANSIT[0], "maxValue": SHIP_TRANSIT[1], "unitCode": "DAY"},
+    },
+}
+# hasMerchantReturnPolicy: policies.html#returns says food packs are not taken back and there are no change-of-mind
+#   returns; a damaged, leaking, wrong, missing or faulty pack gets a free replacement or a full refund (a problem reported
+#   later is still put right; quality problems up to the best-before date); usually we do not need the pack back,
+#   and if we do we collect it at our cost. Merchant Center: "I accept returns for defective products only", free.
+#   schema.org has no "defective only" category, so the truthful encoding is:
+#     itemCondition DamagedCondition     only damaged / faulty packs qualify (so no change-of-mind returns of good packs)
+#     MerchantReturnUnlimitedWindow      policies.html sets no deadline for reporting a problem ("ideally within 48 hours")
+#     returnFees + itemDefectReturnFees  FreeReturn (the customer never pays return shipping)
+#     refundType                         FullRefund or ExchangeRefund (a replacement), as the customer prefers
+#     returnMethod                       KeepProduct (usually) or ReturnByMail (a pickup we arrange and pay for)
+#   Not MerchantReturnNotPermitted: it would hide the free replacement / refund. Not a 30-day FiniteReturnWindow: a number
+#   policies.html never states, and "free 30-day returns" would read as change-of-mind returns.
+RETURN_POLICY_LD = {
+    "@type": "MerchantReturnPolicy",
+    "applicableCountry": "IN",
+    "returnPolicyCountry": "IN",
+    "returnPolicyCategory": "https://schema.org/MerchantReturnUnlimitedWindow",
+    "itemCondition": "https://schema.org/DamagedCondition",
+    "returnFees": "https://schema.org/FreeReturn",
+    "itemDefectReturnFees": "https://schema.org/FreeReturn",
+    "refundType": ["https://schema.org/FullRefund", "https://schema.org/ExchangeRefund"],
+    "returnMethod": ["https://schema.org/KeepProduct", "https://schema.org/ReturnByMail"],
+    "merchantReturnLink": f"{SITE}/policies.html#returns",
+}
+# the policies.html wording these two blocks rest on (checked in main() while any pack is sold here)
+POLICY_FIGURES = ("Free delivery on every order, anywhere in India", "next working day after your payment", "2–4 days",
+                  "4–7 days", f"up to {SHIP_TRANSIT[1]} days", "we do not take change-of-mind returns",
+                  "free replacement or a full refund", "You never pay for return shipping", "Usually we do not need the pack back")
+
+
 def product_ld(p, facts):
     url = f"{SITE}/{p['slug']}/"
     ld = {
@@ -859,6 +909,8 @@ def product_ld(p, facts):
                     "availability": "https://schema.org/InStock",
                     "itemCondition": "https://schema.org/NewCondition",
                     "seller": {"@type": "Organization", "@id": f"{SITE}/#business", "name": "1acrefarms"},
+                    "shippingDetails": SHIPPING_LD,
+                    "hasMerchantReturnPolicy": RETURN_POLICY_LD,
                 }} if direct(p) else {"offers": {
                     "@type": "Offer",
                     "url": amazon_link(p),
@@ -1453,6 +1505,9 @@ def main():
         for fig in sorted(set(re.findall(r"\d+–\d+ (?:working )?days", ship_here()))):
             if fig not in pol:
                 sys.exit(f"Direct-order terms say {fig!r} but policies.html does not: fix checkout-worker/src/seller.js TERMS")
+        for fig in POLICY_FIGURES:  # the Product markup's shippingDetails / hasMerchantReturnPolicy rest on these
+            if fig not in re.sub(r"\s+", " ", pol):
+                sys.exit(f"policies.html no longer says {fig!r}: update SHIPPING_LD / RETURN_POLICY_LD in build_pages.py")
     if FSSAI_ECOM_LIC:  # grant day: the hand-written pages must carry the same number (see their GRANT DAY comments)
         stale = [f for f in ("index.html", "policies.html") if FSSAI_ECOM_LIC not in (ROOT / f).read_text(encoding="utf-8")]
         if stale:

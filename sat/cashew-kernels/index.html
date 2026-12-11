@@ -78,6 +78,51 @@
           "@type": "Organization",
           "@id": "https://1acrefarms.co.in/#business",
           "name": "1acrefarms"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": 0,
+            "currency": "INR"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "IN"
+          },
+          "deliveryTime": {
+            "@type": "ShippingDeliveryTime",
+            "handlingTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 1,
+              "maxValue": 1,
+              "unitCode": "DAY"
+            },
+            "transitTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 2,
+              "maxValue": 10,
+              "unitCode": "DAY"
+            }
+          }
+        },
+        "hasMerchantReturnPolicy": {
+          "@type": "MerchantReturnPolicy",
+          "applicableCountry": "IN",
+          "returnPolicyCountry": "IN",
+          "returnPolicyCategory": "https://schema.org/MerchantReturnUnlimitedWindow",
+          "itemCondition": "https://schema.org/DamagedCondition",
+          "returnFees": "https://schema.org/FreeReturn",
+          "itemDefectReturnFees": "https://schema.org/FreeReturn",
+          "refundType": [
+            "https://schema.org/FullRefund",
+            "https://schema.org/ExchangeRefund"
+          ],
+          "returnMethod": [
+            "https://schema.org/KeepProduct",
+            "https://schema.org/ReturnByMail"
+          ],
+          "merchantReturnLink": "https://1acrefarms.co.in/policies.html#returns"
         }
       },
       "inLanguage": "sat"
