@@ -120,14 +120,15 @@ def page_html(live):
     src = TEST_COMMENT.sub(lambda m: f"  <!-- {GEN.format(src='checkout-test/index.html')}{note} -->\n", src, count=1)
     reps = [('<meta name="checkout-page" content="test" />', '<meta name="checkout-page" content="prod" />'),
             ("<title>Checkout (test) · 1acrefarms</title>", "<title>Checkout · 1acrefarms</title>")]
-    if live:  # open for orders: indexable, with its canonical address
-        reps.append((ROBOTS, f'  <link rel="canonical" href="{bp.SITE}{bp.CHECKOUT_PATH}" />\n'))
+    if live:  # open for orders: noindex, follow (a cart page has no search value; SEO audit T5, 11-12-2026), with its canonical
+        reps.append((ROBOTS, '  <meta name="robots" content="noindex, follow" />\n'
+                             f'  <link rel="canonical" href="{bp.SITE}{bp.CHECKOUT_PATH}" />\n'))
     for a, b in reps:
         if src.count(a) != 1:
             fail(f"checkout-test/index.html: expected {a.strip()!r} exactly once")
         src = src.replace(a, b)
-    if live == ("noindex" in src):
-        fail("checkout/index.html: robots line does not follow CHECKOUT_LIVE")
+    if ('content="noindex, follow"' in src) != live or ("noindex, nofollow" in src) == live:
+        fail("checkout/index.html: robots line does not follow CHECKOUT_LIVE (live = noindex, follow; test = noindex, nofollow)")
     return src
 
 

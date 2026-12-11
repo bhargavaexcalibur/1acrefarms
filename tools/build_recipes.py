@@ -85,8 +85,7 @@ RECIPES = [
         alt=[],
         eyebrow="Recipe · filter coffee",
         title="Thati Bellam Coffee & Tea Recipe · Palm Jaggery · తాటి బెల్లం కాఫీ | 1acrefarms",
-        desc="తాటి బెల్లం కాఫీ. Palm jaggery coffee (thati bellam coffee), the Andhra way: filter decoction, hot milk and "
-             "grated palm jaggery stirred in off the heat. Step-by-step method, tips and FAQs.",
+        desc="Thati bellam coffee, the Andhra way: 1–2 tsp grated palm jaggery stirred into 1 cup hot milk and 2 tbsp filter decoction, off the heat. Makes 1 tumbler.",
         approved=dict(
             ingredients=["1 cup milk", "2 tbsp filter coffee decoction", "1–2 tsp grated palm jaggery"],
             steps=["Bring the milk to a boil.",
@@ -188,8 +187,7 @@ RECIPES = [
         alt=["Paramannam"],
         eyebrow="Diwali recipe · serves 4",
         title="Bellam Paramannam Recipe (Jaggery Rice Kheer) · బెల్లం పరమాన్నం | 1acrefarms",
-        desc="బెల్లం పరమాన్నం. Bellam paramannam for Diwali: rice slow-cooked in milk and sweetened with cane jaggery off "
-             "the heat, finished with ghee-fried cashews. Step-by-step method, tips and FAQs. Serves 4.",
+        desc="Bellam paramannam (gud wali kheer): ½ cup rice cooked soft in 4 cups milk, then ¾ cup cane jaggery stirred in off the heat, with ghee-fried cashews. Serves 4.",
         approved=dict(
             ingredients=["½ cup rice", "4 cups milk", "¾ cup grated cane jaggery", "2 tbsp ghee · 10 cashews",
                          "½ tsp cardamom powder"],
@@ -299,8 +297,7 @@ RECIPES = [
         alt=["Chimmili", "చిమ్మిలి", "तिल-गुड़ के लड्डू"],
         eyebrow="Nagula Chavithi recipe · makes about 12",
         title="Chimmili Sweet Recipe · Sesame Jaggery Balls · నువ్వుల చిమ్మిలి | 1acrefarms",
-        desc="నాగుల చవితికి నువ్వుల చిమ్మిలి. Chimmili for Nagula Chavithi: roasted sesame and cane jaggery shaped into small balls. "
-             "Step-by-step method, tips and FAQs. Makes about 12 and keeps a week.",
+        desc="Nuvvula chimmili for Nagula Chavithi: roasted sesame and cane jaggery with cardamom, shaped into about 12 balls in 30 minutes. Keeps a week.",
         approved=dict(
             ingredients=["1 cup white sesame seeds", "¾ cup grated cane jaggery", "¼ tsp cardamom powder"],
             steps=["Dry-roast the sesame on a low flame till it crackles and turns light golden. Cool.",
@@ -403,8 +400,7 @@ RECIPES = [
         alt=["Haldi Doodh"],               # from the approved hashtag #HaldiDoodh
         eyebrow="Karthika Somavaram · 5 minutes",
         title="Turmeric Milk Recipe (Pasupu Paalu, Haldi Doodh) · పసుపు పాలు | 1acrefarms",
-        desc="పసుపు పాలు. Pasupu paalu (haldi doodh): warm milk simmered with turmeric and a pinch of pepper, "
-             "sweetened with jaggery off the heat. Step-by-step method, tips and FAQs.",
+        desc="Pasupu paalu (haldi doodh) in 5 minutes: 1 cup milk simmered with ¼ tsp turmeric powder and a pinch of pepper, then 1 tsp jaggery stirred in off the heat.",
         approved=dict(
             ingredients=["1 cup milk", "¼ tsp turmeric powder", "A pinch of black pepper",
                          "1 tsp grated palm or cane jaggery"],
@@ -649,6 +645,14 @@ def check_copy(name, page):
     title = html.unescape(re.search(r"<title>(.*?)</title>", page).group(1))
     if len(title) > 65:
         print(f"WARNING {name}: title is {len(title)} characters")
+    # Google shows ~155 characters of the description: lead with the Latin name people type and real numbers, never
+    # with Telugu script (that belongs on the /te/ page). SEO audit R1/R2, 11-12-2026.
+    m = re.search(r'<meta name="description" content="([^"]*)"', page)
+    desc = html.unescape(m.group(1)) if m else ""
+    if re.match(r"[\u0c00-\u0c7f]", desc):
+        sys.exit(f"{name}: the meta description starts with Telugu script; lead with the Latin name people type")
+    if len(desc) > 170:
+        print(f"WARNING {name}: description is {len(desc)} characters (Google cuts at ~155-160)")
 
 
 def head(title, desc, url, og_type, og_title, og_image, ld):
@@ -1020,8 +1024,7 @@ def hub_page(live):
       <div class="rcp-grid">
 {tiles}
       </div>""")
-    desc = ("ఆంధ్ర వంటకాలు. Andhra home recipes with 1acrefarms chilli powder, turmeric, jaggery and cashew: kodi kura, "
-            "gongura mamsam, chepala pulusu, pulihora, pappu, paramannam and more.")
+    desc = ("Andhra home recipes with their Telugu names, step by step: kodi kura, gongura mamsam, chepala pulusu, pulihora, pappu, paramannam, chimmili and more.")
     return head("ఆంధ్ర వంటకాలు · Andhra Recipes | 1acrefarms", desc, url, "website",
                 "Recipes · 1acrefarms", f"{SITE}/assets/og-image.jpg", ld) + f"""
 <body class="pdp-page rcp-page">

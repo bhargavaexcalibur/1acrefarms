@@ -1596,7 +1596,10 @@ def page(p, live, facts, guides=(), recipes=()):
           <span class="po-te"><span lang="te">{q['te']}</span> · <span lang="sa">{q['sa']}</span> · {q['local']}</span>{po_price(q)}
         </a>""" for q in others)
     uses = "\n".join(f"          <li>{u}</li>" for u in p["uses"])
-    guide_links = "".join(f'\n        <p class="pdp-guide"><span>Guide</span><a href="{u}">{n}</a></p>' for u, n in guides)
+    # Buyer guides sit in the buy column, under the pack facts (SEO audit T8, 11-12-2026: they were low on the page and
+    # two guides had zero impressions); recipe links stay under "How to use".
+    guide_top = "".join(f'\n        <p class="pdp-guide"><span>Guide</span><a href="{u}">{n}</a></p>' for u, n in guides)
+    guide_links = ""
     if recipes:
         label = "Recipe" if len(recipes) == 1 else "Recipes"
         guide_links += (f'\n        <p class="pdp-guide"><span>{label}</span>' +
@@ -1658,7 +1661,7 @@ def page(p, live, facts, guides=(), recipes=()):
         <ul class="pdp-facts">
           <li><span>From</span>{p['origin']}</li>
           <li><span>Pack</span>{p['note']}</li>
-        </ul>
+        </ul>{guide_top}
         <p class="pdp-lang" lang="te">{p['te_line']}</p>
         <p class="pdp-lang" lang="hi">{p['hi_line']}</p>{quick_html}
       </div>
@@ -1772,8 +1775,7 @@ def sitemap(live, extra=()):
     urls += [(f"{SITE}/{p['slug']}/", "weekly", "0.9") for p in live]
     urls += list(extra)
     urls += [(f"{SITE}/policies.html", "monthly", "0.3")]
-    if CHECKOUT_LIVE:  # hidden (noindex, not listed) until direct orders are open
-        urls += [(f"{SITE}{CHECKOUT_PATH}", "monthly", "0.3")]
+    # /checkout/ is never listed: noindex, follow while live, noindex, nofollow while hidden (SEO audit T5, 11-12-2026)
     rows = "\n".join(f"""  <url>
     <loc>{u}</loc>
     <lastmod>{lastmod(u)}</lastmod>
@@ -1863,7 +1865,7 @@ def main():
     extra = build_recipes.sitemap_rows() + build_guides.sitemap_rows() + build_i18n.sitemap_rows(live)
     (ROOT / "sitemap.xml").write_text(sitemap(live, extra), encoding="utf-8")
     save_lastmod()
-    print("wrote sitemap.xml with", len(live) + 2 + len(extra) + (1 if CHECKOUT_LIVE else 0), "urls")
+    print("wrote sitemap.xml with", len(live) + 2 + len(extra), "urls")
 
 
 if __name__ == "__main__":
