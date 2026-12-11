@@ -76,7 +76,7 @@ RECIPES = [
         hi_tr="Taad Ke Gud Wali Coffee",   # ADDED: transliteration of the approved Hindi name
         alt=[],
         eyebrow="Recipe · filter coffee",
-        title="తాటి బెల్లం కాఫీ · Palm Jaggery Coffee Recipe | 1acrefarms",
+        title="Thati Bellam Coffee & Tea Recipe · Palm Jaggery · తాటి బెల్లం కాఫీ | 1acrefarms",
         desc="తాటి బెల్లం కాఫీ. Palm jaggery coffee (thati bellam coffee), the Andhra way: filter decoction, hot milk and "
              "grated palm jaggery stirred in off the heat. Step-by-step method, tips and FAQs.",
         approved=dict(
@@ -179,7 +179,7 @@ RECIPES = [
         hi_tr="Gud Wali Kheer",            # ADDED: transliteration of the approved Hindi name
         alt=["Paramannam"],
         eyebrow="Diwali recipe · serves 4",
-        title="బెల్లం పరమాన్నం · Bellam Paramannam Recipe | 1acrefarms",
+        title="Bellam Paramannam Recipe (Jaggery Rice Kheer) · బెల్లం పరమాన్నం | 1acrefarms",
         desc="బెల్లం పరమాన్నం. Bellam paramannam for Diwali: rice slow-cooked in milk and sweetened with cane jaggery off "
              "the heat, finished with ghee-fried cashews. Step-by-step method, tips and FAQs. Serves 4.",
         approved=dict(
@@ -290,7 +290,7 @@ RECIPES = [
         hi_tr="Til-Gud Ke Laddoo",         # ADDED: transliteration of the approved Hindi name
         alt=["Chimmili", "చిమ్మిలి", "तिल-गुड़ के लड्डू"],
         eyebrow="Nagula Chavithi recipe · makes about 12",
-        title="నువ్వుల చిమ్మిలి · Chimmili for Nagula Chavithi | 1acrefarms",
+        title="Chimmili Sweet Recipe · Sesame Jaggery Balls · నువ్వుల చిమ్మిలి | 1acrefarms",
         desc="నాగుల చవితికి నువ్వుల చిమ్మిలి. Chimmili for Nagula Chavithi: roasted sesame and cane jaggery shaped into small balls. "
              "Step-by-step method, tips and FAQs. Makes about 12 and keeps a week.",
         approved=dict(
@@ -394,7 +394,7 @@ RECIPES = [
         hi_tr="Haldi Wala Doodh",          # ADDED: transliteration of the approved Hindi name
         alt=["Haldi Doodh"],               # from the approved hashtag #HaldiDoodh
         eyebrow="Karthika Somavaram · 5 minutes",
-        title="పసుపు పాలు · Pasupu Paalu (Turmeric Milk) Recipe | 1acrefarms",
+        title="Turmeric Milk Recipe (Pasupu Paalu, Haldi Doodh) · పసుపు పాలు | 1acrefarms",
         desc="పసుపు పాలు. Pasupu paalu (haldi doodh): warm milk simmered with turmeric and a pinch of pepper, "
              "sweetened with jaggery off the heat. Step-by-step method, tips and FAQs.",
         approved=dict(

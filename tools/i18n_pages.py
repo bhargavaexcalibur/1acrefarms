@@ -235,11 +235,23 @@ def cut(page):
     return segs
 
 
+RECIPE_PAGE = re.compile(r'<link rel="canonical" href="[^"]*/recipes/[a-z0-9-]+/"')
+
+
+def own_title(page):
+    """True for a recipe page (not the hub): its language copies take their <title> from the translated og:title
+    ("<name> (<local dish name>) · 1acrefarms" -> "... | 1acrefarms"), not from the English <title>. So the English
+    title can follow search data without 22 re-translations, and language titles lead with the dish name people use in
+    that language instead of Telugu script (Search Console audit, 11-12-2026)."""
+    return bool(RECIPE_PAGE.search(page)) and 'property="og:title"' in page
+
+
 def head_texts(page):
     """[(regex for the value, english text)] for title, descriptions, og title, image alts, aria-labels."""
     out = []
     t = re.search(r"<title>(.*?)</title>", page, re.S)
-    out.append(("title", html.unescape(t.group(1))))
+    if not own_title(page):
+        out.append(("title", html.unescape(t.group(1))))
     for prop in ('name="description"', 'property="og:title"', 'property="og:description"'):
         mm = re.search(r'<meta %s content="([^"]*)"' % re.escape(prop), page)
         if mm:
@@ -305,7 +317,12 @@ def translate(page, tr, esc):
     def head_attr(m):
         return m.group(1) + html.escape(tr(html.unescape(m.group(2))), quote=True) + '"'
 
-    page = re.sub(r"(<title>)(.*?)(</title>)", lambda m: m.group(1) + html.escape(tr(html.unescape(m.group(2))), quote=False) + m.group(3), page, count=1, flags=re.S)
+    if own_title(page):
+        og = html.unescape(re.search(r'<meta property="og:title" content="([^"]*)"', page).group(1))
+        local = re.sub(r"\s*·\s*1acrefarms\s*$", "", tr(og)).strip() + " | 1acrefarms"
+        page = re.sub(r"(<title>)(.*?)(</title>)", lambda m: m.group(1) + html.escape(local, quote=False) + m.group(3), page, count=1, flags=re.S)
+    else:
+        page = re.sub(r"(<title>)(.*?)(</title>)", lambda m: m.group(1) + html.escape(tr(html.unescape(m.group(2))), quote=False) + m.group(3), page, count=1, flags=re.S)
     for prop in ('name="description"', 'property="og:title"', 'property="og:description"'):
         page = re.sub(r'(<meta %s content=")([^"]*)"' % re.escape(prop), head_attr, page, count=1)
     main = re.search(r"<main\b.*?</main>", page, re.S)
