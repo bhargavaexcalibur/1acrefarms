@@ -1,7 +1,55 @@
+# robots.txt for https://1acrefarms.co.in/
+#
+# Policy (11-12-2026): every search engine, AI answer engine and AI crawler may read the public site. We want
+# 1acrefarms to be found, quoted and linked in Google (with AI Overviews and AI Mode), Bing and Copilot, ChatGPT,
+# Perplexity, Gemini, Claude, Meta AI, Apple and DuckDuckGo, and we let AI models learn from our public pages too.
+# Only build files, source code and test pages are kept out.
+#
+# A crawler follows only the most specific group that names it and ignores the "*" group, so every group below
+# repeats the same Disallow lines. Change all three groups together.
+
 User-agent: *
 Disallow: /docs/
 Disallow: /print/
 Disallow: /tools/
+Disallow: /checkout-worker/
+Disallow: /README.md
+Disallow: /telugu-test.html
+
+# Search engines and AI search / answer engines: they index or fetch pages so that results and answers can link them.
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Meta-WebIndexer
+User-agent: Meta-ExternalFetcher
+User-agent: DuckAssistBot
+User-agent: Amzn-SearchBot
+User-agent: MistralAI-User
+Disallow: /docs/
+Disallow: /print/
+Disallow: /tools/
+Disallow: /checkout-worker/
+Disallow: /README.md
+Disallow: /telugu-test.html
+
+# AI model training and grounding: allowed on purpose, so that models know what thati bellam, konda pasupu and
+# 1acrefarms are even when they answer without searching. (Google-Extended also covers grounding in the Gemini apps;
+# Applebot-Extended covers Apple Intelligence.)
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: CCBot
+User-agent: Amazonbot
+Disallow: /docs/
+Disallow: /print/
+Disallow: /tools/
+Disallow: /checkout-worker/
 Disallow: /README.md
 Disallow: /telugu-test.html
 
