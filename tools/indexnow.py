@@ -30,7 +30,7 @@ KEY = "bed93e566a1fc7593f78ea12babb7f56"
 KEY_FILE = ROOT / f"{KEY}.txt"
 KEY_URL = f"{SITE}/{KEY}.txt"
 ENDPOINT = "https://api.indexnow.org/indexnow"
-BATCH = 10_000  # the protocol's limit per request
+BATCH = 100  # the protocol allows 10,000, but on 11-12-2026 a new host got 403 after the first ~100 URLs a day
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 UA = "1acrefarms-indexnow/1.0"
 
@@ -74,6 +74,10 @@ def submit(urls):
             print(f"IndexNow: could not reach {ENDPOINT}: {ex}")
             return False
         print(f"IndexNow: {len(chunk)} URLs -> HTTP {status}")
+        if status == 403 and i > 0:
+            print(f"IndexNow: 403 after {i} accepted URLs = the daily quota for this host; the rest reach Bing through "
+                  "the sitemap, or send them again tomorrow")
+            return False
         ok = ok and status in (200, 202)
     return ok
 
