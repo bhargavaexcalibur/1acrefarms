@@ -472,6 +472,14 @@ svg.veg-mark { display: inline-block; vertical-align: middle; margin: -2px 4px 0
 .pdp-status { margin: 18px 0 -8px; font-size: 0.92rem; font-weight: 600; color: var(--ink-soft); }
 .pdp-lic { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--hairline); font-size: 0.85rem; color: var(--ink-soft); }
 .pdp-more .nutri table { font-size: 0.78rem; }
+/* English pack pages: "In short" answer (end of the buy column) and the Questions section (build_pages.pack_qa) */
+.pdp-quick { margin-top: 18px; padding: 14px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); max-width: 36em; }
+.pdp-quick .eyebrow { margin-bottom: 6px; }
+.pdp-quick p:last-child { font-size: 0.94rem; }
+.pdp-quick [lang="te"], .pdp-faq [lang="te"] { font-family: "Noto Sans Telugu", sans-serif; }
+.pdp-faq { padding: 36px 0; border-top: 1px solid var(--hairline); max-width: 48em; }
+.pdp-faq h2 { font-size: 1.15rem; margin-bottom: 6px; }
+.pdp-faq a { color: var(--green); text-decoration: underline; text-underline-offset: 2px; }
 .pdp-ship { padding: 36px 0; border-top: 1px solid var(--hairline); }
 .pdp-ship p { color: var(--ink-soft); font-size: 0.94rem; max-width: 48em; }
 .pdp-ship a { color: var(--green); text-decoration: underline; }

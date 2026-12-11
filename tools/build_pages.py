@@ -1390,6 +1390,200 @@ HEAD_ASSETS = """  <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />"""
 
 
+# Pack page "In short" answer + Questions, with FAQPage JSON-LD (AI search audit 11-12-2026; Bhargava: "appear in AI or
+# chatbot based searches"). ENGLISH PACK PAGES ONLY: the 22 language pack pages are built by build_i18n.pack_page from
+# translated keys and do not show these, so no translation key is added. Every fact is already on the site: the pack page
+# (lede, origin, uses, Pack details, the printed label), the buyer guides and the recipes; no process or health claim.
+# Names in other languages: native script from the approved pack.<CODE>.name translations (tools/i18n/<lang>.json, the
+# bracketed Telugu name dropped; a missing or stale one is left out); Latin spellings only for very common forms
+# (haldi, gud, kaju, karupatti). In the text, {TE}/{HI} = the pack's Telugu/Hindi name as on the page, {G} = grams;
+# uses = how many of the pack's "How to use" lines open the "What can I make" answer (1 by default).
+# Where to buy is built from direct() / amazon_link() / marketplaces.json. pack_qa() runs the claim filters on all of it.
+QA_LANGS = (("hi", "Hindi"), ("ta", "Tamil"), ("kn", "Kannada"))
+POWDER_STORE = "Keep it in a cool, dry place, use a dry spoon and keep the zip shut after use."
+JAGGERY_STORE = ("Jaggery takes in moisture from the air and turns sticky, so once the pack is open keep it in an airtight "
+                 "jar in a cool, dry place. If it sets hard, grate it.")
+TURMERIC_DIFF = ("Hill turmeric (konda pasupu) grows in hill country, such as the Eastern Ghats around Araku. Plains turmeric "
+                 "grows on farmland in districts such as Guntur. Both are boiled, dried and ground, and FSSAI holds both to "
+                 "the same standard. Cook with both the same way.")
+CHILLI_DIFF = ("Sannam is Telugu for thin, and the chilli is traded as the S4 type; Teja (S17) is a hybrid. Both are grown "
+               "around Guntur and sold at its Mirchi Yard. Use Sannam chilli powder for everyday curries, pulusu, pappu and "
+               "tomato pachadi, and Teja when you want a dish extra hot; our Teja pack is marked extra hot, so start with less.")
+JAGGERY_DIFF = ("Cane jaggery (cheruku bellam) is boiled-down sugarcane juice with a mellow, caramel sweetness: the one for "
+                "payasam, pongal and chimmili. Palm jaggery (thati bellam) is boiled-down palmyra sap, darker and deeper in "
+                "taste: a favourite in filter coffee and tea. You can swap one for the other gram for gram; start with a "
+                "little less palm jaggery.")
+PACK_QA = {
+    "TURM": dict(english="turmeric powder", latin={"hi": "haldi powder"},
+                 quick="Pasupu ({TE}) is turmeric; in Hindi, haldi ({HI}). Our turmeric powder is grown in Palnadu and "
+                       "Guntur, sun-dried, stone-ground and packed in Narasaraopet, Andhra Pradesh, in {G} g packs.",
+                 origin="It is grown in Palnadu and Guntur, Andhra Pradesh, then sun-dried, stone-ground and packed in "
+                        "Narasaraopet.",
+                 store=POWDER_STORE, recipes=("nimmakaya-pulihora", "tomato-pappu"),
+                 diff_q="How is turmeric different from hill turmeric (konda pasupu)?", diff_a=TURMERIC_DIFF,
+                 guide="hill-turmeric-vs-turmeric"),
+    "KPAS": dict(english="hill turmeric powder",
+                 quick="Konda pasupu ({TE}) is hill turmeric: konda is Telugu for hill and pasupu for turmeric. Ours comes "
+                       "from the Araku and Maredumilli hills: whole hill turmeric fingers, packed as fine powder in "
+                       "Narasaraopet, Andhra Pradesh, in {G} g packs.",
+                 origin="From the Araku and Maredumilli hills of Andhra Pradesh. Whole hill turmeric fingers are packed as "
+                        "fine powder in Narasaraopet.",
+                 store=POWDER_STORE, recipes=("pasupu-annam", "royyala-iguru"),
+                 diff_q="How is konda pasupu different from ordinary turmeric?", diff_a=TURMERIC_DIFF,
+                 guide="hill-turmeric-vs-turmeric"),
+    "SANN": dict(english="Sannam chilli powder",
+                 quick="Sannam kaaram ({TE}) is Sannam chilli powder. Sannam is Telugu for thin, and the chilli is traded "
+                       "as the S4 type. Ours is made from whole sun-dried Sannam chillies grown in Palnadu and Guntur, "
+                       "packed as fine powder in Narasaraopet, Andhra Pradesh, in {G} g packs.",
+                 origin="From whole sun-dried Sannam chillies grown in Palnadu and Guntur, Andhra Pradesh, packed as fine "
+                        "powder in Narasaraopet.",
+                 store=POWDER_STORE, recipes=("tomato-pachadi", "guddu-pulusu"),
+                 diff_q="Sannam or Teja chilli powder: how are they different?", diff_a=CHILLI_DIFF,
+                 guide="sannam-vs-teja-chilli"),
+    "TEJA": dict(english="Teja chilli powder",
+                 quick="Teja kaaram ({TE}) is Teja chilli powder. Teja, also known as S17, is a hybrid chilli. Ours is "
+                       "extra hot: Teja chillies grown in Palnadu and Guntur, sun-dried and stone-ground, packed in "
+                       "Narasaraopet, Andhra Pradesh, in {G} g packs.",
+                 origin="From Teja chillies grown in Palnadu and Guntur, Andhra Pradesh, sun-dried, stone-ground and packed "
+                        "in Narasaraopet.",
+                 store=POWDER_STORE, recipes=("gongura-pachadi", "kodi-vepudu"), uses=2,
+                 diff_q="Teja or Sannam chilli powder: how are they different?", diff_a=CHILLI_DIFF,
+                 guide="sannam-vs-teja-chilli"),
+    "CBEL": dict(english="cane jaggery", latin={"hi": "gud"},
+                 quick="Cheruku bellam ({TE}) is cane jaggery, boiled-down sugarcane juice; in Hindi, gud ({HI}). Ours is "
+                       "dark, slow-boiled village desi cane jaggery from the Chittoor and Anakapalli cane belts, packed in "
+                       "Narasaraopet, Andhra Pradesh, in {G} g packs.",
+                 origin="From the Chittoor and Anakapalli cane belts of Andhra Pradesh: dark, slow-boiled village desi cane "
+                        "jaggery, packed in Narasaraopet.",
+                 store=JAGGERY_STORE, recipes=("paramannam", "chimmili"),
+                 diff_q="How is cheruku bellam different from thati bellam (palm jaggery)?", diff_a=JAGGERY_DIFF,
+                 guide="cane-vs-palm-jaggery"),
+    "TBEL": dict(english="palm jaggery", latin={"ta": "also called karupatti"},
+                 quick="Thati bellam ({TE}) is palm jaggery, boiled-down palmyra sap; in Tamil it is also called "
+                       "karupatti. Ours comes from the Godavari delta and is packed in Narasaraopet, Andhra Pradesh, in "
+                       "{G} g packs.",
+                 origin="From the Godavari delta, made from palmyra sap, and packed in Narasaraopet, Andhra Pradesh.",
+                 store=JAGGERY_STORE, recipes=("palm-jaggery-coffee", "sunnundalu"), uses=2,
+                 diff_q="How is thati bellam different from cheruku bellam (cane jaggery)?", diff_a=JAGGERY_DIFF,
+                 guide="cane-vs-palm-jaggery"),
+    "CASH": dict(english="cashew kernels (cashew nuts)", latin={"hi": "kaju"}, it="them",
+                 quick="Jeedipappu ({TE}) is cashew kernels; in Hindi, kaju ({HI}). Ours are whole, plain, unsalted "
+                       "kernels from the Chirala, Bapatla and Vizag coast, packed in Narasaraopet, Andhra Pradesh, in "
+                       "{G} g packs.",
+                 origin="From the Chirala, Bapatla and Vizag coast of Andhra Pradesh: whole, plain, unsalted kernels, packed "
+                        "in Narasaraopet.",
+                 store="Keep them in a cool, dry place and keep the zip shut after use.", recipes=("jeedipappu-pakodi", "kaju-upma"), uses=2,
+                 diff_q="What do W180, W240 and W320 mean on cashews?",
+                 diff_a="In a grade such as W320, W means white whole kernels and the number is how many kernels make a "
+                        "pound (454 g): W320 is 300 to 320 kernels a pound. A smaller number means bigger kernels, and "
+                        "W180 is the biggest grade listed.",
+                 guide="cashew-grades-explained"),
+}
+I18N_DIR = ROOT / "tools" / "i18n"
+_I18N_ROWS = {}
+
+
+def other_name(p, lang):
+    """The approved translation of the pack's name in `lang` (tools/i18n/<lang>.json pack.<CODE>.name) without the bracketed
+    Telugu name, or None if it is missing, stale or not back-translated."""
+    if lang not in _I18N_ROWS:
+        f = I18N_DIR / f"{lang}.json"
+        _I18N_ROWS[lang] = json.loads(f.read_text(encoding="utf-8")).get("strings", {}) if f.exists() else {}
+    row = _I18N_ROWS[lang].get(f"pack.{p['code']}.name") or {}
+    if not row.get("t") or not str(row.get("back") or "").strip() or row.get("src") != f"{p['name']} ({p['local']})":
+        return None
+    return re.sub(r"\s*\([^)]*\)\s*$", "", row["t"]).strip() or None
+
+
+def and_list(xs):
+    return ", ".join(xs[:-1]) + " and " + xs[-1] if len(xs) > 1 else (xs[0] if xs else "")
+
+
+def where_else(p):
+    """['Amazon.in', 'Flipkart', 'Meesho (as a pack of 2)', 'JioMart'] where this pack is listed now."""
+    out = ["Amazon.in"] if amazon_link(p) else []
+    for m, name in MARKET_NAMES.items():
+        u = MARKETS.get(m, {}).get(p["code"])
+        if u:
+            n = re.search(r"pack-of-(\d+)", u)
+            out.append(f"{name} (as a pack of {n.group(1)})" if n else name)
+    return out
+
+
+def pack_qa(p, facts, guides=(), recipes=()):
+    """(quick_html, [(question, answer_html)], faq_ld_json) for an English pack page, or None for a pack without PACK_QA.
+    guides / recipes: [(url, name)] as passed to page()."""
+    qa = PACK_QA.get(p["code"])
+    if not qa:
+        return None
+    import build_recipes as br  # lazy, as in merchant_feed(): same claim filters as the language pages
+    import build_guides as bg
+    span = lambda lang, t: f'<span lang="{lang}">{t}</span>'  # noqa: E731
+    fill = lambda t: t.format(TE=span("te", p["te"]), HI=span("hi", p["hi"]), G=p["g"])  # noqa: E731
+    local, it = p["local"].lower(), qa.get("it", "it")
+    also = where_else(p)
+    if direct(p):
+        order = f"Order {it} on this page with free delivery anywhere in India" + (f", or on {and_list(also)}." if also else ".")
+        buy = ("Right here: add it to your cart or tap Buy now on this page. Delivery is free anywhere in India, and orders "
+               "here are prepaid (UPI, debit or credit card, net banking or wallet).") + \
+              (f" The same {p['g']} g pack is also on {and_list(also)}." if also else "")
+    elif also:
+        order = f"Order {it} on {and_list(also)}."
+        buy = f"On {and_list(also)}."
+    else:
+        order, buy = "", "It is not available to order online yet."
+    quick = (fill(qa["quick"]) + (" " + order if order else "")).strip()
+
+    names, langs = [], []
+    for lang, label in QA_LANGS:
+        n = other_name(p, lang)
+        if n:
+            lat = qa.get("latin", {}).get(lang)
+            names.append(f"in {label} {span(lang, n)}" + (f" ({lat})" if lat else ""))
+            langs.append(label)
+    q1 = f"What is {local} called in {and_list(['English'] + langs)}?"
+    a1 = f"In English it is {qa['english']}." + (f" {and_list(names)[0].upper()}{and_list(names)[1:]}." if names else "") + \
+         f" {p['local'].capitalize()} ({span('te', p['te'])}) is the Telugu name."
+    # the label's storage line, first sentence ("3-layer metallised pouch keeps out light, air and moisture.")
+    pouch = re.split(r"(?<=\.)\s", (facts.get(p["code"]) or {}).get("storage", ""), maxsplit=1)[0]
+    a3 = " ".join(s for s in ("The " + pouch if pouch else "", qa["store"],
+                              "The packed-on and use-by dates are printed on each pouch (see Pack details).") if s)
+    by_slug = {u.strip("/").split("/")[-1]: (u, n) for u, n in recipes}
+    picks = [by_slug[s] for s in qa["recipes"] if s in by_slug] or list(recipes)[:2]
+    a4 = " ".join(text_of(u) for u in p["uses"][:qa.get("uses", 1)]) + \
+        (" Try our recipes for " + and_list([f'<a href="{u}">{html.escape(n, quote=False)}</a>' for u, n in picks[:2]]) + "." if picks else "")
+    gname = dict(guides).get(f"/learn/{qa['guide']}/")
+    a5 = qa["diff_a"] + (f' More in our guide: <a href="/learn/{qa["guide"]}/">{html.escape(gname, quote=False)}</a>.' if gname else "")
+    items = [(q1, a1), (f"Where {'do' if it == 'them' else 'does'} our {qa['english'].split(' (')[0]} come from?", qa["origin"]),
+             (f"How should I store {qa['english'].split(' (')[0]}?", a3), (f"What can I make with {local}?", a4),
+             (qa["diff_q"], a5), (f"Where can I buy {local} online?", buy)]
+    for chunk in [quick] + [t for pair in items for t in pair]:
+        for rx in (BANNED, br.CLAIMS, bg.RISKY):
+            hit = rx.search(text_of(chunk))
+            if hit:
+                sys.exit(f"{p['code']} pack Q&A: claim word {hit.group(0)!r} in {text_of(chunk)[:80]!r}")
+    url = f"{SITE}/{p['slug']}/"
+    ld = {"@context": "https://schema.org", "@type": "FAQPage", "@id": url + "#faq", "inLanguage": "en-IN",
+          "about": {"@id": url + "#product"},
+          "mainEntity": [{"@type": "Question", "name": text_of(q), "acceptedAnswer": {"@type": "Answer", "text": text_of(a)}}
+                         for q, a in items]}
+    return quick, items, json.dumps(ld, ensure_ascii=False, indent=2)
+
+
+def pack_qa_html(qa):
+    """The two pieces of an English pack page: the In short block (end of the buy column) and the Questions section."""
+    if not qa:
+        return "", "", ""
+    quick, items, ld = qa
+    qs = "\n".join(f"""      <div class="rcp-qa">
+        <h3>{q}</h3>
+        <p>{a}</p>
+      </div>""" for q, a in items)
+    return (f'\n        <div class="pdp-quick">\n          <p class="eyebrow">In short</p>\n          <p>{quick}</p>\n        </div>',
+            f'\n\n    <section class="pdp-faq" id="faq">\n      <h2>Questions</h2>\n{qs}\n    </section>',
+            f'\n  <script type="application/ld+json">\n{ld}\n  </script>')
+
+
 def po_price(q):
     """The MRP line of an "other packs" tile, only while that pack is buyable on Amazon.in."""
     if not shows_price(q):
@@ -1426,6 +1620,7 @@ def page(p, live, facts, guides=(), recipes=()):
                    + f"""
         <p class="tax">Incl. of all taxes</p>{free_line(p)}""") if shows_price(p) else ""
     status = "" if amazon_link(p) or direct(p) else f'\n        <p class="pdp-status">{NOT_ONLINE}</p>'
+    quick_html, faq_html, faq_ld = pack_qa_html(pack_qa(p, facts, guides, recipes))  # English pack pages only
     body = f"""<!DOCTYPE html>
 <html lang="en-IN">
 <head>
@@ -1445,7 +1640,7 @@ def page(p, live, facts, guides=(), recipes=()):
   <meta name="twitter:card" content="summary_large_image" />
   <script type="application/ld+json">
 {product_ld(p, facts)}
-  </script>
+  </script>{faq_ld}
 {HEAD_ASSETS}
 </head>
 <body class="pdp-page">
@@ -1471,7 +1666,7 @@ def page(p, live, facts, guides=(), recipes=()):
           <li><span>Pack</span>{p['note']}</li>
         </ul>
         <p class="pdp-lang" lang="te">{p['te_line']}</p>
-        <p class="pdp-lang" lang="hi">{p['hi_line']}</p>
+        <p class="pdp-lang" lang="hi">{p['hi_line']}</p>{quick_html}
       </div>
     </section>{full_label(p, p['name'])}
 
@@ -1502,7 +1697,7 @@ def page(p, live, facts, guides=(), recipes=()):
         <h2>Nutritional information</h2>
         {nutrition(p, facts)}
       </div>
-    </section>
+    </section>{faq_html}
 
     <section class="pdp-ship">
       <h2>Orders, delivery and returns</h2>
