@@ -519,6 +519,10 @@ def check(src=None):
         problems.append("the shelf does not show every catalogue pack")
     if "FSSAI Lic. No. 10126999000699" not in src:
         problems.append("FSSAI licence line missing")
+    # The head (meta/og description, LocalBusiness description) is hand-kept in index.html and says "Order at
+    # 1acrefarms.co.in with free delivery" (website first, 11-12-2026): only true while direct orders are open.
+    if "Order at 1acrefarms.co.in" in src[:src.index("<body")] and not bp.CHECKOUT_LIVE:
+        problems.append("the head says 'Order at 1acrefarms.co.in' but CHECKOUT_LIVE is off: edit index.html's head")
     if PALE.search(src) or PALE.search((ROOT / "home.js").read_text(encoding="utf-8")):
         problems.append("pale-jaggery / Punjab cane clip referenced (dark jaggery only)")
     for need in ('id="spices"', 'id="story"', 'id="footerWhatsapp"', 'id="year"', '<script src="/app.js"></script>'):
