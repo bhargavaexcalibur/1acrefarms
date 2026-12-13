@@ -15,6 +15,10 @@
        On localhost the page talks to http://127.0.0.1:8787 (wrangler dev or scripts/dev-server.mjs) instead. -->
   <meta name="checkout-api" content="https://1acrefarms-checkout.1acrefarms-checkout-worker.workers.dev" />
   <title>Checkout (test) · 1acrefarms</title>
+  <!-- Google Analytics 4 (13-12-2026): the same Google tag as every page (tools/build_i18n.py GA_TAG); checkout.js
+       sends a "purchase" event for a paid LIVE order only (no personal data). policies.html#privacy covers it. -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MB6JX532"></script>
+  <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />

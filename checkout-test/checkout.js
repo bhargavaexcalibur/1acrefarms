@@ -518,6 +518,8 @@ function success(orderId, delivery) {
   const w = deliveryWindow(delivery);
   const when = deliveryLine(w);
   const codes = Object.keys(cart); // the packs of this order, before the cart is emptied (for Google Customer Reviews)
+  let paid = null;
+  try { paid = quote(); } catch { /* analytics only */ } // the paid packs and total, before the cart is emptied (GA4)
   cart = {};
   pending = null;
   save();
@@ -528,6 +530,22 @@ function success(orderId, delivery) {
     extra: [when && `<b>${when}</b>`, h("successKeep")],
   });
   try { gcrOptIn(orderId, w, codes); } catch { /* never let Google's survey box touch the success screen */ }
+  try { gaPurchase(orderId, paid); } catch { /* analytics never touches the success screen */ }
+}
+
+// GA4 purchase (13-12-2026, owner: "see which channel sells"). Live orders only (1AF-W-..., never a 1AF-T- test order,
+// never on the hidden test page). Sends the order id, the total in rupees and the pack codes, names, unit prices and
+// quantities: never a name, phone, e-mail or address. The Google tag (GTM-MB6JX532 -> G-985D0EDL8E) is in this page's
+// <head>, as on every other page (policies.html#privacy). A blocked tag simply means no event.
+function gaPurchase(orderId, q) {
+  if (PAGE !== "prod" || typeof window.gtag !== "function" || !/^1AF-W-/.test(String(orderId))) return;
+  if (!q || !Array.isArray(q.lines) || !q.lines.length || !(q.totalPaise > 0)) return;
+  window.gtag("event", "purchase", {
+    transaction_id: String(orderId),
+    currency: "INR",
+    value: q.totalPaise / 100,
+    items: q.lines.map((l) => ({ item_id: l.code, item_name: l.name, price: l.unitPaise / 100, quantity: l.qty })),
+  });
 }
 
 // ---------------------------------------------------------------------------------------------
