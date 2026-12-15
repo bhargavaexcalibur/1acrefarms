@@ -295,7 +295,7 @@ def source():
         for i, u in enumerate(p["uses"]):
             out[f"{k}.use{i}"] = (plain(u), "one 'how to use' line")
     for base, f in content_files():
-        for key, row in ip.sources(f.read_text(encoding="utf-8"), base).items():
+        for key, row in ip.sources(no_yt_more(f.read_text(encoding="utf-8")), base).items():
             out.setdefault(key, row)
     for key, row in home2_sources().items():  # the 12-2026 home's <main>, piece by piece (seg.*)
         out.setdefault(key, row)
@@ -324,8 +324,14 @@ def content_files():
     return out
 
 
+def no_yt_more(page):
+    """An English recipe page without its "More on YouTube" row (bp.more_shorts_html: English video titles as alt
+    text). The row is English-only, so it adds no pieces to translate and no language copy goes stale or shows it."""
+    return bp.YT_MORE.sub("", page)
+
+
 def content_keys(f):
-    return list(ip.sources(f.read_text(encoding="utf-8"), "").keys())
+    return list(ip.sources(no_yt_more(f.read_text(encoding="utf-8")), "").keys())
 
 
 def export():
@@ -847,9 +853,11 @@ VIDEO_TAG = re.compile(r'<video class="([^"]+)" src="/assets/video/([a-z0-9-]+)\
                        r'(?:\n<p class="yt-watch" translate="no">.*?</p>)?')
 
 
-def own_videos(page, code):
+def own_videos(page, code, base=""):
     """A recipe or guide page with each English video that has a `code` version swapped for that version
-    (embed + ▶ YouTube link on the page, VideoObject in the structured data)."""
+    (embed + ▶ YouTube link on the page, VideoObject in the structured data). A recipe page (base '/recipes/<slug>/')
+    whose English page has no video yet but whose dish has a video in this language gets that video where the
+    English video would stand (after the hero, before "In short") and as Recipe.video (website_video_seo.md P0-2)."""
     swapped = {}
 
     def tag(m):
@@ -861,7 +869,15 @@ def own_videos(page, code):
         return yt_embed(cls, *own) + bp.youtube_link(f"{name}-{code}")
 
     page = VIDEO_TAG.sub(tag, page)
-    if not swapped:
+    slug = re.fullmatch(r"/recipes/([a-z0-9-]+)/", base)
+    added = own_video(f"recipe-{slug.group(1)}", code) if slug and 'class="rcp-video' not in page else None
+    if added:
+        anchor = '\n      <section class="rcp-quick"'
+        if page.count(anchor) != 1:
+            sys.exit(f"own_videos {code}{base}: the 'In short' section is not found exactly once")
+        page = page.replace(anchor, "\n      " + yt_embed("rcp-video", *added) +
+                            bp.youtube_link(f"recipe-{slug.group(1)}-{code}") + "\n" + anchor, 1)
+    if not swapped and not added:
         return page
     done = set()
 
@@ -878,6 +894,11 @@ def own_videos(page, code):
     def ld(m):
         before = len(done)
         doc = walk(json.loads(m.group(1)))
+        for node in (doc.get("@graph", [doc]) if added and isinstance(doc, dict) else []):
+            if isinstance(node, dict) and node.get("@type") == "Recipe" and "video" not in node:
+                node["video"] = own_video_ld({"@type": "VideoObject", "name": node["name"],
+                                              "description": node["description"]}, added[0], code)
+                done.add("Recipe.video")
         if len(done) == before:
             return m.group(0)
         return '<script type="application/ld+json">\n' + json.dumps(doc, ensure_ascii=False, indent=2) + "\n  </script>"
@@ -885,6 +906,8 @@ def own_videos(page, code):
     page = re.sub(r'<script type="application/ld\+json">(.*?)</script>', ld, page, flags=re.S)
     for url in sorted(set(swapped) - done):
         print(f"WARN {code}: video {url} swapped for its {code} version on the page, but no VideoObject declares it")
+    if added and "Recipe.video" not in done:
+        sys.exit(f"own_videos {code}{base}: the {code} video is on the page but no Recipe node takes its VideoObject")
     return page
 
 
@@ -898,17 +921,30 @@ def pack_page(code, t, p, packs, facts):
     crumbs["itemListElement"] = [
         {"@type": "ListItem", "position": 1, "name": t["ui.home"], "item": f"{SITE}/{code}/"},
         {"@type": "ListItem", "position": 2, "name": t[k + ".name"], "item": SITE + url}]
+    # The page shows every video its Product.subjectOf declares (a VideoObject must describe a video visible on the
+    # page; website_video_seo.md P0-1, 15-12-2026): the English page's mp4s (bp.pack_video_names, muted, no text) with
+    # their YouTube links, named with this page's own strings as product_ld names them in English, except the pack video
+    # when it exists in this language (then that YouTube video is embedded and declared in its place).
     own = own_video(f"pack-{p['slug']}", code)
+    en = f"{SITE}/assets/video/pack-{p['slug']}.mp4"
+    shown = bp.pack_video_names(p)
+    vids = prod.get("subjectOf", [])
+    vids = vids if isinstance(vids, list) else [vids]
+    for v in vids:
+        if v.get("contentUrl") == en:
+            v.update(name=prod["name"], description=prod["description"])
+        elif v.get("contentUrl"):
+            v.update(name=t[k + ".name"], description=t[k + ".note"])
     media = ""
     if own:  # the pack video in this language, shown and declared in place of the English one (see own_video)
-        media = "\n        " + yt_embed("pack-video", *own)
+        media = "\n        " + yt_embed("pack-video", *own) + bp.youtube_link(f"pack-{p['slug']}-{code}")
         mine = own_video_ld({"@type": "VideoObject", "name": prod["name"], "description": prod["description"]}, own[0], code)
-        vids = prod.get("subjectOf", [])
-        vids = vids if isinstance(vids, list) else [vids]
-        en = f"{SITE}/assets/video/pack-{p['slug']}.mp4"
         at = next((i for i, v in enumerate(vids) if v.get("contentUrl") == en), None)
         vids = vids[:at] + [mine] + vids[at + 1:] if at is not None else [mine] + vids
+        shown = [n for n in shown if n != f"pack-{p['slug']}"]
+    if vids:
         prod["subjectOf"] = vids[0] if len(vids) == 1 else vids
+    media += "".join("\n        " + bp.video_html(n, "pack-video") for n in shown)
     uses = "\n".join(f"          <li>{x(code, t[f'{k}.use{i}'])}</li>" for i in range(len(p["uses"])))
     allergen = f"<dt>Allergen</dt><dd>{p['allergen']}</dd>" if p.get("allergen") else ""
     row = facts.get(p["code"], {})
@@ -939,7 +975,7 @@ def pack_page(code, t, p, packs, facts):
 
     <section class="pdp">
       <div class="pdp-media">
-        <div class="pack-media"><img src="/assets/packs/{p['pack']}" alt="{e(t[k + '.name'])}, {p['g']} g" width="800" height="1122" /></div>{gallery(code, t, p)}{media}{bp.youtube_link(f"pack-{p['slug']}-{code}")}
+        <div class="pack-media"><img src="/assets/packs/{p['pack']}" alt="{e(t[k + '.name'])}, {p['g']} g" width="800" height="1122" /></div>{gallery(code, t, p)}{media}
       </div>
       <div class="pdp-info">
         <p class="eyebrow">{x(code, t[k + '.origin'])}</p>
@@ -1281,7 +1317,7 @@ def content_page(code, t, base, english):
         sys.exit(f"header not found in {base}")
     page = page.replace(bp.HEADER, header(t, code))
     page = page.replace('<body class="pdp-page rcp-page', '<body class="pdp-page i18n-page rcp-page', 1)
-    page = own_videos(page, code)
+    page = own_videos(page, code, base)
     return page.replace("  </main>", f"    {translated_note(t, code)}\n  </main>", 1)
 
 
@@ -1331,7 +1367,7 @@ def build(live):
     versions = {"/": {c: f"/{c}/" for c in langs}}
     for p in live:
         versions[f"/{p['slug']}/"] = {c: f"/{c}/{p['slug']}/" for c, d in langs.items() if p in d["packs"]}
-    english = {base: f.read_text(encoding="utf-8") for base, f in content_files()}
+    english = {base: no_yt_more(f.read_text(encoding="utf-8")) for base, f in content_files()}
     for base in english:
         versions[base] = {c: f"/{c}{base}" for c, d in langs.items() if base in d["pages"]}
     # GUARD: never delete language pages that exist now. A language whose home strings went stale (for

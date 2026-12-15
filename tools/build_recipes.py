@@ -855,7 +855,8 @@ def bullets(lines):
 
 def video(r):
     d = dish(r)
-    tag = bp.video_html(f"recipe-{r['slug']}", "rcp-video", poster=f"{d['base']}-16x9.jpg" if d else None)
+    tag = bp.video_html(f"recipe-{r['slug']}", "rcp-video", poster=f"{d['base']}-16x9.jpg" if d else None) + \
+        bp.more_shorts_html(f"/recipes/{r['slug']}/")  # our brand Shorts for this dish (English page only)
     return f"\n      {tag}\n" if tag else ""
 
 

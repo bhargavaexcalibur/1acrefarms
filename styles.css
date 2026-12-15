@@ -279,6 +279,7 @@ a.add-btn { display: block; text-align: center; text-decoration: none; }
 .yt-watch { margin: 8px 0 0; font-size: .9rem; }
 .yt-watch a { display: inline-flex; align-items: center; gap: 6px; color: var(--green, #45573a); font-weight: 600; text-decoration: none; border: 1px solid #dcdfd2; border-radius: 999px; padding: 5px 12px; background: #fff; }
 .yt-watch a:hover { border-color: #c4302b; color: #c4302b; }
+.yt-watch a + a { margin-inline-start: 6px; }  /* the gap sits between the pills on rtl pages (ur, ks, sd) too */
 .footer-col h4 { color: #fff; font-weight: 600; font-size: 0.72rem; text-transform: uppercase; letter-spacing: .14em; margin-bottom: 16px; }
 .footer-col a { display: block; font-size: 0.9rem; color: #b6bea7; margin-bottom: 10px; transition: color .2s; }
 .footer-col a:hover { color: #fff; }
@@ -727,6 +728,15 @@ html[lang="ur"] body, html[lang="ks"] body { line-height: 2.1; }
 /* Language pages: the video in that language, from our YouTube channel (privacy-enhanced embed, tools/build_i18n.py own_video) */
 .yt-embed { border: 0; }
 .yt-embed.yt-short { aspect-ratio: 9/16; max-width: 320px; margin-left: auto; margin-right: auto; }
+/* English pack and recipe pages: "More on YouTube", our brand Shorts as a row of thumbnails (tools/build_pages.py
+   more_shorts_html). i.ytimg.com's hqdefault of a Short is 4:3 with the 9:16 frame in the middle: a 9:16 box with
+   object-fit: cover shows just that frame. */
+.yt-more { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; max-width: 420px; margin: 16px auto 0; }
+.rcp-page .yt-more { margin-left: 0; }
+.yt-more-h { grid-column: 1 / -1; margin: 0; font-size: .78rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); }
+.yt-more a { display: block; border-radius: 8px; overflow: hidden; background: var(--green-deep); }
+.yt-more img { display: block; width: 100%; height: auto; aspect-ratio: 9/16; object-fit: cover; transition: opacity .2s; }
+.yt-more a:hover img { opacity: .85; }
 
 /* ---- Sanskrit names beside the Telugu (05-11-2026: "wherever there is Telugu there should be Sanskrit") ----
    Every Telugu name has its Sanskrit name (lang="sa") after the Hindi; both Devanagari names use one font. */

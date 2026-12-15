@@ -1388,10 +1388,80 @@ YT = json.loads(YT_JSON.read_text(encoding="utf-8")).get("videos", {}) if YT_JSO
 
 
 def youtube_link(name):
+    """'▶ YouTube' to the long video (else the Short); when both exist, a second '▶ Short' pill links the Short too,
+    so every twin Short is linked from its page (website_video_seo.md P1-2, 15-12-2026). Both are product names in a
+    translate="no" line: no new strings for the language pages."""
     v = YT.get(name, {})
     url = v.get("video") or v.get("short")
+    short = (f' <a href="{v["short"]}" target="_blank" rel="noopener" title="Watch the Short on YouTube">&#9654; Short</a>'
+             if v.get("video") and v.get("short") else "")
     return (f'\n<p class="yt-watch" translate="no"><a href="{url}" target="_blank" rel="noopener" '
-            f'title="Watch on YouTube">&#9654; YouTube</a></p>') if url else ""
+            f'title="Watch on YouTube">&#9654; YouTube</a>{short}</p>') if url else ""
+
+
+# Brand Shorts with no video of their own on the site (pack reels, quick recipes, nostalgia, origin, Sankranti teasers):
+# a "More on YouTube" row of thumbnails links each one from the page its own order link points to
+# (docs/marketing/video/yt_seo_1512/website_video_seo.md Appendix A, 15-12-2026). The URL comes from tools/youtube.json
+# by name, so a name that is not linked there (not public yet; never the unlisted mkt-* cuts) is left out. alt = the
+# English part of the video's YouTube title (the 15-12 standard titles). The videos are not played on the page, so no
+# VideoObject. English pages only: build_i18n.no_yt_more() takes the row out of the language copies (no new pieces).
+PAGE_SHORTS = {
+    "/turmeric-powder/": [
+        ("reel-turm-v6", "Turmeric Powder | Sun-Dried, Stone-Ground Pasupu"),
+        ("nos-pasupu-paalu", "Turmeric Milk at Night | December Nights, Amma's Pasupu Palu"),
+        ("rec-pasupu-annam", "Turmeric Rice Quick Recipe | Pasupu Annam, Haldi Chawal")],
+    "/hill-turmeric-powder/": [
+        ("reel-kpas-v7", "Konda Pasupu | Hill Turmeric Powder from Araku and Maredumilli"),
+        ("origin-hill-turmeric", "Where Konda Pasupu Grows | Hill Turmeric"),
+        ("nos-santha-day", "Konda Pasupu Memories | Santha Day in the Hills")],
+    "/sannam-chilli-powder/": [
+        ("reel-sann-v6", "Guntur Red Chilli Powder | Sannam Chilli, Medium Heat"),
+        ("origin-chilli-yards", "Chilli Drying Yards from the Air | Red Chilli Drying"),
+        ("nos-first-muddha", "Karam Annam | Hot Rice, Karam and Ghee"),
+        ("nos-sunday-idli-mornings", "Idli Karam Podi | Sunday Idli Mornings")],
+    "/teja-chilli-powder/": [
+        ("reel-teja-v6", "Hot Chilli Powder | Teja Chilli, Extra Hot Guntur Red Chilli"),
+        ("rec-teja-tadka", "Tadka for Dal | Teja Chilli Talimpu in 30 Seconds"),
+        ("nos-rainy-evenings", "Rainy Day Snacks | Rainy Evenings, Corner Bajji Stall")],
+    "/cane-jaggery/": [
+        ("reel-cbel-v6", "Sugarcane Jaggery | Slow-Boiled in Open Pans"),
+        ("rec-bellam-chai", "Gud Wali Chai | Bellam Tea Quick Recipe"),
+        ("nos-dhanurmasam", "Dhanurmasam Mornings | Bellam Pongali on the Fire"),
+        ("snk-teaser-bhogi", "Bhogi Festival 2027 | Bhogi Mantalu, Muggulu and Kites")],
+    "/palm-jaggery/": [
+        ("reel-tbel-v6", "Palm Jaggery from Palmyra Sap | Thati Bellam, Karupatti"),
+        ("origin-palmyra-dawn", "Palmyra Palm at Dawn | Thati Chettu, Source of Thati Bellam"),
+        ("nos-one-piece", "Palm Jaggery After Lunch | One Piece of Thati Bellam"),
+        ("nos-evenings-at-thathas", "Palm Jaggery Coffee | Evenings at Thatha's")],
+    "/cashew-kernels/": [
+        ("reel-cash-v6", "Cashew Nuts | Whole Kaju, Jeedipappu"),
+        ("nos-cashews", "Payasam with Cashews | Sundays at Ammamma's | Telugu Food Memories"),
+        ("food-jeedipappu-festive", "Cashew Nuts on the Festive Table | Kaju, Jeedipappu"),
+        ("snk-teaser-pongali", "Sweet Pongal for Sankranti 2027 | Bellam Pongali with Cashews")],
+    "/recipes/pasupu-paalu/": [
+        ("rec-pasupu-paalu-v4", "Turmeric Milk Quick Recipe | Warm Pasupu Palu with Pepper"),
+        ("nos-pasupu-paalu", "Turmeric Milk at Night | December Nights, Amma's Pasupu Palu")],
+    "/recipes/paramannam/": [("rec-bellam-paramannam-v4", "Bellam Paramannam Quick Recipe | Gud Ki Kheer")],
+    "/recipes/nimmakaya-pulihora/": [("rec-nimmakaya-pulihora-v4", "Lemon Rice Quick Recipe | Nimmakaya Pulihora")],
+    "/recipes/pasupu-annam/": [("rec-pasupu-annam", "Turmeric Rice Quick Recipe | Pasupu Annam, Haldi Chawal")],
+    "/recipes/bellam-pongali/": [("snk-teaser-pongali", "Sweet Pongal for Sankranti 2027 | Bellam Pongali with Cashews")],
+}
+YT_MORE = re.compile(r'\n<div class="yt-more" translate="no">.*?</div>', re.S)  # exactly what more_shorts_html() writes
+
+
+def more_shorts_html(path):
+    """The "More on YouTube" thumbnail row for the English page at path ('/turmeric-powder/'), or ''."""
+    items = []
+    for name, title in PAGE_SHORTS.get(path, ()):
+        m = re.search(r"/shorts/([A-Za-z0-9_-]{11})$", YT.get(name, {}).get("short") or "")
+        if m:
+            vid = m.group(1)
+            items.append(f'<a href="https://youtube.com/shorts/{vid}" target="_blank" rel="noopener">'
+                         f'<img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt="{html.escape(title, quote=True)}" '
+                         f'width="480" height="360" loading="lazy" /></a>')
+    if not items:
+        return ""
+    return '\n<div class="yt-more" translate="no"><p class="yt-more-h">More on YouTube</p>\n' + "\n".join(items) + "\n</div>"
 
 
 def footer(live):
@@ -1701,7 +1771,7 @@ def page(p, live, facts, guides=(), recipes=()):
     <section class="pdp">
       <div class="pdp-media">
         <div class="pack-media"><img src="{img}" alt="{p['name']} ({p['local']}) {p['g']} g pack, front" width="800" height="1122" /></div>{gallery(p, img, f"{p['name']} ({p['local']}) {p['g']} g pack, front", p['name'])}
-        {pack_videos_html(p)}
+        {pack_videos_html(p)}{more_shorts_html(f"/{p['slug']}/")}
       </div>
       <div class="pdp-info">
         <p class="eyebrow">{p['origin']}</p>
@@ -1841,6 +1911,58 @@ def sitemap(live, extra=()):
 """
 
 
+def video_sitemap(sitemap_xml):
+    """/video-sitemap.xml: one <video:video> per VideoObject in the JSON-LD of each finished page listed in sitemap.xml,
+    so it lists exactly the videos each page shows and declares (website_video_seo.md P1-1, 15-12-2026)."""
+    def vos(o, acc):
+        if isinstance(o, dict):
+            if o.get("@type") == "VideoObject":
+                acc.append(o)
+            for v in o.values():
+                vos(v, acc)
+        elif isinstance(o, list):
+            for v in o:
+                vos(v, acc)
+        return acc
+
+    def tag(k, v):
+        return f"      <video:{k}>{html.escape(str(v), quote=False)}</video:{k}>"
+
+    rows, n = [], 0
+    for url in re.findall(r"<loc>(.*?)</loc>", sitemap_xml):
+        f = page_file(url)
+        if not f.exists():
+            continue
+        objs = []
+        for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', f.read_text(encoding="utf-8"), re.S):
+            vos(json.loads(block), objs)
+        vids = []
+        for o in objs:
+            thumb = o.get("thumbnailUrl")
+            thumb = thumb[0] if isinstance(thumb, list) else thumb
+            if not (thumb and o.get("name") and o.get("description") and (o.get("contentUrl") or o.get("embedUrl"))):
+                sys.exit(f"video sitemap: a VideoObject on {url} lacks thumbnailUrl, name, description or a video URL")
+            lines = [tag("thumbnail_loc", thumb), tag("title", o["name"]), tag("description", o["description"][:2048])]
+            if o.get("contentUrl"):
+                lines.append(tag("content_loc", o["contentUrl"]))
+            if o.get("embedUrl"):
+                lines.append(tag("player_loc", o["embedUrl"]))
+            secs = re.fullmatch(r"PT(\d+)S", o.get("duration") or "")
+            if secs:
+                lines.append(tag("duration", secs.group(1)))
+            if o.get("uploadDate"):
+                lines.append(tag("publication_date", o["uploadDate"]))
+            vids.append("    <video:video>\n" + "\n".join(lines) + "\n    </video:video>")
+        if vids:
+            n += len(vids)
+            rows.append(f"  <url>\n    <loc>{url}</loc>\n" + "\n".join(vids) + "\n  </url>")
+    (ROOT / "video-sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">\n' + "\n".join(rows) + "\n</urlset>\n",
+        encoding="utf-8")
+    print(f"wrote video-sitemap.xml: {n} videos on {len(rows)} pages")
+
+
 def pack_links_block(live):
     links = "\n".join([f'        <a href="/{p["slug"]}/">{p["name"]}</a>' for p in live] + [STORE_LINK, RECIPES_LINK, GUIDES_LINK])
     return f"<!-- PACK-LINKS:START (tools/build_pages.py) -->\n{links}\n        <!-- PACK-LINKS:END -->"
@@ -1918,6 +2040,7 @@ def main():
     (ROOT / "sitemap.xml").write_text(sitemap(live, extra), encoding="utf-8")
     save_lastmod()
     print("wrote sitemap.xml with", len(live) + 2 + len(extra), "urls")
+    video_sitemap((ROOT / "sitemap.xml").read_text(encoding="utf-8"))  # robots.txt lists it next to sitemap.xml
 
 
 if __name__ == "__main__":
