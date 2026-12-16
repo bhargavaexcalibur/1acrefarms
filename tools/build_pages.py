@@ -591,7 +591,9 @@ PACKS = [
          pack="hill-turmeric-540g.jpg", by="mfd", shelf=9, use_by=12, ingredients="Turmeric (Curcuma longa).",
          g=540, mrp=495, category="Spices > Turmeric powder",
          title="Hill Turmeric Powder (Konda Pasupu) 540 g from Araku | 1acrefarms",
-         desc="Konda pasupu: hill turmeric from the Araku and Maredumilli hills, packed as fine powder in a "
+         # 16-12-2026: Search Console showed "araku turmeric", "araku powder", "pasupu" at position 1 and price searches
+         # ("turmeric powder price") far down; lead with the Araku name and keep the MRP in the snippet.
+         desc="Araku turmeric powder (konda pasupu): hill turmeric from the Araku and Maredumilli hills, ground fine, "
               "540 g pack. MRP ₹495 incl. of all taxes.",
          lede="Konda pasupu: hill turmeric from the Araku and Maredumilli hills. Whole hill turmeric fingers, "
               "packed as fine powder in Narasaraopet.",
@@ -648,8 +650,10 @@ PACKS = [
          pack="palm-jaggery-540g.jpg", by="packed", shelf=9, use_by=12, ingredients="Palmyra palm jaggery.",
          g=540, mrp=495, category="Sweeteners > Jaggery",
          title="Palm Jaggery (Thati Bellam) 540 g from the Godavari delta | 1acrefarms",
-         desc="Thati bellam (taad gud): palm jaggery from the Godavari delta, made from palmyra sap, 540 g. "
-              "MRP ₹495 incl. of all taxes.",
+         # 16-12-2026: "thati bellam in english" (198 impressions, position 4), "in hindi" (2.1) and "in tamil" (5.1)
+         # got no clicks; the snippet now answers them in its first words.
+         desc="Thati bellam in English is palm jaggery; in Hindi taad gud, in Tamil karupatti. Made from palmyra "
+              "sap in the Godavari delta, 540 g pack. MRP ₹495 incl. of all taxes.",
          lede="Thati bellam: palm jaggery from the Godavari delta, made from palmyra sap. Packed in Narasaraopet.",
          te_line="గోదావరి డెల్టా నుంచి తాటి బెల్లం, తాటి నీరాతో చేసినది. నరసరావుపేటలో ప్యాక్ చేసినది.",
          hi_line="गोदावरी डेल्टा से ताड़ का गुड़, ताड़ के रस से बना। नरसरावपेट में पैक।",
