@@ -511,6 +511,7 @@ def footer_base(legal=None):
     fssai = (f"FSSAI Reg. No. (packing unit) {FSSAI_REG} &middot; {FSSAI_ECOM_LIC_LABEL} {FSSAI_ECOM_LIC}"
              if FSSAI_ECOM_LIC else f"FSSAI Reg. No. {FSSAI_REG}")
     return (f'    <p class="footer-base">© {TODAY.year} {legal or legal_name_en()} &middot; 1acrefarms.co.in &middot; '
+            f'<a href="https://1acrecare.com/" target="_blank" rel="noopener">1acrecare.com</a> &middot; '
             f'GSTIN 37BHKPR3386Q1Z8 &middot; {fssai} &middot; Made in India</p>\n')
 
 
