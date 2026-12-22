@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Sanskrit&display=swap');
+/* 22-12-2026: Tiro Devanagari Sanskrit for every lang="sa" text (rules near the Sanskrit-names block below). An @import must be the
+   first statement of the file. Google serves it in unicode-range subsets, so pages with no Devanagari never download the font files. */
 /* ---- 1acrefarms storefront · v2 (pack-design language) ---- */
 :root {
   --bg: #f7f4ec;          /* warm ivory */
@@ -742,7 +745,15 @@ html[lang="ur"] body, html[lang="ks"] body { line-height: 2.1; }
 
 /* ---- Sanskrit names beside the Telugu (05-11-2026: "wherever there is Telugu there should be Sanskrit") ----
    Every Telugu name has its Sanskrit name (lang="sa") after the Hindi; both Devanagari names use one font. */
-span[lang="hi"], span[lang="sa"], .card-te span[lang="sa"], .pt-te[lang="sa"] { font-family: "Noto Sans Devanagari", sans-serif; }
+span[lang="hi"] { font-family: "Noto Sans Devanagari", sans-serif; }
+/* 22-12-2026 (ChittaGupta): Noto Sans Devanagari draws the Sanskrit conjuncts ङ्क्र, ञ्ज, ञ्च as half-forms with a visible halant;
+   Tiro Devanagari Sanskrit (the @import at the top) draws every Sanskrit conjunct whole. Sanskrit only: Hindi, Marathi, Nepali and the
+   other Devanagari languages keep Noto Sans Devanagari. On /sa/ pages the head's own font stack (html[lang="sa"] body, --sans, --serif)
+   is overridden here with :root[lang="sa"], which outranks html[lang="sa"] and home.css :root whatever the order; Inter and
+   DM Serif Display have no Devanagari, so Latin stays Inter / DM Serif and only the Devanagari falls through to Tiro. */
+span[lang="sa"], .card-te span[lang="sa"], .pt-te[lang="sa"] { font-family: "Tiro Devanagari Sanskrit", "Noto Sans Devanagari", sans-serif; }
+:root[lang="sa"] { --sans: "Inter", "Tiro Devanagari Sanskrit", "Noto Sans Devanagari", system-ui, sans-serif; --serif: "DM Serif Display", "Tiro Devanagari Sanskrit", "Noto Sans Devanagari", Georgia, serif; }
+:root[lang="sa"] body { font-family: "Inter", "Tiro Devanagari Sanskrit", "Noto Sans Devanagari", system-ui, sans-serif; }
 .pt-te[lang="sa"] { font-size: 0.85rem; }
 
 /* Voice ordering (19-11-2026): "Order by voice on WhatsApp", an extra option beside the checkout buttons */
