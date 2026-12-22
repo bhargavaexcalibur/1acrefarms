@@ -186,8 +186,8 @@ RECIPES = [
         hi_tr="Gud Wali Kheer",            # ADDED: transliteration of the approved Hindi name
         alt=["Paramannam"],
         eyebrow="Diwali recipe · serves 4",
-        title="Bellam Paramannam Recipe (Jaggery Rice Kheer) · బెల్లం పరమాన్నం | 1acrefarms",
-        desc="Bellam paramannam (gud wali kheer): ½ cup rice cooked soft in 4 cups milk, then ¾ cup cane jaggery stirred in off the heat, with ghee-fried cashews. Serves 4.",
+        title="Bellam Paramannam for Sankranti · Jaggery Rice Kheer Recipe | 1acrefarms",
+        desc="Bellam paramannam for Sankranti (gud wali kheer): ½ cup rice cooked soft in 4 cups milk, then ¾ cup cane jaggery stirred in off the heat. Serves 4.",
         approved=dict(
             ingredients=["½ cup rice", "4 cups milk", "¾ cup grated cane jaggery", "2 tbsp ghee · 10 cashews",
                          "½ tsp cardamom powder"],
@@ -285,7 +285,7 @@ RECIPES = [
         ],
         packs=["cane-jaggery"],
         category="Dessert",
-        keywords="bellam paramannam, paramannam, jaggery rice kheer, gud wali kheer, Diwali sweet",
+        keywords="bellam paramannam, paramannam, jaggery rice kheer, gud wali kheer, Sankranti sweet",
     ),
     dict(
         slug="chimmili", post="2026-11-12_recipe-chimmili",
@@ -296,8 +296,8 @@ RECIPES = [
         hi_tr="Til-Gud Ke Laddoo",         # ADDED: transliteration of the approved Hindi name
         alt=["Chimmili", "చిమ్మిలి", "तिल-गुड़ के लड्डू"],
         eyebrow="Nagula Chavithi recipe · makes about 12",
-        title="Chimmili Sweet Recipe · Sesame Jaggery Balls · నువ్వుల చిమ్మిలి | 1acrefarms",
-        desc="Nuvvula chimmili for Nagula Chavithi: roasted sesame and cane jaggery with cardamom, shaped into about 12 balls in 30 minutes. Keeps a week.",
+        title="Chimmili Sweet for Sankranti · Sesame Jaggery Balls Recipe | 1acrefarms",
+        desc="Nuvvula chimmili (til gud laddoo) for Sankranti: roasted sesame and cane jaggery with cardamom, shaped into about 12 balls in 30 minutes. Keeps a week.",
         approved=dict(
             ingredients=["1 cup white sesame seeds", "¾ cup grated cane jaggery", "¼ tsp cardamom powder"],
             steps=["Dry-roast the sesame on a low flame till it crackles and turns light golden. Cool.",
@@ -388,7 +388,7 @@ RECIPES = [
         ],
         packs=["cane-jaggery"],
         category="Sweet",
-        keywords="chimmili, nuvvula chimmili, sesame jaggery balls, til gud laddoo, Nagula Chavithi",
+        keywords="chimmili, nuvvula chimmili, sesame jaggery balls, til gud laddoo, Sankranti sweet",
     ),
     dict(
         slug="pasupu-paalu", post="2026-11-16_recipe-pasupu-paalu",

@@ -85,8 +85,12 @@ LANG = {c: dict(code=c, hreflang=h, native=n, english=en, font=f, dir=d) for c, 
 # Enhanced measurement counts page views, scrolls and outbound clicks; the second script sends the key event
 # amazon_click (link_url = the Amazon listing, so the ASIN tells the pack) for every Buy on Amazon / store link.
 # Bhargava asked for it; policies.html#privacy says so. Keep it inside the I18N:HEAD block (idempotent).
+# Line 3 (22-12-2026, Bhargava's yes): our own checks (?probe=, ?cb=, ?ga_test) and Meta's link crawlers are marked
+# traffic_type=internal before any event leaves, for GA4's "Internal Traffic" data filter. ?buy=, ?v=, ?t= and utm
+# visits are never marked (they can be real buyers). The voice page (o.html) takes lines 1-3.
 GA_TAG = """<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MB6JX532"></script>
   <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());</script>
+  <script>if (/[?&](probe|cb)=|[?&]ga_test(=|&|$)/.test(location.search) || /facebookexternalhit|meta-externalagent|facebot/i.test(navigator.userAgent)) gtag('set', { traffic_type: 'internal' });</script>
   <script>document.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href*="amazon.in"]'); if (a && window.gtag) gtag('event', 'amazon_click', { link_url: a.href, link_text: (a.textContent || '').trim().slice(0, 60) }); }, true);</script>"""
 
 MENU_FONTS = ("https://fonts.googleapis.com/css2?family=Noto+Sans+Ol+Chiki&family=Noto+Sans+Meetei+Mayek"
@@ -744,7 +748,7 @@ def voice_page(langs):
     js = VOICE_JS % {"wa": json.dumps(bp.WA), "src": json.dumps(list(bp.VOICE_SOURCES)),
                      "packs": json.dumps([p["code"] for p in bp.PACKS]),
                      "text": json.dumps(text, ensure_ascii=False).replace("</", "<\\/")}
-    ga = "\n  ".join(GA_TAG.splitlines()[:2]).replace('<script async src=', '<script async onerror="window.__voGo&&window.__voGo()" src=', 1)
+    ga = "\n  ".join(GA_TAG.splitlines()[:3]).replace('<script async src=', '<script async onerror="window.__voGo&&window.__voGo()" src=', 1)
     page = f"""<!doctype html>
 <html lang="en">
 <head>
