@@ -180,6 +180,7 @@ RECIPES = [
     dict(
         slug="paramannam", post="2026-11-05_recipe-paramannam",
         name="Bellam Paramannam",
+        og_name="Bellam Paramannam for Sankranti",  # og:title only (language <title>s), 22-12-2026; the H1 stays
         gloss="Jaggery Rice Kheer",        # ADDED: English gloss
         te="బెల్లం పరమాన్నం", hi="गुड़ वाली खीर", sa="गुडतण्डुलपायसम्",
         te_tr="Bellam Paramannam",
@@ -289,13 +290,18 @@ RECIPES = [
     ),
     dict(
         slug="chimmili", post="2026-11-12_recipe-chimmili",
-        name="Chimmili for Nagula Chavithi",
+        # 22-12-2026 (Bhargava: "go ahead with the Sankranti titles"): the page moved from Nagula Chavithi (13-11, past)
+        # to Sankranti. The festival word in Telugu and Hindi is the site's back-checked one (సంక్రాంతి, संक्रांति).
+        name="Chimmili for Sankranti",
+        ld_desc=True,                      # JSON-LD/video description = desc (the intro opens with Nagula Chavithi history)
         gloss="Sesame Jaggery Balls",      # ADDED: English gloss
-        te="నాగుల చవితికి చిమ్మిలి", hi="नागुल चविति के लिए तिल-गुड़ के लड्डू", sa="तिलगुडगोलकाः",
+        te="సంక్రాంతికి చిమ్మిలి", hi="संक्रांति के लिए तिल-गुड़ के लड्डू", sa="तिलगुडगोलकाः",
+        # the 12-11 post's approved names (Nagula Chavithi), so check_against_social() still compares like with like
+        post_te="నాగుల చవితికి చిమ్మిలి", post_hi="नागुल चविति के लिए तिल-गुड़ के लड्डू",
         te_tr="Nuvvula Chimmili",          # ADDED: the usual Telugu name (nuvvulu = sesame)
         hi_tr="Til-Gud Ke Laddoo",         # ADDED: transliteration of the approved Hindi name
         alt=["Chimmili", "చిమ్మిలి", "तिल-गुड़ के लड्डू"],
-        eyebrow="Nagula Chavithi recipe · makes about 12",
+        eyebrow="Sankranti recipe · makes about 12",
         title="Chimmili Sweet for Sankranti · Sesame Jaggery Balls Recipe | 1acrefarms",
         desc="Nuvvula chimmili (til gud laddoo) for Sankranti: roasted sesame and cane jaggery with cardamom, shaped into about 12 balls in 30 minutes. Keeps a week.",
         approved=dict(
@@ -381,10 +387,9 @@ RECIPES = [
             ("Can I use palm jaggery instead of cane jaggery?",
              "Yes. Use the same amount of grated palm jaggery (thati bellam). The chimmili will be darker, "
              "with a deeper, slightly smoky sweetness."),
-            ("When is Nagula Chavithi in 2026?",
-             "Nagula Chavithi falls on Friday, 13 November 2026, in Karthika masam, a few days after "
-             "Deepavali. Chimmili, chalimidi and milk are among the offerings made at the snake anthill "
-             "(putta) that morning."),
+            ("When is Sankranti in 2027?",  # 22-12-2026: was "When is Nagula Chavithi in 2026?" (13-11-2026, past)
+             "Bhogi is on Thursday, 14 January 2027, Sankranti on Friday, 15 January and Kanuma on Saturday, "
+             "16 January. Chimmili is made in the days before, so it is ready for the festival."),
         ],
         packs=["cane-jaggery"],
         category="Sweet",
@@ -692,7 +697,8 @@ def check_against_social():
             drift.append("post not in month_specs.json")
         else:
             drift += [k for k in ("ingredients", "steps", "meta") if s[k] != r["approved"][k]]
-            drift += [k for k in ("te", "hi") if s[k] != r[k]]
+            # post_te/post_hi: the post's names when the page has since renamed the dish (chimmili, 22-12-2026)
+            drift += [k for k in ("te", "hi") if s[k] != r.get("post_" + k, r[k])]
             if s.get("sa") and s["sa"] != r["sa"]:
                 drift.append(f"sa: post {s['sa']} vs page {r['sa']}")
         if c:
@@ -808,7 +814,8 @@ def recipe_ld(r, url):
         "@id": url + "#recipe",
         "name": r["name"],
         "alternateName": list(dict.fromkeys(n for n in names if n != r["name"])),
-        "description": r["intro"][0],
+        # ld_desc (optional): "desc" instead of intro[0] when the intro leads with an out-of-season festival (chimmili, 22-12-2026)
+        "description": r["desc"] if r.get("ld_desc") else r["intro"][0],
         "image": recipe_images(r),
         "author": {"@type": "Organization", "@id": f"{SITE}/#business", "name": "1acrefarms", "url": f"{SITE}/"},
         "datePublished": published(r),
@@ -822,7 +829,7 @@ def recipe_ld(r, url):
         "recipeIngredient": items(r),
         "recipeInstructions": [{"@type": "HowToStep", "position": i, "text": s, "url": f"{url}#step-{i}"}
                                for i, s in enumerate(r["steps"], 1)],
-        **({"video": bp.video_ld(f"recipe-{r['slug']}", r["name"], r["intro"][0],
+        **({"video": bp.video_ld(f"recipe-{r['slug']}", r["name"], r["desc"] if r.get("ld_desc") else r["intro"][0],
                                  thumb=f"{SITE}{d['base']}-16x9.jpg" if d else None)}
            if f"recipe-{r['slug']}" in bp.VIDEOS else {}),
     }
@@ -1005,7 +1012,9 @@ def recipe_page(r, live):
     d = dish(r)
     og_image = f"{SITE}{d['base']}-16x9.jpg" if d else f"{SITE}{img}"
     og_alt = r["name"] if d else card_alt(r)  # the same words as that photo's alt on the page (translated pieces already)
-    return head(r["title"], r["desc"], url, "article", f"{r['name']} ({r['gloss']}) · 1acrefarms",
+    # og_name (optional): the og:title's name when it should say more than the H1, e.g. the festival (Sankranti,
+    # 22-12-2026). The language pages take their <title> from the translated og:title (i18n_pages.own_title), the H1 stays.
+    return head(r["title"], r["desc"], url, "article", f"{r.get('og_name') or r['name']} ({r['gloss']}) · 1acrefarms",
                 og_image, ld, og_alt) + f"""
 <body class="pdp-page rcp-page">
 {bp.HEADER}
