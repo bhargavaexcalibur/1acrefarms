@@ -84,6 +84,8 @@ def acts(code, cls="pk-acts"):
 
 
 def shelf_card(i, code):
+    # The pouch photo's alt names the pack for image search (the card link itself is aria-hidden; the name is in the h3).
+    # build_i18n.HOME2_ALT keeps it out of the translated pieces and writes it from the pack's translated name.
     p, mt = PACKS[code], META[code]
     lazy = "" if i < 3 else ' loading="lazy"'
     tag = f'\n            <span class="pk-tag">{e(mt["tag"])}</span>' if mt["tag"] else ""
@@ -94,7 +96,7 @@ def shelf_card(i, code):
               <picture><source media="(min-width: 760px)" srcset="{IMG}t-{t}-land.webp" width="336" height="384" /><img class="poster" src="{IMG}t-{t}-port.webp" alt="" width="336" height="384" decoding="async"{lazy} /></picture>
               <video muted playsinline loop preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
             </span>
-            <img class="pouch" src="{IMG}pouch-{code}.webp" alt="" width="195" height="300" decoding="async"{lazy} />
+            <img class="pouch" src="{IMG}pouch-{code}.webp" alt="{e(p["name"])} {p["grams"]} g pouch, 1acrefarms" width="195" height="300" decoding="async"{lazy} />
             <span class="pk-save" data-save hidden></span>{tag}
             <span class="pk-place">{e(mt["place"])}</span>
           </a>

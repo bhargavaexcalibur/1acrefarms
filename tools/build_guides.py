@@ -1479,9 +1479,10 @@ def hub_page(live):
 
 
 def sitemap_rows():
-    """Rows for build_pages.sitemap(): the guide list, then each guide."""
+    """Rows for build_pages.sitemap(): the guide list, then each guide with the pack photos its finished page shows."""
     return [(f"{SITE}/learn/", "monthly", "0.6")] + [
-        (f"{SITE}/learn/{g['slug']}/", "monthly", "0.7") for g in GUIDES]
+        (f"{SITE}/learn/{g['slug']}/", "monthly", "0.7", bp.shown_images(f"{SITE}/learn/{g['slug']}/", "/assets/packs/"))
+        for g in GUIDES]
 
 
 def check_copy(name, page):

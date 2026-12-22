@@ -15,7 +15,7 @@ nutrition or benefit talk: checked on every build.
 
 docs/ is not in git, so the copy lives here. When docs/ is present, the build warns if the approved
 copy has changed or is no longer inside the page, and refreshes /assets/recipes/<slug>.png from the
-post's feed.png render.
+post's feed.png render. Every build also keeps /assets/recipes/<slug>.webp in step with the PNG (cwebp).
 
 Run from the repo root:
   python3 tools/build_pages.py     # packs, sitemap, homepage links AND these recipe pages
@@ -544,6 +544,61 @@ def jpeg_size(path):
     sys.exit(f"{path}: no frame header")
 
 
+def webp_size(path):
+    """(width, height) from a WebP file's first chunk (VP8, VP8L or VP8X)."""
+    with open(path, "rb") as f:
+        d = f.read(30)
+    if len(d) < 30 or d[:4] != b"RIFF" or d[8:12] != b"WEBP":
+        sys.exit(f"{path} is not a WebP")
+    kind = d[12:16]
+    if kind == b"VP8 ":
+        w, h = struct.unpack("<HH", d[26:30])
+        return w & 0x3FFF, h & 0x3FFF
+    if kind == b"VP8L":
+        b = int.from_bytes(d[21:25], "little")
+        return (b & 0x3FFF) + 1, ((b >> 14) & 0x3FFF) + 1
+    if kind == b"VP8X":
+        return int.from_bytes(d[24:27], "little") + 1, int.from_bytes(d[27:30], "little") + 1
+    sys.exit(f"{path}: unknown WebP chunk {kind!r}")
+
+
+def image_size(path):
+    """(width, height) of a JPEG, PNG or WebP file."""
+    suffix = path.suffix.lower()
+    if suffix == ".png":
+        return png_size(path)
+    if suffix == ".webp":
+        return webp_size(path)
+    return jpeg_size(path)
+
+
+# Share previews (og:image): every page states its image's width and height, read from the file (never assumed: the brand
+# card is 1200x630, a dish photo 1600x900, a recipe card 1080x1350), and an alt text (image SEO, 22-12-2026). The brand
+# card's alt keeps its English motto on every language, as the language homes do. Per-page cards (/assets/og/) wait for a
+# re-render with the real logo lockup; until then guides, hubs and language homes keep the brand card.
+OG_DEFAULT = f"{SITE}/assets/og-image.jpg"
+OG_DEFAULT_ALT = "1acrefarms: Let the soil breathe again."
+
+
+def og_image_meta(url, alt=None):
+    """og:image, og:image:width, og:image:height and og:image:alt lines (head indent). alt may be left out only for the
+    brand card."""
+    if alt is None:
+        if url != OG_DEFAULT:
+            sys.exit(f"og:image {url} needs an alt text")
+        alt = OG_DEFAULT_ALT
+    if not url.startswith(SITE + "/"):
+        sys.exit(f"og:image {url} is not on {SITE}")
+    f = ROOT / url[len(SITE) + 1:]
+    if not f.is_file():
+        sys.exit(f"og:image {url}: no such file in the repo")
+    w, h = image_size(f)
+    return (f'  <meta property="og:image" content="{url}" />\n'
+            f'  <meta property="og:image:width" content="{w}" />\n'
+            f'  <meta property="og:image:height" content="{h}" />\n'
+            f'  <meta property="og:image:alt" content="{e(alt)}" />')
+
+
 def dish(r):
     """The recipe's finished-dish photo set, or None while it has only the text card:
     {"base": "/assets/recipes/<slug>-dish", "w": hero width, "h": hero height}."""
@@ -577,6 +632,38 @@ def refresh_image(r):
     if dst.stat().st_size > IMG_LIMIT:
         sys.exit(f"{dst.relative_to(ROOT)} is over {IMG_LIMIT // 1000} KB; shrink it with: sips -Z 960 {dst}")
     return png_size(dst)
+
+
+# The recipe card as WebP next to its PNG (image SEO, 22-12-2026): about 70 KB instead of about 200 KB, same pixels to the
+# eye (PSNR 41.5-42.8 dB, text, logo and pouch checked at 100 %). Pages show it through <picture> with the PNG as the
+# fallback; the PNG stays for "Open full size", the og:image and the Recipe image (a WebP forwarded on WhatsApp arrives as a
+# sticker). cwebp -q 86 -m 6 gives byte for byte the reviewed 22-12 set, so a rebuild never changes those files.
+CWEBP = shutil.which("cwebp") or "/opt/homebrew/bin/cwebp"
+CWEBP_ARGS = ["-q", "86", "-m", "6", "-metadata", "none"]
+
+
+def refresh_webp(r, size):
+    """Make /assets/recipes/<slug>.webp from the PNG when it is missing, older than the PNG or a different size; stop the
+    build if a card still has no WebP of the PNG's size."""
+    png = ROOT / "assets" / "recipes" / f"{r['slug']}.png"
+    webp = png.with_suffix(".webp")
+    stale = not webp.exists() or webp.stat().st_mtime < png.stat().st_mtime or webp_size(webp) != tuple(size)
+    if stale:
+        if not shutil.which(CWEBP):  # an absolute path is found too, if it is executable
+            sys.exit(f"{webp.relative_to(ROOT)} is missing or older than the PNG, and cwebp is not installed "
+                     f"(brew install webp), so the card cannot be made")
+        subprocess.run([CWEBP, *CWEBP_ARGS, str(png), "-o", str(webp)], check=True, capture_output=True)
+        print("made", webp.relative_to(ROOT), f"({webp.stat().st_size // 1024} KB)")
+    if not webp.exists() or webp_size(webp) != tuple(size):
+        sys.exit(f"{webp.relative_to(ROOT)}: missing or not {size[0]}x{size[1]} like the PNG")
+    if webp.stat().st_size > IMG_LIMIT:
+        sys.exit(f"{webp.relative_to(ROOT)} is over {IMG_LIMIT // 1000} KB")
+
+
+def card_picture(png, img_tag):
+    """A recipe card <img> (PNG) inside <picture> with the WebP as the first choice. The <img> is the page's earlier tag,
+    unchanged: bp.body_hash() leaves this exact wrapper out, so switching to WebP moved no sitemap <lastmod>."""
+    return f'<picture><source type="image/webp" srcset="{png[:-len(".png")]}.webp" />{img_tag}</picture>'
 
 
 def approved_inside(r):
@@ -655,7 +742,7 @@ def check_copy(name, page):
         print(f"WARNING {name}: description is {len(desc)} characters (Google cuts at ~155-160)")
 
 
-def head(title, desc, url, og_type, og_title, og_image, ld):
+def head(title, desc, url, og_type, og_title, og_image, ld, og_alt=None):
     json.loads(ld)  # stop here if the JSON-LD is not valid JSON
     return f"""<!DOCTYPE html>
 <html lang="en-IN">
@@ -671,7 +758,7 @@ def head(title, desc, url, og_type, og_title, og_image, ld):
   <meta property="og:url" content="{url}" />
   <meta property="og:title" content="{e(og_title)}" />
   <meta property="og:description" content="{e(desc)}" />
-  <meta property="og:image" content="{og_image}" />
+{og_image_meta(og_image, og_alt)}
   <meta property="og:locale" content="en_IN" />
   <meta name="twitter:card" content="summary_large_image" />
   <script type="application/ld+json">
@@ -829,8 +916,10 @@ def tile(r):
     p = PACK_BY_SLUG[r["packs"][0]]
     label, shown, _ = r["yields"]
     when = f"{label} {shown}" if label == "Serves" or shown.lower().startswith("about") else f"{r['times'][2]} minutes"
+    png = f"/assets/recipes/{r['slug']}.png"
+    img = f'<img src="{png}" alt="{e(r["name"])} recipe card" width="{r["_w"]}" height="{r["_h"]}" loading="lazy" />'
     return f"""        <a class="rcp-tile" href="/recipes/{r['slug']}/">
-          <img src="/assets/recipes/{r['slug']}.png" alt="{e(r['name'])} recipe card" width="{r['_w']}" height="{r['_h']}" loading="lazy" />
+          {card_picture(png, img)}
           <span class="rt-name">{e(r['name'])}</span>
           <span class="rt-names"><span lang="te">{r['te']}</span> · <span lang="hi">{r['hi']}</span> · <span lang="sa">{r['sa']}</span></span>
           <span class="rt-line">With {p['name']} · {when.lower()}</span>
@@ -860,10 +949,16 @@ def video(r):
     return f"\n      {tag}\n" if tag else ""
 
 
+def card_alt(r):
+    return f"{r['name']}: the recipe card from 1acrefarms, with ingredients and method"
+
+
 def card_figure(r, img, cls="rcp-card", lazy=""):
-    """The text recipe card. Same alt and caption wherever it sits: the caption pieces are translated already."""
+    """The text recipe card. Same alt and caption wherever it sits: the caption pieces are translated already.
+    img: the PNG (also the "Open full size" link); the WebP is offered first (card_picture)."""
+    tag = f'<img src="{img}" alt="{e(card_alt(r))}" width="{r["_w"]}" height="{r["_h"]}"{lazy} />'
     return f"""        <figure class="{cls}">
-          <img src="{img}" alt="{e(r['name'])}: the recipe card from 1acrefarms, with ingredients and method" width="{r['_w']}" height="{r['_h']}"{lazy} />
+          {card_picture(img, tag)}
           <figcaption><span>The recipe card</span>Save it or send it to family. <a href="{img}">Open full size</a></figcaption>
         </figure>"""
 
@@ -909,8 +1004,9 @@ def recipe_page(r, live):
     more = "\n".join(tile(q) for q in related(r))
     d = dish(r)
     og_image = f"{SITE}{d['base']}-16x9.jpg" if d else f"{SITE}{img}"
+    og_alt = r["name"] if d else card_alt(r)  # the same words as that photo's alt on the page (translated pieces already)
     return head(r["title"], r["desc"], url, "article", f"{r['name']} ({r['gloss']}) · 1acrefarms",
-                og_image, ld) + f"""
+                og_image, ld, og_alt) + f"""
 <body class="pdp-page rcp-page">
 {bp.HEADER}
 
@@ -1057,10 +1153,17 @@ def links_by_pack():
     return out
 
 
+def page_images(r):
+    """The image sitemap's photos of a recipe page (site paths): the finished dish in 16:9, 4:3 and 1:1 (Google's recipe
+    shapes) when it has one, then the recipe card as WebP. build_pages.sitemap() leaves out any file that is not there."""
+    d = dish(r)
+    return ([f"{d['base']}-{t}.jpg" for t in DISH_TAGS] if d else []) + [f"/assets/recipes/{r['slug']}.webp"]
+
+
 def sitemap_rows():
-    """Rows for build_pages.sitemap(): the recipe list, then each recipe."""
+    """Rows for build_pages.sitemap(): the recipe list, then each recipe with its photos."""
     return [(f"{SITE}/recipes/", "monthly", "0.6")] + [
-        (f"{SITE}/recipes/{r['slug']}/", "monthly", "0.7") for r in RECIPES]
+        (f"{SITE}/recipes/{r['slug']}/", "monthly", "0.7", page_images(r)) for r in RECIPES]
 
 
 def build(live):
@@ -1072,6 +1175,7 @@ def build(live):
         if missing:
             sys.exit(f"{r['slug']} links to packs that are not live: {missing}")
         r["_w"], r["_h"] = refresh_image(r)
+        refresh_webp(r, (r["_w"], r["_h"]))
         published(r)
     pages = {ROOT / "recipes" / "index.html": hub_page(live)}
     for r in RECIPES:

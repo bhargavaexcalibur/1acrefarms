@@ -573,6 +573,8 @@ svg.veg-mark { display: inline-block; vertical-align: middle; margin: -2px 4px 0
 .rcp-tile { display: flex; flex-direction: column; gap: 3px; }
 .rcp-tile img { width: 100%; height: auto; aspect-ratio: 1080/1350; object-fit: cover; border-radius: 10px; box-shadow: 0 10px 26px rgba(30,40,22,.12); margin-bottom: 10px; transition: transform .25s ease; }
 .rcp-tile:hover img { transform: translateY(-3px); }
+/* recipe card WebP in <picture> (22-12-2026): the picture stands where the <img> stood in the flex tile and the grid card */
+.rcp-tile picture, .rcp-card-after picture, .rcp-tile picture img, .rcp-card-after picture img { display: block; }
 .rt-name { font-weight: 600; font-size: 1rem; line-height: 1.3; }
 .rt-names { font-size: 0.82rem; color: var(--gold); }
 .rt-names [lang="te"], .rcp-quick [lang="te"] { font-family: "Noto Sans Telugu", sans-serif; }

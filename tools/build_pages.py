@@ -1864,8 +1864,16 @@ def page_file(url):
     return ROOT / (path + "index.html" if path == "" or path.endswith("/") else path)
 
 
+# Also left out (image SEO, 22-12-2026): the og:image width / height / alt lines (share-preview data, not the page) and the
+# <picture> + WebP <source> around a recipe card's unchanged <img> (build_recipes.card_picture: the same card, fewer bytes).
+OG_IMAGE_META = re.compile(r'\n  <meta property="og:image:(?:width|height|alt)" content="[^"]*" />')
+CARD_WEBP = re.compile(r'<picture><source type="image/webp" srcset="/assets/recipes/[a-z0-9-]+\.webp" />(<img [^>]*>)</picture>')
+
+
 def body_hash(text):
     import hashlib
+    text = OG_IMAGE_META.sub("", text)
+    text = CARD_WEBP.sub(r"\1", text)
     text = re.sub(r"<!-- I18N:HEAD -->.*?<!-- /I18N:HEAD -->", "", text, flags=re.S)
     text = re.sub(r"<!-- I18N:BANNER -->.*?<!-- /I18N:BANNER -->", "", text, flags=re.S)
     text = re.sub(r"<!--LANG-->.*?<!--/LANG-->", "", text, flags=re.S)
@@ -1896,10 +1904,38 @@ def git_first_date(*args):
     return out[0] if out else None
 
 
+def pack_images(p):
+    """The image sitemap's photos of a pack page (site paths): the pack photo, then the full-size gallery and label photos
+    the page links to (not their -t / -m display copies)."""
+    paths = [f"/assets/packs/{p['pack']}"] + [r["src"] for r in GALLERY.get(p["code"]) or []]
+    paths += [r["src"] for r in (LABEL_PHOTOS.get(p["code"]) or {}).values() if isinstance(r, dict) and r.get("src")]
+    return list(dict.fromkeys(paths))
+
+
+def shown_images(url, prefix):
+    """Site paths of the <img> files under `prefix` that the finished page at url shows, in page order."""
+    f = page_file(url)
+    if not f.exists():
+        return []
+    return list(dict.fromkeys(re.findall(r'<img src="(%s[^"]+)"' % re.escape(prefix), f.read_text(encoding="utf-8"))))
+
+
+def image_tags(paths):
+    """<image:image> entries for the files that exist (absolute https URLs); a missing file is left out with a warning."""
+    out = []
+    for path in dict.fromkeys(paths):
+        if not path.startswith("/assets/") or not (ROOT / path.lstrip("/")).is_file():
+            print(f"WARNING sitemap.xml: no file for image {path}; left out")
+            continue
+        out.append(f"\n    <image:image>\n      <image:loc>{SITE}{html.escape(path, quote=False)}</image:loc>\n    </image:image>")
+    return "".join(out)
+
+
 def sitemap(live, extra=()):
-    """extra: (url, changefreq, priority) rows from other generators (the recipe and guide pages)."""
+    """extra: (url, changefreq, priority[, image paths]) rows from other generators (the recipe, guide and language pages).
+    Image paths (image SEO, 22-12-2026) become <image:image> entries; they change no <lastmod> (that follows the page)."""
     urls = [(f"{SITE}/", "weekly", "1.0")]
-    urls += [(f"{SITE}/{p['slug']}/", "weekly", "0.9") for p in live]
+    urls += [(f"{SITE}/{p['slug']}/", "weekly", "0.9", pack_images(p)) for p in live]
     urls += list(extra)
     urls += [(f"{SITE}/policies.html", "monthly", "0.3")]
     # /checkout/ is never listed: noindex, follow while live, noindex, nofollow while hidden (SEO audit T5, 11-12-2026)
@@ -1907,10 +1943,10 @@ def sitemap(live, extra=()):
     <loc>{u}</loc>
     <lastmod>{lastmod(u)}</lastmod>
     <changefreq>{f}</changefreq>
-    <priority>{pr}</priority>
-  </url>""" for u, f, pr in urls)
+    <priority>{pr}</priority>{image_tags(imgs[0] if imgs else ())}
+  </url>""" for u, f, pr, *imgs in urls)
     return f"""<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 {rows}
 </urlset>
 """

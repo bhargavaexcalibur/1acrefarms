@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://1acrefarms.co.in/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -11,42 +11,222 @@
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/turmeric-540g.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/turmeric-powder/01-back.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/turmeric-powder/02-closeup.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/turmeric-powder/03-story.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/turmeric-powder/04-nutrition.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/turmeric-powder/06-angle.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/turmeric-powder/07-shelf.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/turmeric-powder/08-stocked.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/turmeric-powder/00-front.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/hill-turmeric-powder/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/hill-turmeric-540g.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/hill-turmeric-powder/01-back.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/hill-turmeric-powder/02-closeup.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/hill-turmeric-powder/03-story.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/hill-turmeric-powder/04-nutrition.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/hill-turmeric-powder/06-angle.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/hill-turmeric-powder/07-shelf.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/hill-turmeric-powder/08-stocked.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/hill-turmeric-powder/00-front.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/sannam-chilli-powder/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/sannam-540g.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/sannam-chilli-powder/01-back.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/sannam-chilli-powder/02-closeup.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/sannam-chilli-powder/03-story.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/sannam-chilli-powder/04-nutrition.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/sannam-chilli-powder/06-angle.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/sannam-chilli-powder/07-shelf.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/sannam-chilli-powder/08-stocked.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/sannam-chilli-powder/00-front.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/teja-chilli-powder/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/teja-540g.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/teja-chilli-powder/01-back.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/teja-chilli-powder/02-closeup.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/teja-chilli-powder/03-story.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/teja-chilli-powder/04-nutrition.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/teja-chilli-powder/06-angle.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/teja-chilli-powder/07-shelf.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/teja-chilli-powder/08-stocked.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/teja-chilli-powder/00-front.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/cane-jaggery/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/cane-jaggery-540g.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/cane-jaggery/01-back.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/cane-jaggery/02-closeup.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/cane-jaggery/03-story.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/cane-jaggery/04-nutrition.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/cane-jaggery/05-care.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/cane-jaggery/06-angle.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/cane-jaggery/07-shelf.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/cane-jaggery/00-front.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/palm-jaggery/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/palm-jaggery-540g.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/palm-jaggery/01-back.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/palm-jaggery/02-closeup.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/palm-jaggery/03-story.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/palm-jaggery/04-nutrition.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/palm-jaggery/05-care.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/palm-jaggery/00-front.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/cashew-kernels/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/cashew-540g.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/cashew-kernels/01-back.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/cashew-kernels/02-closeup.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/cashew-kernels/03-story.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/cashew-kernels/04-nutrition.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/cashew-kernels/06-angle.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/cashew-kernels/07-shelf.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/gallery/cashew-kernels/00-front.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/</loc>
@@ -59,144 +239,405 @@
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/palm-jaggery-coffee-dish-16x9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/palm-jaggery-coffee-dish-4x3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/palm-jaggery-coffee-dish-1x1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/palm-jaggery-coffee.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/paramannam/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/paramannam-dish-16x9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/paramannam-dish-4x3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/paramannam-dish-1x1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/paramannam.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/chimmili/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/chimmili-dish-16x9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/chimmili-dish-4x3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/chimmili-dish-1x1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/chimmili.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/pasupu-paalu/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/pasupu-paalu-dish-16x9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/pasupu-paalu-dish-4x3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/pasupu-paalu-dish-1x1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/pasupu-paalu.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/andhra-kodi-kura/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/andhra-kodi-kura-dish-16x9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/andhra-kodi-kura-dish-4x3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/andhra-kodi-kura-dish-1x1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/andhra-kodi-kura.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/bellam-atukulu/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/bellam-atukulu.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/bellam-pongali/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/bellam-pongali.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/chepala-pulusu/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/chepala-pulusu-dish-16x9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/chepala-pulusu-dish-4x3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/chepala-pulusu-dish-1x1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/chepala-pulusu.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/gongura-mamsam/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/gongura-mamsam-dish-16x9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/gongura-mamsam-dish-4x3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/gongura-mamsam-dish-1x1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/gongura-mamsam.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/gongura-pachadi/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/gongura-pachadi.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/guddu-pulusu/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/guddu-pulusu-dish-16x9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/guddu-pulusu-dish-4x3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/guddu-pulusu-dish-1x1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/guddu-pulusu.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/gutti-vankaya-kura/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/gutti-vankaya-kura-dish-16x9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/gutti-vankaya-kura-dish-4x3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/gutti-vankaya-kura-dish-1x1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/gutti-vankaya-kura.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/jeedipappu-pakodi/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/jeedipappu-pakodi-dish-16x9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/jeedipappu-pakodi-dish-4x3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/jeedipappu-pakodi-dish-1x1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/jeedipappu-pakodi.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/kaju-upma/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/kaju-upma-dish-16x9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/kaju-upma-dish-4x3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/kaju-upma-dish-1x1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/kaju-upma.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/kobbari-undalu/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/kobbari-undalu-dish-16x9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/kobbari-undalu-dish-4x3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/kobbari-undalu-dish-1x1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/kobbari-undalu.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/kodi-vepudu/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/kodi-vepudu-dish-16x9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/kodi-vepudu-dish-4x3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/kodi-vepudu-dish-1x1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/kodi-vepudu.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/nimmakaya-pulihora/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/nimmakaya-pulihora-dish-16x9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/nimmakaya-pulihora-dish-4x3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/nimmakaya-pulihora-dish-1x1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/nimmakaya-pulihora.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/pasupu-annam/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/pasupu-annam-dish-16x9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/pasupu-annam-dish-4x3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/pasupu-annam-dish-1x1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/pasupu-annam.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/ragi-java/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/ragi-java-dish-16x9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/ragi-java-dish-4x3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/ragi-java-dish-1x1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/ragi-java.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/royyala-iguru/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/royyala-iguru-dish-16x9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/royyala-iguru-dish-4x3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/royyala-iguru-dish-1x1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/royyala-iguru.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/sunnundalu/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/sunnundalu-dish-16x9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/sunnundalu-dish-4x3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/sunnundalu-dish-1x1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/sunnundalu.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/tomato-pachadi/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/tomato-pachadi-dish-16x9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/tomato-pachadi-dish-4x3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/tomato-pachadi-dish-1x1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/tomato-pachadi.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/tomato-pappu/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/tomato-pappu-dish-16x9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/tomato-pappu-dish-4x3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/tomato-pappu-dish-1x1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/tomato-pappu.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/vellulli-kaaram/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/vellulli-kaaram-dish-16x9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/vellulli-kaaram-dish-4x3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/vellulli-kaaram-dish-1x1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/vellulli-kaaram.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/learn/</loc>
@@ -209,46 +650,88 @@
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/turmeric-540g.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/hill-turmeric-540g.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/learn/cane-vs-palm-jaggery/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/cane-jaggery-540g.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/palm-jaggery-540g.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/learn/hill-turmeric-vs-turmeric/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/hill-turmeric-540g.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/turmeric-540g.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/learn/chilli-powder-adulteration-test/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/sannam-540g.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/teja-540g.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/learn/sannam-vs-teja-chilli/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/sannam-540g.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/teja-540g.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/learn/cashew-grades-explained/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/cashew-540g.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/learn/telugu-food-words-in-indian-languages/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/turmeric-540g.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/palm-jaggery-540g.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/packs/cashew-540g.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://1acrefarms.co.in/as/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -494,7 +977,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/bn/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -986,7 +1469,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/doi/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1232,7 +1715,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/gu/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1478,7 +1961,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/hi/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1724,7 +2207,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/kn/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1970,7 +2453,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/ks/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2216,7 +2699,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/kok/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2462,7 +2945,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/mai/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2708,7 +3191,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/ml/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2954,7 +3437,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/mni/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3200,7 +3683,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/mr/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3446,7 +3929,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/ne/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3692,7 +4175,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/or/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3938,7 +4421,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/pa/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4184,7 +4667,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/sa/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4430,7 +4913,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/sat/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4676,7 +5159,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/sd/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4922,7 +5405,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/ta/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5168,7 +5651,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/te/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5414,7 +5897,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/ur/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

@@ -555,6 +555,9 @@ def og_locale(code):
 def head(code, title, desc, url, og_type, og_image, ld):
     L = LANG[code]
     json.loads(ld)
+    # the brand card (language homes) with its size and alt, like the English pages (br.og_image_meta); a pack page's own
+    # photo keeps the single og:image line, as on the English pack pages
+    og = br.og_image_meta(og_image) if og_image == br.OG_DEFAULT else f'  <meta property="og:image" content="{og_image}" />'
     return f"""<!DOCTYPE html>
 <html lang="{code}" dir="{L['dir']}">
 <head>
@@ -569,7 +572,7 @@ def head(code, title, desc, url, og_type, og_image, ld):
   <meta property="og:url" content="{SITE}{url}" />
   <meta property="og:title" content="{e(title)}" />
   <meta property="og:description" content="{e(desc)}" />
-  <meta property="og:image" content="{og_image}" />{og_locale(code)}
+{og}{og_locale(code)}
   <meta name="twitter:card" content="summary_large_image" />
   <script type="application/ld+json">
 {ld}
@@ -1046,6 +1049,10 @@ HOME2_ARIA = [
     (re.compile(r'aria-label="Add ([^"]+) to cart"'), "ui.h_aria_add"),
     (re.compile(r'aria-label="([^"]+) on (Amazon\.in|Flipkart|Meesho|JioMart)"'), "ui.h_aria_on"),
 ]
+# The pouch photo in each pack card: "<pack name> <g> g pouch, 1acrefarms" in English (build_home.shelf_card). No new string
+# to translate: a language home writes "<translated pack name>, <g> g, 1acrefarms", the words of the pack photo's alt on
+# that language's pack pages (pack.<code>.name), and keeps the English alt for a pack whose name is not translated.
+HOME2_ALT = re.compile(r'alt="([^"]+) (\d+) g pouch, 1acrefarms"')
 HOME2_UI = ["ui.h_skip", "ui.h_bar_off", "ui.h_bar_pct", "ui.h_free", "ui.h_nav_packs", "ui.h_nav_places", "ui.h_nav_kitchen",
             "ui.h_shop", "ui.h_all7", "ui.h_save", "ui.h_offer_price", "ui.h_added", "ui.h_full", "ui.h_aria_buy",
             "ui.h_aria_add", "ui.h_aria_on"]
@@ -1073,6 +1080,7 @@ def home2_sources():
     main = home2_main_en()
     for rx, _ in HOME2_ARIA:
         main = rx.sub('aria-label=""', main)
+    main = HOME2_ALT.sub('alt=""', main)
     out = {}
     for sg in ip.cut(main):
         note = "text on the home page"
@@ -1127,6 +1135,14 @@ def home2_page(code, t, packs, pages=()):
         return sub
     for rx, key in HOME2_ARIA:
         main = rx.sub(aria(key), main)
+
+    def pouch_alt(m):
+        code_ = names.get(html.unescape(m.group(1)))
+        local = t.get(f"pack.{code_}.name") if code_ else None
+        v = f"{local}, {m.group(2)} g, 1acrefarms" if local else html.unescape(m.group(0)[len('alt="'):-1])
+        done.add(v)
+        return f'alt="{html.escape(v, quote=True)}"'
+    main = HOME2_ALT.sub(pouch_alt, main)
     main = ip.translate(main, lambda src: src if src in done else t[ip.key_of(src)], lambda s_: x(code, s_))
     main = main.replace("<!--APMAP-->", apmap, 1).replace("  </main>", f"    {translated_note(t, code)}\n  </main>", 1)
 
@@ -1308,6 +1324,11 @@ def content_page(code, t, base, english):
     page = page.replace(br.DISH_NOTE_HTML, f'<figcaption class="rcp-dish-note">{opt(code, t, "ui.dish_photo")}</figcaption>')
     page = page.replace('<html lang="en-IN">', f'<html lang="{code}" dir="{L["dir"]}">', 1)
     page = page.replace('\n  <meta property="og:locale" content="en_IN" />', og_locale(code), 1)
+    # og:image:alt is the alt of a photo on the page (a dish name, the recipe card), so its translation exists already;
+    # the brand card's English motto stays as it is (no new string to translate)
+    page = re.sub(r'(<meta property="og:image:alt" content=")([^"]*)"',
+                  lambda m: m.group(1) + html.escape(t.get(ip.key_of(html.unescape(m.group(2))), html.unescape(m.group(2))),
+                                                     quote=True) + '"', page, count=1)
     page = page.replace('"inLanguage": "en-IN"', f'"inLanguage": "{code}"')
     page = page.replace('<link rel="stylesheet" href="/styles.css" />',
                         f'<link href="https://fonts.googleapis.com/css2?family={L["font"][1]}&display=swap" rel="stylesheet" />\n'
