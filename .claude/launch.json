@@ -2,9 +2,9 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "site",
+      "name": "1acrefarms",
       "runtimeExecutable": "python3",
-      "runtimeArgs": ["-m", "http.server", "4321", "--directory", "/Users/bhargava/1acrefarms"],
+      "runtimeArgs": ["-m", "http.server", "4321"],
       "port": 4321
     }
   ]
