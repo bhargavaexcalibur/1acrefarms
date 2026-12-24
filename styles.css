@@ -802,6 +802,55 @@ span[lang="sa"], .card-te span[lang="sa"], .pt-te[lang="sa"] { font-family: "Tir
 .pdp-label-link a { color: var(--green-deep); text-decoration: underline; text-underline-offset: 2px; font-weight: 600; }
 @media (max-width: 560px) { .pl-grid { grid-template-columns: 1fr; } }
 
+/* Phones first (24-12-2026): on a pack page the photo, its small photos, the price and Buy now fit the first screen; the
+   story, videos and Shorts follow. .pdp-bar = price, Buy now and Amazon fixed at the bottom (tools/build_pages.buy_bar);
+   it sits under the sticky header (z-index 50), so menus open over it. Wide screens keep the two columns and no bar. */
+.s-price { white-space: nowrap; }
+.s-price s { font-weight: 500; color: var(--ink-faint); }
+.s-price b { font-weight: 700; color: var(--ink); }
+.pdp-bar { display: none; }
+.rcp-made-top .s-price { font-size: 1.05rem; }
+.rcp-made-top .rmt-buy { padding: 10px 20px; min-height: 44px; }
+@media (max-width: 900px) {
+  .pdp { grid-template-columns: minmax(0, 1fr) 56px; gap: 0 10px; padding: 8px 0 34px; }
+  .crumbs { padding-top: 12px; }
+  .pdp-media { display: contents; }
+  .pdp-media > * { grid-column: 1 / -1; }
+  .pdp-media > .pack-media { grid-column: 1; grid-row: 1; width: auto; max-width: 100%; height: 300px; justify-self: center; }
+  .pdp-media > .pdp-gallery { grid-column: 2; grid-row: 1; flex-direction: column; gap: 5px; width: 56px; max-height: 300px; margin: 0; padding: 1px; overflow: hidden auto; scroll-snap-type: y proximity; }
+  .pdp-gallery .pg-thumb { flex: 0 0 46px; height: 46px; }
+  .pdp-info { grid-column: 1 / -1; grid-row: 2; display: flex; flex-direction: column; padding-top: 16px; }
+  .pdp-info > .eyebrow { display: none; }
+  .pdp h1 { font-size: 1.6rem; margin-bottom: 4px; }
+  .pdp-names { font-size: .85rem; margin-bottom: 10px; }
+  .pdp .price-row { flex-direction: row; flex-wrap: wrap; gap: 0 12px; }
+  .pdp-info > .pdp-free { margin-top: 2px; }
+  html[lang="ur"] .pdp h1, html[lang="ks"] .pdp h1 { line-height: 1.8; }  /* Nastaliq needs the height */
+  .pdp-info > .pdp-actions { margin: 14px 0 22px; }
+  .pdp-info > .pdp-lede, .pdp-info > .pdp-facts, .pdp-info > .pdp-guide, .pdp-info > .pdp-lang, .pdp-info > .pdp-quick { order: 1; }
+  .pdp-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; display: flex; align-items: center; gap: 8px; padding: 8px 16px calc(8px + env(safe-area-inset-bottom)); background: var(--bg); border-top: 1px solid var(--line); box-shadow: 0 -6px 18px rgba(30,40,22,.1); }
+  .pdp-bar-price { flex: 1 1 0; min-width: 0; margin: 0; line-height: 1.25; }
+  .pdp-bar .s-price { display: block; font-size: 1.12rem; }
+  .pdp-bar .s-price s { font-size: .86rem; }
+  /* one line: where "Free delivery" does not fit beside the grams it wraps to a second line, which is cut off */
+  .pdp-bar-note { display: flex; flex-wrap: wrap; height: 1.5em; line-height: 1.5em; overflow: hidden; font-size: .72rem; color: var(--ink-soft); }
+  .pdp-bar-note > span { white-space: nowrap; }
+  .pdp-bar .btn { flex: 0 1 auto; min-height: 44px; padding: 9px 16px; font-size: .9rem; line-height: 1.25; text-align: center; }
+  .has-bar { padding-bottom: calc(62px + env(safe-area-inset-bottom)); }
+  .has-bar .lang-banner { bottom: calc(74px + env(safe-area-inset-bottom)); }
+}
+@media (max-width: 560px) {
+  .pdp-actions .btn { flex: 1 1 calc(50% - 6px); padding-left: 14px; padding-right: 14px; text-align: center; }
+  .pdp-actions .btn-primary, .pdp-actions .btn-voice { flex-basis: 100%; }
+  .rcp-made-top .rmt-buy { flex: 1 1 100%; }
+}
+@media (max-width: 380px) {  /* long words (Malayalam, Tamil) beside the price: today's price only, tighter buttons */
+  .pdp-bar { padding-left: 12px; padding-right: 12px; }
+  .pdp-bar .btn { padding-left: 13px; padding-right: 13px; }
+  .pdp-bar .s-price s { display: none; }
+}
+@media print { .pdp-bar { display: none; } }
+
 /* CHECKOUT:START written by tools/build_pages.py while CHECKOUT_LIVE = True (removed when False): direct orders */
 .nav-cart { text-decoration: none; font-size: 0.82rem; font-weight: 500; flex: none; }
 .cart-count[hidden] { display: none; }

@@ -382,6 +382,21 @@ def offer_card_price(p, mrp_span, words=None, wrap=lambda t: t):
     return "".join(out)
 
 
+def short_price(p):
+    """Today's website price in digits only, for the phone buy bar and the recipe pack box: dated spans + the MRP, switched
+    by OFFER_JS like offer_price_block. No words (translate="no"), so no language needs a new string. Only an offer shown
+    with a struck MRP strikes it here; the full disclosure (label, dates, prior price) stays in the pack page's price block."""
+    states = offer_states(p)
+    if not states:
+        return f'<span class="s-price" translate="no" dir="ltr"><b>₹{p["mrp"]}</b></span>'
+    out = ['<span class="s-price price-states" translate="no" dir="ltr">']
+    for o, price, _ in states:
+        mrp = f'<s>₹{p["mrp"]}</s> ' if OFFER_SHOW[o["id"]].get("strike") else ""
+        out.append(f'<span data-offer="{o["id"]}"{when(o["start"], o["end"])}{"" if running(o) else " hidden"}>{mrp}<b>₹{price}</b></span>')
+    out.append(f'<span class="mrp-only"{" hidden" if any(running(o) for o, _, _ in states) else ""}><b>₹{p["mrp"]}</b></span></span>')
+    return "".join(out)
+
+
 # The short delivery and returns terms, shared with the checkout page and the order e-mail: TERMS in
 # checkout-worker/src/seller.js (one 'key: "text",' per line). Its figures = policies.html (checked by the Worker tests,
 # and by main() while CHECKOUT_LIVE).
@@ -416,17 +431,37 @@ def checkout_href(lang=None, **params):
     return CHECKOUT_PATH + ("?" + "&amp;".join(q) if q else "")
 
 
-def direct_btns(p, lab=None, attrs=None, lang=None):
-    """"Add to cart" and "Buy now", after the Amazon.in button, for a pack sold here. lab: label HTML per key (English by
-    default); attrs: plain (escaped) text for data-added / data-full."""
+def buy_btn(p, lab=None, lang=None):
+    """"Buy now": the first button on the page of a pack sold here (24-12-2026, Bhargava's yes: our own shop first, Amazon
+    second). lab: label HTML per key (English by default)."""
+    if not direct(p):
+        return ""
+    return (f'\n          <a class="btn btn-primary" href="{checkout_href(lang, buy=p["code"])}" rel="nofollow">'
+            f'{(lab or DIRECT_LABELS)["buy_now"]}</a>')
+
+
+def buy_bar(p, lab=None, free="Free delivery", lang=None):
+    """Phones only (styles.css .pdp-bar): the price, Buy now and Amazon, fixed at the bottom of a pack page, so ordering is
+    always one tap away. body carries has-bar while it is there. free: "Free delivery" as HTML in the page's language."""
+    if not (direct(p) and shows_price(p)):
+        return ""
+    amazon = amazon_link(p)
+    amz = f'\n    <a class="btn btn-wa" href="{amazon}" target="_blank" rel="noopener" lang="en">Amazon</a>' if amazon else ""
+    return (f'\n  <div class="pdp-bar">\n    <p class="pdp-bar-price">{short_price(p)}'
+            f'<span class="pdp-bar-note"><span dir="ltr" translate="no">{p["g"]} g</span><span>&nbsp;· {free}</span></span></p>'
+            f'{buy_btn(p, lab, lang).replace(chr(10) + " " * 10, chr(10) + " " * 4)}{amz}\n  </div>\n')
+
+
+def cart_btn(p, lab=None, attrs=None, lang=None):
+    """"Add to cart", after Buy now and Amazon, for a pack sold here. lab: label HTML per key (English by default);
+    attrs: plain (escaped) text for data-added / data-full."""
     if not direct(p):
         return ""
     lab = lab or DIRECT_LABELS
     attrs = attrs or {k: html.escape(v, quote=True) for k, v in DIRECT_LABELS.items()}
     code = p["code"]
     return (f'\n          <a class="btn btn-green" href="{checkout_href(lang, add=code)}" rel="nofollow" data-cart-add="{code}" '
-            f'data-added="{attrs["cart_added"]}" data-full="{attrs["cart_full"]}">{lab["add_to_cart"]}</a>'
-            f'\n          <a class="btn btn-wa" href="{checkout_href(lang, buy=code)}" rel="nofollow">{lab["buy_now"]}</a>')
+            f'data-added="{attrs["cart_added"]}" data-full="{attrs["cart_full"]}">{lab["add_to_cart"]}</a>')
 
 
 # Voice ordering, step 1 (Rahu's design, Bhargava's OK 19-11-2026, routed by Shiva): an EXTRA option beside the checkout,
@@ -697,9 +732,11 @@ def shows_price(p):
 
 
 def amazon_btn(p, label, lang=""):
-    """The first button on a pack page while the pack is buyable on Amazon; label is already escaped."""
+    """The Amazon button on a pack page while the pack is buyable there: second and outlined where we sell the pack here
+    (buy_btn comes first), else the main button; label is already escaped."""
     a = amazon_link(p)
-    return f'\n          <a class="btn btn-primary" href="{a}" target="_blank" rel="noopener"{lang}>{label}</a>' if a else ""
+    cls = "btn-wa" if direct(p) else "btn-primary"
+    return f'\n          <a class="btn {cls}" href="{a}" target="_blank" rel="noopener"{lang}>{label}</a>' if a else ""
 
 
 def order_btn(p, buy_label="Buy on Amazon", store_label="Our Amazon store", lang=""):
@@ -1745,6 +1782,7 @@ def page(p, live, facts, guides=(), recipes=()):
         <p class="tax">Incl. of all taxes</p>{free_line(p)}""") if shows_price(p) else ""
     status = "" if amazon_link(p) or direct(p) else f'\n        <p class="pdp-status">{NOT_ONLINE}</p>'
     quick_html, faq_html, faq_ld = pack_qa_html(pack_qa(p, facts, guides, recipes))  # English pack pages only
+    bar = buy_bar(p)
     body = f"""<!DOCTYPE html>
 <html lang="en-IN">
 <head>
@@ -1767,7 +1805,7 @@ def page(p, live, facts, guides=(), recipes=()):
   </script>{faq_ld}
 {HEAD_ASSETS}
 </head>
-<body class="pdp-page">
+<body class="pdp-page{' has-bar' if bar else ''}">
 {HEADER}
 
   <main class="container">
@@ -1783,7 +1821,7 @@ def page(p, live, facts, guides=(), recipes=()):
         <h1>{p['name']} <span class="pdp-local">({p['local']})</span></h1>
         <p class="pdp-names"><span lang="te">{p['te']}</span> · <span lang="hi">{p['hi']}</span> · <span lang="sa">{p['sa']}</span> · {p['local']} · {p['hi_tr']}</p>
         <p class="pdp-lede">{p['lede']}</p>{price_block}{status}
-        <div class="pdp-actions" id="order">{order_btn(p)}{direct_btns(p)}{voice_btn(p)}
+        <div class="pdp-actions" id="order">{buy_btn(p)}{order_btn(p)}{cart_btn(p)}{voice_btn(p)}
         </div>{also_on(p)}{label_link(p)}
         <ul class="pdp-facts">
           <li><span>From</span>{p['origin']}</li>
@@ -1835,7 +1873,7 @@ def page(p, live, facts, guides=(), recipes=()):
       </div>{OFFER_JS if not offer_states(p) and any(offer_states(q) for q in others) else ""}
     </section>
   </main>
-
+{bar}
 {footer(live)}
 </body>
 </html>

@@ -60,6 +60,8 @@ TERM_KEYS = {
     "grievanceNote": ("grievance", "how we handle a complaint (Indian consumer law); keep 48, 1AF-C-0001 and every number"),
 }
 
+OTHER_PACKS = "ui.other_packs"  # the pack pages' heading "Our other packs", translated in every language
+
 
 def strings_en():
     """{co.<key>: (english, note)}: every visible string of the checkout page (build_i18n makes them OPTIONAL keys)."""
@@ -88,14 +90,16 @@ def strings_files():
     src = strings_en()
     en_t = {k[3:]: text for k, (text, _) in src.items()}
     out = [("en", {"lang": "en", "dir": "ltr", "home": "/", "en": [], "t": en_t, "packs": {}, "pages": []})]
-    sub = {**src, **pack_name_sources()}
+    sub = {**src, **pack_name_sources(), OTHER_PACKS: bi.UI[OTHER_PACKS]}
     by_code = {p["code"]: p for p in bp.PACKS}
     for code, L in bi.LANG.items():
         ok, _ = bi.usable(code, sub)
         t, fallback = {}, []
         for k, (text, _) in src.items():
             t[k[3:]] = ok.get(k, text)
-            if k not in ok:
+            if k == "co.morePacks" and k not in ok and OTHER_PACKS in ok:
+                t[k[3:]] = f"{ok[OTHER_PACKS]} ({{n}})"  # "Our other packs" from the pack pages: no English on this row
+            elif k not in ok:
                 fallback.append(k[3:])
         packs = {c: ok[f"pack.{c}.name"] for c in bp.CATALOGUE if f"pack.{c}.name" in ok}
         pages = [c for c in bp.CATALOGUE if c in by_code and (ROOT / code / by_code[c]["slug"] / "index.html").exists()]

@@ -16,6 +16,7 @@
   "packMetaOffer": "{grams} g · MRP {mrp} · ওয়েবসাইট অফার দাম {price} (সব কর সহ) · প্রতি g {unit} · {details}",
   "packPrior": "1 জানুয়ারির আগের 30 দিনের সবচেয়ে কম দাম: {prior}",
   "packDetails": "প্যাকের বিবরণ",
+  "morePacks": "আমাদের অন্যান্য প্যাক ({n})",
   "less": "একটি কম: {name}",
   "more": "একটি বেশি: {name}",
   "linkIgnored": "লিংক থেকে যোগ হয়নি (এখানে এখন অর্ডার করা যায় না): {items}।",

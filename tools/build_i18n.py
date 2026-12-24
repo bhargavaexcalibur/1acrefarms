@@ -679,11 +679,25 @@ def offer_words(code, t):
     return {k: opt(code, t, k) for k in ("ui.offer", "ui.offer_sankranti", "ui.prior_30", "ui.sankranti_order_by")}
 
 
-def direct_btns(code, t, p):
-    """"Add to cart" + "Buy now" for a pack sold on this website (only while CHECKOUT_LIVE), to /checkout/?lang=<code>."""
-    lab = {k: opt(code, t, f"ui.{k}") for k in ("add_to_cart", "buy_now")}
+def direct_labels(code, t):
+    """The words on "Add to cart" and "Buy now" for a pack sold on this website (only while CHECKOUT_LIVE)."""
+    return {k: opt(code, t, f"ui.{k}") for k in ("add_to_cart", "buy_now")}
+
+
+def buy_btn(code, t, p):
+    """"Buy now" (bp.buy_btn), the first button, to /checkout/?lang=<code>&buy=<pack>."""
+    return bp.buy_btn(p, direct_labels(code, t), lang=code)
+
+
+def cart_btn(code, t, p):
+    """"Add to cart" (bp.cart_btn), to /checkout/?lang=<code>&add=<pack>."""
     attrs = {k: e(t[f"ui.{k}"] if f"ui.{k}" in t else UI[f"ui.{k}"][0]) for k in ("cart_added", "cart_full")}
-    return bp.direct_btns(p, lab, attrs, lang=code)
+    return bp.cart_btn(p, direct_labels(code, t), attrs, lang=code)
+
+
+def buy_bar(code, t, p):
+    """The phone buy bar (bp.buy_bar) with this language's "Buy now" and "Free delivery"."""
+    return bp.buy_bar(p, direct_labels(code, t), opt(code, t, "ui.h_free"), lang=code)
 
 
 def gallery(code, t, p):
@@ -972,9 +986,10 @@ def pack_page(code, t, p, packs, facts):
     quick_html, faq_html, faq_ld = pack_qa_block(code, t, p)
     if faq_ld:
         ld["@graph"].append(faq_ld)
+    bar = buy_bar(code, t, p)
     return head(code, t[k + ".title"], desc, url, "product", f"{SITE}/assets/packs/{p['pack']}",
                 json.dumps(ld, ensure_ascii=False, indent=2)) + f"""
-<body class="pdp-page i18n-page">
+<body class="pdp-page i18n-page{' has-bar' if bar else ''}">
 {header(t, code)}
 
   <main class="container">
@@ -989,7 +1004,7 @@ def pack_page(code, t, p, packs, facts):
         <h1>{x(code, t[k + '.name'])}</h1>
         <p class="pdp-names" lang="en">{p['name']} ({p['local']}) · <span lang="te">{p['te']}</span> · <span lang="hi">{p['hi']}</span> · <span lang="sa">{p['sa']}</span></p>
         <p class="pdp-lede">{x(code, t[k + '.lede'])}</p>{price}{status}
-        <div class="pdp-actions" id="order">{order_btn(code, t, p)}{direct_btns(code, t, p)}{voice_btn(code, t, p)}
+        <div class="pdp-actions" id="order">{buy_btn(code, t, p)}{order_btn(code, t, p)}{cart_btn(code, t, p)}{voice_btn(code, t, p)}
         </div>{bp.also_on(p, opt(code, t, 'ui.also_on'))}{bp.label_link(p, opt(code, t, 'ui.label_title'))}
         <ul class="pdp-facts">
           <li><span>{x(code, t['ui.f_from'])}</span>{x(code, t[k + '.origin'])}</li>
@@ -1036,7 +1051,7 @@ def pack_page(code, t, p, packs, facts):
     </section>
     {translated_note(t, code)}
   </main>
-
+{bar}
 {bp.footer(packs)}
 </body>
 </html>
@@ -1345,6 +1360,8 @@ def content_page(code, t, base, english):
     page = page.replace(bp.HEADER, header(t, code))
     page = page.replace('<body class="pdp-page rcp-page', '<body class="pdp-page i18n-page rcp-page', 1)
     page = own_videos(page, code, base)
+    # Buy now opens the checkout in this language (as on the language homes)
+    page = re.sub(r'href="/checkout/\?buy=([A-Z]{4})"', lambda m: f'href="{bp.checkout_href(code, buy=m.group(1))}"', page)
     return page.replace("  </main>", f"    {translated_note(t, code)}\n  </main>", 1)
 
 

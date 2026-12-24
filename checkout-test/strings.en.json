@@ -49,6 +49,10 @@
    "en": "Pack details",
    "note": "link to the product page with the full details printed on the pack"
   },
+  "morePacks": {
+   "en": "Add another pack ({n} more)",
+   "note": "button under the packs already chosen: opens the list of our other packs; {n} = how many more there are. Until a language has its own line it shows its translated 'Our other packs' ({n})"
+  },
   "less": {
    "en": "One less: {name}",
    "note": "label read out for the minus button that lowers the quantity of a pack; {name} = the pack"

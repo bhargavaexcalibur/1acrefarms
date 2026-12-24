@@ -849,6 +849,12 @@ def po_price(p):
     return f"\n              <span class=\"po-price\">MRP ₹{p['mrp']} · {p['g']} g</span>" if bp.shows_price(p) else ""
 
 
+def buy_now(p, cls="rcp-amazon"):
+    """"Buy now" on this website, before the Amazon link, for a pack sold here (24-12-2026)."""
+    return (f'\n            <a class="{cls}" href="{bp.checkout_href(buy=p["code"])}" rel="nofollow">Buy now</a>'
+            if bp.direct(p) else "")
+
+
 def made_with(r):
     cards = []
     for slug in r["packs"]:
@@ -858,7 +864,7 @@ def made_with(r):
             <div>
               <a class="po-name" href="/{p['slug']}/">{p['name']}</a>
               <span class="po-te"><span lang="te">{p['te']}</span> · <span lang="sa">{p['sa']}</span> · {p['local']}</span>{po_price(p)}
-              <span class="rcp-pack-links">{amazon(p)}<a href="/{p['slug']}/">See the pack</a></span>
+              <span class="rcp-pack-links">{buy_now(p)}{amazon(p)}<a href="/{p['slug']}/">See the pack</a></span>
             </div>
           </div>""")
     also = ""
@@ -888,9 +894,11 @@ def made_top(r):
     after the ingredients, 3-4 screens down on a phone. Built ONLY from pieces the language files already translate
     ("Made with", the pack name, its Telugu/Sanskrit/local-name line, the image alt, "Free delivery", "See the pack"),
     with nothing but whitespace between the elements, so i18n_pages cuts each element as its own existing piece and the
-    22 language copies need no new string; the separators come from CSS. No price here: prices stay in the box below
-    (bp.shows_price and the dated offer blocks)."""
+    22 language copies need no new string; the separators come from CSS. 24-12-2026 (Bhargava's yes): today's price in
+    digits (bp.short_price, not translated) and Buy now ("Buy now" is a piece of the home page, translated everywhere),
+    because the first price and buy link on a recipe page were 3-4 phone screens down."""
     p = PACK_BY_SLUG[r["packs"][0]]
+    price = f'\n            {bp.short_price(p)}' if bp.shows_price(p) and bp.direct(p) else ""
     free = '\n            <span class="rmt-free">Free delivery</span>' if bp.direct(p) else ""
     return f"""
           <p class="rcp-made-top">
@@ -898,9 +906,15 @@ def made_top(r):
             <span class="eyebrow">Made with</span>
             <a class="po-name" href="/{p['slug']}/">{p['name']}</a>
             <a class="po-te" href="/{p['slug']}/"><span lang="te">{p['te']}</span> · <span lang="sa">{p['sa']}</span> · {p['local']}</a>
-            <span class="rmt-g">{p['g']} g</span>{free}
-            <a class="rmt-go" href="/{p['slug']}/">See the pack</a>
+            <span class="rmt-g">{p['g']} g</span>{price}{free}
+            <a class="rmt-go" href="/{p['slug']}/">See the pack</a>{buy_now(p, "btn btn-primary rmt-buy")}
           </p>"""
+
+
+def offer_js(r):
+    """The script that switches made_top's dated price; after <main>, because i18n_pages cannot read a script inside it."""
+    p = PACK_BY_SLUG[r["packs"][0]]
+    return bp.OFFER_JS if bp.shows_price(p) and bp.direct(p) and bp.offer_states(p) else ""
 
 
 def related(r, n=6):
@@ -1104,7 +1118,7 @@ def recipe_page(r, live):
       <p class="rcp-all"><a href="/recipes/">All recipes</a></p>
     </section>
   </main>
-
+{offer_js(r)}
 {bp.footer(live)}
 </body>
 </html>

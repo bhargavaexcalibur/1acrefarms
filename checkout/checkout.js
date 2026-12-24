@@ -206,9 +206,19 @@ function renderSeller() {
   $("sellerFoot").innerHTML = `<h2>${h("footTitle")}</h2>${sellerHtml()}`;
 }
 
+// The chosen packs come first and the other packs fold under one row, so the address is on the next screen of a phone
+// (24-12-2026: "Buy now" for one pack used to open with other packs at 0 above it). Once shown, a pack keeps its place,
+// also at 0, so nothing moves under the buyer's finger. With an empty cart every pack is shown.
+const shownPacks = [];
+const hiddenPacks = () => SELLABLE.filter((code) => !shownPacks.includes(code));
+
 function renderPacks() {
   const total = packCount();
-  $("packList").innerHTML = SELLABLE.map((code) => {
+  shownPacks.push(...hiddenPacks().filter((code) => cart[code]));
+  if (!shownPacks.length) shownPacks.push(...SELLABLE);
+  const n = hiddenPacks().length;
+  const more = n ? `<li class="co-more"><button type="button" id="morePacks">${h("morePacks", { n })} <span aria-hidden="true">+</span></button></li>` : "";
+  $("packList").innerHTML = shownPacks.map((code) => {
     const p = CATALOGUE[code];
     const q = cart[code] || 0;
     const atLine = q >= LIMITS.maxQtyPerLine;
@@ -235,7 +245,7 @@ function renderPacks() {
         <button type="button" data-code="${code}" data-d="1" aria-label="${esc(t("more", { name: packName(code) }))}" ${atLine || atOrder ? "disabled" : ""}>+</button>
       </div>
     </li>`;
-  }).join("");
+  }).join("") + more;
 }
 
 function renderSummary() {
@@ -609,6 +619,13 @@ function gcrOptIn(orderId, w, cartCodes) {
 // Events
 // ---------------------------------------------------------------------------------------------
 $("packList").addEventListener("click", (e) => {
+  if (ready && e.target.closest("#morePacks")) {
+    const first = hiddenPacks()[0];
+    shownPacks.push(...hiddenPacks());
+    renderPacks();
+    $("packList").querySelector(`button[data-code="${first}"][data-d="1"]`)?.focus({ preventScroll: true });
+    return;
+  }
   const b = e.target.closest("button[data-code]");
   if (!b || !ready) return;
   const code = b.dataset.code;
@@ -623,6 +640,9 @@ $("packList").addEventListener("click", (e) => {
   pending = null;
   save();
   rerender();
+  // the list was drawn again: keep the keyboard on the button just used, or its twin when that one is now off
+  const same = [b.dataset.d, b.dataset.d === "1" ? "-1" : "1"].map((d) => $("packList").querySelector(`button[data-code="${code}"][data-d="${d}"]`));
+  same.find((x) => x && !x.disabled)?.focus({ preventScroll: true });
 });
 
 const form = $("addrForm");

@@ -1,6 +1,6 @@
 /* Hidden test checkout. Builds on ../styles.css (site colours, Inter, .btn). */
 .co { max-width: 760px; margin: 0 auto; padding: 28px 16px 48px; }
-.co-back { display: inline-block; margin-bottom: 14px; color: var(--green); font-weight: 600; text-decoration: none; }
+.co-back { display: inline-block; margin-bottom: 4px; padding: 10px 0; color: var(--green); font-weight: 600; text-decoration: none; }
 .co-brand { margin: 0 0 14px; color: var(--green-deep); }
 .co h1 { font-size: 1.9rem; margin: 6px 0 18px; }
 .co-banner { background: #fdf3da; border: 1px solid var(--gold-light); color: #5b4512; border-radius: var(--radius); padding: 10px 14px; font-size: .9rem; font-weight: 600; margin-bottom: 14px; }
@@ -16,8 +16,20 @@
 .co-pack-info { flex: 1; min-width: 0; }
 .co-pack-name { font-weight: 600; font-size: .98rem; }
 .co-pack-meta { font-size: .8rem; color: var(--ink-soft); margin-top: 2px; }
+@media (max-width: 600px) {
+  .co { padding-top: 10px; }
+  /* phones: photo, name and quantity on one line, the price line under them at full width */
+  .co-pack { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 6px 12px; }
+  .co-pack-info { display: contents; }
+  .co-pack-meta { grid-column: 1 / -1; margin-top: 0; }
+  .co-pack-name { grid-column: 2; grid-row: 1; }
+  .co-qty { grid-column: 3; grid-row: 1; }
+  .co-pack img { grid-column: 1; grid-row: 1; }
+}
+.co-more button { display: flex; justify-content: space-between; align-items: center; gap: 12px; width: 100%; min-height: 48px; padding: 10px 2px; border: 0; background: none; font: inherit; font-size: .92rem; font-weight: 600; color: var(--green); text-align: start; cursor: pointer; }
+.co-more button span { font-size: 1.3rem; line-height: 1; }
 .co-qty { display: inline-flex; align-items: center; gap: 8px; }
-.co-qty button { width: 34px; height: 34px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); cursor: pointer; font-size: 1.1rem; line-height: 1; color: var(--ink); }
+.co-qty button { width: 40px; height: 40px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); cursor: pointer; font-size: 1.1rem; line-height: 1; color: var(--ink); }
 .co-qty button:hover:not(:disabled) { border-color: var(--green); color: var(--green); }
 .co-qty button:disabled { opacity: .35; cursor: default; }
 .co-qty output { min-width: 22px; text-align: center; font-weight: 600; }
@@ -28,6 +40,7 @@
   width: 100%; font: inherit; font-size: 1rem; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--radius);
   background: var(--bg); color: var(--ink);
 }
+.co-field select { min-height: 46px; }
 .co-field textarea { resize: vertical; }
 .co-field input:focus, .co-field select:focus, .co-field textarea:focus { outline: 2px solid var(--green); outline-offset: 1px; }
 .co-field [aria-invalid="true"] { border-color: #b3261e; background: #fff7f6; }
