@@ -42,8 +42,9 @@ CREDITS = {
     "rayalaseema-p2": ("Gandikota gorge", "Chvenkatesha", BY4, C + "Gandikota_side_view.jpg", "cropped"),
 }
 # Covers whose own words sit in the middle: how far down the play button goes, or (down, across), in per cent; all others: styles.css .reel-play.
-# narasaraopet-p1 and -p2 carry CC BY-SA photos: nothing may sit on the photo, the button neither.
-PLAY_AT = {"narasaraopet-p1": 82.5, "narasaraopet-p2": (10.6, 82), "canejaggery-p1": 40, "canejaggery-p2": 40, "palmjaggery-p1": 36, "palmjaggery-p2": 42,
+# narasaraopet-p1 to -p3, teja-p3 and hillturmeric-p2 carry CC BY-SA photos: nothing may sit on the photo, the button neither.
+PLAY_AT = {"narasaraopet-p1": 82.5, "narasaraopet-p2": (10.6, 82), "narasaraopet-p3": 79, "teja-p3": 85, "hillturmeric-p2": (9.5, 17),
+           "canejaggery-p1": 40, "canejaggery-p2": 40, "palmjaggery-p1": 36, "palmjaggery-p2": 42,
            "turmeric-p2": 74, "teja-p1": 46, "teja-p2": 46, "nellore-p1": 50, "nellore-p2": 50}
 # The prabha photo's page does not say where it was taken: never name a place for it.
 ALT = {"narasaraopet-p2": "Reel: a prabha goes up, Shivaratri 2015"}
