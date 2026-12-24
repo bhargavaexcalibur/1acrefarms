@@ -666,6 +666,61 @@ form.addEventListener("submit", (e) => { e.preventDefault(); pay(); });
 $("payBtn").addEventListener("click", pay);
 $("status").addEventListener("click", (e) => { if (e.target.closest("[data-act=retry]")) pay(); });
 
+// ---------------------------------------------------------------------------------------------
+// "Use my location": a map that fills area, city, state and PIN (map.js, loaded only after the tap). Any trouble closes the
+// map, says so in one line and leaves the form as it was. GA4 gets the step only: opened, used, denied, map_failed.
+// ---------------------------------------------------------------------------------------------
+const MAPS_KEY = meta("maps-key");
+const mapUi = { box: $("locBox"), canvas: $("mapPanel"), found: $("mapFound"), house: $("mapHouse"), use: $("mapUse") };
+const mapSay = (key) => { const p = $("mapSay"); p.hidden = !key; if (key) setText(p, key); else p.textContent = ""; };
+const mapTrack = (step) => { try { window.gtag?.("event", "address_map", { step }); } catch { /* analytics never touches the form */ } };
+function closeMap(key = "") {
+  $("mapPanel").hidden = true;
+  $("mapOpen").hidden = false;
+  $("mapOpen").disabled = false;
+  mapSay(key);
+}
+function useMapAddress(found) {
+  for (const f of ["address", "city", "state", "pin"]) {
+    if (found[f] || f === "address") $(`f-${f}`).value = found[f];
+    touched.add(f);
+  }
+  pending = null;
+  closeMap();
+  save();
+  showFieldErrors(validateCustomer(formValues()).errors);
+  renderSummary();
+  const first = FIELDS.find((f) => !$(`f-${f}`).value.trim());
+  $(`f-${first || "address"}`).focus({ preventScroll: true });
+  $(`f-${first || "address"}`).scrollIntoView({ block: "center" });
+}
+if (MAPS_KEY) {
+  $("locBox").hidden = false;
+  $("mapOpen").addEventListener("click", async () => {
+    if (!ready) return;
+    $("mapOpen").disabled = true;
+    mapTrack("opened");
+    try {
+      const { openMap } = await import("./map.js");
+      await openMap(mapUi, { key: MAPS_KEY, lang: LANG, say: mapSay, track: mapTrack, onUse: useMapAddress });
+      $("mapOpen").hidden = true;
+      $("locBox").scrollIntoView({ block: "start", behavior: "smooth" }); // map, address and house box on one screen
+    } catch (e) {
+      const denied = e?.step === "denied";
+      mapTrack(denied ? "denied" : "map_failed");
+      closeMap(denied ? "mapDenied" : "mapFailed");
+    }
+  });
+  $("mapClose").addEventListener("click", () => closeMap());
+  $("locBox").addEventListener("mapfail", () => { mapTrack("map_failed"); closeMap("mapFailed"); });
+  // the buyer's own part is needed: the map cannot know the house (runs before map.js's own click)
+  $("mapUse").addEventListener("click", (e) => {
+    const missing = $("mapHouse").value.trim().length < 1;
+    $("mapHouse").setAttribute("aria-invalid", String(missing));
+    if (missing) { setText($("mapHouseErr"), "mapHouseMissing"); $("mapHouse").focus(); e.stopImmediatePropagation(); } else $("mapHouseErr").textContent = "";
+  });
+}
+
 // Links that bring packs: the product pages' "Add to cart" (?add=CODE: one more; used only when the browser could not
 // save the cart itself) and "Buy now" (?buy=CODE: at least one), and the Meta catalogue link
 // (?products=1AF-TURM-0540%3A2,1AF-CBEL-0540%3A1). The Meta link's packs REPLACE the saved cart (nothing is added that

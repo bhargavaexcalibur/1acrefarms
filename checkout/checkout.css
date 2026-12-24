@@ -83,6 +83,22 @@
 .co-status .actions .btn { padding: 10px 14px; font-size: .9rem; }
 .co-status code { font-weight: 700; font-family: inherit; letter-spacing: .02em; }
 
+/* "Use my location": the pin stays in the middle of the map, the map moves under it (map.js) */
+.co-loc { margin: 0 0 16px; scroll-margin-top: 8px; }
+.co-loc-btn { display: flex; width: 100%; min-height: 48px; justify-content: center; align-items: center; gap: 10px; border-color: var(--green); color: var(--green-deep); }
+.co-loc-btn[hidden] { display: none; }
+.co-loc-btn:disabled { opacity: .6; }
+.co-loc-btn svg { width: 22px; height: 22px; flex: none; }
+.co-loc-say { margin: 10px 0 0; font-size: .95rem; font-weight: 500; color: var(--ink); }
+.co-map { margin-top: 10px; }
+.co-map-frame { position: relative; height: min(46vh, 340px); min-height: 240px; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--green-soft); }
+.co-map-area { position: absolute; inset: 0; }
+.co-map-pin { position: absolute; left: 50%; top: 50%; width: 40px; height: 52px; margin: -51px 0 0 -20px; pointer-events: none; filter: drop-shadow(0 3px 3px rgba(0, 0, 0, .3)); transition: transform .15s; }
+.co-map.moving .co-map-pin { transform: translateY(-8px); }
+.co-map-found { margin: 10px 0 12px; font-weight: 600; line-height: 1.4; min-height: 1.4em; }
+.co-map-close { display: block; width: 100%; min-height: 44px; margin-top: 4px; border: 0; background: none; font: inherit; font-weight: 600; color: var(--green); cursor: pointer; }
+.co-map .co-note { margin-top: 4px; }
+
 /* phones (24-12-2026): 44px buttons and readable text */
 @media (max-width: 600px) {
   .co-back { display: inline-flex; align-items: center; min-height: 44px; margin-bottom: 0; }

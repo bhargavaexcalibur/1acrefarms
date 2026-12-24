@@ -14,6 +14,9 @@
   <!-- The checkout Worker's URL. The owner replaces REPLACE-ME after `wrangler deploy` (see checkout-worker/README.md).
        On localhost the page talks to http://127.0.0.1:8787 (wrangler dev or scripts/dev-server.mjs) instead. -->
   <meta name="checkout-api" content="https://1acrefarms-checkout.1acrefarms-checkout-worker.workers.dev" />
+  <!-- Google Maps for "Use my location" (map.js). A browser key is public by design: this one works only on 1acrefarms.co.in,
+       only for the map and its address lookup, and stops by itself at 2,000 a day. Empty = the button never shows. -->
+  <meta name="maps-key" content="AIzaSyAup7DAQ22bo5wuMii7KMliD0BoMp0c1kE" />
   <title>Checkout · 1acrefarms</title>
   <!-- Google Analytics 4 (13-12-2026): the same Google tag as every page (tools/build_i18n.py GA_TAG); checkout.js
        sends a "purchase" event for a paid LIVE order only (no personal data). policies.html#privacy covers it. -->
@@ -42,6 +45,25 @@
 
     <section class="co-card" aria-labelledby="addrH">
       <h2 id="addrH"><span class="co-step">2</span> <span data-t="addressTitle"></span></h2>
+      <div class="co-loc" id="locBox" hidden>
+        <button class="btn btn-wa co-loc-btn" id="mapOpen" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3"/></svg> <span data-t="mapOpen"></span></button>
+        <p class="co-loc-say" id="mapSay" role="status" hidden></p>
+        <div class="co-map" id="mapPanel" hidden>
+          <div class="co-map-frame">
+            <div class="co-map-area"></div>
+            <svg class="co-map-pin" viewBox="0 0 40 52" aria-hidden="true"><path d="M20 51S3 31.5 3 19.5a17 17 0 0 1 34 0C37 31.5 20 51 20 51z" fill="#d9782d" stroke="#fff" stroke-width="2"/><circle cx="20" cy="19.5" r="6.5" fill="#fff"/></svg>
+          </div>
+          <p class="co-map-found" id="mapFound" lang="en" dir="ltr"></p>
+          <div class="co-field">
+            <label for="mapHouse" data-t="mapHouse"></label>
+            <input id="mapHouse" autocomplete="off" maxlength="90" />
+            <p class="co-err" id="mapHouseErr"></p>
+          </div>
+          <button class="btn btn-green btn-block" id="mapUse" type="button" disabled><span data-t="mapUse"></span></button>
+          <button class="co-map-close" id="mapClose" type="button"><span data-t="mapClose"></span></button>
+          <p class="co-note" data-t="mapPrivacy"></p>
+        </div>
+      </div>
       <form id="addrForm" novalidate autocomplete="on">
         <div class="co-field">
           <label for="f-name" data-t="fName"></label>
@@ -62,7 +84,7 @@
         </div>
         <div class="co-field">
           <label for="f-address" data-t="fAddress"></label>
-          <textarea id="f-address" name="address" rows="2" autocomplete="street-address" maxlength="200" required></textarea>
+          <textarea id="f-address" name="address" rows="3" autocomplete="street-address" maxlength="200" required></textarea>
           <p class="co-err" id="e-address"></p>
         </div>
         <div class="co-row co-row3">

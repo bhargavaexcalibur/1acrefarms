@@ -77,6 +77,54 @@
    "en": "Delivery address",
    "note": "heading of step 2: where to deliver"
   },
+  "mapOpen": {
+   "en": "Use my location",
+   "note": "button above the address form: finds the buyer's place on a map and fills the address"
+  },
+  "mapClose": {
+   "en": "Close the map",
+   "note": "button under the map"
+  },
+  "mapFinding": {
+   "en": "Finding your address…",
+   "note": "shown while the phone and the map look for the address"
+  },
+  "mapHint": {
+   "en": "Move the map until the pin is on your door.",
+   "note": "instruction beside the map; the pin stays in the middle and the map moves under it"
+  },
+  "mapHouse": {
+   "en": "House or flat no., floor, landmark",
+   "note": "form label under the map: the part of the address only the buyer knows"
+  },
+  "mapHouseMissing": {
+   "en": "Please add your house or flat number.",
+   "note": "form error under that box"
+  },
+  "mapUse": {
+   "en": "Use this address",
+   "note": "button under the map: copies the address into the form"
+  },
+  "mapDenied": {
+   "en": "We could not get your location. Please type your address below.",
+   "note": "note when the phone does not give its location; the form is below"
+  },
+  "mapFailed": {
+   "en": "The map is not available now. Please type your address below.",
+   "note": "note when the map does not load; the form is below"
+  },
+  "mapNone": {
+   "en": "No address found here. Please move the map a little.",
+   "note": "note when the map has no address under the pin"
+  },
+  "mapOutside": {
+   "en": "We deliver only in India. Please move the map to your address.",
+   "note": "note when the pin is outside India"
+  },
+  "mapPrivacy": {
+   "en": "Google Maps shows this map and finds the address. We keep only the address you confirm.",
+   "note": "small privacy line under the map; keep 'Google Maps' as written"
+  },
   "fName": {
    "en": "Full name",
    "note": "form label"
