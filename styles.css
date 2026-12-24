@@ -899,31 +899,16 @@ a.hr-reel:focus-visible, .hs-card:focus-visible .hs-cover { outline: 3px solid v
 }
 html[lang="ur"] .rcp-hero h1, html[lang="ks"] .rcp-hero h1 { line-height: 1.8; }  /* Nastaliq needs the height */
 
-/* recipe pages: "Watch the reel" (a .yt-more block, so language copies drop it) */
-.yt-more:has(.hr-reel) { grid-template-columns: minmax(0, 210px) minmax(0, 1fr); gap: 10px 20px; max-width: 40em; margin: 6px 0 26px; padding: 18px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); align-items: center; }
-.yt-more:has(.hr-reel) .yt-more-h { font-size: 1.15rem; letter-spacing: -0.01em; text-transform: none; color: var(--ink); }
-.yt-more a.hr-reel { border-radius: 14px; }
-.reel-buy { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
-.yt-more .reel-buy a { display: inline-flex; background: none; border-radius: 999px; overflow: visible; }
-.yt-more .reel-buy a.btn { background: var(--green-deep); min-height: 48px; }
-.yt-more .reel-buy .rb-img { width: 74px; } .yt-more .reel-buy .rb-img img { aspect-ratio: 800/1122; border-radius: 4px; }
-.reel-buy b { font-size: 1.05rem; line-height: 1.3; } .reel-buy .rb-sub { color: var(--ink-soft); font-size: .9375rem; }
+/* recipe pages: "Watch the reel" right above the pack box (a .yt-more block, so language copies drop it) */
+.yt-more:has(.hr-reel) { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 10px 20px; align-items: end; max-width: 36em; margin: 14px 0 12px; padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); }
+.yt-more:has(.hr-reel) .yt-more-h { grid-column: 1 / -1; margin: 0; font-size: 1.15rem; letter-spacing: -0.01em; text-transform: none; color: var(--ink); }
+.yt-more a.hr-reel { width: auto; border-radius: 14px; }
+.yt-more:has(.hr-reel) .reel-t { margin: 0; }
 @media (max-width: 700px) {
-  /* phones: the reel, its pack and Buy now come right after the recipe's name; the pack line above it would repeat them */
-  article:has(> .yt-more .hr-reel) { display: flex; flex-direction: column; }
-  article:has(> .yt-more .hr-reel) > * { order: 3; }
-  article:has(> .yt-more .hr-reel) > .rcp-hero, article:has(> .yt-more .hr-reel) .rcp-hero-text { display: contents; }
-  article:has(> .yt-more .hr-reel) .rcp-hero-text > * { order: 0; }
-  article:has(> .yt-more .hr-reel) .rcp-made-top { display: none; }
-  article:has(> .yt-more .hr-reel) .rcp-hero-text > .rcp-intro, article:has(> .yt-more .hr-reel) .rcp-hero-text > .rcp-facts, article:has(> .yt-more .hr-reel) .rcp-hero-text > .rcp-time-note, article:has(> .yt-more .hr-reel) .rcp-hero > figure { order: 2; }
-  article:has(> .yt-more .hr-reel) .rcp-hero > figure { margin: 16px 0 22px; }
-  article > .yt-more:has(.hr-reel) { order: 1; display: block; padding: 14px 16px 16px; margin: 4px 0 22px; }
+  .yt-more:has(.hr-reel) { display: block; padding: 14px 16px 16px; }
   .yt-more:has(.hr-reel) .yt-more-h { margin-bottom: 10px; }
   .yt-more:has(.hr-reel) > a.hr-reel, .yt-more:has(.hr-reel) > .reel-on { width: min(100%, 236px); margin: 0 auto; }
-  .reel-buy { display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; column-gap: 12px; row-gap: 0; align-items: center; margin-top: 14px; }
-  .yt-more .reel-buy .rb-img { width: 40px; grid-row: 1 / 3; }
-  .reel-buy b { align-self: end; } .reel-buy .rb-sub { grid-column: 2; align-self: start; }
-  .yt-more .reel-buy a.btn { grid-column: 3; grid-row: 1 / 3; }
+  .yt-more:has(.hr-reel) .reel-t { margin-top: 12px; text-align: center; }
 }
 .yt-more:has(.reels) { display: block; max-width: none; padding: 0; background: none; border: 0; }
 .yt-more:has(.reels) .reels { margin-top: 12px; margin-bottom: 10px; }

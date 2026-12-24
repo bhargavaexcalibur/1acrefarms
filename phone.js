@@ -57,7 +57,7 @@
     const src = made.querySelector(".rmt-img img");
     if (src) { img = src.cloneNode(); img.alt = ""; img.removeAttribute("loading"); }
     sub = () => make("span", "bb-sub", [text(made.querySelector(".rmt-g")), text(made.querySelector(".rmt-free"))].filter(Boolean).join(" · "));
-    watch = [made, ...d.querySelectorAll('.reel-buy a[href*="buy="]')];
+    watch = [made];
   } else if (story) {
     const a = story.querySelector(".hs-buy"), pic = story.querySelector("img");
     href = a.getAttribute("href"); word = text(a); name = text(story.querySelector(".hs-name"));

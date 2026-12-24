@@ -976,23 +976,19 @@ def reel_link(r, x, lazy=""):
 
 
 def reel_block(r):
-    """"Watch the reel" right under the recipe's hero, with the pack and its Buy button beside it. The same outer shape
-    as bp.more_shorts_html (class yt-more, translate="no", no nested div), so the language copies drop the whole block."""
+    """"Watch the reel" right above the pack box (made_top), which holds the packs and Buy now; nothing here repeats them.
+    The same outer shape as bp.more_shorts_html (class yt-more, translate="no", no nested div), so the language copies
+    drop the whole block. No approved reel, no block."""
     x = reel_of(r)
     if not x:
         return ""
-    p = PACK_BY_SLUG[r["packs"][0]]
-    buy = (f'<a class="btn btn-green" href="/checkout/?buy={p["code"]}" rel="nofollow">Buy now</a>' if bp.direct(p)
-           else f'<a class="btn btn-green" href="/{p["slug"]}/">See the pack</a>')
     ld = json.dumps({"@context": "https://schema.org", "@type": "VideoObject", "name": x["title"], "description": x["desc"],
                      "thumbnailUrl": [SITE + x["cover"]], "uploadDate": x["date"], "duration": f"PT{int(x['secs'])}S",
                      "embedUrl": f"https://www.youtube.com/embed/{x['id']}", "publisher": {"@id": f"{SITE}/#business"}}, ensure_ascii=False)
     return f"""
 <div class="yt-more" translate="no"><h2 class="yt-more-h">Watch the reel</h2>
 {reel_link(r, x)}
-<p class="reel-buy"><a class="rb-img" href="/{p['slug']}/"><img src="/assets/packs/{p['pack']}" alt="{p['name']} {p['g']} g pack" width="800" height="1122" decoding="async" /></a>
-<b>{p['name']}</b><span class="rb-sub">{p['g']} g{" · Free delivery" if bp.direct(p) else ""}</span>
-{buy}</p>
+<p class="reel-t"><span class="reel-n">{int(x['secs'])} seconds</span>{e(x['title'])}</p>
 <script type="application/ld+json">{ld}</script>
 <script src="/reels.js" defer></script>
 </div>
@@ -1085,7 +1081,7 @@ def recipe_page(r, live):
         <div class="rcp-hero-text">
           <p class="eyebrow">{e(r['eyebrow'])}</p>
           <h1>{e(r['name'])} <span class="pdp-local">({e(r['gloss'])})</span></h1>
-          <p class="pdp-names"><span lang="te">{r['te']}</span> · <span lang="hi">{r['hi']}</span> · <span lang="sa">{r['sa']}</span> · {e(r['te_tr'])} · {e(r['hi_tr'])}</p>{made_top(r)}
+          <p class="pdp-names"><span lang="te">{r['te']}</span> · <span lang="hi">{r['hi']}</span> · <span lang="sa">{r['sa']}</span> · {e(r['te_tr'])} · {e(r['hi_tr'])}</p>{reel_block(r)}{made_top(r)}
           <div class="rcp-intro">
 {intro}
           </div>
@@ -1095,7 +1091,7 @@ def recipe_page(r, live):
         </div>
 {hero_figure(r, img)}
       </header>
-{reel_block(r)}{video(r)}
+{video(r)}
       <section class="rcp-quick" aria-label="In short">
         <p class="eyebrow">In short</p>
         <p>{e(r['quick'])}</p>
