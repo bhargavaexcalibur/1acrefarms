@@ -900,12 +900,12 @@ a.hr-reel:focus-visible, .hs-card:focus-visible .hs-cover { outline: 3px solid v
 html[lang="ur"] .rcp-hero h1, html[lang="ks"] .rcp-hero h1 { line-height: 1.8; }  /* Nastaliq needs the height */
 
 /* recipe pages: "Watch the reel" right above the pack box (a .yt-more block, so language copies drop it) */
-.yt-more:has(.hr-reel) { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 10px 20px; align-items: end; max-width: 36em; margin: 14px 0 12px; padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); }
+.yt-more:has(.hr-reel) { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 10px 20px; align-items: end; width: fit-content; max-width: min(100%, 36em); margin: 14px 0 12px; padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); }
 .yt-more:has(.hr-reel) .yt-more-h { grid-column: 1 / -1; margin: 0; font-size: 1.15rem; letter-spacing: -0.01em; text-transform: none; color: var(--ink); }
 .yt-more a.hr-reel { width: auto; border-radius: 14px; }
 .yt-more:has(.hr-reel) .reel-t { margin: 0; }
 @media (max-width: 700px) {
-  .yt-more:has(.hr-reel) { display: block; padding: 14px 16px 16px; }
+  .yt-more:has(.hr-reel) { display: block; width: auto; padding: 14px 16px 16px; }
   .yt-more:has(.hr-reel) .yt-more-h { margin-bottom: 10px; }
   .yt-more:has(.hr-reel) > a.hr-reel, .yt-more:has(.hr-reel) > .reel-on { width: min(100%, 236px); margin: 0 auto; }
   .yt-more:has(.hr-reel) .reel-t { margin-top: 12px; text-align: center; }
@@ -913,7 +913,7 @@ html[lang="ur"] .rcp-hero h1, html[lang="ks"] .rcp-hero h1 { line-height: 1.8; }
 .yt-more:has(.reels) { display: block; max-width: none; padding: 0; background: none; border: 0; }
 .yt-more:has(.reels) .reels { margin-top: 12px; margin-bottom: 10px; }
 
-/* PHONE (24-12-2026): menu, Buy bar, pack-page order, thumb-sized targets, readable text. Phones first. */
+/* PHONE (24-12-2026): menu, Buy bar on recipe and History pages (pack pages have .pdp-bar), thumb-sized targets, readable text. Phones first. */
 .menu { display: none; }
 .phonebar { display: none; }
 @media (max-width: 900px) {
@@ -936,30 +936,18 @@ html[lang="ur"] .rcp-hero h1, html[lang="ks"] .rcp-hero h1 { line-height: 1.8; }
   .nav:has(.lang-menu) { gap: 8px; }
   .nav .brand { min-height: 44px; }
 
-  /* pack page: photo, then name, price and Buy; the video and Shorts follow */
-  .pdp { row-gap: 18px; }
-  .pdp-media { display: contents; }
-  .pdp-media > .pack-media { width: 100%; max-width: 268px; order: 1; }
-  .pdp-media > .pdp-gallery { order: 2; width: 100%; max-width: 100%; margin-top: 0; }
-  .pdp > .pdp-info { order: 3; min-width: 0; }
-  .pdp-media > .pack-video { order: 4; }
-  .pdp-media > .yt-watch { order: 5; margin-top: 0; }
-  .pdp-media > .yt-more { order: 6; margin: 0; }
-
   /* Buy bar: fixed at the thumb while no Buy button is on screen */
   .phonebar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; display: flex; align-items: center; gap: 12px; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: var(--surface); border-top: 1px solid var(--line); box-shadow: 0 -10px 28px rgba(30,40,22,.12); }
   .phonebar[hidden] { display: none; }
   .phonebar img { width: 32px; height: auto; border-radius: 3px; flex: none; }
   .bb-info { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.3; }
   .bb-name { font-weight: 600; font-size: .9375rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .bb-info .mrp { font-size: .9375rem; white-space: nowrap; }
-  .bb-info .mrp .offer-price { font-size: 1.0625rem; }
   .bb-sub { font-size: .875rem; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .bb-buy { flex: none; max-width: 52%; min-height: 48px; display: inline-flex; align-items: center; justify-content: center; text-align: center; padding: 6px 26px; border-radius: 999px; background: var(--green-deep); color: var(--cream); font-weight: 600; font-size: 1rem; line-height: 1.2; }
   .has-phonebar .lang-banner { bottom: calc(82px + env(safe-area-inset-bottom)); }
 
   /* reading text at 16px, small notes at 14-15px */
-  .pdp-lede, .rcp-intro p, .rcp-qa p, .rcp-two p, .pdp-ship p, .pdp-quick p:last-child, .pdp-lang, .pdp-more ul, .pdp-dl, .pdp-names, .pdp-guide, .pdp-also, .pdp-label-link, .pdp-label p, .rcp-also, .rcp-pack-links, .rcp-made-top, .pdp-facts, .pdp-free, .pdp-status, .footer-col a, .footer-brand p { font-size: 1rem; }
+  .pdp-lede, .rcp-intro p, .rcp-qa p, .rcp-two p, .pdp-ship p, .pdp-quick p:last-child, .pdp-lang, .pdp-more ul, .pdp-dl, .rcp-hero .pdp-names, .pdp-guide, .pdp-also, .pdp-label-link, .pdp-label p, .rcp-also, .rcp-pack-links, .rcp-made-top, .pdp-facts, .pdp-free, .pdp-status, .footer-col a, .footer-brand p { font-size: 1rem; }
   .rt-names, .rt-line, .rcp-note, .rcp-card figcaption, .rcp-table td, .rcp-table th, .pdp-more .nutri table, .pdp .tax, .pdp .upp, .offer-tag, .pdp-lic, .footer-review, .crumbs, .yt-watch { font-size: .9375rem; }
   .footer-addr, .footer-legal, .footer-base, .pdp-more .nutri-note, .yt-more-h { font-size: .875rem; }
   .eyebrow, .pdp-guide span, .pdp-facts span, .pdp-dl dt { font-size: .8125rem; letter-spacing: .1em; }
