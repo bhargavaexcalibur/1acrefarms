@@ -1319,6 +1319,9 @@ def llms_txt(live):
                    f"Net weight {p['g']} g." + (f" Order: {', '.join(buy)}." if buy else " Not available to order online yet."))
     out += ["", "## Buyer guides", "", f"- [All guides]({SITE}/learn/)"]
     out += [f"- [{md(g['name'])}]({SITE}/learn/{g['slug']}/)" for g in bg.GUIDES]
+    import build_history as bh
+    out += ["", "## History (Andhra and Telangana food history: short reels with text and sources)", "", f"- [All stories]({SITE}/history/)"]
+    out += [f"- [{md(s['h1'])}]({SITE}/history/{s['slug']}/)" for s in bh.STORIES]
     out += ["", "## Recipes (Andhra and Telugu home cooking with our packs)", "", f"- [All recipes]({SITE}/recipes/)"]
     out += [f"- [{md(r['name'])} ({md(r['gloss'])})]({SITE}/recipes/{r['slug']}/)" for r in br.RECIPES]
     langs, _ = bi.plan(live)
@@ -2047,6 +2050,7 @@ def main():
     import build_i18n
     import build_checkout
     import build_home
+    import build_history
     facts = pack_facts()
     live = [p for p in PACKS if is_live(p)]
     check_mrps(live)
@@ -2100,6 +2104,7 @@ def main():
     print("refreshed PACK-LINKS in index.html:", ", ".join(p["slug"] for p in live))
     build_recipes.build(live)
     build_guides.build(live)
+    build_history.build(live)  # /history/ and its stories, English only (24-12-2026)
     build_i18n.build(live)  # adds the language menu + hreflang to every page above
     build_home.check()  # claim words, MRPs = catalogue.json, slugs, licence, dark jaggery only, ids, files
     build_checkout.build(live)  # /checkout/: the page, its modules (lib/) and its strings (i18n/), hidden until live

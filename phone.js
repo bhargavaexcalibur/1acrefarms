@@ -25,7 +25,7 @@
   /* ---- Buy bar: pack pages and recipe pages, phones only (styles.css hides it above 900px) ---- */
   const text = (el) => (el ? el.textContent.replace(/\s+/g, " ").trim() : "");
   const make = (tag, cls, txt) => { const n = d.createElement(tag); n.className = cls; if (txt) n.textContent = txt; return n; };
-  const pack = d.querySelector(".pdp-info"), made = d.querySelector(".rcp-made-top");
+  const pack = d.querySelector(".pdp-info"), made = d.querySelector(".rcp-made-top"), story = d.querySelector(".hs-pack");
   let href = "", word = "", img = null, name = "", sub = null, watch = [];
 
   if (pack) {
@@ -52,6 +52,12 @@
     if (src) { img = src.cloneNode(); img.alt = ""; img.removeAttribute("loading"); }
     sub = () => make("span", "bb-sub", [text(made.querySelector(".rmt-g")), text(made.querySelector(".rmt-free"))].filter(Boolean).join(" · "));
     watch = [made, ...d.querySelectorAll('.reel-buy a[href*="buy="]')];
+  } else if (story) {
+    const a = story.querySelector(".hs-buy"), pic = story.querySelector("img");
+    href = a.getAttribute("href"); word = text(a); name = text(story.querySelector(".hs-name"));
+    img = pic.cloneNode(); img.alt = ""; img.removeAttribute("loading");
+    sub = () => make("span", "bb-sub", text(story.querySelector(".hs-sub")));
+    watch = [story, ...d.querySelectorAll(".reels")];
   } else return;
 
   const bar = make("div", "buybar"), info = make("div", "bb-info"), btn = make("a", "bb-buy", word);

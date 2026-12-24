@@ -956,6 +956,64 @@ def video(r):
     return f"\n      {tag}\n" if tag else ""
 
 
+def reel_of(r):
+    """The recipe's approved reel, or None: "reel": {"url", "title", "desc", "date", "secs", "cover"} on the
+    recipe-<slug> entry of tools/youtube.json (24-12-2026). Add it only after the owner has approved the reel and it is
+    public; cover = our own 9:16 WebP (540x960), e.g. /assets/recipes/reel-<slug>.webp."""
+    x = (bp.YT.get(f"recipe-{r['slug']}") or {}).get("reel")
+    if not x:
+        return None
+    m = re.search(r"/shorts/([A-Za-z0-9_-]{11})$", x["url"])
+    if not m or not (ROOT / x["cover"].lstrip("/")).exists():
+        sys.exit(f"{r['slug']}: the reel needs a /shorts/ link and a cover file in the repo")
+    return {**x, "id": m.group(1)}
+
+
+def reel_link(r, x, lazy=""):
+    return (f'<a class="reel" href="{x["url"]}" data-yt="{x["id"]}" data-title="{e(x["title"])}" target="_blank" rel="noopener">'
+            f'<img src="{x["cover"]}" alt="Reel: {e(x["title"])}" width="540" height="960"{lazy} decoding="async" />'
+            f'<span class="reel-play" aria-hidden="true"></span></a>')
+
+
+def reel_block(r):
+    """"Watch the reel" right under the recipe's hero, with the pack and its Buy button beside it. The same outer shape
+    as bp.more_shorts_html (class yt-more, translate="no", no nested div), so the language copies drop the whole block."""
+    x = reel_of(r)
+    if not x:
+        return ""
+    p = PACK_BY_SLUG[r["packs"][0]]
+    buy = (f'<a class="btn btn-green" href="/checkout/?buy={p["code"]}" rel="nofollow">Buy now</a>' if bp.direct(p)
+           else f'<a class="btn btn-green" href="/{p["slug"]}/">See the pack</a>')
+    ld = json.dumps({"@context": "https://schema.org", "@type": "VideoObject", "name": x["title"], "description": x["desc"],
+                     "thumbnailUrl": [SITE + x["cover"]], "uploadDate": x["date"], "duration": f"PT{int(x['secs'])}S",
+                     "embedUrl": f"https://www.youtube.com/embed/{x['id']}", "publisher": {"@id": f"{SITE}/#business"}}, ensure_ascii=False)
+    return f"""
+<div class="yt-more" translate="no"><h2 class="yt-more-h">Watch the reel</h2>
+{reel_link(r, x)}
+<p class="reel-buy"><a class="rb-img" href="/{p['slug']}/"><img src="/assets/packs/{p['pack']}" alt="{p['name']} {p['g']} g pack" width="800" height="1122" decoding="async" /></a>
+<b>{p['name']}</b><span class="rb-sub">{p['g']} g{" · Free delivery" if bp.direct(p) else ""}</span>
+{buy}</p>
+<script type="application/ld+json">{ld}</script>
+<script src="/reels.js" defer></script>
+</div>
+"""
+
+
+def reel_row():
+    """The same reels in one row on /recipes/ (nothing until a recipe has a reel)."""
+    items = "\n".join(f"""<li class="reel-card">{reel_link(r, x, ' loading="lazy"')}
+<p class="reel-t">{e(r['name'])}</p>
+<p class="reel-l"><a class="hs-see" href="/recipes/{r['slug']}/">See the recipe</a></p></li>""" for r in RECIPES if (x := reel_of(r)))
+    return f"""
+<div class="yt-more" translate="no"><h2 class="yt-more-h">Watch and cook</h2>
+<ul class="reels">
+{items}
+</ul>
+<script src="/reels.js" defer></script>
+</div>
+""" if items else ""
+
+
 def card_alt(r):
     return f"{r['name']}: the recipe card from 1acrefarms, with ingredients and method"
 
@@ -1037,7 +1095,7 @@ def recipe_page(r, live):
         </div>
 {hero_figure(r, img)}
       </header>
-{video(r)}
+{reel_block(r)}{video(r)}
       <section class="rcp-quick" aria-label="In short">
         <p class="eyebrow">In short</p>
         <p>{e(r['quick'])}</p>
@@ -1142,7 +1200,7 @@ def hub_page(live):
     <section class="rcp-hub">
       <p class="eyebrow">From an Andhra kitchen</p>
       <h1>Andhra recipes with our packs</h1>
-      <p class="pdp-lede">Andhra home cooking with our kaaram, pasupu, bellam and jeedipappu, from Sunday kodi kura to festival paramannam. Each recipe links to the pack it uses.</p>
+      <p class="pdp-lede">Andhra home cooking with our kaaram, pasupu, bellam and jeedipappu, from Sunday kodi kura to festival paramannam. Each recipe links to the pack it uses.</p>{reel_row()}
 {chr(10).join(groups)}
     </section>
   </main>
