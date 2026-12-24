@@ -34,6 +34,7 @@
   /* ---- Buy bar: recipe and history pages, phones only (styles.css hides it above 900px) ---- */
   const text = (el) => (el ? el.textContent.replace(/\s+/g, " ").trim() : "");
   const make = (tag, cls, txt) => { const n = d.createElement(tag); n.className = cls; if (txt) n.textContent = txt; return n; };
+  const priceNow = (box) => box && [...box.querySelectorAll("b")].find((b) => !b.closest("[hidden]"));  // of the dated prices, the one on show today
   const pack = d.querySelector(".pdp-info"), made = d.querySelector(".rcp-made-top"), story = d.querySelector(".hs-pack");
   let href = "", word = "", img = null, name = "", sub = null, watch = [];
 
@@ -48,7 +49,7 @@
     if (src) { img = src.cloneNode(); img.alt = ""; img.removeAttribute("loading"); }
     sub = () => {  // the total (or the one pack's price) that is on show now, then "Free delivery"
       const box = a.querySelector(".s-price") || made.querySelector(".rmt-need .s-price"), n = make("span", "bb-sub");
-      const now = box && [...box.querySelectorAll("b")].find((b) => !b.closest("[hidden]"));
+      const now = priceNow(box);
       if (now) n.append(now.cloneNode(true), " · ");
       n.append(text(made.querySelector(".gd-free")));
       return n;
@@ -58,7 +59,12 @@
     const a = story.querySelector(".hs-buy"), pic = story.querySelector("img");
     href = a.getAttribute("href"); word = text(a); name = text(story.querySelector(".hs-name"));
     img = pic.cloneNode(); img.alt = ""; img.removeAttribute("loading");
-    sub = () => make("span", "bb-sub", text(story.querySelector(".hs-sub")));
+    sub = () => {  // today's price, if there is one, then "Free delivery" (the line's last words)
+      const line = story.querySelector(".hs-sub"), now = priceNow(line.querySelector(".s-price")), n = make("span", "bb-sub");
+      if (now) n.append(now.cloneNode(true), " · ");
+      n.append(text(line).split(" · ").pop());
+      return n;
+    };
     watch = [story, ...d.querySelectorAll(".reels")];
   } else return;
 

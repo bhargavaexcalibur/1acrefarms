@@ -1007,6 +1007,7 @@ html[lang="ur"] .rcp-hero h1, html[lang="ks"] .rcp-hero h1 { line-height: 1.8; }
   .footer-social a { width: 44px; height: 44px; align-items: center; justify-content: center; }
   .yt-watch a, .rcp-pack-links a, .rcp-made .po-name { display: inline-flex; align-items: center; min-height: 44px; }
 }
+@media (max-width: 345px) { .phonebar img { display: none; } }  /* smallest phones: the price line stays whole */
 @media (max-width: 560px) {
   .menu[open] ~ .nav-links { max-height: calc(100vh - 64px); }
   .footer-col:nth-child(2) { display: grid; grid-template-columns: 1fr 1fr; column-gap: 18px; }  /* Shop links in two columns */
