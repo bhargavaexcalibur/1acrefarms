@@ -33,6 +33,7 @@ Run from the repo root:
 
 Recipes and guides (and their hubs) are translated whole, piece by piece: see tools/i18n_pages.py.
 """
+import functools
 import html
 import json
 import os
@@ -220,7 +221,9 @@ UI = {
                          "that is what people say) and 'I want to order.' Short and plain"),
     # Caption under the finished-dish photo on a recipe page (SEO audit R4, 11-12-2026): English in
     # build_recipes.DISH_NOTE; OPTIONAL (shown in English, marked as English, until a language's line passes).
-    "ui.dish_photo": (br.DISH_NOTE, "small caption under a photo of a finished dish on a recipe page: the photo shows "
+    # The menu and footer link to /history/ (24-12-2026); OPTIONAL. The pages behind it are in English.
+    "ui.nav_history": ("History", "menu link: stories of old spice towns and trade (the past), not a browsing or order history; one word"),
+    "ui.dish_photo": (br.DISH_NOTE,"small caption under a photo of a finished dish on a recipe page: the photo shows "
                       "what the dish looks like, it is not a photo of our own cooking (a stock photo). Use the short "
                       "caption this language's newspapers put under such a picture ('representative image'); two or three "
                       "words; no word meaning real, genuine, sample of our product, or our own"),
@@ -422,7 +425,7 @@ OPTIONAL = {"ui.amazon", "ui.incl_tax", "ui.store", "ui.review", "ui.addr_shop",
             "ui.legal_name", "ui.add_to_cart", "ui.buy_now", "ui.free_delivery", "ui.cart", "ui.cart_added",
             "ui.cart_full", "ui.voice_order", "ui.voice_prefill"} | {f"ui.g_{k}" for k in bp.GALLERY_LABELS} | {"ui.also_on", "ui.offer", "ui.label_title", "ui.label_note", "ui.g_front", "ui.offer_sankranti", "ui.prior_30", "ui.sankranti_bar", "ui.sankranti_order_by", "ui.h_skip", "ui.h_bar_off", "ui.h_bar_pct", "ui.h_free", "ui.h_nav_packs",
              "ui.h_nav_places", "ui.h_nav_kitchen", "ui.h_shop", "ui.h_all7", "ui.h_save", "ui.h_offer_price", "ui.h_added",
-             "ui.h_full", "ui.h_aria_buy", "ui.h_aria_add", "ui.h_aria_on", "ui.dish_photo"}  # newer strings: English is shown until translated
+             "ui.h_full", "ui.h_aria_buy", "ui.h_aria_add", "ui.h_aria_on", "ui.dish_photo", "ui.nav_history"}  # newer strings: English is shown until translated
 OPTIONAL |= set(bc.strings_en())  # every checkout page string (co.<key>)
 PAGE_UI = [k for k in UI if not k.startswith("ui.l_") and k not in OPTIONAL] + ["ui.see_pack"]
 HOME_UI = [k for k in UI if k not in OPTIONAL]
@@ -524,9 +527,23 @@ BANNER_JS = """<script>
 </script>"""
 
 
+HISTORY_LINK = '<a href="/history/">History</a>'
+
+
+@functools.lru_cache(maxsize=None)
+def history_link(code):
+    """The "History" link of the menu and footer in this language; English, marked as English, until its word passes."""
+    row, (en, _) = load(code).get("ui.nav_history"), UI["ui.nav_history"]
+    if problem("ui.nav_history", en, row):
+        return f'<a href="/history/" lang="en" dir="ltr">{en}</a>'
+    return f'<a href="/history/">{x(code, row["t"])}</a>'
+
+
 def inject(page, current, alts, cta, same=None):
     """Add the menu, hreflang links and banner script to a built page (idempotent).
     alts: where the menu goes per language; same: the true translations of this page (hreflang)."""
+    if current != "en":
+        page = page.replace(HISTORY_LINK, history_link(current))
     # Take the newline before </head> with the old block: the new block brings its own, so a page
     # re-injected in place (the hand-made English index.html) no longer gains a blank line per build.
     page = re.sub(r"\n  <!-- I18N:HEAD -->.*?<!-- /I18N:HEAD -->(\n(?=</head>))?", "", page, flags=re.S)
