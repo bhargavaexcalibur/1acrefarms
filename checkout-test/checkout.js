@@ -11,7 +11,7 @@ import { CATALOGUE, LIMITS, PACK_GRAMS, priorRupees, quoteCart, unitPaisePerGram
 import { INDIAN_STATES, validateCustomer } from "../checkout-worker/src/validate.js";
 import { gstBreakup } from "../checkout-worker/src/gst.js";
 import { SELLER, TERMS, isFssaiLicence } from "../checkout-worker/src/seller.js";
-import { CART_KEY, cartAdd, cartObject, clampCart, parseProductsParam } from "../checkout-worker/src/cart-link.js";
+import { CART_KEY, cartAddList, cartObject, clampCart, parseProductsParam } from "../checkout-worker/src/cart-link.js";
 import { expectedDelivery } from "../checkout-worker/src/delivery.js";
 
 // ---------------------------------------------------------------------------------------------
@@ -676,9 +676,12 @@ function applyLinkParams() {
   const notes = [];
   for (const [name, atLeastOne] of [["add", false], ["buy", true]]) {
     if (!params.has(name)) continue;
-    const r = cartAdd(cart, params.get(name), { atLeastOne });
+    // one pack, or the packs of a recipe: ?buy=SANN,TURM. A pack we do not sell now is left out; the note names it only
+    // when the link brings nothing else.
+    const r = cartAddList(cart, params.get(name), { atLeastOne });
     if (r.ok) cart = r.cart;
-    else notes.push(h("linkIgnored", { items: esc(String(params.get(name)).slice(0, 12)) }));
+    else notes.push(h("linkIgnored", { items: esc(r.ignored.join(", ")) }));
+    if (r.full) notes.push(h("linkClampedTotal", { max: LIMITS.maxPacksPerOrder }));
     params.delete(name);
   }
   if (params.has("products")) {

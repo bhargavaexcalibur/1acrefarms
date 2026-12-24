@@ -21,6 +21,16 @@
     .nf ul { padding-left: 20px; line-height: 1.9; }
     .nf a { color: var(--green, #45573a); font-weight: 600; }
   </style>
+  <!-- /cook/<recipe>/ typed from a reel: capitals, a missing hyphen, a stray full stop. Known dish: its cart link; else the recipes. -->
+  <script>(function () {
+    var m = location.pathname.match(/^\/cook(?:\/(.*))?$/i), k = function (t) { return t.toLowerCase().replace(/[^a-z]/g, ""); };
+    if (!m) return;
+    var COOK = ["andhra-kodi-kura", "bellam-atukulu", "bellam-pongali", "chepala-pulusu", "chimmili", "gongura-mamsam", "gongura-pachadi", "guddu-pulusu", "gutti-vankaya-kura", "jeedipappu-pakodi", "kaju-upma", "kobbari-undalu", "kodi-vepudu", "nimmakaya-pulihora", "palm-jaggery-coffee", "paramannam", "pasupu-annam", "pasupu-paalu", "ragi-java", "royyala-iguru", "sunnundalu", "tomato-pachadi", "tomato-pappu", "vellulli-kaaram"];
+    var typed = m[1] || "", to = "/recipes/";
+    try { typed = decodeURIComponent(typed); } catch (e) {}
+    COOK.forEach(function (c) { if (k(c) === k(typed)) to = "/cook/" + c + "/"; });
+    if (to !== location.pathname) location.replace(to + location.search);
+  })();</script>
   <!-- GA4 -->
   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MB6JX532"></script>
   <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());</script>

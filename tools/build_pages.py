@@ -397,6 +397,21 @@ def short_price(p):
     return "".join(out)
 
 
+def short_total(packs):
+    """Today's website total for one of each pack, digits only, switched by OFFER_JS like short_price: per offer that has not
+    ended, the sum of each pack's offer price (or its MRP when the offer leaves it out)."""
+    states = {o["id"]: o for p in packs for o, _, _ in offer_states(p)}
+    mrp = sum(p["mrp"] for p in packs)
+    if not states:
+        return f'<span class="s-price" translate="no" dir="ltr"><b>₹{mrp}</b></span>'
+    out = ['<span class="s-price price-states" translate="no" dir="ltr">']
+    for o in states.values():
+        total = sum((o.get("prices") or {}).get(p["code"], p["mrp"]) for p in packs)
+        out.append(f'<span data-offer="{o["id"]}"{when(o["start"], o["end"])}{"" if running(o) else " hidden"}><b>₹{total}</b></span>')
+    out.append(f'<span class="mrp-only"{" hidden" if any(running(o) for o in states.values()) else ""}><b>₹{mrp}</b></span></span>')
+    return "".join(out)
+
+
 # The short delivery and returns terms, shared with the checkout page and the order e-mail: TERMS in
 # checkout-worker/src/seller.js (one 'key: "text",' per line). Its figures = policies.html (checked by the Worker tests,
 # and by main() while CHECKOUT_LIVE).
@@ -998,7 +1013,7 @@ HEADER_AMAZON_ONLY = """  <header class="header" id="top">
   </header><script src="/phone.js" defer></script>"""
 # Phone menu (24-12-2026, Bhargava: "everyone looks at us on phone"): the <details class="menu"> button opens the same
 # .nav-links list that laptops show in a row (styles.css PHONE block), so there is one list and its words are translated
-# once. phone.js closes it on a tap outside and adds the phone Buy bar on pack and recipe pages.
+# once. phone.js closes it on a tap outside and adds the phone Buy bar on recipe and history pages.
 # While CHECKOUT_LIVE every header gets the cart link right after the language menu (build_i18n localises it).
 HEADER = HEADER_AMAZON_ONLY.replace("      <!--LANG-->\n", f"      <!--LANG-->\n      {cart_link()}\n", 1) \
     if CHECKOUT_LIVE else HEADER_AMAZON_ONLY
@@ -2051,26 +2066,24 @@ def video_sitemap(sitemap_xml):
     print(f"wrote video-sitemap.xml: {n} videos on {len(rows)} pages")
 
 
-def phone_js(live):
-    """phone.js: which recipe-page pack link opens which checkout pack, and the approved "Buy now" words (ui.buy_now)."""
-    packs = {p["slug"]: p["code"] for p in live if direct(p)}
-    words = {"en": "Buy now"}
+def phone_js():
+    """phone.js: the approved "in your cart" and "cart full" words (ui.cart_added, ui.cart_full) for the recipe boxes, whose
+    language copies can carry translated text but no translated data- attributes."""
+    words = {"en": [DIRECT_LABELS["cart_added"], DIRECT_LABELS["cart_full"]]}
     for f in sorted((ROOT / "tools" / "i18n").glob("*.json")):
         if f.stem == "source_en":
             continue
-        t = (json.loads(f.read_text(encoding="utf-8")).get("strings") or {}).get("ui.buy_now")
-        t = t.get("t") if isinstance(t, dict) else t
-        if t:
-            words[f.stem] = t
+        t = json.loads(f.read_text(encoding="utf-8")).get("strings") or {}
+        pair = [(x.get("t") if isinstance(x, dict) else x) for x in (t.get("ui.cart_added"), t.get("ui.cart_full"))]
+        if all(pair):
+            words[f.stem] = pair
     js = ROOT / "phone.js"
-    src = js.read_text(encoding="utf-8")
-    for const, val in (("PACK_BY_PATH", packs), ("BUY_WORD", words)):
-        src, n = re.subn(rf"^  const {const} = .*$", lambda _: f"  const {const} = {json.dumps(val, ensure_ascii=False)};",
-                         src, count=1, flags=re.M)
-        if n != 1:
-            sys.exit(f"const {const} line not found in phone.js")
+    src, n = re.subn(r"^  const CART_WORDS = .*$", lambda _: f"  const CART_WORDS = {json.dumps(words, ensure_ascii=False)};",
+                     js.read_text(encoding="utf-8"), count=1, flags=re.M)
+    if n != 1:
+        sys.exit("const CART_WORDS line not found in phone.js")
     js.write_text(src, encoding="utf-8")
-    print(f"phone.js: {len(packs)} packs, Buy now in {len(words)} languages")
+    print(f"phone.js: cart words in {len(words)} languages")
 
 
 def pack_links_block(live):
@@ -2138,7 +2151,7 @@ def main():
         sys.exit("const AMAZON line not found in app.js")
     js.write_text(src, encoding="utf-8")
     print("app.js AMAZON:", ", ".join(amz) or "none")
-    phone_js(live)
+    phone_js()
     print("refreshed PACK-LINKS in index.html:", ", ".join(p["slug"] for p in live))
     build_recipes.build(live)
     build_guides.build(live)

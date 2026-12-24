@@ -94,3 +94,20 @@ export function cartAdd(raw, code, { atLeastOne = false } = {}) {
   else items.push({ code: c, qty: 1 });
   return { ok: true, cart: cartObject(items), added: true };
 }
+
+// ?buy=SANN,TURM (recipe pages and /cook/<recipe>/) or ?buy=TBEL / ?add=TBEL: every code in the list, in link order.
+// -> { ok, cart, ignored: [codes], full }: ok = false when no code in the link can be ordered here. A code that is not sold
+// here is left out (ignored); full = the order limit left no room for at least one pack the link asked for.
+export function cartAddList(raw, list, { atLeastOne = false } = {}) {
+  const codes = [...new Set(String(list ?? "").slice(0, MAX_LEN).replace(/%2C/gi, ",").split(",")
+    .map((c) => c.trim().toUpperCase()).filter(Boolean))].slice(0, MAX_ENTRIES);
+  const out = { ok: false, cart: cartObject(clampCart(raw).items), ignored: [], full: false };
+  for (const code of codes) {
+    const r = cartAdd(out.cart, code, { atLeastOne });
+    if (!r.ok) { out.ignored.push(code.slice(0, 12)); continue; }
+    out.ok = true;
+    out.cart = r.cart;
+    if (!out.cart[code]) out.full = true;
+  }
+  return out;
+}

@@ -57,7 +57,7 @@ test("empty, missing or hostile input", () => {
 });
 
 // The site-wide cart (product pages, home cards, /checkout/): clampCart / cartAdd keep it inside the Worker's rules.
-import { CART_KEY, cartAdd, cartCount, clampCart } from "../src/cart-link.js";
+import { CART_KEY, cartAdd, cartAddList, cartCount, clampCart } from "../src/cart-link.js";
 
 test("stored cart: only sellable packs, whole quantities, per-pack and per-order limits", () => {
   assert.equal(CART_KEY, "oneacre_cart_v1");
@@ -82,4 +82,31 @@ test("Add to cart / Buy now: one more, or at least one; never past the limits; h
   for (const code of ["XXXX", "", null]) assert.deepEqual(cartAdd({ TURM: 1 }, code), { ok: false }, String(code));
   assert.deepEqual(cartAdd({ XXXX: 3, TURM: 1 }, "KPAS").cart, { TURM: 1, KPAS: 1 }, "an unknown pack left in storage is dropped");
   for (const code of ["SANN", "TEJA", "CASH"]) assert.deepEqual(cartAdd({}, code), { ok: true, cart: { [code]: 1 }, added: true }, code);
+});
+
+// ?buy=SANN,TURM: the packs of one recipe (recipe pages and /cook/<recipe>/).
+test("cartAddList: at least one of each pack, in link order, and never doubled by opening the link again", () => {
+  const once = cartAddList({}, "SANN,TURM", { atLeastOne: true });
+  assert.deepEqual(once, { ok: true, cart: { SANN: 1, TURM: 1 }, ignored: [], full: false });
+  assert.deepEqual(cartAddList(once.cart, "SANN,TURM", { atLeastOne: true }), once);
+});
+test("cartAddList: keeps what is already in the cart", () => {
+  const r = cartAddList({ TBEL: 3, TURM: 2 }, "sann, turm", { atLeastOne: true });
+  assert.deepEqual(r.cart, { TBEL: 3, TURM: 2, SANN: 1 });
+});
+test("cartAddList: a pack we do not sell is left out, the rest go in; %2C works; a repeated code counts once", () => {
+  assert.deepEqual(cartAddList({}, "SANN%2CTAMA%2CTURM%2CSANN", { atLeastOne: true }),
+    { ok: true, cart: { SANN: 1, TURM: 1 }, ignored: ["TAMA"], full: false });
+  assert.deepEqual(cartAddList({ TURM: 1 }, "TAMA", { atLeastOne: true }), { ok: false, cart: { TURM: 1 }, ignored: ["TAMA"], full: false });
+  assert.equal(cartAddList({}, "").ok, false);
+  assert.equal(cartAddList({}, null).ok, false);
+});
+test("cartAddList: says when the order limit left a pack out", () => {
+  const r = cartAddList({ TBEL: 10, CASH: 1 }, "SANN,TURM", { atLeastOne: true });
+  assert.deepEqual(r.cart, { TBEL: 10, CASH: 1, SANN: 1 });
+  assert.equal(r.full, true);
+  assert.equal(cartAddList({ TBEL: 10, CASH: 2 }, "TBEL", { atLeastOne: true }).full, false);
+});
+test("cartAddList: ?add= of one pack still adds one more", () => {
+  assert.deepEqual(cartAddList({ TURM: 1 }, "TURM").cart, { TURM: 2 });
 });

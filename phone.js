@@ -1,11 +1,10 @@
 /* Phone menu and phone Buy bar (24-12-2026). Loaded by the shared header (tools/build_pages.py HEADER) and the home page
    (tools/build_home.py). The menu opens and closes without this file; it only adds "tap outside closes". The Buy bar
-   reuses the page's own Buy now link and price, so it never holds a price or a word of its own except BUY_WORD, the
-   approved ui.buy_now translations, which tools/build_pages.py phone_js() writes together with PACK_BY_PATH. */
+   reuses the page's own Buy now link and price, so it never holds a price or a word of its own. CART_WORDS = the approved
+   ui.cart_added / ui.cart_full translations, written by tools/build_pages.py phone_js(). */
 (function () {
   "use strict";
-  const PACK_BY_PATH = {"turmeric-powder": "TURM", "hill-turmeric-powder": "KPAS", "sannam-chilli-powder": "SANN", "teja-chilli-powder": "TEJA", "cane-jaggery": "CBEL", "palm-jaggery": "TBEL", "cashew-kernels": "CASH"};
-  const BUY_WORD = {"en": "Buy now", "as": "এতিয়াই কিনক", "bn": "এখনই কিনুন", "brx": "दानो बाय", "doi": "हुनै खरीदो", "gu": "હમણાં ખરીદો", "hi": "अभी खरीदें", "kn": "ಈಗಲೇ ಖರೀದಿಸಿ", "kok": "आतां विकतें घेयात", "ks": "وۄنۍ خرید کٔرِو", "mai": "एखने कीनू", "ml": "ഇപ്പോൾ വാങ്ങൂ", "mni": "ꯍꯧꯖꯤꯛ ꯂꯩꯕꯤꯌꯨ", "mr": "आत्ता खरेदी करा", "ne": "अहिले किन्नुहोस्", "or": "ଏବେ କିଣନ୍ତୁ", "pa": "ਹੁਣੇ ਖਰੀਦੋ", "sa": "इदानीं क्रीणातु", "sat": "ᱱᱤᱛᱚᱜ ᱠᱤᱨᱤᱧ ᱢᱮ", "sd": "هاڻي خريد ڪريو", "ta": "இப்போதே வாங்கு", "te": "ఇప్పుడే కొనండి", "ur": "ابھی خریدیں"};
+  const CART_WORDS = {"en": ["Added to your cart", "Your cart already has the most we can send in one order"], "as": ["কাৰ্টত যোগ কৰা হ’ল", "এটা অৰ্ডাৰত যিমান পেকেট পঠিয়াব পাৰি, আপোনাৰ কাৰ্টত সিমান আছেই"], "bn": ["কার্টে যোগ হয়েছে", "একটি অর্ডারে যত প্যাক পাঠানো যায়, আপনার কার্টে ততগুলি আছে"], "brx": ["नोंनि कार्टआव दाजाबबाय", "अर्डार मोनसेयाव जोंनि फाथायनो हानाय बांसिन पेक नोंनि कार्टआव दङोसै"], "doi": ["तुंदे कार्ट च पाई दित्ता", "इक आर्डर च जिन्ने पैक भेजी सकने आं, उन्ने तुंदे कार्ट च पैह्लें गै न"], "gu": ["કાર્ટમાં ઉમેરાયું", "એક ઓર્ડરમાં અમે મોકલી શકીએ તેટલા પેક તમારી કાર્ટમાં પહેલેથી છે"], "hi": ["कार्ट में डाल दिया", "एक ऑर्डर में जितने पैक भेज सकते हैं, उतने आपके कार्ट में पहले से हैं"], "kn": ["ನಿಮ್ಮ ಕಾರ್ಟ್‌ಗೆ ಸೇರಿಸಲಾಗಿದೆ", "ಒಂದು ಆರ್ಡರ್‌ನಲ್ಲಿ ಕಳುಹಿಸಬಹುದಾದಷ್ಟು ಪ್ಯಾಕ್‌ಗಳು ಈಗಾಗಲೇ ನಿಮ್ಮ ಕಾರ್ಟ್‌ನಲ್ಲಿವೆ"], "kok": ["कार्टांत घालें", "एका ऑर्डरींत आमी धाडूंक शकतात तितले पॅक तुमच्या कार्टांत आदींच आसात"], "ks": ["تُہٕنٛدِس کارٹس منٛز آو تراونہٕ", "تُہٕنٛدِس کارٹس منٛز چھُ گۄڈے اکِس آرڈرس ہُند زیادٕ کھۄتہٕ زیادٕ سامان"], "mai": ["अहाँक कार्टमे राखि देल गेल", "एक ऑर्डरमे जतेक पठा सकैत छी, ततेक अहाँक कार्टमे पहिनहिसँ अछि"], "ml": ["നിങ്ങളുടെ കാർട്ടിൽ ചേർത്തു", "ഒരു ഓർഡറിൽ അയയ്ക്കാവുന്ന പരമാവധി എണ്ണം ഇതിനകം നിങ്ങളുടെ കാർട്ടിലുണ്ട്"], "mni": ["ꯅꯍꯥꯛꯀꯤ ꯀꯥꯔꯠꯇꯥ ꯍꯥꯞꯂꯦ", "ꯑꯣꯔꯗꯔ ꯑꯃꯗꯥ ꯊꯥꯕꯥ ꯉꯝꯕꯥ ꯈ꯭ꯕꯥꯏꯗꯒꯤ ꯌꯥꯝꯕꯥ ꯃꯁꯤꯡ ꯑꯗꯨ ꯅꯍꯥꯛꯀꯤ ꯀꯥꯔꯠꯇꯥ ꯍꯥꯟꯅꯅ ꯂꯩꯔꯦ"], "mr": ["कार्टमध्ये टाकले", "एका ऑर्डरमध्ये जितके पाठवता येतात तितके पॅक तुमच्या कार्टमध्ये आधीच आहेत"], "ne": ["तपाईंको कार्टमा थपियो", "एउटा अर्डरमा पठाउन सकिने जति प्याक तपाईंको कार्टमा भइसक्यो"], "or": ["କାର୍ଟରେ ଯୋଡ଼ାଗଲା", "ଗୋଟିଏ ଅର୍ଡରରେ ଯେତେ ପ୍ୟାକେଟ ପଠାଯାଇପାରିବ, ଆପଣଙ୍କ କାର୍ଟରେ ସେତିକି ଅଛି"], "pa": ["ਤੁਹਾਡੇ ਕਾਰਟ ਵਿੱਚ ਪਾ ਦਿੱਤਾ", "ਤੁਹਾਡੇ ਕਾਰਟ ਵਿੱਚ ਪਹਿਲਾਂ ਹੀ ਓਨੇ ਪੈਕ ਹਨ ਜਿੰਨੇ ਅਸੀਂ ਇੱਕ ਆਰਡਰ ਵਿੱਚ ਭੇਜ ਸਕਦੇ ਹਾਂ"], "sa": ["भवतः क्रयपेटिकायां योजितम्", "एकस्मिन् क्रयादेशे यावत् प्रेषयितुं शक्यते तावत् भवतः क्रयपेटिकायां पूर्वमेव अस्ति"], "sat": ["ᱟᱢᱟᱜ ᱠᱟᱨᱴ ᱨᱮ ᱥᱮᱞᱮᱫ ᱮᱱᱟ", "ᱢᱤᱫ ᱚᱨᱰᱟᱨ ᱨᱮ ᱡᱟᱦᱟᱸᱱ ᱟᱹᱰᱤ ᱵᱟᱹᱲᱛᱤ ᱞᱮ ᱠᱩᱞ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ, ᱚᱱᱟ ᱟᱢᱟᱜ ᱠᱟᱨᱴ ᱨᱮ ᱢᱮᱱᱟᱜ ᱜᱮᱭᱟ"], "sd": ["توهان جي ڪارٽ ۾ شامل ٿي ويو", "توهان جي ڪارٽ ۾ اڳ ئي هڪ آرڊر جي وڌ ۾ وڌ مقدار آهي"], "ta": ["உங்கள் கார்ட்டில் சேர்க்கப்பட்டது", "ஒரு ஆர்டரில் அனுப்பக்கூடிய அதிகபட்ச அளவு ஏற்கனவே உங்கள் கார்ட்டில் உள்ளது"], "te": ["మీ కార్ట్‌లో చేర్చాం", "ఒక ఆర్డర్‌లో పంపగలిగినన్ని ప్యాక్‌లు ఇప్పటికే మీ కార్ట్‌లో ఉన్నాయి"], "ur": ["آپ کے کارٹ میں شامل ہو گیا", "آپ کے کارٹ میں پہلے ہی ایک آرڈر کی زیادہ سے زیادہ مقدار ہے"]};
   const d = document, menu = d.querySelector("details.menu"), lang = d.querySelector("details.lang-menu");
 
   if (menu) {
@@ -28,6 +27,10 @@
     a.setAttribute("href", a.getAttribute("href").replace("/checkout/?", "/checkout/?lang=" + own + "&"));
   });
 
+  // recipe boxes: what "Add to cart" says after a tap, in the page's language (checkout/cart.js shows it)
+  const cw = CART_WORDS[own] || CART_WORDS.en;
+  if (cw) d.querySelectorAll("a[data-cart-add]:not([data-added])").forEach((a) => { a.dataset.added = cw[0]; a.dataset.full = cw[1]; });
+
   /* ---- Buy bar: recipe and history pages, phones only (styles.css hides it above 900px) ---- */
   const text = (el) => (el ? el.textContent.replace(/\s+/g, " ").trim() : "");
   const make = (tag, cls, txt) => { const n = d.createElement(tag); n.className = cls; if (txt) n.textContent = txt; return n; };
@@ -37,16 +40,19 @@
   if (pack) {
     return;  // pack pages carry their own bar with price, Buy now and Amazon (tools/build_pages.py buy_bar)
   } else if (made) {
-    const go = made.querySelector(".rmt-go, .po-name"), path = go ? new URL(go.href).pathname.split("/").filter(Boolean).pop() : "";
-    const code = PACK_BY_PATH[path];
-    const lg = (d.documentElement.lang || "en").replace(/^en-.*/, "en");
-    word = BUY_WORD[lg] || BUY_WORD.en;
-    if (!code || !word) return;
-    href = "/checkout/?" + (lg !== "en" ? "lang=" + lg + "&" : "") + "buy=" + code;
-    name = text(made.querySelector(".po-name"));
-    const src = made.querySelector(".rmt-img img");
+    const a = made.querySelector(".rmt-buy");
+    if (!a) return;
+    href = a.getAttribute("href"); word = text(a.querySelector(".rmt-word") || a);
+    name = [...made.querySelectorAll(".rmt-need .po-name")].map(text).join(" + ");
+    const src = made.querySelector(".rmt-need img");
     if (src) { img = src.cloneNode(); img.alt = ""; img.removeAttribute("loading"); }
-    sub = () => make("span", "bb-sub", [text(made.querySelector(".rmt-g")), text(made.querySelector(".rmt-free"))].filter(Boolean).join(" · "));
+    sub = () => {  // the total (or the one pack's price) that is on show now, then "Free delivery"
+      const box = a.querySelector(".s-price") || made.querySelector(".rmt-need .s-price"), n = make("span", "bb-sub");
+      const now = box && [...box.querySelectorAll("b")].find((b) => !b.closest("[hidden]"));
+      if (now) n.append(now.cloneNode(true), " · ");
+      n.append(text(made.querySelector(".gd-free")));
+      return n;
+    };
     watch = [made];
   } else if (story) {
     const a = story.querySelector(".hs-buy"), pic = story.querySelector("img");

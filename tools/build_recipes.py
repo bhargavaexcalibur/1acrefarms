@@ -889,32 +889,112 @@ def made_with(r):
         </div>"""
 
 
+COOK = {k: v for k, v in json.loads((ROOT / "tools" / "recipe_packs.json").read_text(encoding="utf-8")).items() if k[0] != "_"}
+PACK_BY_CODE = {p["code"]: p for p in bp.PACKS}
+
+
+def cook_packs(r):
+    """(needs, optional): the packs on sale today that this dish uses, from tools/recipe_packs.json, the ONE list for the box
+    on the page and the short cart link /cook/<recipe>/. A pack that is not on sale is left out; a "later" word (tamarind)
+    joins on the first build after a pack with that word in its address goes on sale."""
+    x = COOK[r["slug"]]
+
+    def pick(codes, words):
+        packs = [PACK_BY_CODE[c] for c in codes] + [p for w in words for p in bp.PACKS if w in p["slug"].split("-")]
+        return [p for p in packs if bp.direct(p) and bp.shows_price(p)]
+    needs = pick(x["needs"], x.get("later_needs", []))
+    return needs, [p for p in pick(x["optional"], x.get("later_optional", [])) if p not in needs]
+
+
+def cook_href(packs, lang=None):
+    return bp.checkout_href(lang, buy=",".join(p["code"] for p in packs))
+
+
 def made_top(r):
-    """Above-the-fold "Made with" line for the recipe's main pack (SEO audit R3, 11-12-2026): today the pack box sits
-    after the ingredients, 3-4 screens down on a phone. Built ONLY from pieces the language files already translate
-    ("Made with", the pack name, its Telugu/Sanskrit/local-name line, the image alt, "Free delivery", "See the pack"),
-    with nothing but whitespace between the elements, so i18n_pages cuts each element as its own existing piece and the
-    22 language copies need no new string; the separators come from CSS. 24-12-2026 (Bhargava's yes): today's price in
-    digits (bp.short_price, not translated) and Buy now ("Buy now" is a piece of the home page, translated everywhere),
-    because the first price and buy link on a recipe page were 3-4 phone screens down."""
-    p = PACK_BY_SLUG[r["packs"][0]]
-    price = f'\n            {bp.short_price(p)}' if bp.shows_price(p) and bp.direct(p) else ""
-    free = '\n            <span class="rmt-free">Free delivery</span>' if bp.direct(p) else ""
+    """Near the recipe's name: EVERY pack the dish needs, one row each, and one button that takes them all to the checkout
+    (24-12-2026, Bhargava: "for each recipe have users buy multiple items"). One pack: its row carries Buy now. Several: each
+    row has "Add to cart" and the button under them has Buy now + today's total. Optional packs follow with their own
+    "Add to cart", outside the button's total. Built ONLY from pieces the language files already translate, with whitespace between the elements, so the 22
+    language copies need no new string; phone.js gives "Add to cart" its after-tap words in each language."""
+    needs, optional = cook_packs(r)
+    if not needs:
+        return ""
+
+    def row(p, cls, button):
+        return f"""            <p class="gd-line {cls}">
+              <a class="gd-img" href="/{p['slug']}/"><img src="/assets/packs/{p['pack']}" alt="{p['name']} {p['g']} g pack" width="800" height="1122" decoding="async" /></a>
+              <a class="po-name" href="/{p['slug']}/">{p['name']}</a>
+              <span class="gd-g"><span>{p['g']} g</span> {bp.short_price(p)}</span>
+              {button}
+            </p>"""
+
+    def add(p):
+        return (f'<a class="btn btn-wa gd-buy" href="{bp.checkout_href(add=p["code"])}" rel="nofollow" '
+                f'data-cart-add="{p["code"]}">Add to cart</a>')
+    if len(needs) == 1:
+        rows = [row(needs[0], "rmt-need", f'<a class="btn btn-primary gd-buy rmt-buy" href="{cook_href(needs)}" rel="nofollow">Buy now</a>')]
+    else:
+        rows = [row(p, "rmt-need", add(p)) for p in needs]
+        rows.append(f"""            <p class="rmt-all">
+              <a class="btn btn-primary rmt-buy" href="{cook_href(needs)}" rel="nofollow"><span class="rmt-word">Buy now</span> {bp.short_total(needs)}</a>
+            </p>""")
+    rows += [row(p, "rmt-opt", add(p)) for p in optional]
     return f"""
-          <p class="rcp-made-top">
-            <a class="rmt-img" href="/{p['slug']}/"><img src="/assets/packs/{p['pack']}" alt="{p['name']} {p['g']} g pack" width="800" height="1122" decoding="async" /></a>
-            <span class="eyebrow">Made with</span>
-            <a class="po-name" href="/{p['slug']}/">{p['name']}</a>
-            <a class="po-te" href="/{p['slug']}/"><span lang="te">{p['te']}</span> · <span lang="sa">{p['sa']}</span> · {p['local']}</a>
-            <span class="rmt-g">{p['g']} g</span>{price}{free}
-            <a class="rmt-go" href="/{p['slug']}/">See the pack</a>{buy_now(p, "btn btn-primary rmt-buy")}
-          </p>"""
+          <div class="gd-top rcp-made-top">
+            <p class="eyebrow">Made with</p>
+            <p class="gd-free">Free delivery</p>
+{chr(10).join(rows)}
+          </div>"""
 
 
 def offer_js(r):
-    """The script that switches made_top's dated price; after <main>, because i18n_pages cannot read a script inside it."""
-    p = PACK_BY_SLUG[r["packs"][0]]
-    return bp.OFFER_JS if bp.shows_price(p) and bp.direct(p) and bp.offer_states(p) else ""
+    """The script that switches made_top's dated prices; after <main>, because i18n_pages cannot read a script inside it."""
+    needs, optional = cook_packs(r)
+    return bp.OFFER_JS if any(bp.offer_states(p) for p in needs + optional) else ""
+
+
+def cook_links():
+    """/cook/<recipe>/: the short address people read off a reel and type (24-12-2026, Bhargava: "a single cart link for all
+    those products"). It adds at least one of each pack the dish needs to the cart and opens the checkout, where the buyer
+    sees every pack and the total. Printed on reels: never rename or remove one. The utm_ words stay on the address; cook=
+    tells Analytics which dish. Not indexed and not in the sitemap. 404.html sends a mistyped one to the recipes."""
+    out = ROOT / "cook"
+    pages = {}
+    for r in RECIPES:
+        needs, _ = cook_packs(r)
+        to = f"{bp.CHECKOUT_PATH}?buy={','.join(p['code'] for p in needs)}&cook={r['slug']}" if needs else f"/recipes/{r['slug']}/"
+        pages[r["slug"]] = (to, r["name"])
+    pages[""] = ("/recipes/", "Recipes")
+    for slug, (to, name) in pages.items():
+        f = out / slug / "index.html"
+        f.parent.mkdir(parents=True, exist_ok=True)
+        href = to.replace("&", "&amp;")
+        f.write_text(f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, follow" />
+  <title>{e(name)} · 1acrefarms</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />
+  <script>(function () {{ var to = {json.dumps(to)}, q = location.search.slice(1); location.replace(to + (q ? (to.indexOf("?") > 0 ? "&" : "?") + q : "")); }})();</script>
+  <noscript><meta http-equiv="refresh" content="0; url={href}" /></noscript>
+</head>
+<body>
+  <p style="font: 18px/1.5 sans-serif; padding: 24px"><a href="{href}">{e(name)}: open the cart</a></p>
+</body>
+</html>
+""", encoding="utf-8")
+    for f in out.glob("*/index.html"):
+        if f.parent.name not in pages:
+            sys.exit(f"cook/{f.parent.name}/ has no recipe: this address may be printed on a reel, keep it (tools/recipe_packs.json)")
+    nf = ROOT / "404.html"
+    body, n = re.subn(r"var COOK = \[.*?\];", lambda _: f"var COOK = {json.dumps(sorted(x for x in pages if x))};",
+                      nf.read_text(encoding="utf-8"), count=1)
+    if n != 1:
+        sys.exit("404.html: the line 'var COOK = [...];' is missing")
+    nf.write_text(body, encoding="utf-8")
+    print(f"wrote cook/: {len(pages) - 1} short cart links")
 
 
 def related(r, n=6):
@@ -1246,6 +1326,8 @@ def sitemap_rows():
 def build(live):
     check_against_social()
     live_slugs = {p["slug"] for p in live}
+    if sorted(COOK) != sorted(r["slug"] for r in RECIPES):
+        sys.exit(f"tools/recipe_packs.json and the recipes differ: {sorted(set(COOK) ^ {r['slug'] for r in RECIPES})}")
     for r in RECIPES:
         check_recipe(r)
         missing = [s for s in r["packs"] + r.get("also", []) if s not in live_slugs]
@@ -1262,6 +1344,7 @@ def build(live):
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(body, encoding="utf-8")
         print("wrote", path.relative_to(ROOT))
+    cook_links()
     bp.save_lastmod()  # keeps new recipes' datePublished
 
 
