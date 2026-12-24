@@ -84,7 +84,7 @@ def reel(part, i, n, first):
     label = f"Part {i} of {n}"
     load = 'fetchpriority="high"' if first else 'loading="lazy"'
     return f"""        <li class="reel-card">
-          <a class="reel" href="https://www.youtube.com/shorts/{vid}" data-yt="{vid}" data-title="{e(title)}" target="_blank" rel="noopener">
+          <a class="hr-reel" href="https://www.youtube.com/shorts/{vid}" data-yt="{vid}" data-title="{e(title)}" target="_blank" rel="noopener">
             <img src="/assets/history/{name}.webp" alt="Reel: {e(title)}" width="540" height="960" {load} decoding="async" />
             <span class="reel-play" aria-hidden="true"></span>
           </a>

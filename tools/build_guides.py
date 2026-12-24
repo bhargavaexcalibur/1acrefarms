@@ -1345,7 +1345,7 @@ def packs_top(g):
         p = PACK_BY_SLUG[slug]
         if not bp.direct(p):
             continue
-        rows.append(f"""            <p class="gd-row">
+        rows.append(f"""            <p class="gd-line">
               <a class="gd-img" href="/{p['slug']}/"><img src="/assets/packs/{p['pack']}" alt="{p['name']} {p['g']} g pack" width="800" height="1122" decoding="async" /></a>
               <a class="po-name" href="/{p['slug']}/">{p['name']}</a>
               <span class="gd-g">{p['g']} g</span>

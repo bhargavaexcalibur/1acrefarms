@@ -970,7 +970,7 @@ def reel_of(r):
 
 
 def reel_link(r, x, lazy=""):
-    return (f'<a class="reel" href="{x["url"]}" data-yt="{x["id"]}" data-title="{e(x["title"])}" target="_blank" rel="noopener">'
+    return (f'<a class="hr-reel" href="{x["url"]}" data-yt="{x["id"]}" data-title="{e(x["title"])}" target="_blank" rel="noopener">'
             f'<img src="{x["cover"]}" alt="Reel: {e(x["title"])}" width="540" height="960"{lazy} decoding="async" />'
             f'<span class="reel-play" aria-hidden="true"></span></a>')
 

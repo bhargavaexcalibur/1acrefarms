@@ -66,7 +66,7 @@
     watch = [story, ...d.querySelectorAll(".reels")];
   } else return;
 
-  const bar = make("div", "buybar"), info = make("div", "bb-info"), btn = make("a", "bb-buy", word);
+  const bar = make("div", "phonebar"), info = make("div", "bb-info"), btn = make("a", "bb-buy", word);
   btn.href = href; btn.rel = "nofollow"; btn.setAttribute("aria-label", word + ": " + name);
   info.append(make("span", "bb-name", name), sub());
   if (img) bar.append(img);
@@ -80,7 +80,7 @@
     if (on === !bar.hidden) return;
     if (on) info.lastChild.replaceWith(sub());
     bar.hidden = !on;
-    d.documentElement.classList.toggle("has-buybar", on);
+    d.documentElement.classList.toggle("has-phonebar", on);
   };
   if (!("IntersectionObserver" in window)) return;
   const io = new IntersectionObserver((rows) => {

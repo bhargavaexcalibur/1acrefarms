@@ -11,12 +11,12 @@
     on = null;
   };
   document.addEventListener("click", (e) => {
-    const a = e.target.closest && e.target.closest("a.reel[data-yt]");
+    const a = e.target.closest && e.target.closest("a.hr-reel[data-yt]");
     if (!a || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     e.preventDefault();
     close(false);
     const box = document.createElement("span"), f = document.createElement("iframe"), x = document.createElement("button");
-    box.className = "reel reel-on";
+    box.className = "hr-reel reel-on";
     f.src = "https://www.youtube-nocookie.com/embed/" + a.dataset.yt + "?autoplay=1&playsinline=1&rel=0";
     f.title = a.dataset.title || "Reel";
     f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
