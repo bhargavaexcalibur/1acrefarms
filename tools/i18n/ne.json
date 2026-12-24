@@ -12205,6 +12205,71 @@
    "src": "Add to cart",
    "t": "कार्टमा थप्नुहोस्",
    "back": "Add to cart"
+  },
+  "co.mapOpen": {
+   "src": "Use my location",
+   "t": "मेरो लोकेसन प्रयोग गर्नुहोस्",
+   "back": "Use my location"
+  },
+  "co.mapClose": {
+   "src": "Close the map",
+   "t": "नक्सा बन्द गर्नुहोस्",
+   "back": "Close the map"
+  },
+  "co.mapFinding": {
+   "src": "Finding your address…",
+   "t": "तपाईंको ठेगाना खोज्दै छौँ…",
+   "back": "We are looking for your address…"
+  },
+  "co.mapHint": {
+   "src": "Move the map until the pin is on your door.",
+   "t": "पिन तपाईंको ढोकामा नआउन्जेल नक्सा सार्नुहोस्।",
+   "back": "Move the map until the pin comes to your door."
+  },
+  "co.mapHouse": {
+   "src": "House or flat no., floor, landmark",
+   "t": "घर वा फ्ल्याट नं., तला, नजिकको चिनिने ठाउँ",
+   "back": "House or flat no., floor, nearby recognisable place"
+  },
+  "co.mapHouseMissing": {
+   "src": "Please add your house or flat number.",
+   "t": "कृपया आफ्नो घर वा फ्ल्याट नम्बर लेख्नुहोस्।",
+   "back": "Please write your house or flat number."
+  },
+  "co.mapUse": {
+   "src": "Use this address",
+   "t": "यो ठेगाना प्रयोग गर्नुहोस्",
+   "back": "Use this address"
+  },
+  "co.mapDenied": {
+   "src": "We could not get your location. Please type your address below.",
+   "t": "तपाईंको लोकेसन पाइएन। कृपया आफ्नो ठेगाना तल लेख्नुहोस्।",
+   "back": "Your location was not found. Please write your address below."
+  },
+  "co.mapFailed": {
+   "src": "The map is not available now. Please type your address below.",
+   "t": "नक्सा अहिले उपलब्ध छैन। कृपया आफ्नो ठेगाना तल लेख्नुहोस्।",
+   "back": "The map is not available right now. Please write your address below."
+  },
+  "co.mapNone": {
+   "src": "No address found here. Please move the map a little.",
+   "t": "यहाँ कुनै ठेगाना भेटिएन। कृपया नक्सा अलिकति सार्नुहोस्।",
+   "back": "No address was found here. Please move the map a little."
+  },
+  "co.mapOutside": {
+   "src": "We deliver only in India. Please move the map to your address.",
+   "t": "हामी भारतमा मात्र डेलिभरी गर्छौँ। कृपया नक्सा आफ्नो ठेगानामा सार्नुहोस्।",
+   "back": "We deliver only in India. Please move the map to your address."
+  },
+  "co.mapPrivacy": {
+   "src": "Google Maps shows this map and finds the address. We keep only the address you confirm.",
+   "t": "यो नक्सा देखाउने र ठेगाना खोज्ने काम Google Maps ले गर्छ। तपाईंले पुष्टि गरेको ठेगाना मात्र हामी राख्छौँ।",
+   "back": "Showing this map and searching for the address is done by Google Maps. We keep only the address you have confirmed."
+  },
+  "ui.nav_history": {
+   "src": "History",
+   "t": "इतिहास",
+   "back": "History"
   }
  }
 }

@@ -12205,6 +12205,71 @@
    "src": "Add to cart",
    "t": "کارٹس منٛز تراوِو",
    "back": "Put in cart"
+  },
+  "co.mapOpen": {
+   "src": "Use my location",
+   "t": "میٛٲنۍ لوکیشن اِستعمال کٔرِو",
+   "back": "Use my location"
+  },
+  "co.mapClose": {
+   "src": "Close the map",
+   "t": "نقشہٕ بَنٛد کٔرِو",
+   "back": "Close the map"
+  },
+  "co.mapFinding": {
+   "src": "Finding your address…",
+   "t": "تُہُنٛد پتہٕ چھِ ژھانٛڈان…",
+   "back": "Looking for your address…"
+  },
+  "co.mapHint": {
+   "src": "Move the map until the pin is on your door.",
+   "t": "نقشہٕ ڈٲلِو توت تام یوت تام پِن تُہٕنٛدِس دروازس پیٚٹھ یِیہِ۔",
+   "back": "Move the map until the pin comes onto your door."
+  },
+  "co.mapHouse": {
+   "src": "House or flat no., floor, landmark",
+   "t": "مکان یا فلیٹ نمبر، پور، لینڈمارک",
+   "back": "House or flat number, floor, landmark"
+  },
+  "co.mapHouseMissing": {
+   "src": "Please add your house or flat number.",
+   "t": "مہربٲنی کٔرِتھ لیٚکھِو پنُن مکان یا فلیٹ نمبر۔",
+   "back": "Please write your house or flat number."
+  },
+  "co.mapUse": {
+   "src": "Use this address",
+   "t": "یہِ پتہٕ اِستعمال کٔرِو",
+   "back": "Use this address"
+  },
+  "co.mapDenied": {
+   "src": "We could not get your location. Please type your address below.",
+   "t": "تُہٕنٛز لوکیشن میٖج نہٕ۔ مہربٲنی کٔرِتھ لیٚکھِو پنُن پتہٕ بۄنہٕ کنہِ۔",
+   "back": "Your location was not found. Please write your address below."
+  },
+  "co.mapFailed": {
+   "src": "The map is not available now. Please type your address below.",
+   "t": "نقشہٕ چھُ نہٕ وُنکیٚن دستیاب۔ مہربٲنی کٔرِتھ لیٚکھِو پنُن پتہٕ بۄنہٕ کنہِ۔",
+   "back": "The map is not available right now. Please write your address below."
+  },
+  "co.mapNone": {
+   "src": "No address found here. Please move the map a little.",
+   "t": "یتہِ میوٗل نہٕ کانٛہہ پتہٕ۔ مہربٲنی کٔرِتھ ڈٲلِو نقشہٕ رَژھا۔",
+   "back": "No address was found here. Please move the map a little."
+  },
+  "co.mapOutside": {
+   "src": "We deliver only in India. Please move the map to your address.",
+   "t": "أسۍ چھِ صِرِف ہِندوستانس منٛز ڈیلیوری کران۔ مہربٲنی کٔرِتھ نِیِو نقشہٕ پنٕنِس پتَس پیٚٹھ۔",
+   "back": "We deliver only in India. Please take the map to your address."
+  },
+  "co.mapPrivacy": {
+   "src": "Google Maps shows this map and finds the address. We keep only the address you confirm.",
+   "t": "یہِ نقشہٕ چھُ Google Maps ہاوان تہٕ پتہٕ تہِ چھُ سُے ژھانٛڈان۔ أسۍ چھِ صِرِف سُے پتہٕ تھاوان یُس توٚہۍ تصدیٖق کٔرِو۔",
+   "back": "Google Maps shows this map and it also looks for the address. We keep only the address that you confirm."
+  },
+  "ui.nav_history": {
+   "src": "History",
+   "t": "تٲریٖخ",
+   "back": "History"
   }
  }
 }

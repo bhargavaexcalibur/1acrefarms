@@ -12205,6 +12205,71 @@
    "src": "Add to cart",
    "t": "কাৰ্টত যোগ কৰক",
    "back": "Add to cart"
+  },
+  "co.mapOpen": {
+   "src": "Use my location",
+   "t": "মোৰ লোকেচন ব্যৱহাৰ কৰক",
+   "back": "Use my location"
+  },
+  "co.mapClose": {
+   "src": "Close the map",
+   "t": "মেপ বন্ধ কৰক",
+   "back": "Close the map"
+  },
+  "co.mapFinding": {
+   "src": "Finding your address…",
+   "t": "আপোনাৰ ঠিকনা বিচাৰি আছোঁ…",
+   "back": "Looking for your address…"
+  },
+  "co.mapHint": {
+   "src": "Move the map until the pin is on your door.",
+   "t": "পিনটো আপোনাৰ দুৱাৰৰ ওপৰলৈ নহালৈকে মেপখন লৰাওক।",
+   "back": "Move the map until the pin comes over your door."
+  },
+  "co.mapHouse": {
+   "src": "House or flat no., floor, landmark",
+   "t": "ঘৰ বা ফ্লেট নং, মহলা, চিনাকি ঠাই",
+   "back": "House or flat no., storey, familiar place"
+  },
+  "co.mapHouseMissing": {
+   "src": "Please add your house or flat number.",
+   "t": "অনুগ্ৰহ কৰি আপোনাৰ ঘৰ বা ফ্লেটৰ নম্বৰ লিখক।",
+   "back": "Please write your house or flat number."
+  },
+  "co.mapUse": {
+   "src": "Use this address",
+   "t": "এই ঠিকনা ব্যৱহাৰ কৰক",
+   "back": "Use this address"
+  },
+  "co.mapDenied": {
+   "src": "We could not get your location. Please type your address below.",
+   "t": "আপোনাৰ লোকেচন পোৱা নগ’ল। অনুগ্ৰহ কৰি তলত আপোনাৰ ঠিকনা লিখক।",
+   "back": "Your location could not be found. Please write your address below."
+  },
+  "co.mapFailed": {
+   "src": "The map is not available now. Please type your address below.",
+   "t": "মেপখন এতিয়া উপলব্ধ নহয়। অনুগ্ৰহ কৰি তলত আপোনাৰ ঠিকনা লিখক।",
+   "back": "The map is not available now. Please write your address below."
+  },
+  "co.mapNone": {
+   "src": "No address found here. Please move the map a little.",
+   "t": "ইয়াত কোনো ঠিকনা পোৱা নগ’ল। অনুগ্ৰহ কৰি মেপখন অলপ লৰাওক।",
+   "back": "No address was found here. Please move the map a little."
+  },
+  "co.mapOutside": {
+   "src": "We deliver only in India. Please move the map to your address.",
+   "t": "আমি কেৱল ভাৰততহে ডেলিভাৰী দিওঁ। অনুগ্ৰহ কৰি মেপখন আপোনাৰ ঠিকনালৈ নিয়ক।",
+   "back": "We deliver only in India. Please take the map to your address."
+  },
+  "co.mapPrivacy": {
+   "src": "Google Maps shows this map and finds the address. We keep only the address you confirm.",
+   "t": "এই মেপখন Google Maps-এ দেখুৱায় আৰু ঠিকনাও Google Maps-এই বিচাৰে। আপুনি নিশ্চিত কৰা ঠিকনাটোহে আমি ৰাখোঁ।",
+   "back": "This map is shown by Google Maps, and the address too is looked up by Google Maps itself. We keep only the address that you confirm."
+  },
+  "ui.nav_history": {
+   "src": "History",
+   "t": "ইতিহাস",
+   "back": "History"
   }
  }
 }

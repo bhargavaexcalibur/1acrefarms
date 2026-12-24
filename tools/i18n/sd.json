@@ -12205,6 +12205,71 @@
    "src": "Add to cart",
    "t": "ڪارٽ ۾ وجهو",
    "back": "Put in cart"
+  },
+  "co.mapOpen": {
+   "src": "Use my location",
+   "t": "منهنجي لوڪيشن استعمال ڪريو",
+   "back": "Use my location"
+  },
+  "co.mapClose": {
+   "src": "Close the map",
+   "t": "نقشو بند ڪريو",
+   "back": "Close the map"
+  },
+  "co.mapFinding": {
+   "src": "Finding your address…",
+   "t": "توهان جو پتو ڳولي رهيا آهيون…",
+   "back": "We are looking for your address…"
+  },
+  "co.mapHint": {
+   "src": "Move the map until the pin is on your door.",
+   "t": "نقشي کي تيستائين سوريو جيستائين پِن توهان جي دروازي تي نه اچي وڃي.",
+   "back": "Keep moving the map until the pin comes to your door."
+  },
+  "co.mapHouse": {
+   "src": "House or flat no., floor, landmark",
+   "t": "گهر يا فليٽ نمبر، منزل، ويجهي نشاني",
+   "back": "House or flat number, floor, nearby landmark"
+  },
+  "co.mapHouseMissing": {
+   "src": "Please add your house or flat number.",
+   "t": "مهرباني ڪري پنهنجو گهر يا فليٽ نمبر لکو.",
+   "back": "Please write your house or flat number."
+  },
+  "co.mapUse": {
+   "src": "Use this address",
+   "t": "هي پتو استعمال ڪريو",
+   "back": "Use this address"
+  },
+  "co.mapDenied": {
+   "src": "We could not get your location. Please type your address below.",
+   "t": "توهان جي لوڪيشن نه ملي سگهي. مهرباني ڪري پنهنجو پتو هيٺ لکو.",
+   "back": "Your location could not be found. Please write your address below."
+  },
+  "co.mapFailed": {
+   "src": "The map is not available now. Please type your address below.",
+   "t": "نقشو هن وقت دستياب ناهي. مهرباني ڪري پنهنجو پتو هيٺ لکو.",
+   "back": "The map is not available at this time. Please write your address below."
+  },
+  "co.mapNone": {
+   "src": "No address found here. Please move the map a little.",
+   "t": "هتي ڪو به پتو نه مليو. مهرباني ڪري نقشي کي ٿورو سوريو.",
+   "back": "No address was found here. Please slide the map a little."
+  },
+  "co.mapOutside": {
+   "src": "We deliver only in India. Please move the map to your address.",
+   "t": "اسين رڳو ڀارت ۾ ڊليوري ڪندا آهيون. مهرباني ڪري نقشي کي پنهنجي پتي تي وٺي وڃو.",
+   "back": "We deliver only in India. Please take the map onto your address."
+  },
+  "co.mapPrivacy": {
+   "src": "Google Maps shows this map and finds the address. We keep only the address you confirm.",
+   "t": "هي نقشو Google Maps پاران ڏيکاريو وڃي ٿو ۽ پتو به Google Maps ئي ڳولي ٿو. اسين رڳو اهو پتو رکون ٿا جنهن جي توهان تصديق ڪريو ٿا.",
+   "back": "This map is shown by Google Maps, and the address too is searched for by Google Maps itself. We keep only the address that you confirm."
+  },
+  "ui.nav_history": {
+   "src": "History",
+   "t": "تاريخ",
+   "back": "History"
   }
  }
 }

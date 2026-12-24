@@ -12205,6 +12205,71 @@
    "src": "Add to cart",
    "t": "कार्ट च पाओ",
    "back": "Put in cart"
+  },
+  "co.mapOpen": {
+   "src": "Use my location",
+   "t": "मेरी लोकेशन लैओ",
+   "back": "Take my location"
+  },
+  "co.mapClose": {
+   "src": "Close the map",
+   "t": "नक्शा बंद करो",
+   "back": "Close the map"
+  },
+  "co.mapFinding": {
+   "src": "Finding your address…",
+   "t": "तुंदा पता तुप्पा करने आं…",
+   "back": "We are looking for your address…"
+  },
+  "co.mapHint": {
+   "src": "Move the map until the pin is on your door.",
+   "t": "नक्शे गी उसलै तगर सरकाओ जिसलै तगर पिन तुंदे दरोआजे पर नेईं आई जा।",
+   "back": "Move the map until the pin comes onto your door."
+  },
+  "co.mapHouse": {
+   "src": "House or flat no., floor, landmark",
+   "t": "घर जां फ्लैट नं., मंजल, लैंडमार्क",
+   "back": "House or flat no., storey, landmark"
+  },
+  "co.mapHouseMissing": {
+   "src": "Please add your house or flat number.",
+   "t": "किरपा करियै अपना घर जां फ्लैट नंबर लिखो।",
+   "back": "Please write your house or flat number."
+  },
+  "co.mapUse": {
+   "src": "Use this address",
+   "t": "इय्यै पता लैओ",
+   "back": "Take this very address"
+  },
+  "co.mapDenied": {
+   "src": "We could not get your location. Please type your address below.",
+   "t": "तुंदी लोकेशन नेईं मिली सकी। किरपा करियै अपना पता ख'ल्ल लिखो।",
+   "back": "Your location could not be found. Please write your address below."
+  },
+  "co.mapFailed": {
+   "src": "The map is not available now. Please type your address below.",
+   "t": "नक्शा इसलै उपलब्ध नेईं ऐ। किरपा करियै अपना पता ख'ल्ल लिखो।",
+   "back": "The map is not available right now. Please write your address below."
+  },
+  "co.mapNone": {
+   "src": "No address found here. Please move the map a little.",
+   "t": "इत्थै कोई पता नेईं मिलेआ। किरपा करियै नक्शे गी थोड़ा सरकाओ।",
+   "back": "No address was found here. Please move the map a little."
+  },
+  "co.mapOutside": {
+   "src": "We deliver only in India. Please move the map to your address.",
+   "t": "अस सिर्फ भारत च डिलीवरी करने आं। किरपा करियै नक्शे गी अपने पते पर लेई जाओ।",
+   "back": "We deliver only in India. Please take the map to your address."
+  },
+  "co.mapPrivacy": {
+   "src": "Google Maps shows this map and finds the address. We keep only the address you confirm.",
+   "t": "एह् नक्शा Google Maps दस्सदा ऐ ते पता बी उ'ऐ तुप्पदा ऐ। अस सिर्फ उ'ऐ पता रखने आं जेह्दी तुस पुश्टी करदे ओ।",
+   "back": "Google Maps shows this map, and it also searches for the address. We keep only the address that you confirm."
+  },
+  "ui.nav_history": {
+   "src": "History",
+   "t": "इतिहास",
+   "back": "History"
   }
  }
 }

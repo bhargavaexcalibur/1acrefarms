@@ -12205,6 +12205,71 @@
    "src": "Add to cart",
    "t": "कार्टमे राखू",
    "back": "Put in cart"
+  },
+  "co.mapOpen": {
+   "src": "Use my location",
+   "t": "हमर लोकेशन लिअ",
+   "back": "Take my location"
+  },
+  "co.mapClose": {
+   "src": "Close the map",
+   "t": "नक्शा बंद करू",
+   "back": "Close the map"
+  },
+  "co.mapFinding": {
+   "src": "Finding your address…",
+   "t": "अहाँक पता ताकि रहल छी…",
+   "back": "Looking for your address…"
+  },
+  "co.mapHint": {
+   "src": "Move the map until the pin is on your door.",
+   "t": "जाबत पिन अहाँक दरबज्जा पर नहि आबि जाय, ताबत नक्शा घसकाउ।",
+   "back": "Shift the map until the pin comes onto your door."
+  },
+  "co.mapHouse": {
+   "src": "House or flat no., floor, landmark",
+   "t": "घर वा फ्लैट नं., तल्ला, लैंडमार्क",
+   "back": "House or flat no., storey, landmark"
+  },
+  "co.mapHouseMissing": {
+   "src": "Please add your house or flat number.",
+   "t": "कृपया अपन घर वा फ्लैट नंबर लिखू।",
+   "back": "Please write your house or flat number."
+  },
+  "co.mapUse": {
+   "src": "Use this address",
+   "t": "यैह पता लिअ",
+   "back": "Take this very address"
+  },
+  "co.mapDenied": {
+   "src": "We could not get your location. Please type your address below.",
+   "t": "अहाँक लोकेशन नहि भेटल। कृपया अपन पता नीचाँ लिखू।",
+   "back": "Your location was not found. Please write your address below."
+  },
+  "co.mapFailed": {
+   "src": "The map is not available now. Please type your address below.",
+   "t": "नक्शा एखन उपलब्ध नहि अछि। कृपया अपन पता नीचाँ लिखू।",
+   "back": "The map is not available now. Please write your address below."
+  },
+  "co.mapNone": {
+   "src": "No address found here. Please move the map a little.",
+   "t": "एतय कोनो पता नहि भेटल। कृपया नक्शा कनेक घसकाउ।",
+   "back": "No address was found here. Please shift the map a little."
+  },
+  "co.mapOutside": {
+   "src": "We deliver only in India. Please move the map to your address.",
+   "t": "हम सभ केवल भारतमे डिलीवरी करैत छी। कृपया नक्शा अपन पता पर लऽ जाउ।",
+   "back": "We deliver only in India. Please take the map to your address."
+  },
+  "co.mapPrivacy": {
+   "src": "Google Maps shows this map and finds the address. We keep only the address you confirm.",
+   "t": "ई नक्शा Google Maps देखबैत अछि आ पता सेहो वैह तकैत अछि। अहाँ जे पता पक्का करब, हम सभ केवल सैह रखैत छी।",
+   "back": "Google Maps shows this map and it also looks for the address. We keep only the address that you confirm."
+  },
+  "ui.nav_history": {
+   "src": "History",
+   "t": "इतिहास",
+   "back": "History"
   }
  }
 }

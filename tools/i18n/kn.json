@@ -12205,6 +12205,71 @@
    "src": "Add to cart",
    "t": "ಕಾರ್ಟ್‌ಗೆ ಸೇರಿಸಿ",
    "back": "Add to cart"
+  },
+  "co.mapOpen": {
+   "src": "Use my location",
+   "t": "ನನ್ನ ಲೊಕೇಶನ್ ಬಳಸಿ",
+   "back": "Use my location"
+  },
+  "co.mapClose": {
+   "src": "Close the map",
+   "t": "ನಕ್ಷೆ ಮುಚ್ಚಿ",
+   "back": "Close the map"
+  },
+  "co.mapFinding": {
+   "src": "Finding your address…",
+   "t": "ನಿಮ್ಮ ವಿಳಾಸ ಹುಡುಕುತ್ತಿದ್ದೇವೆ…",
+   "back": "We are looking for your address…"
+  },
+  "co.mapHint": {
+   "src": "Move the map until the pin is on your door.",
+   "t": "ಪಿನ್ ನಿಮ್ಮ ಮನೆ ಬಾಗಿಲಿನ ಮೇಲೆ ಬರುವವರೆಗೆ ನಕ್ಷೆಯನ್ನು ಸರಿಸಿ.",
+   "back": "Move the map until the pin comes over your house door."
+  },
+  "co.mapHouse": {
+   "src": "House or flat no., floor, landmark",
+   "t": "ಮನೆ ಅಥವಾ ಫ್ಲಾಟ್ ಸಂಖ್ಯೆ, ಮಹಡಿ, ಲ್ಯಾಂಡ್‌ಮಾರ್ಕ್",
+   "back": "House or flat number, floor, landmark"
+  },
+  "co.mapHouseMissing": {
+   "src": "Please add your house or flat number.",
+   "t": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಮನೆ ಅಥವಾ ಫ್ಲಾಟ್ ಸಂಖ್ಯೆ ಬರೆಯಿರಿ.",
+   "back": "Please write your house or flat number."
+  },
+  "co.mapUse": {
+   "src": "Use this address",
+   "t": "ಈ ವಿಳಾಸ ಬಳಸಿ",
+   "back": "Use this address"
+  },
+  "co.mapDenied": {
+   "src": "We could not get your location. Please type your address below.",
+   "t": "ನಿಮ್ಮ ಲೊಕೇಶನ್ ಸಿಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ನಿಮ್ಮ ವಿಳಾಸವನ್ನು ಕೆಳಗೆ ಬರೆಯಿರಿ.",
+   "back": "Your location was not found. Please write your address below."
+  },
+  "co.mapFailed": {
+   "src": "The map is not available now. Please type your address below.",
+   "t": "ನಕ್ಷೆ ಈಗ ಲಭ್ಯವಿಲ್ಲ. ದಯವಿಟ್ಟು ನಿಮ್ಮ ವಿಳಾಸವನ್ನು ಕೆಳಗೆ ಬರೆಯಿರಿ.",
+   "back": "The map is not available now. Please write your address below."
+  },
+  "co.mapNone": {
+   "src": "No address found here. Please move the map a little.",
+   "t": "ಇಲ್ಲಿ ಯಾವ ವಿಳಾಸವೂ ಸಿಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ನಕ್ಷೆಯನ್ನು ಸ್ವಲ್ಪ ಸರಿಸಿ.",
+   "back": "No address was found here. Please move the map a little."
+  },
+  "co.mapOutside": {
+   "src": "We deliver only in India. Please move the map to your address.",
+   "t": "ನಾವು ಭಾರತದಲ್ಲಿ ಮಾತ್ರ ಡೆಲಿವರಿ ಮಾಡುತ್ತೇವೆ. ದಯವಿಟ್ಟು ನಕ್ಷೆಯನ್ನು ನಿಮ್ಮ ವಿಳಾಸಕ್ಕೆ ಸರಿಸಿ.",
+   "back": "We deliver only in India. Please move the map to your address."
+  },
+  "co.mapPrivacy": {
+   "src": "Google Maps shows this map and finds the address. We keep only the address you confirm.",
+   "t": "ಈ ನಕ್ಷೆಯನ್ನು ತೋರಿಸುವುದು ಮತ್ತು ವಿಳಾಸ ಹುಡುಕುವುದು Google Maps. ನೀವು ಖಚಿತಪಡಿಸಿದ ವಿಳಾಸವನ್ನು ಮಾತ್ರ ನಾವು ಇಟ್ಟುಕೊಳ್ಳುತ್ತೇವೆ.",
+   "back": "It is Google Maps that shows this map and looks for the address. We keep only the address you have confirmed."
+  },
+  "ui.nav_history": {
+   "src": "History",
+   "t": "ಇತಿಹಾಸ",
+   "back": "History"
   }
  }
 }

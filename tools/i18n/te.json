@@ -12205,6 +12205,71 @@
    "src": "Add to cart",
    "t": "కార్ట్‌లో చేర్చండి",
    "back": "Add to cart"
+  },
+  "co.mapOpen": {
+   "src": "Use my location",
+   "t": "నా లొకేషన్ వాడండి",
+   "back": "Use my location"
+  },
+  "co.mapClose": {
+   "src": "Close the map",
+   "t": "మ్యాప్ మూసేయండి",
+   "back": "Close the map"
+  },
+  "co.mapFinding": {
+   "src": "Finding your address…",
+   "t": "మీ చిరునామా వెతుకుతున్నాం…",
+   "back": "We are looking for your address…"
+  },
+  "co.mapHint": {
+   "src": "Move the map until the pin is on your door.",
+   "t": "పిన్ మీ ఇంటి గుమ్మం మీదకు వచ్చే వరకు మ్యాప్‌ను జరపండి.",
+   "back": "Move the map until the pin comes onto your house's doorstep."
+  },
+  "co.mapHouse": {
+   "src": "House or flat no., floor, landmark",
+   "t": "ఇంటి లేదా ఫ్లాట్ నంబర్, అంతస్తు, ల్యాండ్‌మార్క్",
+   "back": "House or flat number, floor, landmark"
+  },
+  "co.mapHouseMissing": {
+   "src": "Please add your house or flat number.",
+   "t": "దయచేసి మీ ఇంటి లేదా ఫ్లాట్ నంబర్ రాయండి.",
+   "back": "Please write your house or flat number."
+  },
+  "co.mapUse": {
+   "src": "Use this address",
+   "t": "ఈ చిరునామా వాడండి",
+   "back": "Use this address"
+  },
+  "co.mapDenied": {
+   "src": "We could not get your location. Please type your address below.",
+   "t": "మీ లొకేషన్ తెలియలేదు. దయచేసి మీ చిరునామాను కింద రాయండి.",
+   "back": "Your location could not be made out. Please write your address below."
+  },
+  "co.mapFailed": {
+   "src": "The map is not available now. Please type your address below.",
+   "t": "మ్యాప్ ఇప్పుడు అందుబాటులో లేదు. దయచేసి మీ చిరునామాను కింద రాయండి.",
+   "back": "The map is not available now. Please write your address below."
+  },
+  "co.mapNone": {
+   "src": "No address found here. Please move the map a little.",
+   "t": "ఇక్కడ చిరునామా దొరకలేదు. దయచేసి మ్యాప్‌ను కొంచెం జరపండి.",
+   "back": "No address was found here. Please move the map a little."
+  },
+  "co.mapOutside": {
+   "src": "We deliver only in India. Please move the map to your address.",
+   "t": "మేము భారతదేశంలో మాత్రమే డెలివరీ చేస్తాం. దయచేసి మ్యాప్‌ను మీ చిరునామాకు జరపండి.",
+   "back": "We deliver only in India. Please move the map to your address."
+  },
+  "co.mapPrivacy": {
+   "src": "Google Maps shows this map and finds the address. We keep only the address you confirm.",
+   "t": "ఈ మ్యాప్‌ను చూపించేది, చిరునామాను వెతికేది Google Maps. మీరు నిర్ధారించిన చిరునామా మాత్రమే మా దగ్గర ఉంటుంది.",
+   "back": "It is Google Maps that shows this map and searches for the address. Only the address you confirmed stays with us."
+  },
+  "ui.nav_history": {
+   "src": "History",
+   "t": "చరిత్ర",
+   "back": "History"
   }
  }
 }

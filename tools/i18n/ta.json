@@ -12205,6 +12205,71 @@
    "src": "Add to cart",
    "t": "கார்ட்டில் சேர்",
    "back": "Add to cart"
+  },
+  "co.mapOpen": {
+   "src": "Use my location",
+   "t": "என் இருப்பிடத்தைப் பயன்படுத்து",
+   "back": "Use my location"
+  },
+  "co.mapClose": {
+   "src": "Close the map",
+   "t": "வரைபடத்தை மூடு",
+   "back": "Close the map"
+  },
+  "co.mapFinding": {
+   "src": "Finding your address…",
+   "t": "உங்கள் முகவரியைத் தேடுகிறோம்…",
+   "back": "We are looking for your address…"
+  },
+  "co.mapHint": {
+   "src": "Move the map until the pin is on your door.",
+   "t": "இருப்பிடக் குறி உங்கள் வீட்டு வாசலுக்கு வரும் வரை வரைபடத்தை நகர்த்துங்கள்.",
+   "back": "Move the map until the location marker comes to your house doorway."
+  },
+  "co.mapHouse": {
+   "src": "House or flat no., floor, landmark",
+   "t": "வீட்டு எண் அல்லது ஃபிளாட் எண், மாடி, அருகிலுள்ள அடையாளம்",
+   "back": "House number or flat number, floor, nearby landmark"
+  },
+  "co.mapHouseMissing": {
+   "src": "Please add your house or flat number.",
+   "t": "உங்கள் வீட்டு எண் அல்லது ஃபிளாட் எண்ணை எழுதுங்கள்.",
+   "back": "Write your house number or flat number."
+  },
+  "co.mapUse": {
+   "src": "Use this address",
+   "t": "இந்த முகவரியைப் பயன்படுத்து",
+   "back": "Use this address"
+  },
+  "co.mapDenied": {
+   "src": "We could not get your location. Please type your address below.",
+   "t": "உங்கள் இருப்பிடம் கிடைக்கவில்லை. உங்கள் முகவரியைக் கீழே எழுதுங்கள்.",
+   "back": "Your location was not found. Write your address below."
+  },
+  "co.mapFailed": {
+   "src": "The map is not available now. Please type your address below.",
+   "t": "வரைபடம் இப்போது கிடைக்கவில்லை. உங்கள் முகவரியைக் கீழே எழுதுங்கள்.",
+   "back": "The map is not available now. Write your address below."
+  },
+  "co.mapNone": {
+   "src": "No address found here. Please move the map a little.",
+   "t": "இங்கே முகவரி எதுவும் கிடைக்கவில்லை. வரைபடத்தைச் சற்று நகர்த்துங்கள்.",
+   "back": "No address was found here. Move the map slightly."
+  },
+  "co.mapOutside": {
+   "src": "We deliver only in India. Please move the map to your address.",
+   "t": "நாங்கள் இந்தியாவில் மட்டுமே டெலிவரி செய்கிறோம். வரைபடத்தை உங்கள் முகவரிக்கு நகர்த்துங்கள்.",
+   "back": "We deliver only in India. Move the map to your address."
+  },
+  "co.mapPrivacy": {
+   "src": "Google Maps shows this map and finds the address. We keep only the address you confirm.",
+   "t": "இந்த வரைபடத்தைக் காட்டுவதும் முகவரியைக் கண்டுபிடிப்பதும் Google Maps. நீங்கள் உறுதி செய்யும் முகவரியை மட்டுமே நாங்கள் வைத்திருக்கிறோம்.",
+   "back": "It is Google Maps that shows this map and finds the address. We keep only the address you confirm."
+  },
+  "ui.nav_history": {
+   "src": "History",
+   "t": "வரலாறு",
+   "back": "History"
   }
  }
 }

@@ -12205,6 +12205,71 @@
    "src": "Add to cart",
    "t": "ꯀꯥꯔꯠꯇꯥ ꯍꯥꯞꯄꯤꯌꯨ",
    "back": "Please add to cart"
+  },
+  "co.mapOpen": {
+   "src": "Use my location",
+   "t": "ꯑꯩꯒꯤ ꯂꯣꯀꯦꯁꯟ ꯁꯤꯖꯤꯟꯅꯕꯤꯌꯨ",
+   "back": "Please use my location"
+  },
+  "co.mapClose": {
+   "src": "Close the map",
+   "t": "ꯃꯦꯞ ꯊꯤꯡꯖꯤꯅꯕꯤꯌꯨ",
+   "back": "Please close the map"
+  },
+  "co.mapFinding": {
+   "src": "Finding your address…",
+   "t": "ꯅꯍꯥꯛꯀꯤ ꯑꯦꯗ꯭ꯔꯦꯁ ꯊꯤꯔꯤ…",
+   "back": "Looking for your address…"
+  },
+  "co.mapHint": {
+   "src": "Move the map until the pin is on your door.",
+   "t": "ꯄꯤꯟ ꯑꯁꯤ ꯅꯍꯥꯛꯀꯤ ꯊꯣꯡꯗꯥ ꯌꯧꯗ꯭ꯔꯤꯐꯥꯎꯕ ꯃꯦꯞ ꯂꯦꯡꯍꯟꯕꯤꯌꯨ꯫",
+   "back": "Please move the map until this pin reaches your door."
+  },
+  "co.mapHouse": {
+   "src": "House or flat no., floor, landmark",
+   "t": "ꯌꯨꯝ ꯅꯠꯇ꯭ꯔꯒ ꯐ꯭ꯂꯦꯠ ꯅꯝꯕꯔ, ꯃꯍꯜ, ꯈꯉꯅꯕ ꯃꯐꯝ",
+   "back": "House or flat number, floor, a place for recognising"
+  },
+  "co.mapHouseMissing": {
+   "src": "Please add your house or flat number.",
+   "t": "ꯆꯥꯅꯕꯤꯗꯨꯅꯥ ꯅꯍꯥꯛꯀꯤ ꯌꯨꯝ ꯅꯠꯇ꯭ꯔꯒ ꯐ꯭ꯂꯦꯠ ꯅꯝꯕꯔ ꯏꯕꯤꯌꯨ꯫",
+   "back": "Please write your house or flat number."
+  },
+  "co.mapUse": {
+   "src": "Use this address",
+   "t": "ꯑꯦꯗ꯭ꯔꯦꯁ ꯑꯁꯤ ꯁꯤꯖꯤꯟꯅꯕꯤꯌꯨ",
+   "back": "Please use this address"
+  },
+  "co.mapDenied": {
+   "src": "We could not get your location. Please type your address below.",
+   "t": "ꯅꯍꯥꯛꯀꯤ ꯂꯣꯀꯦꯁꯟ ꯐꯪꯈꯤꯗꯦ꯫ ꯆꯥꯅꯕꯤꯗꯨꯅꯥ ꯅꯍꯥꯛꯀꯤ ꯑꯦꯗ꯭ꯔꯦꯁ ꯃꯈꯥꯗꯥ ꯏꯕꯤꯌꯨ꯫",
+   "back": "Your location was not found. Please write your address below."
+  },
+  "co.mapFailed": {
+   "src": "The map is not available now. Please type your address below.",
+   "t": "ꯃꯦꯞ ꯑꯁꯤ ꯍꯧꯖꯤꯛ ꯐꯪꯗꯦ꯫ ꯆꯥꯅꯕꯤꯗꯨꯅꯥ ꯅꯍꯥꯛꯀꯤ ꯑꯦꯗ꯭ꯔꯦꯁ ꯃꯈꯥꯗꯥ ꯏꯕꯤꯌꯨ꯫",
+   "back": "The map is not available right now. Please write your address below."
+  },
+  "co.mapNone": {
+   "src": "No address found here. Please move the map a little.",
+   "t": "ꯃꯐꯝ ꯑꯁꯤꯗꯥ ꯑꯦꯗ꯭ꯔꯦꯁ ꯑꯃꯠꯇ ꯐꯪꯈꯤꯗꯦ꯫ ꯆꯥꯅꯕꯤꯗꯨꯅꯥ ꯃꯦꯞ ꯈꯔꯥ ꯂꯦꯡꯍꯟꯕꯤꯌꯨ꯫",
+   "back": "No address was found at this place. Please move the map a little."
+  },
+  "co.mapOutside": {
+   "src": "We deliver only in India. Please move the map to your address.",
+   "t": "ꯑꯩꯈꯣꯌ ꯚꯥꯔꯇ ꯈꯛꯇꯗꯥ ꯗꯦꯂꯤꯚꯔꯤ ꯇꯧꯏ꯫ ꯆꯥꯅꯕꯤꯗꯨꯅꯥ ꯃꯦꯞ ꯑꯁꯤ ꯅꯍꯥꯛꯀꯤ ꯑꯦꯗ꯭ꯔꯦꯁꯇꯥ ꯄꯨꯕꯤꯌꯨ꯫",
+   "back": "We deliver only in India. Please take this map to your address."
+  },
+  "co.mapPrivacy": {
+   "src": "Google Maps shows this map and finds the address. We keep only the address you confirm.",
+   "t": "ꯃꯦꯞ ꯑꯁꯤ Google Maps ꯅꯥ ꯎꯠꯂꯤ ꯑꯃꯁꯨꯡ ꯑꯦꯗ꯭ꯔꯦꯁꯁꯨ Google Maps ꯅꯥ ꯊꯤꯏ꯫ ꯅꯍꯥꯛꯅꯥ ꯆꯨꯝꯃꯤ ꯍꯥꯌꯕ ꯑꯦꯗ꯭ꯔꯦꯁ ꯑꯗꯨꯈꯛꯇꯃꯛ ꯑꯩꯈꯣꯌꯅꯥ ꯊꯝꯃꯤ꯫",
+   "back": "Google Maps shows this map, and Google Maps also searches for the address. We keep only the address that you say is correct."
+  },
+  "ui.nav_history": {
+   "src": "History",
+   "t": "ꯄꯨꯋꯥꯔꯤ",
+   "back": "History"
   }
  }
 }

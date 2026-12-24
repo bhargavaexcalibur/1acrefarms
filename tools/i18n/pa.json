@@ -12205,6 +12205,71 @@
    "src": "Add to cart",
    "t": "ਕਾਰਟ ਵਿੱਚ ਪਾਓ",
    "back": "Put in cart"
+  },
+  "co.mapOpen": {
+   "src": "Use my location",
+   "t": "ਮੇਰੀ ਲੋਕੇਸ਼ਨ ਵਰਤੋ",
+   "back": "Use my location"
+  },
+  "co.mapClose": {
+   "src": "Close the map",
+   "t": "ਨਕਸ਼ਾ ਬੰਦ ਕਰੋ",
+   "back": "Close the map"
+  },
+  "co.mapFinding": {
+   "src": "Finding your address…",
+   "t": "ਤੁਹਾਡਾ ਪਤਾ ਲੱਭ ਰਹੇ ਹਾਂ…",
+   "back": "We are looking for your address…"
+  },
+  "co.mapHint": {
+   "src": "Move the map until the pin is on your door.",
+   "t": "ਨਕਸ਼ੇ ਨੂੰ ਉਦੋਂ ਤੱਕ ਖਿਸਕਾਓ ਜਦੋਂ ਤੱਕ ਪਿੰਨ ਤੁਹਾਡੇ ਦਰਵਾਜ਼ੇ ਉੱਤੇ ਨਾ ਆ ਜਾਵੇ।",
+   "back": "Slide the map until the pin comes onto your door."
+  },
+  "co.mapHouse": {
+   "src": "House or flat no., floor, landmark",
+   "t": "ਮਕਾਨ ਜਾਂ ਫਲੈਟ ਨੰ., ਮੰਜ਼ਿਲ, ਨੇੜੇ ਦੀ ਨਿਸ਼ਾਨੀ",
+   "back": "House or flat no., floor, nearby landmark"
+  },
+  "co.mapHouseMissing": {
+   "src": "Please add your house or flat number.",
+   "t": "ਕਿਰਪਾ ਕਰਕੇ ਆਪਣਾ ਮਕਾਨ ਜਾਂ ਫਲੈਟ ਨੰਬਰ ਲਿਖੋ।",
+   "back": "Please write your house or flat number."
+  },
+  "co.mapUse": {
+   "src": "Use this address",
+   "t": "ਇਹ ਪਤਾ ਵਰਤੋ",
+   "back": "Use this address"
+  },
+  "co.mapDenied": {
+   "src": "We could not get your location. Please type your address below.",
+   "t": "ਤੁਹਾਡੀ ਲੋਕੇਸ਼ਨ ਨਹੀਂ ਮਿਲ ਸਕੀ। ਕਿਰਪਾ ਕਰਕੇ ਆਪਣਾ ਪਤਾ ਹੇਠਾਂ ਲਿਖੋ।",
+   "back": "Your location could not be found. Please write your address below."
+  },
+  "co.mapFailed": {
+   "src": "The map is not available now. Please type your address below.",
+   "t": "ਨਕਸ਼ਾ ਇਸ ਵੇਲੇ ਉਪਲਬਧ ਨਹੀਂ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਆਪਣਾ ਪਤਾ ਹੇਠਾਂ ਲਿਖੋ।",
+   "back": "The map is not available right now. Please write your address below."
+  },
+  "co.mapNone": {
+   "src": "No address found here. Please move the map a little.",
+   "t": "ਇੱਥੇ ਕੋਈ ਪਤਾ ਨਹੀਂ ਮਿਲਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਨਕਸ਼ੇ ਨੂੰ ਥੋੜ੍ਹਾ ਖਿਸਕਾਓ।",
+   "back": "No address was found here. Please slide the map a little."
+  },
+  "co.mapOutside": {
+   "src": "We deliver only in India. Please move the map to your address.",
+   "t": "ਅਸੀਂ ਸਿਰਫ਼ ਭਾਰਤ ਵਿੱਚ ਡਿਲੀਵਰੀ ਕਰਦੇ ਹਾਂ। ਕਿਰਪਾ ਕਰਕੇ ਨਕਸ਼ੇ ਨੂੰ ਆਪਣੇ ਪਤੇ ਉੱਤੇ ਲੈ ਜਾਓ।",
+   "back": "We deliver only in India. Please take the map onto your address."
+  },
+  "co.mapPrivacy": {
+   "src": "Google Maps shows this map and finds the address. We keep only the address you confirm.",
+   "t": "ਇਹ ਨਕਸ਼ਾ Google Maps ਵੱਲੋਂ ਦਿਖਾਇਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਪਤਾ ਵੀ Google Maps ਹੀ ਲੱਭਦਾ ਹੈ। ਅਸੀਂ ਸਿਰਫ਼ ਉਹੀ ਪਤਾ ਰੱਖਦੇ ਹਾਂ ਜਿਸ ਦੀ ਤੁਸੀਂ ਪੁਸ਼ਟੀ ਕਰਦੇ ਹੋ।",
+   "back": "This map is shown by Google Maps, and the address too is found by Google Maps itself. We keep only the address that you confirm."
+  },
+  "ui.nav_history": {
+   "src": "History",
+   "t": "ਇਤਿਹਾਸ",
+   "back": "History"
   }
  }
 }

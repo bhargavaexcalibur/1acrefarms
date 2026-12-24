@@ -12205,6 +12205,71 @@
    "src": "Add to cart",
    "t": "क्रयपेटिकायां योजयतु",
    "back": "Please add to the purchase-box"
+  },
+  "co.mapOpen": {
+   "src": "Use my location",
+   "t": "मम स्थानम् उपयुज्यताम्",
+   "back": "Let my location be used"
+  },
+  "co.mapClose": {
+   "src": "Close the map",
+   "t": "मानचित्रं पिदधातु",
+   "back": "Close the map"
+  },
+  "co.mapFinding": {
+   "src": "Finding your address…",
+   "t": "भवतः सङ्केतम् अन्विष्यामः…",
+   "back": "We are looking for your address…"
+  },
+  "co.mapHint": {
+   "src": "Move the map until the pin is on your door.",
+   "t": "यावत् सूचकं भवतः द्वारं न प्राप्नोति तावत् मानचित्रं चालयतु।",
+   "back": "Move the map until the pointer reaches your door."
+  },
+  "co.mapHouse": {
+   "src": "House or flat no., floor, landmark",
+   "t": "गृहस्य फ्लैटस्य वा सङ्ख्या, तलम्, समीपस्थं चिह्नम्",
+   "back": "Number of the house or flat, floor, nearby mark/sign"
+  },
+  "co.mapHouseMissing": {
+   "src": "Please add your house or flat number.",
+   "t": "कृपया भवतः गृहस्य फ्लैटस्य वा सङ्ख्यां लिखतु।",
+   "back": "Please write the number of your house or flat."
+  },
+  "co.mapUse": {
+   "src": "Use this address",
+   "t": "एतं सङ्केतम् उपयोजयतु",
+   "back": "Use this address"
+  },
+  "co.mapDenied": {
+   "src": "We could not get your location. Please type your address below.",
+   "t": "भवतः स्थानं न ज्ञातम्। कृपया भवतः सङ्केतम् अधः लिखतु।",
+   "back": "Your location is not known. Please write your address below."
+  },
+  "co.mapFailed": {
+   "src": "The map is not available now. Please type your address below.",
+   "t": "मानचित्रम् इदानीं न उपलभ्यते। कृपया भवतः सङ्केतम् अधः लिखतु।",
+   "back": "The map is not available now. Please write your address below."
+  },
+  "co.mapNone": {
+   "src": "No address found here. Please move the map a little.",
+   "t": "अत्र कोऽपि सङ्केतः न लब्धः। कृपया मानचित्रं किञ्चित् चालयतु।",
+   "back": "No address was found here. Please move the map a little."
+  },
+  "co.mapOutside": {
+   "src": "We deliver only in India. Please move the map to your address.",
+   "t": "वयं केवलं भारते एव वितरामः। कृपया मानचित्रं भवतः सङ्केतं प्रति चालयतु।",
+   "back": "We deliver only in India. Please move the map towards your address."
+  },
+  "co.mapPrivacy": {
+   "src": "Google Maps shows this map and finds the address. We keep only the address you confirm.",
+   "t": "एतत् मानचित्रं Google Maps इत्यनेन दर्श्यते, सङ्केतः अपि तेनैव अन्विष्यते। भवता निश्चितं सङ्केतम् एव वयं रक्षामः।",
+   "back": "This map is shown by Google Maps, and the address too is searched for by it. We keep only the address confirmed by you."
+  },
+  "ui.nav_history": {
+   "src": "History",
+   "t": "इतिहासः",
+   "back": "History"
   }
  }
 }

@@ -12202,6 +12202,71 @@
    "src": "Add to cart",
    "t": "कार्टआव दाजाब",
    "back": "Add to cart"
+  },
+  "co.mapOpen": {
+   "src": "Use my location",
+   "t": "आंनि लोकेशनखौ बाहाय",
+   "back": "Use my location"
+  },
+  "co.mapClose": {
+   "src": "Close the map",
+   "t": "मेपखौ बन्द खालाम",
+   "back": "Close the map"
+  },
+  "co.mapFinding": {
+   "src": "Finding your address…",
+   "t": "नोंथांनि ठिकानाखौ नागिरगासिनो दं…",
+   "back": "Looking for your address…"
+  },
+  "co.mapHint": {
+   "src": "Move the map until the pin is on your door.",
+   "t": "पिना नोंथांनि दरजायाव सौफैयालासिम मेपखौ लरिहो.",
+   "back": "Move the map until the pin reaches your door."
+  },
+  "co.mapHouse": {
+   "src": "House or flat no., floor, landmark",
+   "t": "न' एबा फ्लेट नं., मंजिल, सिनायथि जायगा",
+   "back": "House or flat no., storey, identifying place"
+  },
+  "co.mapHouseMissing": {
+   "src": "Please add your house or flat number.",
+   "t": "अननानै नोंथांनि न' एबा फ्लेट नम्बरखौ लिर.",
+   "back": "Please write your house or flat number."
+  },
+  "co.mapUse": {
+   "src": "Use this address",
+   "t": "बे ठिकानाखौ बाहाय",
+   "back": "Use this address"
+  },
+  "co.mapDenied": {
+   "src": "We could not get your location. Please type your address below.",
+   "t": "नोंथांनि लोकेशनखौ मोनाखिसै. अननानै नोंथांनि ठिकानाखौ गाहायाव लिर.",
+   "back": "Your location has not been found. Please write your address below."
+  },
+  "co.mapFailed": {
+   "src": "The map is not available now. Please type your address below.",
+   "t": "मेपखौ दा मोननो हाया. अननानै नोंथांनि ठिकानाखौ गाहायाव लिर.",
+   "back": "The map cannot be got now. Please write your address below."
+  },
+  "co.mapNone": {
+   "src": "No address found here. Please move the map a little.",
+   "t": "बेयाव जेबो ठिकाना मोनाखिसै. अननानै मेपखौ एसे लरिहो.",
+   "back": "No address has been found here. Please move the map a little."
+  },
+  "co.mapOutside": {
+   "src": "We deliver only in India. Please move the map to your address.",
+   "t": "जों भारतावल' डेलिभारि होयो. अननानै मेपखौ नोंथांनि ठिकानासिम लांथां.",
+   "back": "We deliver only in India. Please take the map to your address."
+  },
+  "co.mapPrivacy": {
+   "src": "Google Maps shows this map and finds the address. We keep only the address you confirm.",
+   "t": "बे मेपखौ Google Maps आ दिन्थियो आरो ठिकानाखौबो बियोनो नागिरो. नोंथाङा थि खालामनाय ठिकानाखौल' जों लाखियो.",
+   "back": "Google Maps shows this map, and it itself looks for the address too. We keep only the address you have confirmed."
+  },
+  "ui.nav_history": {
+   "src": "History",
+   "t": "जारिमिन",
+   "back": "History"
   }
  }
 }

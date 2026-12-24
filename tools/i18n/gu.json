@@ -12205,6 +12205,71 @@
    "src": "Add to cart",
    "t": "કાર્ટમાં ઉમેરો",
    "back": "Add to cart"
+  },
+  "co.mapOpen": {
+   "src": "Use my location",
+   "t": "મારું લોકેશન વાપરો",
+   "back": "Use my location"
+  },
+  "co.mapClose": {
+   "src": "Close the map",
+   "t": "નકશો બંધ કરો",
+   "back": "Close the map"
+  },
+  "co.mapFinding": {
+   "src": "Finding your address…",
+   "t": "તમારું સરનામું શોધી રહ્યા છીએ…",
+   "back": "Looking for your address…"
+  },
+  "co.mapHint": {
+   "src": "Move the map until the pin is on your door.",
+   "t": "પિન તમારા દરવાજા પર આવે ત્યાં સુધી નકશો ખસેડો.",
+   "back": "Move the map until the pin comes to your door."
+  },
+  "co.mapHouse": {
+   "src": "House or flat no., floor, landmark",
+   "t": "મકાન કે ફ્લેટ નં., માળ, નજીકની નિશાની",
+   "back": "House or flat no., floor, nearby landmark"
+  },
+  "co.mapHouseMissing": {
+   "src": "Please add your house or flat number.",
+   "t": "કૃપા કરીને તમારો મકાન કે ફ્લેટ નંબર લખો.",
+   "back": "Please write your house or flat number."
+  },
+  "co.mapUse": {
+   "src": "Use this address",
+   "t": "આ સરનામું વાપરો",
+   "back": "Use this address"
+  },
+  "co.mapDenied": {
+   "src": "We could not get your location. Please type your address below.",
+   "t": "તમારું લોકેશન મળ્યું નહીં. કૃપા કરીને તમારું સરનામું નીચે લખો.",
+   "back": "Your location was not found. Please write your address below."
+  },
+  "co.mapFailed": {
+   "src": "The map is not available now. Please type your address below.",
+   "t": "નકશો હમણાં ઉપલબ્ધ નથી. કૃપા કરીને તમારું સરનામું નીચે લખો.",
+   "back": "The map is not available right now. Please write your address below."
+  },
+  "co.mapNone": {
+   "src": "No address found here. Please move the map a little.",
+   "t": "અહીં કોઈ સરનામું મળ્યું નહીં. કૃપા કરીને નકશો થોડો ખસેડો.",
+   "back": "No address was found here. Please move the map a little."
+  },
+  "co.mapOutside": {
+   "src": "We deliver only in India. Please move the map to your address.",
+   "t": "અમે ફક્ત ભારતમાં ડિલિવરી કરીએ છીએ. કૃપા કરીને નકશો તમારા સરનામે ખસેડો.",
+   "back": "We deliver only in India. Please move the map to your address."
+  },
+  "co.mapPrivacy": {
+   "src": "Google Maps shows this map and finds the address. We keep only the address you confirm.",
+   "t": "આ નકશો Google Maps બતાવે છે અને સરનામું પણ એ જ શોધે છે. તમે ખાતરી કરો એ જ સરનામું અમે રાખીએ છીએ.",
+   "back": "Google Maps shows this map and it also looks for the address. We keep only the address you confirm."
+  },
+  "ui.nav_history": {
+   "src": "History",
+   "t": "ઇતિહાસ",
+   "back": "History"
   }
  }
 }
