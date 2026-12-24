@@ -986,10 +986,13 @@ html[lang="ur"] .rcp-hero h1, html[lang="ks"] .rcp-hero h1 { line-height: 1.8; }
   .phonebar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; display: flex; align-items: center; gap: 12px; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: var(--surface); border-top: 1px solid var(--line); box-shadow: 0 -10px 28px rgba(30,40,22,.12); }
   .phonebar[hidden] { display: none; }
   .phonebar img { width: 32px; height: auto; border-radius: 3px; flex: none; }
+  .bb-pics { display: flex; flex: none; }
+  .bb-pics img + img { margin-inline-start: -16px; box-shadow: 0 0 0 1.5px var(--surface); }
   .bb-info { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.3; }
   .bb-name { font-weight: 600; font-size: .9375rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .bb-info .mrp { font-size: .9375rem; white-space: nowrap; }
   .bb-info .mrp .offer-price { font-size: 1.0625rem; }
+  .bb-sub.bb-total { font-size: 1.0625rem; color: var(--ink); }
   .bb-sub { font-size: .875rem; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .bb-buy { flex: none; max-width: 52%; min-height: 48px; display: inline-flex; align-items: center; justify-content: center; text-align: center; padding: 6px 26px; border-radius: 999px; background: var(--green-deep); color: var(--cream); font-weight: 600; font-size: 1rem; line-height: 1.2; }
   .has-phonebar .lang-banner { bottom: calc(82px + env(safe-area-inset-bottom)); }

@@ -36,7 +36,7 @@
   const make = (tag, cls, txt) => { const n = d.createElement(tag); n.className = cls; if (txt) n.textContent = txt; return n; };
   const priceNow = (box) => box && [...box.querySelectorAll("b")].find((b) => !b.closest("[hidden]"));  // of the dated prices, the one on show today
   const pack = d.querySelector(".pdp-info"), made = d.querySelector(".rcp-made-top"), story = d.querySelector(".hs-pack");
-  let href = "", word = "", img = null, name = "", sub = null, watch = [];
+  let href = "", word = "", img = null, name = "", title = null, sub = null, watch = [];
 
   if (pack) {
     return;  // pack pages carry their own bar with price, Buy now and Amazon (tools/build_pages.py buy_bar)
@@ -45,18 +45,15 @@
     if (!a) return;
     href = a.getAttribute("href"); word = text(a.querySelector(".rmt-word") || a);
     name = [...made.querySelectorAll(".rmt-need .po-name")].map(text).join(" + ");
-    const src = made.querySelector(".rmt-need img");
-    if (src) { img = src.cloneNode(); img.alt = ""; img.removeAttribute("loading"); }
-    const rows = made.querySelectorAll(".rmt-need"), sizes = new Set([...rows].map((r) => text(r.querySelector(".gd-g > span"))));
-    sub = () => {  // several packs: "3 × 540 g · the total"; one pack: its price and "Free delivery"
+    const rows = [...made.querySelectorAll(".rmt-need")], sizes = [...new Set(rows.map((r) => text(r.querySelector(".gd-g > span"))))];
+    const several = rows.length > 1 && sizes.length === 1;
+    img = make("span", "bb-pics");  // the photo of every pack the button buys (three at most)
+    rows.slice(0, 3).forEach((r) => { const p = r.querySelector("img").cloneNode(); p.alt = ""; p.removeAttribute("loading"); img.append(p); });
+    if (several) { title = make("bdi", "", rows.length + " × " + sizes[0]); title.dir = "ltr"; }
+    sub = () => {  // several packs: the total alone, so that it is never cut; one pack: its price and "Free delivery"
       const box = a.querySelector(".s-price") || made.querySelector(".rmt-need .s-price"), n = make("span", "bb-sub");
       const now = priceNow(box);
-      if (now && rows.length > 1 && sizes.size === 1) {
-        const count = make("bdi", "", rows.length + " × " + [...sizes][0]);
-        count.dir = "ltr";
-        n.append(count, " · ", now.cloneNode(true));
-        return n;
-      }
+      if (now && several) { n.classList.add("bb-total"); n.append(now.cloneNode(true)); return n; }
       if (now) n.append(now.cloneNode(true), " · ");
       n.append(text(made.querySelector(".gd-free")));
       return n;
@@ -77,7 +74,9 @@
 
   const bar = make("div", "phonebar"), info = make("div", "bb-info"), btn = make("a", "bb-buy", word);
   btn.href = href; btn.rel = "nofollow"; btn.setAttribute("aria-label", word + ": " + name);
-  info.append(make("span", "bb-name", name), sub());
+  const line = make("span", "bb-name", title ? "" : name);
+  if (title) line.append(title);
+  info.append(line, sub());
   if (img) bar.append(img);
   bar.append(info, btn);
   bar.hidden = true;

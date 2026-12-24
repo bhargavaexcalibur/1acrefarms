@@ -43,6 +43,7 @@ let refused = false; // Google turned the key down: a second try would only show
 let last = null; // { point, place } of the latest lookup
 let turn = 0;
 let lookups = 0;
+let look = null; // looks up the place under the pin
 
 // ui: { box, canvas, found, house, use } elements; say(key | "") shows a line of ours; track(step) counts a step in GA4
 // (no address, no point). onUse({ address, city, state, pin }) fills the form. Rejects with { step } when there is no map.
@@ -57,6 +58,7 @@ export async function openMap(ui, { key, lang, say, track, onUse }) {
   if (map) {
     map.setCenter(here);
     map.setZoom(zoom);
+    setTimeout(look, 400); // the map does not always report a move
     return;
   }
   const { Map } = await maps.importLibrary("maps");
@@ -75,7 +77,8 @@ export async function openMap(ui, { key, lang, say, track, onUse }) {
     ui.use.disabled = !good;
   }
 
-  async function lookUp() {
+  look = async function lookUp() {
+    if (ui.canvas.hidden) return; // the buyer has closed the map
     const c = map.getCenter();
     const point = { lat: c.lat(), lng: c.lng() };
     if (last && (metresBetween(last.point, point) < 6 || lookups >= MAX_LOOKUPS)) { show(last.place); return; }
@@ -92,11 +95,11 @@ export async function openMap(ui, { key, lang, say, track, onUse }) {
     }
     if (mine !== turn) return; // the map has moved on since
     last = { point, place };
-    show(place);
-  }
+    if (!ui.canvas.hidden) show(place);
+  };
   let wait = 0;
   map.addListener("dragstart", () => ui.canvas.classList.add("moving"));
-  map.addListener("idle", () => { ui.canvas.classList.remove("moving"); clearTimeout(wait); wait = setTimeout(lookUp, 350); });
+  map.addListener("idle", () => { ui.canvas.classList.remove("moving"); clearTimeout(wait); wait = setTimeout(look, 350); });
 
   ui.use.addEventListener("click", () => {
     if (!last?.place || ui.use.disabled) return;
