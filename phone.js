@@ -47,9 +47,16 @@
     name = [...made.querySelectorAll(".rmt-need .po-name")].map(text).join(" + ");
     const src = made.querySelector(".rmt-need img");
     if (src) { img = src.cloneNode(); img.alt = ""; img.removeAttribute("loading"); }
-    sub = () => {  // the total (or the one pack's price) that is on show now, then "Free delivery"
+    const rows = made.querySelectorAll(".rmt-need"), sizes = new Set([...rows].map((r) => text(r.querySelector(".gd-g > span"))));
+    sub = () => {  // several packs: "3 × 540 g · the total"; one pack: its price and "Free delivery"
       const box = a.querySelector(".s-price") || made.querySelector(".rmt-need .s-price"), n = make("span", "bb-sub");
       const now = priceNow(box);
+      if (now && rows.length > 1 && sizes.size === 1) {
+        const count = make("bdi", "", rows.length + " × " + [...sizes][0]);
+        count.dir = "ltr";
+        n.append(count, " · ", now.cloneNode(true));
+        return n;
+      }
       if (now) n.append(now.cloneNode(true), " · ");
       n.append(text(made.querySelector(".gd-free")));
       return n;

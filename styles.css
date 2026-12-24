@@ -478,6 +478,8 @@ svg.veg-mark { display: inline-block; vertical-align: middle; margin: -2px 4px 0
 .pdp-status { margin: 18px 0 -8px; font-size: 0.92rem; font-weight: 600; color: var(--ink-soft); }
 .pdp-lic { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--hairline); font-size: 0.85rem; color: var(--ink-soft); }
 .pdp-more .nutri table { font-size: 0.78rem; }
+.pdp-more > div { min-width: 0; }  /* large phone text: the table scrolls inside its box, the page stays as wide as the phone */
+.pdp-more .nutri { overflow-x: auto; }
 /* English pack pages: "In short" answer (end of the buy column) and the Questions section (build_pages.pack_qa) */
 .pdp-quick { margin-top: 18px; padding: 14px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); max-width: 36em; }
 .pdp-quick .eyebrow { margin-bottom: 6px; }

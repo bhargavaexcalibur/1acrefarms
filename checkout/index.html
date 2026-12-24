@@ -124,6 +124,7 @@
   <footer class="co co-foot" id="sellerFoot"></footer>
   <p class="co" id="loadError" hidden>The checkout could not load. Please reload the page, or order from our <a href="https://www.amazon.in/stores/page/50DF04FC-8BF5-4F2F-97C2-371C2DEB0A29">Amazon.in store</a>. For help: WhatsApp or call +91 78999 29779.</p>
   <noscript><p class="co">This checkout needs JavaScript. Please order from our <a href="https://www.amazon.in/stores/page/50DF04FC-8BF5-4F2F-97C2-371C2DEB0A29">Amazon.in store</a>. For help: WhatsApp or call +91 78999 29779, or e-mail 1acrefarmsindia@gmail.com. Seller details and policies: <a href="/policies.html">1acrefarms.co.in/policies.html</a>.</p></noscript>
-  <script type="module" src="checkout.js"></script>
+  <!-- a script file that did not arrive: say so, instead of an empty checkout -->
+  <script type="module" src="checkout.js" onerror="document.getElementById('top').hidden = true; document.getElementById('loadError').hidden = false"></script>
 </body>
 </html>

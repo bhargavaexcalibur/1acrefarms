@@ -7,7 +7,7 @@ const key = (s) => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, 
 const STATE_BY_KEY = Object.freeze({
   ...Object.fromEntries(INDIAN_STATES.map((s) => [key(s), s])),
   // other names Google (or an older map) uses
-  orissa: "Odisha", pondicherry: "Puducherry", uttaranchal: "Uttarakhand", chattisgarh: "Chhattisgarh", newdelhi: "Delhi",
+  orissa: "Odisha", pondicherry: "Puducherry", uttaranchal: "Uttarakhand", chattisgarh: "Chhattisgarh", newdelhi: "Delhi", keralam: "Kerala",
   nctofdelhi: "Delhi", delhinct: "Delhi", nationalcapitalterritoryofdelhi: "Delhi", tamilnad: "Tamil Nadu",
   andamanandnicobar: "Andaman and Nicobar Islands", dadraandnagarhaveli: "Dadra and Nagar Haveli and Daman and Diu",
   damananddiu: "Dadra and Nagar Haveli and Daman and Diu",

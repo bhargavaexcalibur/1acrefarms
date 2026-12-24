@@ -275,7 +275,7 @@ STORIES = [
     "The palm’s sap, boiled down slowly, becomes thati bellam (తాటి బెల్లం). Behind every piece is someone’s climb."]),
    ("Who was Arthur Cotton?", [
     "In 1833 famine struck this coast so hard that people counted their age by it. “How old were you at the time of the Great Famine?” was still the way to ask, a British official wrote in 1878.",
-    "Years later came an engineer, Captain Arthur Cotton. His family lived four miles from Rajahmundry in a hut of palmyra posts thatched with palmyra leaves. Their baby daughter died there and lies in a little graveyard looking down on the river."]),
+    "Years later came an engineer, Captain Arthur Cotton. His family lived four miles from Rajahmundry in a hut of palmyra posts thatched with palmyra leaves."]),
    ("When was the Dowleswaram anicut built?", [
     "From 1847 thousands of hands built a stone anicut across the Godavari at Dowleswaram (ధవళేశ్వరం). Cotton fell ill with sunstroke, and one year the flood came nearly three weeks early. The works held. By 1852 the anicut was complete, and its canals carried the river to the fields.",
     "At 94 he was still writing letters to save India from famine. People across the delta still garland his statues, and the palmyras still stand tall."])],

@@ -763,6 +763,7 @@ function applyLinkParams() {
 async function start() {
   loadCart();
   if (!(await loadStrings(wantedLang()))) {
+    $("top").hidden = true;
     $("loadError").hidden = false;
     return;
   }

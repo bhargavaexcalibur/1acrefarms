@@ -73,7 +73,7 @@
 .co-note { font-size: .82rem; color: var(--ink-soft); margin-top: 10px; }
 .co-note a { color: var(--green); }
 .co-pay { margin-top: 16px; font-size: 1.02rem; padding: 14px 18px; }
-.co-pay:disabled { opacity: .5; cursor: not-allowed; }
+.co-pay:disabled, #mapUse:disabled { opacity: .5; cursor: not-allowed; }
 
 .co-status { margin-top: 16px; border-radius: var(--radius); padding: 14px 16px; font-size: .95rem; line-height: 1.5; border: 1px solid var(--line); background: var(--bg); }
 .co-status h3 { font-size: 1.05rem; margin-bottom: 4px; }

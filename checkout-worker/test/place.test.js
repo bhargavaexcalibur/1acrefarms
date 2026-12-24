@@ -10,6 +10,7 @@ test("stateOf: every state in our list, and the other names maps use", () => {
   for (const s of INDIAN_STATES) assert.equal(stateOf(s), s);
   assert.equal(stateOf("Jammu & Kashmir"), "Jammu and Kashmir");
   assert.equal(stateOf("Orissa"), "Odisha");
+  assert.equal(stateOf("Keralam"), "Kerala"); // what Google Maps calls the state since 2026
   assert.equal(stateOf("National Capital Territory of Delhi"), "Delhi");
   assert.equal(stateOf("Daman and Diu"), "Dadra and Nagar Haveli and Daman and Diu");
   assert.equal(stateOf("Bagmati"), "");
