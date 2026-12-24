@@ -861,7 +861,7 @@ a.reel:focus-visible, .hs-card:focus-visible .hs-cover { outline: 3px solid var(
 .hs-cover { position: relative; display: block; aspect-ratio: 9 / 16; border-radius: 14px; overflow: hidden; background: #14180f; }
 .hs-cover img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s; }
 .hs-card:hover .hs-cover img { transform: scale(1.02); }
-.hs-count { position: absolute; left: 10px; bottom: 10px; padding: 5px 11px; border-radius: 999px; background: rgba(247,244,236,.94); color: var(--green-deep); font-size: .8125rem; font-weight: 600; }
+.hs-count { position: absolute; left: 10px; top: 8px; padding: 5px 11px; border-radius: 999px; background: rgba(247,244,236,.94); color: var(--green-deep); font-size: .8125rem; font-weight: 600; }
 .hs-place { display: block; margin-top: 10px; font-size: .8125rem; font-weight: 600; color: var(--gold); }
 .hs-title { display: block; font-weight: 600; line-height: 1.35; margin-top: 2px; }
 .hs-by { list-style: none; max-width: 46em; }
