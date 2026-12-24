@@ -82,3 +82,14 @@
 .co-status .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 .co-status .actions .btn { padding: 10px 14px; font-size: .9rem; }
 .co-status code { font-weight: 700; font-family: inherit; letter-spacing: .02em; }
+
+/* phones (24-12-2026): 44px buttons and readable text */
+@media (max-width: 600px) {
+  .co-back { display: inline-flex; align-items: center; min-height: 44px; margin-bottom: 0; }
+  .co-pack-name { font-size: 1rem; line-height: 1.3; }
+  .co-pack-meta { font-size: .875rem; line-height: 1.45; }
+  .co-qty { gap: 4px; }
+  .co-qty button { width: 44px; height: 44px; font-size: 1.25rem; }
+  .co-field label, .co-note { font-size: .9375rem; }
+  .co-terms, .co-foot { font-size: .875rem; }
+}

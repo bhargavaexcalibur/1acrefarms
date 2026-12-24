@@ -297,3 +297,6 @@
     try { t.focus({ preventScroll: true }); } catch (err) { /* old browsers */ }
   });
 })();
+
+/* phone menu extras (24-12-2026): loaded from here so every language copy of the home page gets them too */
+{ const s = document.createElement("script"); s.src = "/phone.js"; document.head.append(s); }

@@ -984,16 +984,21 @@ HEADER_AMAZON_ONLY = """  <header class="header" id="top">
           <span class="brand-est">Bharat</span>
         </span>
       </a>
+      <details class="menu"><summary aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path class="m-open" d="M4 7h16M4 12h16M4 17h16"/><path class="m-shut" d="M6 6l12 12M18 6L6 18"/></svg></summary></details>
       <ul class="nav-links">
         <li><a href="/#spices">Our Packs</a></li>
         <li><a href="/#story">Our Story</a></li>
         <li class="nav-more"><a href="/recipes/">Recipes</a></li>
         <li class="nav-more"><a href="/learn/">Guides</a></li>
+        <li class="nav-more"><a href="/history/">History</a></li>
       </ul>
       <!--LANG-->
       <a class="btn btn-green nav-shop" href="/#spices">Shop all packs</a>
     </nav>
-  </header>"""
+  </header><script src="/phone.js" defer></script>"""
+# Phone menu (24-12-2026, Bhargava: "everyone looks at us on phone"): the <details class="menu"> button opens the same
+# .nav-links list that laptops show in a row (styles.css PHONE block), so there is one list and its words are translated
+# once. phone.js closes it on a tap outside and adds the phone Buy bar on pack and recipe pages.
 # While CHECKOUT_LIVE every header gets the cart link right after the language menu (build_i18n localises it).
 HEADER = HEADER_AMAZON_ONLY.replace("      <!--LANG-->\n", f"      <!--LANG-->\n      {cart_link()}\n", 1) \
     if CHECKOUT_LIVE else HEADER_AMAZON_ONLY
@@ -1001,6 +1006,7 @@ HEADER = HEADER_AMAZON_ONLY.replace("      <!--LANG-->\n", f"      <!--LANG-->\n
 
 RECIPES_LINK = '        <a href="/recipes/">Recipes</a>'
 GUIDES_LINK = '        <a href="/learn/">Guides</a>'
+HISTORY_LINK = '        <a href="/history/">History</a>'
 # Google review line in every footer (Bhargava 06-11-2026). Our Business Profile's own write-a-review link;
 # fixed wording, no stars/reward. build_i18n swaps in the translation (ui.review) or drops the line.
 REVIEW_URL = "https://g.page/r/CSwkMxt_n2McEAI/review"
@@ -1350,6 +1356,9 @@ def llms_txt(live):
                    f"Net weight {p['g']} g." + (f" Order: {', '.join(buy)}." if buy else " Not available to order online yet."))
     out += ["", "## Buyer guides", "", f"- [All guides]({SITE}/learn/)"]
     out += [f"- [{md(g['name'])}]({SITE}/learn/{g['slug']}/)" for g in bg.GUIDES]
+    import build_history as bh
+    out += ["", "## History (Andhra and Telangana food history: short reels with text and sources)", "", f"- [All stories]({SITE}/history/)"]
+    out += [f"- [{md(s['h1'])}]({SITE}/history/{s['slug']}/)" for s in bh.STORIES]
     out += ["", "## Recipes (Andhra and Telugu home cooking with our packs)", "", f"- [All recipes]({SITE}/recipes/)"]
     out += [f"- [{md(r['name'])} ({md(r['gloss'])})]({SITE}/recipes/{r['slug']}/)" for r in br.RECIPES]
     langs, _ = bi.plan(live)
@@ -1507,7 +1516,7 @@ def more_shorts_html(path):
 
 
 def footer(live):
-    links = "\n".join([f'        <a href="/{q["slug"]}/">{q["name"]}</a>' for q in live] + [STORE_LINK, RECIPES_LINK, GUIDES_LINK])
+    links = "\n".join([f'        <a href="/{q["slug"]}/">{q["name"]}</a>' for q in live] + [STORE_LINK, RECIPES_LINK, GUIDES_LINK, HISTORY_LINK])
     return f"""  <footer class="footer">
     <div class="container footer-inner">
       <div class="footer-brand">
@@ -2042,8 +2051,30 @@ def video_sitemap(sitemap_xml):
     print(f"wrote video-sitemap.xml: {n} videos on {len(rows)} pages")
 
 
+def phone_js(live):
+    """phone.js: which recipe-page pack link opens which checkout pack, and the approved "Buy now" words (ui.buy_now)."""
+    packs = {p["slug"]: p["code"] for p in live if direct(p)}
+    words = {"en": "Buy now"}
+    for f in sorted((ROOT / "tools" / "i18n").glob("*.json")):
+        if f.stem == "source_en":
+            continue
+        t = (json.loads(f.read_text(encoding="utf-8")).get("strings") or {}).get("ui.buy_now")
+        t = t.get("t") if isinstance(t, dict) else t
+        if t:
+            words[f.stem] = t
+    js = ROOT / "phone.js"
+    src = js.read_text(encoding="utf-8")
+    for const, val in (("PACK_BY_PATH", packs), ("BUY_WORD", words)):
+        src, n = re.subn(rf"^  const {const} = .*$", lambda _: f"  const {const} = {json.dumps(val, ensure_ascii=False)};",
+                         src, count=1, flags=re.M)
+        if n != 1:
+            sys.exit(f"const {const} line not found in phone.js")
+    js.write_text(src, encoding="utf-8")
+    print(f"phone.js: {len(packs)} packs, Buy now in {len(words)} languages")
+
+
 def pack_links_block(live):
-    links = "\n".join([f'        <a href="/{p["slug"]}/">{p["name"]}</a>' for p in live] + [STORE_LINK, RECIPES_LINK, GUIDES_LINK])
+    links = "\n".join([f'        <a href="/{p["slug"]}/">{p["name"]}</a>' for p in live] + [STORE_LINK, RECIPES_LINK, GUIDES_LINK, HISTORY_LINK])
     return f"<!-- PACK-LINKS:START (tools/build_pages.py) -->\n{links}\n        <!-- PACK-LINKS:END -->"
 
 
@@ -2057,6 +2088,7 @@ def main():
     import build_i18n
     import build_checkout
     import build_home
+    import build_history
     facts = pack_facts()
     live = [p for p in PACKS if is_live(p)]
     check_mrps(live)
@@ -2106,9 +2138,11 @@ def main():
         sys.exit("const AMAZON line not found in app.js")
     js.write_text(src, encoding="utf-8")
     print("app.js AMAZON:", ", ".join(amz) or "none")
+    phone_js(live)
     print("refreshed PACK-LINKS in index.html:", ", ".join(p["slug"] for p in live))
     build_recipes.build(live)
     build_guides.build(live)
+    build_history.build(live)  # /history/ and its stories, English only (24-12-2026)
     build_i18n.build(live)  # adds the language menu + hreflang to every page above
     build_home.check()  # claim words, MRPs = catalogue.json, slugs, licence, dark jaggery only, ids, files
     build_checkout.build(live)  # /checkout/: the page, its modules (lib/) and its strings (i18n/), hidden until live
