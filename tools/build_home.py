@@ -353,12 +353,14 @@ def render():
         {BRAND_SVG}
         <span class="brand-name"><span class="one">1</span>acrefarms<span class="tm">&trade;</span></span>
       </a>
+      <details class="menu"><summary aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path class="m-open" d="M4 7h16M4 12h16M4 17h16"/><path class="m-shut" d="M6 6l12 12M18 6L6 18"/></svg></summary></details>
       <nav class="hdr-nav" aria-label="Main">
         <a href="#spices">Packs</a>
         <a href="#story">Places</a>
         <a href="#kitchen">Ammamma&rsquo;s kitchen</a>
         <a href="{UP}recipes/">Recipes</a>
         <a href="{UP}learn/">Guides</a>
+        <a href="{UP}history/">History</a>
       </nav>
       <div class="hdr-tools">
         <div class="hdr-cta">

@@ -802,6 +802,73 @@ span[lang="sa"], .card-te span[lang="sa"], .pt-te[lang="sa"] { font-family: "Tir
 .pdp-label-link a { color: var(--green-deep); text-decoration: underline; text-underline-offset: 2px; font-weight: 600; }
 @media (max-width: 560px) { .pl-grid { grid-template-columns: 1fr; } }
 
+/* PHONE (24-12-2026): menu, Buy bar, pack-page order, thumb-sized targets, readable text. Phones first. */
+.menu { display: none; }
+.buybar { display: none; }
+@media (max-width: 900px) {
+  /* menu button + the same .nav-links list as a sheet under the header (it opens over the page and moves nothing) */
+  .menu { display: block; flex: none; order: 9; }
+  .menu summary { list-style: none; display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--green-deep); cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .menu summary::-webkit-details-marker { display: none; }
+  .menu svg { width: 22px; height: 22px; }
+  .menu .m-shut, .menu[open] .m-open { display: none; }
+  .menu[open] .m-shut { display: inline; }
+  .menu[open] summary { background: var(--green-deep); border-color: var(--green-deep); color: var(--cream); }
+  .menu[open] ~ .nav-links { display: flex; flex-direction: column; gap: 0; position: absolute; z-index: 55; top: 100%; left: 0; right: 0; padding: 6px 18px 14px; background: var(--surface); border-bottom: 1px solid var(--line); box-shadow: 0 22px 40px rgba(30,40,22,.18); max-height: calc(100vh - 70px); overflow: auto; }
+  .menu[open] ~ .nav-links li { order: 9; border-top: 1px solid var(--hairline); }  /* Packs, Recipes, History, Guides, Our Story */
+  .menu[open] ~ .nav-links li:first-child { order: 0; border-top: 0; }
+  .menu[open] ~ .nav-links li:has(> a[href$="recipes/"]) { order: 1; }
+  .menu[open] ~ .nav-links li:has(> a[href$="history/"]) { order: 2; }
+  .menu[open] ~ .nav-links li:has(> a[href$="learn/"]) { order: 3; }
+  .menu[open] ~ .nav-links a { display: flex; align-items: center; min-height: 52px; font-size: 1.0625rem; font-weight: 600; color: var(--ink); }
+  .nav .lang-menu summary, .nav .nav-cart { min-width: 44px; min-height: 44px; justify-content: center; padding: 0 12px; }
+  .nav:has(.lang-menu) { gap: 8px; }
+  .nav .brand { min-height: 44px; }
+
+  /* pack page: photo, then name, price and Buy; the video and Shorts follow */
+  .pdp { row-gap: 18px; }
+  .pdp-media { display: contents; }
+  .pdp-media > .pack-media { width: 100%; max-width: 268px; order: 1; }
+  .pdp-media > .pdp-gallery { order: 2; width: 100%; max-width: 100%; margin-top: 0; }
+  .pdp > .pdp-info { order: 3; min-width: 0; }
+  .pdp-media > .pack-video { order: 4; }
+  .pdp-media > .yt-watch { order: 5; margin-top: 0; }
+  .pdp-media > .yt-more { order: 6; margin: 0; }
+
+  /* Buy bar: fixed at the thumb while no Buy button is on screen */
+  .buybar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; display: flex; align-items: center; gap: 12px; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: var(--surface); border-top: 1px solid var(--line); box-shadow: 0 -10px 28px rgba(30,40,22,.12); }
+  .buybar[hidden] { display: none; }
+  .buybar img { width: 32px; height: auto; border-radius: 3px; flex: none; }
+  .bb-info { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.3; }
+  .bb-name { font-weight: 600; font-size: .9375rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .bb-info .mrp { font-size: .9375rem; white-space: nowrap; }
+  .bb-info .mrp .offer-price { font-size: 1.0625rem; }
+  .bb-sub { font-size: .875rem; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .bb-buy { flex: none; max-width: 52%; min-height: 48px; display: inline-flex; align-items: center; justify-content: center; text-align: center; padding: 6px 26px; border-radius: 999px; background: var(--green-deep); color: var(--cream); font-weight: 600; font-size: 1rem; line-height: 1.2; }
+  .has-buybar .lang-banner { bottom: calc(82px + env(safe-area-inset-bottom)); }
+
+  /* reading text at 16px, small notes at 14-15px */
+  .pdp-lede, .rcp-intro p, .rcp-qa p, .rcp-two p, .pdp-ship p, .pdp-quick p:last-child, .pdp-lang, .pdp-more ul, .pdp-dl, .pdp-names, .pdp-guide, .pdp-also, .pdp-label-link, .pdp-label p, .rcp-also, .rcp-pack-links, .rcp-made-top, .pdp-facts, .pdp-free, .pdp-status, .footer-col a, .footer-brand p { font-size: 1rem; }
+  .rt-names, .rt-line, .rcp-note, .rcp-card figcaption, .rcp-table td, .rcp-table th, .pdp-more .nutri table, .pdp .tax, .pdp .upp, .offer-tag, .pdp-lic, .footer-review, .crumbs, .yt-watch { font-size: .9375rem; }
+  .footer-addr, .footer-legal, .footer-base, .pdp-more .nutri-note, .yt-more-h { font-size: .875rem; }
+  .eyebrow, .pdp-guide span, .pdp-facts span, .pdp-dl dt { font-size: .8125rem; letter-spacing: .1em; }
+
+  /* thumb-sized targets */
+  .crumbs { padding-top: 6px; }
+  .crumbs a { display: inline-flex; align-items: center; min-height: 44px; }
+  .footer-col a { display: flex; align-items: center; min-height: 44px; margin-bottom: 0; }
+  .footer-col h4 { margin-bottom: 6px; font-size: .8125rem; }
+  .footer-social { gap: 4px; margin: 10px 0 0 -11px; }
+  .footer-social a { width: 44px; height: 44px; align-items: center; justify-content: center; }
+  .yt-watch a, .rcp-pack-links a, .rcp-made-top .rmt-go, .rcp-made-top .po-name, .rcp-made .po-name { display: inline-flex; align-items: center; min-height: 44px; }
+}
+@media (max-width: 560px) {
+  .menu[open] ~ .nav-links { max-height: calc(100vh - 64px); }
+  .footer-col:nth-child(2) { display: grid; grid-template-columns: 1fr 1fr; column-gap: 18px; }  /* Shop links in two columns */
+  .footer-col:nth-child(2) h4 { grid-column: 1 / -1; }
+}
+/* PHONE:END */
+
 /* CHECKOUT:START written by tools/build_pages.py while CHECKOUT_LIVE = True (removed when False): direct orders */
 .nav-cart { text-decoration: none; font-size: 0.82rem; font-weight: 500; flex: none; }
 .cart-count[hidden] { display: none; }

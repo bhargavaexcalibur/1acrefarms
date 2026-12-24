@@ -69,6 +69,7 @@ ul, ol { list-style: none; }
 }
 .offerbar b { color: var(--gold-l); font-weight: 600; }
 @media (max-width: 379px) { .ob-tail { display: none; } }
+@media (max-width: 389px) { .hdr .hdr-in { gap: 6px; padding-right: 8px; } .hdr .hdr-tools, .hdr .hdr-cta { gap: 5px; } .m-home .hdr .brand { gap: 7px; } .m-home .hdr .brand-mark { width: 27px; height: 27px; } .m-home .hdr .brand-name { font-size: 17.5px; } }
 
 /* ---------- header (A): floats over the hero, turns to glass once the hero has gone ---------- */
 .hdr {
@@ -87,6 +88,37 @@ ul, ol { list-style: none; }
 .m-home .brand-name .one { color: var(--orange); }
 .m-home .brand-name .tm { font-size: .45em; vertical-align: super; line-height: 0; margin-left: 1px; opacity: .7; font-weight: 600; }
 .hdr-nav { display: none; }
+/* phone menu (24-12-2026): the button opens .hdr-nav as a sheet under the header; phone.js closes it on a tap outside */
+.hdr .menu { display: block; order: 9; flex: none; }
+.hdr .menu summary {
+  list-style: none; position: relative; width: 40px; height: 40px; border-radius: 999px; display: grid; place-items: center; cursor: pointer;
+  border: 1px solid rgba(247, 244, 236, .34); color: var(--ivory); background: rgba(18, 24, 17, .28);
+}
+.hdr .menu summary::-webkit-details-marker { display: none; }
+.hdr .menu summary::before, .hdr .cart-btn::before, .hdr .btn-voice::before, .hdr .lang-menu summary::before { content: ""; position: absolute; inset: -4px -3px; }  /* 46 x 48 px to the thumb */
+.hdr .menu svg { width: 21px; height: 21px; }
+.hdr .menu .m-shut, .hdr .menu[open] .m-open { display: none; }
+.hdr .menu[open] .m-shut { display: inline; }
+.hdr .menu[open] summary { background: var(--ivory); border-color: var(--ivory); color: var(--ink); }
+.hdr .menu[open] ~ .hdr-nav {
+  display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; padding: 6px var(--gutter) 14px;
+  background: var(--ivory); color: var(--ink); box-shadow: 0 24px 60px rgba(0, 0, 0, .35); max-height: calc(100vh - 90px); overflow: auto;
+}
+.hdr .menu[open] ~ .hdr-nav a { display: flex; align-items: center; min-height: 52px; font: 600 17px/1.3 var(--sans); color: var(--ink); }
+.hdr .menu[open] ~ .hdr-nav a { order: 9; border-top: 1px solid rgba(31, 36, 25, .1); }  /* Packs, Recipes, History, Guides, Places, kitchen */
+.hdr .menu[open] ~ .hdr-nav a:first-child { order: 0; border-top: 0; }
+.hdr .menu[open] ~ .hdr-nav a[href$="recipes/"] { order: 1; }
+.hdr .menu[open] ~ .hdr-nav a[href$="history/"] { order: 2; }
+.hdr .menu[open] ~ .hdr-nav a[href$="learn/"] { order: 3; }
+
+/* phones: easier reading and tapping below the first screen (the pack row and its Buy buttons keep their place) */
+@media (max-width: 759px) {
+  .mini-acts .buy, .mini-acts .add { height: 44px; }
+  .also { font-size: 14px; }
+  .also a { padding: 12px 3px; }
+  .rc-uses, .rc-time, .lg-t span { font-size: 14px; }
+  .cook-head .more { min-height: 44px; display: inline-flex; align-items: center; }
+}
 .hdr-tools, .hdr-cta { display: flex; align-items: center; gap: 6px; }
 
 /* the marker blocks (VOICE, LANG, CART) as round glass buttons; the HERO_SHOP anchor is the desktop "Shop our packs" pill */
@@ -551,6 +583,7 @@ a.is-added { pointer-events: none; }
   .m-home .lang-banner { left: auto; right: 24px; bottom: 24px; max-width: 420px; }
 }
 @media (min-width: 1100px) {
+  .hdr .menu { display: none; }
   .hdr-nav { display: flex; gap: 24px; margin-right: 18px; }
   .hdr-nav a { font: 500 14px/1 var(--sans); color: rgba(247, 244, 236, .88); padding: 12px 0; }
   .hdr-nav a:hover { color: var(--gold-l); }
