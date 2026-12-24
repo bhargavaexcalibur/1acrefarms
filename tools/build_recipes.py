@@ -934,11 +934,11 @@ def made_top(r):
     if len(needs) == 1:
         rows = [row(needs[0], "rmt-need", f'<a class="btn btn-primary gd-buy rmt-buy" href="{cook_href(needs)}" rel="nofollow">Buy now</a>')]
     else:
-        rows = [row(p, "rmt-need", add(p)) for p in needs]
+        rows = [row(p, "rmt-need rmt-add", add(p)) for p in needs]
         rows.append(f"""            <p class="rmt-all">
               <a class="btn btn-primary rmt-buy" href="{cook_href(needs)}" rel="nofollow"><span class="rmt-word">Buy now</span> {bp.short_total(needs)}</a>
             </p>""")
-    rows += [row(p, "rmt-opt", add(p)) for p in optional]
+    rows += [row(p, "rmt-opt rmt-add", add(p)) for p in optional]
     return f"""
           <div class="gd-top rcp-made-top">
             <p class="eyebrow">Made with</p>

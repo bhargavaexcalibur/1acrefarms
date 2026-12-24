@@ -403,12 +403,12 @@ def short_total(packs):
     states = {o["id"]: o for p in packs for o, _, _ in offer_states(p)}
     mrp = sum(p["mrp"] for p in packs)
     if not states:
-        return f'<span class="s-price" translate="no" dir="ltr"><b>₹{mrp}</b></span>'
+        return f'<span class="s-price" translate="no" dir="ltr"><b>₹{mrp:,}</b></span>'
     out = ['<span class="s-price price-states" translate="no" dir="ltr">']
     for o in states.values():
         total = sum((o.get("prices") or {}).get(p["code"], p["mrp"]) for p in packs)
-        out.append(f'<span data-offer="{o["id"]}"{when(o["start"], o["end"])}{"" if running(o) else " hidden"}><b>₹{total}</b></span>')
-    out.append(f'<span class="mrp-only"{" hidden" if any(running(o) for o in states.values()) else ""}><b>₹{mrp}</b></span></span>')
+        out.append(f'<span data-offer="{o["id"]}"{when(o["start"], o["end"])}{"" if running(o) else " hidden"}><b>₹{total:,}</b></span>')
+    out.append(f'<span class="mrp-only"{" hidden" if any(running(o) for o in states.values()) else ""}><b>₹{mrp:,}</b></span></span>')
     return "".join(out)
 
 
