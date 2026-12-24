@@ -1332,6 +1332,35 @@ def pack_figure(slugs):
           </div>"""
 
 
+def buy_now(p, cls="rcp-amazon"):
+    """"Buy now" on this website, for a pack sold here ("Buy now" is a piece of the home page, translated everywhere)."""
+    return f'<a class="{cls}" href="{bp.checkout_href(buy=p["code"])}" rel="nofollow">Buy now</a>' if bp.direct(p) else ""
+
+
+def packs_top(g):
+    """The guide's packs right under its name (24-12-2026): the first buy link on a guide was 5,200-14,000 px down a phone.
+    One <p> per pack, made only of pieces the language files already translate, with whitespace between the elements."""
+    rows = []
+    for slug in g["packs"]:
+        p = PACK_BY_SLUG[slug]
+        if not bp.direct(p):
+            continue
+        rows.append(f"""            <p class="gd-row">
+              <a class="gd-img" href="/{p['slug']}/"><img src="/assets/packs/{p['pack']}" alt="{p['name']} {p['g']} g pack" width="800" height="1122" decoding="async" /></a>
+              <a class="po-name" href="/{p['slug']}/">{p['name']}</a>
+              <span class="gd-g">{p['g']} g</span>
+              {buy_now(p, "btn btn-primary gd-buy")}
+            </p>""")
+    if not rows:
+        return ""
+    return f"""
+          <div class="gd-top">
+            <p class="eyebrow">{e(g['packs_label'])}</p>
+            <p class="gd-free">Free delivery</p>
+{chr(10).join(rows)}
+          </div>"""
+
+
 def our_packs(g):
     wa = f"https://wa.me/{bp.WA}"
     cards = []
@@ -1342,7 +1371,7 @@ def our_packs(g):
             <div>
               <a class="po-name" href="/{p['slug']}/">{p['name']}</a>
               <span class="po-te"><span lang="te">{p['te']}</span> · <span lang="sa">{p['sa']}</span> · {p['local']}</span>{br.po_price(p)}
-              <span class="rcp-pack-links">{amazon(p)}<a href="/{p['slug']}/">See the pack</a></span>
+              <span class="rcp-pack-links">{buy_now(p)}{amazon(p)}<a href="/{p['slug']}/">See the pack</a></span>
             </div>
           </div>""")
     note = f"""\n          <p class="rcp-also">{g['packs_note'].format(wa=wa)}</p>""" if g["packs_note"] else ""
@@ -1394,7 +1423,7 @@ def guide_page(g, live):
         <div class="rcp-hero-text">
           <p class="eyebrow">{e(g['eyebrow'])}</p>
           <h1>{e(g['name'])}</h1>
-          <p class="pdp-names">{g['names']}</p>
+          <p class="pdp-names">{g['names']}</p>{packs_top(g)}
           <div class="rcp-intro">
 {intro}
           </div>

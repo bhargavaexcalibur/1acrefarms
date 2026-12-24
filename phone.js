@@ -22,6 +22,12 @@
     if (lang) lang.addEventListener("toggle", () => { if (lang.open) menu.open = false; });
   }
 
+  // language pages: a Buy now link without a language opens the checkout in the page's own language
+  const own = (d.documentElement.lang || "en").replace(/^en-.*/, "en");
+  if (own !== "en") d.querySelectorAll('main a[href^="/checkout/?"]:not([href*="lang="])').forEach((a) => {
+    a.setAttribute("href", a.getAttribute("href").replace("/checkout/?", "/checkout/?lang=" + own + "&"));
+  });
+
   /* ---- Buy bar: pack pages and recipe pages, phones only (styles.css hides it above 900px) ---- */
   const text = (el) => (el ? el.textContent.replace(/\s+/g, " ").trim() : "");
   const make = (tag, cls, txt) => { const n = d.createElement(tag); n.className = cls; if (txt) n.textContent = txt; return n; };
