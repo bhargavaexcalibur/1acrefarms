@@ -28,8 +28,8 @@ BY4, YT = ("CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/"), ("CC BY
 C, Y = "https://commons.wikimedia.org/wiki/File:", "https://www.youtube.com/watch?v="
 # Pictures of other people on our covers: (what it shows, by whom, licence, page, how it is shown)
 CREDITS = {
-    "narasaraopet-p1": ("Narasaraopet from the air", "K V K Ramarao", SA4, C + "Narasaraopet_Town_areal_view_at_Mallamma_center.jpg", "shown whole"),
-    "narasaraopet-p2": ("A prabha being raised, Shivaratri 2015", "Pavuluri Satish Babu", SA4, C + "Prabha_05.jpg", "shown whole"),
+    "narasaraopet-p1": ("Narasaraopet today", "K V K Ramarao", SA4, C + "Narasaraopet_Town_areal_view_at_Mallamma_center.jpg", "shown whole"),
+    "narasaraopet-p2": ("A prabha goes up, Shivaratri 2015", "Pavuluri Satish Babu", SA4, C + "Prabha_05.jpg", "shown whole"),
     "narasaraopet-p3": ("Kotappakonda today", "యర్రా రామారావు", SA4, C + "Kotappakonada_Temple_-_2.jpg", "shown whole"),
     "narasaraopet-p4": ("Kondaveedu fort, from a video", "RideWithRam", YT, Y + "9FKWmGyW8FM", "cropped"),
     "teja-p3": ("Chillies drying at Grandhasiri, Palnadu, 2014", "Adityamadhav83", SA3, C + "Dried_Chillies_at_Grandhasiri_Village_in_Guntur_district.JPG", "shown whole"),
@@ -41,9 +41,12 @@ CREDITS = {
     "atreyapuram-p2": ("Putharekulu being folded, from a video", "Hue'Xposure By Krish Chaitanya", YT, Y + "64xe3ndeVUU", "cropped"),
     "rayalaseema-p2": ("Gandikota gorge", "Chvenkatesha", BY4, C + "Gandikota_side_view.jpg", "cropped"),
 }
-# Covers whose own words sit in the middle: how far down the play button goes (per cent; all others: styles.css .reel-play)
-PLAY_AT = {"narasaraopet-p2": 80, "canejaggery-p1": 40, "canejaggery-p2": 40, "palmjaggery-p1": 36, "palmjaggery-p2": 42,
+# Covers whose own words sit in the middle: how far down the play button goes, or (down, across), in per cent; all others: styles.css .reel-play.
+# narasaraopet-p1 and -p2 carry CC BY-SA photos: nothing may sit on the photo, the button neither.
+PLAY_AT = {"narasaraopet-p1": 82.5, "narasaraopet-p2": (10.6, 82), "canejaggery-p1": 40, "canejaggery-p2": 40, "palmjaggery-p1": 36, "palmjaggery-p2": 42,
            "turmeric-p2": 74, "teja-p1": 46, "teja-p2": 46, "nellore-p1": 50, "nellore-p2": 50}
+# The prabha photo's page does not say where it was taken: never name a place for it.
+ALT = {"narasaraopet-p2": "Reel: a prabha goes up, Shivaratri 2015"}
 SPICES = ("Our town", "Turmeric", "Chilli", "Jaggery", "Cashew")
 
 
@@ -98,10 +101,12 @@ def reel(part, i, n, first):
     name, vid, title, line = part
     label = f"Part {i} of {n}"
     load = 'fetchpriority="high"' if first else 'loading="lazy"'
-    at = f' style="top:{PLAY_AT[name]}%"' if name in PLAY_AT else ""
+    at = PLAY_AT.get(name, "")
+    if at:
+        at = f' style="top:{at[0]}%;left:{at[1]}%"' if isinstance(at, tuple) else f' style="top:{at}%"'
     return f"""        <li class="reel-card">
           <a class="hr-reel" href="https://www.youtube.com/shorts/{vid}" data-yt="{vid}" data-title="{e(title)}" target="_blank" rel="noopener">
-            <img src="/assets/history/{name}.webp" alt="Reel: {e(title)}" width="540" height="960" {load} decoding="async" />
+            <img src="/assets/history/{name}.webp" alt="{e(ALT.get(name, "Reel: " + title))}" width="540" height="960" {load} decoding="async" />
             <span class="reel-play"{at} aria-hidden="true"></span>
           </a>
           <p class="reel-t"><span class="reel-n">{label} · {VIDEOS[name]['secs']} seconds</span>{e(title)}</p>
