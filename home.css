@@ -142,17 +142,11 @@ ul, ol { list-style: none; }
 .m-home .lang-menu summary { list-style: none; }
 .m-home .lang-menu summary::-webkit-details-marker { display: none; }
 .m-home .lang-menu ul {
-  position: absolute; left: auto; right: 0; top: 48px; width: 280px; max-height: min(64vh, 460px); overflow: auto; grid-template-columns: minmax(0, 1fr);
+  position: absolute; right: 0; top: 48px; width: 250px; max-height: min(64vh, 460px); overflow: auto;
   padding: 6px; border-radius: 14px; background: var(--ivory); color: var(--ink); box-shadow: 0 24px 60px rgba(0, 0, 0, .35);
 }
 .m-home .lang-menu li a { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 10px 12px; border-radius: 9px; font-size: 15px; }
 .m-home .lang-menu li a:hover, .m-home .lang-menu li a[aria-current] { background: var(--ivory-2); }
-[dir="rtl"] .m-home .lang-menu ul, .m-home[dir="rtl"] .lang-menu ul { left: 0; right: auto; }
-@media (max-width: 760px) {  /* phones: the list spans the screen under the header, inside both edges, two columns */
-  .m-home .lang-menu { position: static; }
-  .m-home .lang-menu ul, [dir="rtl"] .m-home .lang-menu ul { left: 12px; right: 12px; top: calc(100% + 6px); width: auto; max-height: 70vh; max-height: 70dvh; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  .m-home .lang-menu li a { flex-direction: column; justify-content: center; align-items: flex-start; gap: 0; min-height: 50px; padding: 6px 12px; line-height: 1.35; }
-}
 .m-home .lm-en { color: var(--ink-soft); font-size: 12px; }
 
 /* ---------- video boxes: the poster is the finished still; the video fades in on a real decoded frame ---------- */

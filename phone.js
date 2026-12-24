@@ -28,13 +28,25 @@
     a.setAttribute("href", a.getAttribute("href").replace("/checkout/?", "/checkout/?lang=" + own + "&"));
   });
 
-  /* ---- Buy bar: recipe and History pages, phones only; pack pages have their own .pdp-bar (styles.css hides it above 900px) ---- */
+  /* ---- Buy bar: pack pages and recipe pages, phones only (styles.css hides it above 900px) ---- */
   const text = (el) => (el ? el.textContent.replace(/\s+/g, " ").trim() : "");
   const make = (tag, cls, txt) => { const n = d.createElement(tag); n.className = cls; if (txt) n.textContent = txt; return n; };
-  const made = d.querySelector(".rcp-made-top"), story = d.querySelector(".hs-pack");
+  const pack = d.querySelector(".pdp-info"), made = d.querySelector(".rcp-made-top"), story = d.querySelector(".hs-pack");
   let href = "", word = "", img = null, name = "", sub = null, watch = [];
 
-  if (made) {
+  if (pack) {
+    const a = pack.querySelector('a[href*="/checkout/"][href*="buy="]');
+    if (!a) return;
+    href = a.getAttribute("href"); word = text(a);
+    const h1 = pack.querySelector("h1").cloneNode(true);
+    h1.querySelectorAll(".pdp-local").forEach((n) => n.remove());
+    name = text(h1);
+    sub = () => {  // the price block that is on show now: offer prices switch by date on the page itself
+      const row = [...pack.querySelectorAll(".price-states > *")].find((n) => !n.hidden && n.querySelector(".mrp"));
+      return (row || pack).querySelector(".mrp").cloneNode(true);
+    };
+    watch = [...pack.querySelectorAll('a[href*="/checkout/?"]')];
+  } else if (made) {
     const go = made.querySelector(".rmt-go, .po-name"), path = go ? new URL(go.href).pathname.split("/").filter(Boolean).pop() : "";
     const code = PACK_BY_PATH[path];
     const lg = (d.documentElement.lang || "en").replace(/^en-.*/, "en");
@@ -45,10 +57,6 @@
     const src = made.querySelector(".rmt-img img");
     if (src) { img = src.cloneNode(); img.alt = ""; img.removeAttribute("loading"); }
     sub = () => make("span", "bb-sub", [text(made.querySelector(".rmt-g")), text(made.querySelector(".rmt-free"))].filter(Boolean).join(" · "));
-    const btn = made.querySelector('a[href*="/checkout/"]');  // the box's own button wins (it may hold several packs)
-    if (btn) { href = btn.getAttribute("href"); word = text(btn); }
-    const all = [...made.querySelectorAll(".po-name")].map(text);
-    if (btn && all.length > 1) name = all.join(", ");
     watch = [made];
   } else if (story) {
     const a = story.querySelector(".hs-buy"), pic = story.querySelector("img");
