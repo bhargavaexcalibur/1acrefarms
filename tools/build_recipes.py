@@ -958,7 +958,7 @@ def video(r):
 
 def reel_of(r):
     """The recipe's approved reel, or None: "reel": {"url", "title", "desc", "date", "secs", "cover"} on the
-    recipe-<slug> entry of tools/youtube.json (24-12-2026). Add it only after the owner has approved the reel and it is
+    recipe-<slug> entry under "videos" in tools/youtube.json (24-12-2026). Add it only after the owner has approved the reel and it is
     public; cover = our own 9:16 WebP (540x960), e.g. /assets/recipes/reel-<slug>.webp."""
     x = (bp.YT.get(f"recipe-{r['slug']}") or {}).get("reel")
     if not x:
