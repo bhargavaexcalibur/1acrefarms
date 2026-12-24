@@ -1,17 +1,56 @@
 """The 14 History stories (24-12-2026). Text only: facts come from the approved reel captions and their checked sources
 (docs/marketing/video/history/HIST_*_caption.md). Never suggest a pack comes from anywhere but the origin printed on it.
-tools/build_history.py turns this file into /history/. To add a later part: one more row in "parts" and its cover."""
+tools/build_history.py turns this file into /history/. To add a later part: one more row in "parts" and its cover.
+"dish" = (words in "cook", recipe slug): the words that link to the recipe. "cover" = the part whose cover stands for the story on
+the hub and in "next story" (the first part when missing). "share" = the share heading (SHARE when missing). "spice" = the list
+"Stories by spice" on the hub. "town" = the name in the row of towns under the hub's heading."""
 
 KISTNA = ("Gordon Mackenzie, A Manual of the Kistna District (1883)", "https://archive.org/details/amanualkistnadi00mackgoog")
 VIZAG = "https://en.wikisource.org/wiki/Page:Vizagapatam.djvu/"
+GAZ_CUDDAPAH = "https://archive.org/details/in.ernet.dli.2015.280832"
 P1 = "https://commons.wikimedia.org/wiki/File:"
 
+SHARE = "Know someone from there?"
 STORIES = [
+ dict(slug="narasaraopet", place="Narasaraopet and Palnadu", te="నరసరావుపేట · కోటప్పకొండ",
+  h1="Narasaraopet: Atluru, Kotappakonda and Kondaveedu",
+  title="Narasaraopet History: Kotappakonda and Kondaveedu | 1acrefarms",
+  desc="How Atluru became Narasaraopet, the prabhas of Kotappakonda, Shivaratri 1909, and why Phirangipuram may be named after cannons. Four short reels.",
+  lede="Every pack we make carries one word: Narasaraopet. This is our town’s story, with the hill and the fort beside it.",
+  buy="ALL", packs=[], recipes=["andhra-kodi-kura", "gongura-pachadi"], guides=["sannam-vs-teja-chilli"],
+  parts=[
+   ("narasaraopet-p1", "-ZekmkgBpqk", "How Atluru became Narasaraopet", "A raja, a fort and a new name."),
+   ("narasaraopet-p2", "3H_hIt4I43U", "Kotappakonda prabhalu", "Bamboo vows that grew into towers of light."),
+   ("narasaraopet-p3", "Jsey6J8xXR8", "Shivaratri 1909, the night the hill rose", "Cries of Vande Mataram on Kotappakonda."),
+   ("narasaraopet-p4", "4Ve8UfsJu3w", "Kondaveedu and the town of cannons", "Two old answers for one name: Phirangipuram.")],
+  text=[
+   ("What was Narasaraopet called before?", [
+    "Our town was once called Atluru. A raja, Narasa Rao, gave it his name. The Kistna District Manual of 1883 describes his palace: five storeys, inside a fort strong enough to hold off the Pindari raiders in 1816. By 2015 the palace had fallen to ruin, and today it is gone. The name stayed."]),
+   ("What are the prabhas of Kotappakonda?", [
+    "Kotappakonda stands about 13 km from our town, and every Maha Shivaratri the villages around bring prabhas to it. In 1883 the Manual wrote of light coloured flags, some of them stretched over large frames and drawn on carts by teams of oxen.",
+    "They began as promises. When a bull or a child fell sick, a farmer vowed to walk to the hill with a prabha. A 1953 memoir remembers frames of bamboo about ten feet tall, covered in coloured cloth. Now cranes raise towers of light."]),
+   ("What happened at Kotappakonda in 1909?", [
+    "On Shivaratri night in 1909 the police fired at a farmer’s bulls. The hill rose with cries of “Vande Mataram”, and the palm-leaf police shed burned. Many were jailed, and ballads were made about that night. On 1 April 1909 a member of the House of Commons in London asked about “the recent riots at Guntur”."]),
+   ("Is Phirangipuram named after cannons?", [
+    "Below the Kondaveedu hills, the Reddy kings’ old capital, sits Phirangipuram. In Telugu, phirangi (ఫిరంగి) is a cannon. The 1883 Manual gives two answers and does not choose: an old legend about cannon fired from the hill, or the “Feringhis”, the French troops quartered at Kondaveedu from the 1750s.",
+    "Guns did climb that hill once. In 1579 a Golconda general dragged his cannon up to batter the walls of the fort."])],
+  cook="All seven of our packs are packed right here in Narasaraopet.",
+  spice="Our town", town="Narasaraopet", cover="narasaraopet-p2", share="Send this story to someone",
+  sources=[(KISTNA[0] + ", pp. 31, 161, 176-177, 196-197 and 317-318", KISTNA[1]),
+   ("Imperial Gazetteer of India, vol. XVIII (1908), p. 373", None),
+   ("Sarojini Regani, Highlights of the Freedom Movement in Andhra Pradesh, pp. 40-42", None),
+   ("House of Commons debate, 1 April 1909, “Riots at Guntur”", "https://api.parliament.uk/historic-hansard/commons/1909/apr/01/riots-at-guntur-mr-kersharps-action"),
+   ("K. N. Kesari, Chinnanati Muchchatlu (1953), a memoir", None),
+   ("Palnadu district website (Kotappakonda, 13 km from the town)", "https://palnadu.ap.gov.in/religious-tourism/"),
+   ("ETV Bharat, 24 February 2025 (cranes and towers of light at Kotappakonda)", "https://etvbharat.com/en/!bharat/mahashivratri-andhra-pradesh-kotappakonda-thirunallu-towering-beams-of-light-centuries-of-devotion-enn25022404115"),
+   ("Photographs of the old fort and palace, 2015, Wikimedia Commons", "https://commons.wikimedia.org/wiki/Category:Narasaraopet_Rajagari_Fort"),
+   ("C. P. Brown, A Telugu-English Dictionary (1903), p. 861", None)]),
+
  dict(slug="nizamabad-turmeric", place="Nizamabad", te="ఇందూరు · నిజామాబాద్",
   h1="Nizamabad: Induru, Bathukamma and a turmeric town",
   title="Nizamabad History: Induru, Bathukamma and Turmeric | 1acrefarms",
   desc="Why Ammamma still says Induru, how Gauramma is shaped from pasupu at Bathukamma, and what grows around Nizamabad. Three short reels.",
-  lede="One hometown with two names, a goddess shaped from turmeric, and a market yard that fills up every January.",
+  lede="One hometown with two names, a goddess shaped from turmeric, and a market yard that turns yellow from January to April.",
   buy="TURM", packs=["TURM", "SANN", "CASH", "TEJA"], recipes=["nimmakaya-pulihora", "tomato-pappu"], guides=["turmeric-adulteration-test"],
   parts=[
    ("nizamabad-p1", "uwZr2UseyTo", "Why Ammamma still says Induru", "The station board says Nizamabad. At home it is still Induru."),
@@ -28,6 +67,7 @@ STORIES = [
     "Before a pelli, families gather to pound turmeric. Pasupu danchadam (పసుపు దంచడం) marks the start of the wedding, with the rolu and rokali, the songs and the laughter.",
     "And what grows in the fields around Nizamabad? One variety leads. Researchers at the horticulture university say over 80 per cent of the turmeric there is a variety called “Erra Guntur” (ఎర్ర గుంటూరు)."])],
   cook="Tonight: nimmakaya pulihora, one of the rice dishes of Saddula Bathukamma. A pinch of pasupu, a handful of cashews in the tempering, and the rice turns golden.",
+  dish=("nimmakaya pulihora", "nimmakaya-pulihora"), spice="Turmeric", town="Nizamabad", cover="nizamabad-p2",
   sources=[("Imperial Gazetteer of India, Provincial Series: Hyderabad State (1909), pp. 122-123 and 127", "https://archive.org/details/provincialseries00mirzuoft"),
    ("Deccan Chronicle reports on Bathukamma (2022) and on arrivals at the Nizamabad yard", None),
    ("Telangana Today, 2024 (pasupu danchadam) and 5 June 2025 (varieties grown around Nizamabad)", None),
@@ -38,7 +78,7 @@ STORIES = [
   title="History of Turmeric in India: Pasupu Kumkuma, Nalugu | 1acrefarms",
   desc="Turmeric traces in a Harappan cooking pot about 4,500 years old, why Pasupu Ganapati comes first, and what pasupu kumkuma means. Three short reels.",
   lede="How old is Amma’s pinch of pasupu? Older than you would think.",
-  buy="TURM", packs=["TURM"], recipes=["pasupu-annam", "pasupu-paalu"], guides=["turmeric-adulteration-test", "hill-turmeric-vs-turmeric"],
+  buy="TURM", packs=["TURM"], recipes=["tomato-pappu", "pasupu-paalu"], guides=["turmeric-adulteration-test", "hill-turmeric-vs-turmeric"],
   parts=[
    ("turmeric-p1", "Sho5smUEU9s", "Turmeric traces in a 4,500-year-old pot", "What archaeologists found in a cooking pot at Farmana."),
    ("turmeric-p2", "T_vQMd3Wauc", "Why pasupu comes first", "Pasupu Ganapati, nalugu and talambralu."),
@@ -54,41 +94,12 @@ STORIES = [
    ("What does pasupu kumkuma mean?", [
     "On her wedding day a daughter is given pasupu-kumkuma (పసుపు-కుంకుమ), turmeric and vermilion, as a blessing for her new home. Sometimes the gift that carried this name was land.",
     "In 1979 the Andhra Pradesh High Court heard the case of a landholder with three daughters and no sons, who had given land to two of them “at the time of marriage as Pasupu Kumkuma”, in the judgment’s own words."])],
-  cook="Tonight: pasupu annam. One pinch of pasupu, hot rice, a small tempering, and the whole bowl turns gold.",
+  cook="Tonight: tomato pappu. One pinch of pasupu in the pot, a small tempering, and the dal turns gold.",
+  dish=("tomato pappu", "tomato-pappu"), spice="Turmeric", share="Send this story to someone",
   sources=[("A. Kashyap and S. Weber, on starch grains from Farmana, Antiquity (2010)", "https://www.antiquity.ac.uk/projgall/kashyap326/"),
    ("Turmeric market outlook 2023-24, Acharya N. G. Ranga Agricultural University (Duggirala among the main trading yards)", None),
-   ("Andhra Pradesh High Court, C.R.P. Nos. 3151, 4004, 2221 and 2274 of 1978, decided 27 April 1979 (AIR 1980 AP 139)", None),
+   ("Andhra Pradesh High Court, C.R.P. Nos. 3151, 4004, 2221 and 2274 of 1978, decided 27 April 1979 (AIR 1980 AP 139)", "https://www.casemine.com/judgement/in/5608f6d7e4b014971113e821"),
    ("Pasupu Ganapati, nalugu and talambralu: Telugu family custom", None)]),
-
- dict(slug="narasaraopet", place="Narasaraopet and Palnadu", te="నరసరావుపేట · కోటప్పకొండ",
-  h1="Narasaraopet: Atluru, Kotappakonda and Kondaveedu",
-  title="Narasaraopet History: Kotappakonda and Kondaveedu | 1acrefarms",
-  desc="How Atluru became Narasaraopet, the prabhas of Kotappakonda, Shivaratri 1909, and why Phirangipuram may be named after cannons. Four short reels.",
-  lede="Every pack we make carries one word: Narasaraopet. This is our town’s story, with the hill and the fort beside it.",
-  buy="ALL", packs=[], recipes=["andhra-kodi-kura", "gongura-pachadi"], guides=["sannam-vs-teja-chilli"],
-  parts=[
-   ("narasaraopet-p1", "-ZekmkgBpqk", "How Atluru became Narasaraopet", "A raja, a fort and a new name."),
-   ("narasaraopet-p2", "3H_hIt4I43U", "Kotappakonda prabhalu", "Bamboo vows that grew into towers of light."),
-   ("narasaraopet-p3", "Jsey6J8xXR8", "Shivaratri 1909, the night the hill rose", "Cries of Vande Mataram on Kotappakonda."),
-   ("narasaraopet-p4", "4Ve8UfsJu3w", "Kondaveedu and the town of cannons", "Two old answers for one name: Phirangipuram.")],
-  text=[
-   ("What was Narasaraopet called before?", [
-    "Our town was once called Atluru. A raja, Narasa Rao, gave it his name. The Kistna District Manual of 1883 describes his palace: five storeys, inside a fort strong enough to hold off the Pindari raiders in 1816. By 2015 the palace had fallen to ruin, and today it is gone. The name stayed."]),
-   ("What are the prabhas of Kotappakonda?", [
-    "Kotappakonda stands about 13 km from our town, and every Maha Shivaratri the villages around bring prabhas to it. In 1883 the Manual described them as cloth stretched over large frames, drawn on carts by teams of oxen.",
-    "They began as promises. When a bull or a child fell sick, a farmer vowed to walk to the hill with a prabha. A 1953 memoir remembers frames of bamboo about ten feet tall, covered in coloured cloth. Now cranes raise towers of light."]),
-   ("What happened at Kotappakonda in 1909?", [
-    "On Shivaratri night in 1909 the police fired at a farmer’s bulls. The hill rose with cries of “Vande Mataram”, and the palm-leaf police shed burned. Many were jailed, and ballads were made about that night. On 1 April 1909 a member of the House of Commons in London asked about “the recent riots at Guntur”."]),
-   ("Is Phirangipuram named after cannons?", [
-    "Below the Kondaveedu hills, the Reddy kings’ old capital, sits Phirangipuram. In Telugu, phirangi (ఫిరంగి) is a cannon. The 1883 Manual gives two answers and does not choose: an old legend about cannon fired from the hill, or the “Feringhis”, the French troops quartered at Kondaveedu from the 1750s.",
-    "Guns did climb that hill once. In 1579 a Golconda general dragged his cannon up to batter the walls of the fort."])],
-  cook="All seven of our packs are packed right here in Narasaraopet.",
-  sources=[(KISTNA[0] + ", pp. 31, 161, 176-177, 196-197 and 317-318", KISTNA[1]),
-   ("Imperial Gazetteer of India, vol. XVIII (1908), p. 373", None),
-   ("Sarojini Regani, Highlights of the Freedom Movement in Andhra Pradesh, pp. 40-42", None),
-   ("House of Commons debate, 1 April 1909, “Riots at Guntur”", None),
-   ("K. N. Kesari, Chinnanati Muchchatlu (1953), a memoir", None),
-   ("C. P. Brown, A Telugu-English Dictionary (1903), p. 861", None)]),
 
  dict(slug="rayalaseema", place="Rayalaseema", te="రాయలసీమ · గండికోట",
   h1="Rayalaseema: its name, Gandikota fort and the daily sangati",
@@ -106,13 +117,16 @@ STORIES = [
     "In November 1928, at a public conference in Nandyal, a new name was proposed: Rayala Seema, the land of the Rayas, the Vijayanagara kings whose capital was Hampi. The name is credited to the scholar Chilukuri Narayana Rao."]),
    ("What does Gandikota mean?", [
     "The name says it: gandi, a gorge, and kota, a fort. Below it runs the Penna. In the days of the Vijayanagara kings, Gandikota sima was a district of its own.",
-    "In 1652 the French traveller Jean-Baptiste Tavernier climbed up to the fort. He wrote of a fearful precipice with a large river at its base, and on top a small plain sown with rice and millet, watered by many small springs. The fort’s old granary still stands."]),
+    "In 1652 the French traveller Jean-Baptiste Tavernier climbed up to the fort. He wrote of “a fearful precipice, at the base of which runs a large river”, and of a small plain on top, “sown with rice and millet” and watered by springs. The fort’s old granary still stands."]),
    ("What did people eat every day?", [
     "The Cuddapah gazetteer of 1915 says rice was eaten only on special occasions. Villagers in the north-west of the district called it devuni bhojanam, God’s food, “which sufficiently indicates the rarity of its use”.",
     "The daily meal was millet: jonna in one place, ragi in another, and in the black-soil country “cholam pudding garnished with chillies”. Simple plate, fierce heart."])],
   cook="Tonight: hot sangati, a spoon of Teja karam crushed with garlic and salt beside it, and a small piece of cane bellam to finish. Teja is extra hot, so start small.",
-  sources=[("Madras District Gazetteers: Cuddapah (1915), pp. 61-62 and 191-192; Anantapur (1905)", None),
-   ("J.-B. Tavernier, Travels in India, translated by V. Ball (1889), vol. 1, p. 284", None),
+  dish=("Teja karam crushed with garlic and salt", "vellulli-kaaram"), spice="Chilli", town="Rayalaseema", cover="rayalaseema-p2",
+  sources=[("Madras District Gazetteers: Cuddapah (1915), pp. 61-62 and 191-192", GAZ_CUDDAPAH),
+   ("W. Francis, Madras District Gazetteers: Anantapur (1905), p. 23", "https://archive.org/details/dli.ernet.177159"),
+   ("J.-B. Tavernier, Travels in India, translated by V. Ball (1889), vol. 1, p. 284", "https://archive.org/details/travelsinindia01tave"),
+   ("Kadapa district website (Gandikota and its granary)", "https://kadapa.ap.gov.in/tourist-place/gandikota/"),
    ("The Hindu, “The birth of Rayalaseema”; Deccan Chronicle, 9 February 2019", None)]),
 
  dict(slug="atreyapuram-putharekulu", place="Godavari delta", te="ఆత్రేయపురం · పూతరేకులు",
@@ -136,13 +150,14 @@ STORIES = [
    ("How did the sweet travel?", [
     "Pilgrims came to Venkanna at Vadapalli (వాడపల్లి), close to Atreyapuram, and carried putharekulu home. The boxes went over the Godavari at Rajahmundry, and then to family across the seas. Every box carries a village home."])],
   cook="Tonight: bellam annam. Cook the rice soft, stir in grated cheruku bellam and a spoon of ghee, and top it with cashews fried in ghee.",
+  dish=("bellam annam", "paramannam"), spice="Jaggery", town="Atreyapuram",
   sources=[("F. R. Hemingway, Madras District Gazetteers: Godavari (1915 printing), pp. 73-74, 201 and 205", "https://archive.org/details/in.ernet.dli.2015.1427"),
    ("The Atreyapuram makers’ own description of the sweet, Government of India registry journal No. 170, pp. 47-52", None),
    ("The Hans India, 2016", None)]),
 
  dict(slug="jaggery", place="Anakapalli", te="బెల్లం · అనకాపల్లి",
   h1="Jaggery: Bellampatnam, and the word that sweetened English",
-  title="Jaggery History: Anakapalle Bellam and the Word | 1acrefarms",
+  title="Jaggery History: Anakapalli Bellam and the Word | 1acrefarms",
   desc="Anakapalli was once also called Bellampatnam, the jaggery town. And why English says jaggery: the word goes back to Sanskrit. Two short reels.",
   lede="Remember the bellam lump at home? That lump had a hometown, and its name went around the world.",
   buy="CBEL", packs=["CBEL"], recipes=["bellam-pongali", "chimmili", "bellam-atukulu"], guides=["cane-vs-palm-jaggery"],
@@ -160,6 +175,7 @@ STORIES = [
     "On Bhogi morning there are muggulu at every door, the Gangireddu nods along, and the pongali pot boils over, sweet with dark bellam. In Andhra and Telangana homes bellam pongali belongs to Sankranti.",
     "At home we say bellam (బెల్లం). Cheruku bellam is made from sugarcane, and thati bellam from the sap of the palmyra palm. English uses the one word, jaggery, for both."])],
   cook="This Sankranti: bellam pongali, with dark pieces of cheruku bellam that melt straight into the pot.",
+  dish=("bellam pongali", "bellam-pongali"), spice="Jaggery", town="Anakapalli", share="Send this story to someone",
   sources=[("Anakapalli district, history page (anakapalli.ap.gov.in)", None),
    ("The Hans India, 11 September 2017 (lump sizes and where they went)", None),
    ("H. Yule and A. C. Burnell, Hobson-Jobson, edited by W. Crooke (1903), pp. 446 and 862", "https://archive.org/details/hobsonjobsonbein00yuleuoft")]),
@@ -184,6 +200,7 @@ STORIES = [
     "Palnadu had black soil, and the Krishna’s water beside it. A British map dated 1795 already marks this land as “Palnaud or Palnar”. Today about 4 in 10 of India’s chillies grow in Andhra Pradesh.",
     "At harvest the fields and the yards turn red. At Grandhasiri village the chillies are spread across the bare rock, as far as you can see. The pods lie in thin layers in the sun and are turned day after day. That drying takes about ten to fifteen days, and then the heaps go to market."])],
   cook="Tonight: kodi vepudu with Teja karam. It is extra hot, so a little goes a long way.",
+  dish=("kodi vepudu", "kodi-vepudu"), spice="Chilli", share="Send this story to someone",
   sources=[("JSTOR Daily and Time (2007), on chilli’s journey to Goa", None),
    ("K. T. Achaya, as cited by YaleGlobal and Deccan Herald (pepper before chilli; Purandara Dasa’s song)", None),
    ("Map of Peninsular India, published by William Faden, London, 1795", P1 + "1800_Map_of_Peninsular_India-1795.jpg"),
@@ -195,7 +212,7 @@ STORIES = [
   title="Sannam Meaning, Karempudi and Palnati Yuddham | 1acrefarms",
   desc="What sannam means, why Karempudi worships its heroes’ weapons every year, and who put Palnadu’s war into verse. Three short reels.",
   lede="A chilli named for its shape, from the land where the heroes’ weapons are still carried out in garlands.",
-  buy="SANN", packs=["SANN"], recipes=["vellulli-kaaram", "tomato-pachadi"], guides=["sannam-vs-teja-chilli"],
+  buy="SANN", packs=["SANN"], recipes=["tomato-pachadi", "guddu-pulusu"], guides=["sannam-vs-teja-chilli"],
   parts=[
    ("sannam-p1", "fzjOf6-Etl4", "Why is it called sannam?", "The word simply means thin."),
    ("sannam-p2", "wUkjPyyHYN8", "Why Karempudi worships weapons", "A cockfight, two half-brothers and a river."),
@@ -205,21 +222,23 @@ STORIES = [
     "Sannam (సన్నం) simply means thin. It is a long, slim pod, picked from December to May, dried for days in the sun and then sorted by colour and length. That was the chilli Ammamma asked for when the rolu came out."]),
    ("What is the festival at Karempudi?", [
     "Every year in Karempudi people carry out the weapons of Palnadu’s heroes, wrapped in red cloth and garlands, and worship them. The epic remembers why. It says it all began with a cockfight and ended with two half-brothers’ armies at war by the Naguleru river, about 800 years ago.",
-    "The epic also remembers Brahmanaidu for chapa koodu (చాప కూడు): every caste seated together on one mat, for one meal. A British manual of 1883 already calls Karempudi the scene of the great cock-fights in the legends of the Palnad heroes. Historians find little hard evidence for the war beyond the ballads, so we tell it as the epic tells it."]),
+    "The epic also remembers Brahmanaidu for chapa koodu (చాప కూడు): every caste seated together on one mat, for one meal. A British manual of 1883 already says that Karempudi “was the scene of the great cock-fights” in the ballads of the Palnad heroes. Historians find little hard evidence for the war beyond the ballads, so we tell it as the epic tells it."]),
    ("Who wrote the Palnati Veera Charitra?", [
     "It is popularly ascribed to Srinatha (శ్రీనాథుడు), the great Telugu poet of Kasikhandamu. That is not settled. What is known is that he served the court of Pedakomati Vema Reddy at Kondaveedu, the hill-fort capital of the Reddy kings. An artist who signed “W.R.” painted that fort on 19 February 1804, and its stone walls still stand on the bare rock."])],
-  cook="Tonight: vellulli kaaram, garlic crushed with sannam karam. Medium heat, for every day.",
+  cook="Tonight: tomato pachadi with sannam karam. Medium heat, for every day.",
+  dish=("tomato pachadi", "tomato-pachadi"), spice="Chilli", town="Karempudi",
   sources=[(KISTNA[0] + ", p. 161", KISTNA[1]),
    ("Spices Board of India, description of the sannam pod, harvest and drying (2008)", None),
    ("Deccan Chronicle, 2 December 2024 (the Karempudi festival)", None),
    ("ThePrint, 2023 (what is and is not known about the war)", None),
+   ("Wikipedia: Srinatha (his years at the Kondaveedu court)", "https://en.wikipedia.org/wiki/Srinatha"),
    ("“Kondavid-drug near Guntur”, watercolour signed W.R., 19 February 1804, British Library", None)]),
 
  dict(slug="araku-hill-turmeric", place="Araku hills", te="కొండ పసుపు · అరకు",
   h1="Konda pasupu: hill turmeric and the road down from Araku",
   title="Konda Pasupu: Araku Turmeric, Ghat Road and Tunnels | 1acrefarms",
   desc="Turmeric in the Araku hill country in 1907, the ghat road to Anantagiri, and a railway with 58 tunnels. Two short reels.",
-  lede="Remember Amma’s yellow fingertips? Turmeric was at home in the hills long before there was a road down.",
+  lede="Remember Amma’s yellow fingertips? In 1907 turmeric was already written down as a crop of these hills.",
   buy="KPAS", packs=["KPAS"], recipes=["pasupu-annam", "pasupu-paalu"], guides=["hill-turmeric-vs-turmeric"],
   parts=[
    ("hillturmeric-p1", "7OmJwybGLLY", "1907: the hills’ own crop", "Niger, mustard and turmeric."),
@@ -227,17 +246,19 @@ STORIES = [
   text=[
    ("Did turmeric grow in the Araku hills?", [
     "In 1907 a British district record of Vizagapatam listed the crops of its hill country, then called the Agency: “Niger, mustard and turmeric.” So the crop was already at home up there.",
-    "Getting it out was another matter. The same book says the harvest of the Aruku and Pádwa country “had no outlet”. Only steep tracks led down, and carts could not use them."]),
+    "Getting it out was another matter. The same book says the harvest of the Aruku and Pádwa country “had no outlet”. The ways down were steep, and one of them, the book says, was not fit for carts."]),
    ("When was the Araku ghat road built?", [
     "In the 1880s a ghat road was cut up to Anantagiri. By the end of March 1887, says the same gazetteer, carts could get there."]),
    ("How many tunnels are on the Araku railway?", [
     "About eighty years after the road came a railway through the same hills. The Kothavalasa-Kirandul line, the KK line, opened in 1966-67 to carry iron ore to Visakhapatnam. It has 58 tunnels. If you ever took that train as a child, you shouted in every one of them.",
-    "And konda pasupu (కొండ పసుపు) still does not hurry. It spends at least nine months in the ground before it comes down to the plains, to be sold at the weekly shandies in March and April, and then to your kitchen."])],
+    "And konda pasupu (కొండ పసుపు) still does not hurry. It spends at least nine months in the ground. In March and April it is sold at the weekly shandies in the hills, and then it comes down to the plains and to your kitchen."])],
   cook="Tonight: golden pasupu annam with konda pasupu from the Araku and Maredumilli hills.",
+  dish=("pasupu annam", "pasupu-annam"), spice="Turmeric", town="Araku",
   sources=[("W. Francis, Vizagapatam District Gazetteer (1907): the crops of the Agency", VIZAG + "122"),
    ("The same book: no outlet, and the tracks down", VIZAG + "157"),
    ("The same book: the ghat road to Anantagiri", VIZAG + "158"),
-   ("The Hans India, 17 April 2020 (nine months in the ground)", None)]),
+   ("Wikipedia: Kothavalasa-Kirandul line (opened 1966-67, 58 tunnels)", "https://en.wikipedia.org/wiki/Kothavalasa%E2%80%93Kirandul_line"),
+   ("The Hans India, 17 April 2020 (nine months in the ground, and the weekly shandies)", "https://assets.thehansindia.com/andhra-pradesh/visakhapatnam-lack-of-market-for-turmeric-growers-cause-of-concern-617704")]),
 
  dict(slug="palm-jaggery-godavari", place="Godavari delta", te="తాటి బెల్లం · ముంజలు",
   h1="Thati bellam, munjalu and Arthur Cotton’s anicut",
@@ -250,7 +271,7 @@ STORIES = [
    ("palmjaggery-p2", "K2pX_zLLg6k", "Arthur Cotton and the Dowleswaram anicut", "Why the delta garlands an engineer.")],
   text=[
    ("How is thati bellam made?", [
-    "It starts with a climb. Around Visakhapatnam palm climbers scale palmyras 65 feet tall or more to collect the sap and to pick the munjalu (ముంజలు), the ice apples of summer. They climb twice a day.",
+    "It starts with a climb. Near Visakhapatnam a palmyra can stand 65 feet high, and the climbers go up it twice a day. They come down with the palm’s sap and, in summer, with munjalu (ముంజలు), the ice apples.",
     "The palm’s sap, boiled down slowly, becomes thati bellam (తాటి బెల్లం). Behind every piece is someone’s climb."]),
    ("Who was Arthur Cotton?", [
     "In 1833 famine struck this coast so hard that people counted their age by it. “How old were you at the time of the Great Famine?” was still the way to ask, a British official wrote in 1878.",
@@ -259,9 +280,11 @@ STORIES = [
     "From 1847 thousands of hands built a stone anicut across the Godavari at Dowleswaram (ధవళేశ్వరం). Cotton fell ill with sunstroke, and one year the flood came nearly three weeks early. The works held. By 1852 the anicut was complete, and its canals carried the river to the fields.",
     "At 94 he was still writing letters to save India from famine. People across the delta still garland his statues, and the palmyras still stand tall."])],
   cook="Tonight: sunnundalu with palm bellam, or just a small piece stirred into your evening coffee.",
+  dish=("sunnundalu", "sunnundalu"), spice="Jaggery", town="Dowleswaram",
   sources=[("People’s Archive of Rural India, 22 June 2020 (palm climbers near Visakhapatnam)", "https://ruralindiaonline.org/articles/munjalu"),
-   ("H. Morris, A Descriptive and Historical Account of the Godavery District (1878), pp. 138 and 288", None),
-   ("Lady Hope, General Sir Arthur Cotton: His Life and Work (1900), pp. 150-156 and 566-570", "https://archive.org/details/generalsirarthur01hope")]),
+   ("H. Morris, A Descriptive and Historical Account of the Godavery District (1878), pp. 138 and 288", "https://archive.org/details/descriptivehisto00morrrich"),
+   ("Lady Hope, General Sir Arthur Cotton: His Life and Work (1900), pp. 150-156 and 566-570", "https://archive.org/details/generalsirarthur01hope"),
+   ("The Hans India, 2017 (Cotton’s statues across the delta)", None)]),
 
  dict(slug="cashew", place="Bapatla and Chirala coast", te="జీడిపప్పు · జీడి మామిడి",
   h1="Cashew: from Brazil to Amma’s payasam",
@@ -283,6 +306,7 @@ STORIES = [
     "Around Vetapalem, on the Chirala coast, cashews have been shelled since at least the 1930s. It is patient work: the shell is hard, and the kernel has to come out whole.",
     "The trees came for the soil. The kernels stayed for our payasam, our laddus and our festival mornings, and for the child who hunts for the cashews first."])],
   cook="Tonight: jeedipappu pakodi with evening tea, or a handful roasted in ghee over payasam.",
+  dish=("jeedipappu pakodi", "jeedipappu-pakodi"), spice="Cashew", share="Send this story to someone",
   sources=[("APEDA and the Directorate of Cashew Research, on how cashew came to India", None),
    ("Cashew Research Station, Bapatla: the BPP varieties", None),
    ("C. P. Brown, A Telugu-English Dictionary (1903)", "https://dsal.uchicago.edu/dictionaries/brown/"),
@@ -293,7 +317,7 @@ STORIES = [
   title="Machilipatnam Port History: The Ships at Bandar | 1acrefarms",
   desc="Painted cloth, chay root red and turmeric in the holds: the old port of Machilipatnam, and how Narasaraopet was run from it until 1904. Two reels.",
   lede="Bandar, to us. A port of painted cloth where no ship sailed home half empty.",
-  buy="TURM", packs=["TURM", "SANN", "TEJA"], recipes=["royyala-iguru", "tomato-pachadi"], guides=["turmeric-adulteration-test"],
+  buy="TURM", packs=["TURM", "SANN", "TEJA"], recipes=["chepala-pulusu", "tomato-pachadi"], guides=["turmeric-adulteration-test"],
   parts=[
    ("machilipatnam-p1", "N_kn58c3Zyc", "What filled the ships at Bandar?", "A letter from January 1659 has the answer."),
    ("machilipatnam-p2", "3Frw8Ea_9I4", "Run from Machilipatnam until 1904", "Our town’s old district headquarters by the sea.")],
@@ -306,10 +330,11 @@ STORIES = [
    ("How was Narasaraopet tied to Machilipatnam?", [
     "Until 1904 our taluk sat in the old Kistna District, which was run from Machilipatnam. That year Narasaraopet, Guntur, Tenali, Sattenapalle, Palnad, Bapatla and Vinukonda were formed into a new Guntur District. Today Narasaraopet is the headquarters of Palnadu district.",
     "In those years the fields were already red. The 1883 Manual says chillies occupied “the astonishing extent” of 36,000 acres in the district. The map changed. The red stayed."])],
-  cook="Tonight: royyala iguru, the dry prawn curry of our coast. Rub the prawns with pasupu and salt first, and let the masala cling.",
+  cook="Tonight: chepala pulusu, fish in a tamarind gravy. Pasupu and salt go on the fish first, then the karam into the pot.",
+  dish=("chepala pulusu", "chepala-pulusu"), spice="Turmeric", town="Machilipatnam",
   sources=[(KISTNA[0] + ", pp. 95 and 366", KISTNA[1]),
    ("Imperial Gazetteer of India, vol. XV (1908), pp. 319 and 329", "https://archive.org/details/imperialgazettee15grea"),
-   ("W. Foster (ed.), The English Factories in India, p. 255 (the letter of January 1659)", None)]),
+   ("W. Foster (ed.), The English Factories in India, p. 255 (the letter of January 1659)", "https://archive.org/details/englishfactories10fost")]),
 
  dict(slug="nellore", place="Nellore", te="నెల్లూరు · విక్రమ సింహపురి",
   h1="Nellore: Vikrama Simhapuri, Tikkana and chepala pulusu",
@@ -329,12 +354,14 @@ STORIES = [
     "Ask the Manual of the Nellore District, printed in 1873. It says the Penna has “many deep pools well-stocked with fish”, and that those fish “form a considerable portion of the diet of the people”. Further on it lists chillies in the fields, by their Telugu name, and counts them among the district’s chief exports.",
     "So by 1873 the river gave the fish and the fields gave the fire."]),
    ("What makes Nellore chepala pulusu different?", [
-    "The sourness comes from tamarind and a piece of raw mango. It skips ginger and garlic, and it takes about three spoons of chilli powder for half a kilo of fish. Make it a day ahead, so the fish sits in the gravy overnight."])],
+    "The sourness comes from tamarind and a piece of raw mango. It skips ginger and garlic, and it takes about three spoons of chilli powder for half a kilo of fish. Make it a day ahead, so the fish sits in the gravy overnight. Our own recipe is the wider Andhra way, with a little ginger-garlic."])],
   cook="This Sunday: chepala pulusu. Rub the fish with pasupu and salt, and give the gravy its red with sannam karam.",
+  dish=("chepala pulusu", "chepala-pulusu"), spice="Chilli", town="Nellore",
   sources=[("J. A. C. Boswell, A Manual of the Nellore District (1873), pp. 2, 281 and 401", "https://archive.org/details/india.history.resource.476"),
    ("The Indian Antiquary, vol. 38 (1909), p. 88", "https://archive.org/details/in.ernet.dli.2015.207419"),
    ("SPS Nellore district website (Vikrama Simhapuri; Tikkana)", None),
-   ("YaleGlobal (2004) and Time (2007), on chilli and Portuguese traders", None)]),
+   ("YaleGlobal (2004) and Time (2007), on chilli and Portuguese traders", None),
+   ("Vismai Food, Nellore chepala pulusu (what goes in, and the overnight rest)", "https://vismaifood.com/en/nellore-chepala-pulusu-fish-curry-nellore-fish-curry-chapala-pulusu")]),
 
  dict(slug="uddanam-cashew", place="Uddanam and Palasa", te="ఉద్దానం · పలాస",
   h1="Uddanam and Palasa: the garden coast and its cashews",
@@ -351,12 +378,13 @@ STORIES = [
     "Uddanam (ఉద్దానం) is the coconut and cashew belt around Ichchapuram, Kaviti, Sompeta and Kanchili in Srikakulam district. The district’s census handbook of 2011 says the Kaviti belt is “popularly known as Udyanam or Udyanavanam”, the garden.",
     "The handbook also says this coastal plain was mainly formed by sea deposits. In 1882 the Ganjam District Manual noted that nowhere in the district except Uddanam did people raise a second crop. A garden the sea made, and people kept."]),
    ("Why did steamers stop at Baruva?", [
-    "Baruva is a quiet beach today. The 1882 Manual says British India steamers to and from Rangoon called there once a fortnight. Every winter, sailing vessels came up from Madras to take rice, cashewnuts, coconuts and leaf platters. So cashew was leaving this coast by sea more than 140 years ago."]),
+    "Baruva is a quiet beach today. The 1882 Manual says British India steamers to and from Rangoon called there once a fortnight. Every winter “native vessels” came from Madras to take rice, cashewnuts, coconuts and leaf platters. So cashew was leaving this coast by sea more than 140 years ago."]),
    ("Who shells the cashews of Palasa?", [
     "Palasa (పలాస) is Andhra Pradesh’s biggest cashew kernel centre. Most of the shelling, peeling, sorting and grading is done by women, nut by nut.",
     "On 11 October 2018 Cyclone Titli crossed this coast and brought down cashew and coconut trees across Uddanam. Farmers replanted, row by row. Every whole kernel is someone’s patient work."])],
   cook="Tonight: jeedipappu pakodi. Toss whole cashews in besan with a spoon of sannam karam, salt and curry leaves, and fry them golden.",
-  sources=[("T. J. Maltby, The Ganjam District Manual (1882), pp. 232 and 290", None),
+  dish=("jeedipappu pakodi", "jeedipappu-pakodi"), spice="Cashew", town="Palasa",
+  sources=[("T. J. Maltby, The Ganjam District Manual (1882), pp. 232 and 290", "https://archive.org/details/wbsl.15602"),
    ("District Census Handbook, Srikakulam (2011), pp. 24 and 152", None),
    ("Srikakulam district website, 2019 (Palasa)", None),
    ("News reports on Cyclone Titli, October 2018, and the replanting", None)]),

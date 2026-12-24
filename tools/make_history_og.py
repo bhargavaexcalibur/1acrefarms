@@ -34,7 +34,7 @@ async def one(b, slug, h1, sub, covers):
 
 
 async def main():
-    jobs = [(s["slug"], s["h1"], f"{s['place']} · {len(s['parts'])} short reels", [s["parts"][0][0]]) for s in STORIES]
+    jobs = [(s["slug"], s["h1"], f"{s['place']} · {len(s['parts'])} short reels", [s.get("cover", s["parts"][0][0])]) for s in STORIES]
     jobs.append(("history", "Andhra and Telangana food history", "Told in short reels", ["nellore-p2", "narasaraopet-p2"]))
     async with async_playwright() as pw:
         b = await pw.chromium.launch(channel="chrome")
