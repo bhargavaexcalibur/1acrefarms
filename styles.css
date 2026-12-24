@@ -899,12 +899,12 @@ a.hr-reel:focus-visible, .hs-card:focus-visible .hs-cover { outline: 3px solid v
 html[lang="ur"] .rcp-hero h1, html[lang="ks"] .rcp-hero h1 { line-height: 1.8; }  /* Nastaliq needs the height */
 
 /* recipe pages: "Watch the reel" right above the pack box (a .yt-more block, so language copies drop it) */
-.yt-more:has(.hr-reel) { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 10px 20px; align-items: end; max-width: 36em; margin: 14px 0 12px; padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); }
+.yt-more:has(.hr-reel) { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 10px 20px; align-items: end; width: fit-content; max-width: min(100%, 36em); margin: 14px 0 12px; padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); }
 .yt-more:has(.hr-reel) .yt-more-h { grid-column: 1 / -1; margin: 0; font-size: 1.15rem; letter-spacing: -0.01em; text-transform: none; color: var(--ink); }
 .yt-more a.hr-reel { width: auto; border-radius: 14px; }
 .yt-more:has(.hr-reel) .reel-t { margin: 0; }
 @media (max-width: 700px) {
-  .yt-more:has(.hr-reel) { display: block; padding: 14px 16px 16px; }
+  .yt-more:has(.hr-reel) { display: block; width: auto; padding: 14px 16px 16px; }
   .yt-more:has(.hr-reel) .yt-more-h { margin-bottom: 10px; }
   .yt-more:has(.hr-reel) > a.hr-reel, .yt-more:has(.hr-reel) > .reel-on { width: min(100%, 236px); margin: 0 auto; }
   .yt-more:has(.hr-reel) .reel-t { margin-top: 12px; text-align: center; }

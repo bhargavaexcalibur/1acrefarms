@@ -142,11 +142,17 @@ ul, ol { list-style: none; }
 .m-home .lang-menu summary { list-style: none; }
 .m-home .lang-menu summary::-webkit-details-marker { display: none; }
 .m-home .lang-menu ul {
-  position: absolute; right: 0; top: 48px; width: 250px; max-height: min(64vh, 460px); overflow: auto;
+  position: absolute; left: auto; right: 0; top: 48px; width: 280px; max-height: min(64vh, 460px); overflow: auto; grid-template-columns: minmax(0, 1fr);
   padding: 6px; border-radius: 14px; background: var(--ivory); color: var(--ink); box-shadow: 0 24px 60px rgba(0, 0, 0, .35);
 }
 .m-home .lang-menu li a { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 10px 12px; border-radius: 9px; font-size: 15px; }
 .m-home .lang-menu li a:hover, .m-home .lang-menu li a[aria-current] { background: var(--ivory-2); }
+[dir="rtl"] .m-home .lang-menu ul, .m-home[dir="rtl"] .lang-menu ul { left: 0; right: auto; }
+@media (max-width: 760px) {  /* phones: the list spans the screen under the header, inside both edges, two columns */
+  .m-home .lang-menu { position: static; }
+  .m-home .lang-menu ul, [dir="rtl"] .m-home .lang-menu ul { left: 12px; right: 12px; top: calc(100% + 6px); width: auto; max-height: 70vh; max-height: 70dvh; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .m-home .lang-menu li a { flex-direction: column; justify-content: center; align-items: flex-start; gap: 0; min-height: 50px; padding: 6px 12px; line-height: 1.35; }
+}
 .m-home .lm-en { color: var(--ink-soft); font-size: 12px; }
 
 /* ---------- video boxes: the poster is the finished still; the video fades in on a real decoded frame ---------- */
@@ -202,6 +208,9 @@ ul, ol { list-style: none; }
 }
 .shelf-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 0 var(--gutter); margin-bottom: 8px; }
 .shelf-head h2 { font: 700 12.5px/1.3 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--ink); white-space: nowrap; }
+.shelf-head h2:lang(ml), .shelf-head h2:lang(ta), .shelf-head h2:lang(sat) { letter-spacing: 0; }  /* long words: keeps the swipe note inside 360 px */
+@media (max-width: 480px) { .shelf-note:lang(ml), .shelf-note:lang(ta) { display: none; } }  /* no room beside the heading; the next card shows at the edge */
+@media (max-width: 350px) { .shelf-head h2 { white-space: normal; } }
 .shelf-head .fd { color: var(--green); }
 .shelf-note { font: 500 12px/1.3 var(--sans); color: var(--ink-soft); white-space: nowrap; }
 @media (max-width: 419px) { .sn-g { display: none; } }
