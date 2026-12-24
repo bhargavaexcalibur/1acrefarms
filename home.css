@@ -71,6 +71,8 @@ ul, ol { list-style: none; }
 @media (max-width: 379px) { .ob-tail { display: none; } }
 @media (max-width: 389px) { .hdr .hdr-in { gap: 6px; padding-right: 8px; } .hdr .hdr-tools, .hdr .hdr-cta { gap: 5px; } .m-home .hdr .brand { gap: 7px; } .m-home .hdr .brand-mark { width: 27px; height: 27px; } .m-home .hdr .brand-name { font-size: 17.5px; } }
 
+@media (max-width: 345px) { .hdr .hdr-in { gap: 4px; padding: 0 6px 0 12px; } .hdr .hdr-tools, .hdr .hdr-cta { gap: 3px; } .m-home .hdr .brand { gap: 5px; } .m-home .hdr .brand-mark { width: 24px; height: 24px; } .m-home .hdr .brand-name { font-size: 16px; } }
+
 /* ---------- header (A): floats over the hero, turns to glass once the hero has gone ---------- */
 .hdr {
   position: sticky; top: 0; z-index: 60; height: var(--hdr); margin-bottom: calc(-1 * var(--hdr));
@@ -416,9 +418,26 @@ a.is-added { pointer-events: none; }
 }
 .kitchen-cta:hover { background: var(--ivory); color: var(--ink); }
 
+/* ---------- History: four covers under the packs (English home only) ---------- */
+.m-home .yt-more { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 16px; max-width: none; margin: 0; padding: 26px 0 8px; background: var(--ivory); border: 0; }
+html:not([lang^="en"]) .m-home .yt-more { display: none; }  /* until the History pages have language copies */
+.hr-h { flex: 1; min-width: 0; padding-left: var(--gutter); font: 700 16px/1.3 var(--sans); color: var(--ink); text-wrap: balance; }
+.m-home .yt-more a { padding: 0; border: 0; border-radius: 0; background: none; color: var(--ink); }  /* not the pack pages' Shorts buttons */
+.m-home .yt-more a.more { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; padding-right: var(--gutter); font: 600 14.5px/1.3 var(--sans); color: var(--deep); }
+.hr-row { flex: 0 0 100%; min-width: 0; list-style: none; display: flex; gap: 12px; margin: 4px 0 0; padding: 0 var(--gutter) 6px; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding: 0 var(--gutter); scrollbar-width: none; }
+.hr-row::-webkit-scrollbar { display: none; }
+.hr-row li { flex: 0 0 116px; scroll-snap-align: start; }
+.m-home .yt-more .hr-row a { display: block; }
+.hr-row img { display: block; width: 100%; height: auto; border-radius: 10px; background: #14180f; outline: 1px solid rgba(31, 36, 25, .14); outline-offset: -1px; }
+.hr-row b { display: block; margin-top: 7px; font: 600 14px/1.25 var(--sans); color: var(--ink); }
+.hr-row span { display: block; font: 500 13px/1.4 var(--sans); color: var(--ink-soft); }
+@media (min-width: 760px) { .hr-row { gap: 20px; } .hr-row li { flex-basis: 150px; } .hr-h { font-size: 20px; } .m-home .yt-more { padding-bottom: 20px; } }
+
 /* ---------- recipes strip (B) ---------- */
 .cook { padding: 52px 0 46px; }
 .cook-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; padding: 0 var(--gutter); margin: 0 0 16px; }
+@media (max-width: 480px) { .cook-head:lang(ml), .cook-head:lang(ta) { flex-wrap: wrap; gap: 4px 16px; } }  /* long words: the link goes under the heading */
+@media (max-width: 345px) { .cook-head { flex-wrap: wrap; gap: 4px 16px; } }  /* the smallest phones: in every language */
 .cook h2, .plain h2, .faq h2 { margin-top: 6px; font: 400 clamp(32px, 8.4vw, 48px)/1.05 var(--serif); letter-spacing: -.01em; }
 .more { font-weight: 600; font-size: 14.5px; color: var(--deep); white-space: nowrap; padding: 10px 0; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(43, 61, 37, .35); }
 .rc-rail { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); padding: 4px var(--gutter) 10px; scrollbar-width: none; }
@@ -591,13 +610,16 @@ a.is-added { pointer-events: none; }
   .buybar { display: none; }
   .m-home .lang-banner { left: auto; right: 24px; bottom: 24px; max-width: 420px; }
 }
-@media (min-width: 1100px) {
-  .hdr .menu { display: none; }
+.hdr .menu:not([open]) ~ .hdr-nav:lang(ml), .hdr .menu:not([open]) ~ .hdr-nav:lang(ta), .hdr .menu:not([open]) ~ .hdr-nav:lang(sat) { display: none; }  /* long words: the menu button at every width */
+@media (min-width: 75em) {  /* 1200px: the row of words needs this much room; below it the menu button stays */
+  .hdr .menu:not(:lang(ml), :lang(ta), :lang(sat)) { display: none; }
   .hdr-nav { display: flex; gap: 24px; margin-right: 18px; }
-  .hdr-nav a { font: 500 14px/1 var(--sans); color: rgba(247, 244, 236, .88); padding: 12px 0; }
+  .hdr-nav a { white-space: nowrap; font: 500 14px/1 var(--sans); color: rgba(247, 244, 236, .88); padding: 12px 0; }
   .hdr-nav a:hover { color: var(--gold-l); }
   .hdr .lang-menu summary, .hdr .cart-btn { width: auto; padding: 0 14px; }
   .hdr .lang-menu summary span, .hdr .nav-cart-label { position: static; width: auto; height: auto; overflow: visible; clip: auto; }
+}
+@media (min-width: 1100px) {
   .rc-rail { display: grid; grid-template-columns: repeat(6, 1fr); overflow: visible; }
 }
 @media (min-width: 1200px) {

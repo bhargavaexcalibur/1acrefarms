@@ -3,10 +3,11 @@
    without this file. On tap the player opens in the same place; one reel plays at a time. */
 (function () {
   "use strict";
-  let on = null;  // { link, box }
+  let on = null;  // { link, box, x }
   const close = (back) => {
     if (!on) return;
     on.box.replaceWith(on.link);
+    on.x.remove();
     if (back) on.link.focus();
     on = null;
   };
@@ -27,9 +28,11 @@
     x.setAttribute("aria-label", "Close the reel");
     x.textContent = "\u00d7";
     x.addEventListener("click", () => close(true));
-    box.append(f, x);
+    box.append(f);
     a.replaceWith(box);
-    on = { link: a, box };
+    box.after(x);  // under the picture, so it never covers the player's own title or buttons
+    on = { link: a, box, x };
+    if (box.closest(".reels")) box.closest(".reel-card").scrollIntoView({ block: "nearest", inline: "start", behavior: "smooth" });  // a reel that only peeked in slides fully into view
     f.focus();
   });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(true); });

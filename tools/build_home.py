@@ -224,6 +224,24 @@ def guides_row():
       </div>'''
 
 
+HOME_STORIES = ("narasaraopet", "nizamabad-turmeric", "rayalaseema", "nellore")
+
+
+def stories_row():
+    """Four History covers and "All stories" under the packs (24-12-2026). English only, like the History pages: the shape of
+    bp.more_shorts_html (class yt-more, translate="no", no nested div), which the language copies leave out."""
+    from history_stories import STORIES
+    by = {s["slug"]: s for s in STORIES}
+    items = "\n".join(f'''<li><a href="/history/{k}/"><img src="/assets/history/{by[k].get("cover", by[k]["parts"][0][0])}.webp" alt="" width="540" height="960" loading="lazy" decoding="async" /><b>{html.escape(by[k]["town"])}</b><span>{len(by[k]["parts"])} reels</span></a></li>''' for k in HOME_STORIES)
+    return f'''
+<div class="yt-more" translate="no"><h2 class="hr-h">The story of our towns, in short reels</h2><a class="more" href="/history/">All stories <span aria-hidden="true">&rarr;</span></a>
+<ul class="hr-row">
+{items}
+</ul>
+</div>
+'''
+
+
 def recipe(r):
     slug, eyebrow, name, te, packs, mins = r
     uses = " + ".join(PACKS[c]["name"] for c in packs)
@@ -401,6 +419,7 @@ def render():
       </div>
     </div>
 
+{stories_row()}
     <section class="places" id="story" aria-labelledby="places-h">
       <div class="places-in">
         <div class="map-col">

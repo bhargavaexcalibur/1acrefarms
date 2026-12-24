@@ -1909,8 +1909,9 @@ def page(p, live, facts, guides=(), recipes=()):
 
 
 # Sitemap <lastmod>: a URL's date changes only when its page body changes (tools/lastmod.json: url -> {hash, date}).
-# The hash skips what changes without the page changing: the footer year and the I18N head/menu/banner blocks
-# (GA tag, hreflang links, language menu). The same file keeps each recipe's datePublished (first git commit).
+# The hash skips what changes without the page changing: the I18N head/menu/banner blocks (GA tag, hreflang links, language
+# menu), the shared header and footer, phone.js and the ?v= stamp of a style file. When what it skips changes, run
+# tools/reset_lastmod.py <last commit with the right dates> once, so pages with the same text keep their dates. The same file keeps each recipe's datePublished (first git commit).
 LASTMOD_JSON = ROOT / "tools" / "lastmod.json"
 LASTMOD = json.loads(LASTMOD_JSON.read_text(encoding="utf-8")) if LASTMOD_JSON.exists() else {}
 LASTMOD.setdefault("urls", {})
@@ -1940,6 +1941,10 @@ def body_hash(text):
     text = re.sub(r"<!-- I18N:BANNER -->.*?<!-- /I18N:BANNER -->", "", text, flags=re.S)
     text = re.sub(r"<!--LANG-->.*?<!--/LANG-->", "", text, flags=re.S)
     text = re.sub(r"©\s*\d{4}", "©", text)
+    # the shared parts every page carries (24-12-2026): a new menu or footer word is not a new page
+    text = re.sub(r'<header class="(?:header|hdr)".*?</header>|<footer\b.*?</footer>', "", text, flags=re.S)
+    text = text.replace('<script src="/phone.js" defer></script>', "")
+    text = re.sub(r"(\.(?:css|js))\?v=[0-9a-f]+", r"\1", text)
     return hashlib.sha1(text.encode("utf-8")).hexdigest()[:16]
 
 

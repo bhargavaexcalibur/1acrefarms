@@ -15,7 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_guides as bg  # noqa: E402  (guide names, RISKY word filter)
 import build_pages as bp  # noqa: E402
 import build_recipes as br  # noqa: E402
-from history_stories import STORIES  # noqa: E402
+from history_stories import SHARE, STORIES  # noqa: E402
 
 ROOT, SITE, e = bp.ROOT, bp.SITE, br.e
 UPDATED = "2026-12-24"  # change by hand when the text of the stories changes (sitemap lastmod, Article dateModified)
@@ -24,24 +24,30 @@ PACK = {p["code"]: p for p in bp.PACKS}
 RECIPE = {r["slug"]: r for r in br.RECIPES}
 GUIDE = {g["slug"]: g for g in bg.GUIDES}
 SA4, SA3 = ("CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/"), ("CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/")
-BY4, BY3 = ("CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/"), ("CC BY 3.0", "https://creativecommons.org/licenses/by/3.0/")
+BY4, YT = ("CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/"), ("CC BY, as YouTube grants it", "https://www.youtube.com/t/creative_commons")
 C, Y = "https://commons.wikimedia.org/wiki/File:", "https://www.youtube.com/watch?v="
 # Pictures of other people on our covers: (what it shows, by whom, licence, page, how it is shown)
 CREDITS = {
     "narasaraopet-p1": ("Narasaraopet from the air", "K V K Ramarao", SA4, C + "Narasaraopet_Town_areal_view_at_Mallamma_center.jpg", "shown whole"),
     "narasaraopet-p2": ("A prabha being raised, Shivaratri 2015", "Pavuluri Satish Babu", SA4, C + "Prabha_05.jpg", "shown whole"),
     "narasaraopet-p3": ("Kotappakonda today", "యర్రా రామారావు", SA4, C + "Kotappakonada_Temple_-_2.jpg", "shown whole"),
-    "narasaraopet-p4": ("Kondaveedu fort, from a video", "RideWithRam", BY3, Y + "9FKWmGyW8FM", "cropped"),
+    "narasaraopet-p4": ("Kondaveedu fort, from a video", "RideWithRam", YT, Y + "9FKWmGyW8FM", "cropped"),
     "teja-p3": ("Chillies drying at Grandhasiri, Palnadu, 2014", "Adityamadhav83", SA3, C + "Dried_Chillies_at_Grandhasiri_Village_in_Guntur_district.JPG", "shown whole"),
-    "sannam-p2": ("The Karempudi festival, from a video", "Hari Vj", BY3, Y + "geME-YQ9iQI", "cropped"),
-    "turmeric-p1": ("A Harappan storage jar of the same age (not the Farmana pot), National Museum, New Delhi", "Ismoon", ("CC0", "https://creativecommons.org/publicdomain/zero/1.0/"), C + "Storage_jar._Mature_Harappan_period._Indus_civilization.jpg", "cropped"),
+    "sannam-p2": ("The Karempudi festival, from a video", "Hari Vj", YT, Y + "geME-YQ9iQI", "cropped"),
     "hillturmeric-p2": ("A train in a tunnel on the KK line near Araku", "Drashokk", SA4, C + "Train_in_tunnel_on_KK_line_near_Araku.jpg", "shown whole"),
-    "canejaggery-p2": ("A Bhogi fire, from a video", "sailaja dhoolipala", BY3, Y + "a1DKB7VPwLw", "cropped"),
-    "palmjaggery-p1": ("Munjalu being cut, from a video", "People’s Archive of Rural India", BY3, Y + "3UWGoYMLWSg", "cropped"),
-    "atreyapuram-p1": ("Putharekulu being made, from a video", "Elegant Corner", BY3, Y + "Pg_ZlOAV2HY", "cropped"),
-    "atreyapuram-p2": ("Putharekulu being folded, from a video", "Hue'Xposure By Krish Chaitanya", BY3, Y + "64xe3ndeVUU", "cropped"),
+    "canejaggery-p2": ("A Bhogi fire, from a video", "sailaja dhoolipala", YT, Y + "a1DKB7VPwLw", "cropped"),
+    "palmjaggery-p1": ("Munjalu being cut, from a video", "People’s Archive of Rural India", YT, Y + "3UWGoYMLWSg", "cropped"),
+    "atreyapuram-p1": ("Putharekulu being made, from a video", "Elegant Corner", YT, Y + "Pg_ZlOAV2HY", "cropped"),
+    "atreyapuram-p2": ("Putharekulu being folded, from a video", "Hue'Xposure By Krish Chaitanya", YT, Y + "64xe3ndeVUU", "cropped"),
     "rayalaseema-p2": ("Gandikota gorge", "Chvenkatesha", BY4, C + "Gandikota_side_view.jpg", "cropped"),
 }
+# Covers whose own words sit in the middle: how far down the play button goes (per cent; all others: styles.css .reel-play)
+PLAY_AT = {"narasaraopet-p2": 80, "canejaggery-p1": 40, "canejaggery-p2": 40, "palmjaggery-p1": 36, "palmjaggery-p2": 42,
+           "turmeric-p2": 74, "teja-p1": 46, "teja-p2": 46, "nellore-p1": 50, "nellore-p2": 50}
+SPICES = ("Our town", "Turmeric", "Chilli", "Jaggery", "Cashew")
+
+
+AUTHOR = {"@type": "Organization", "@id": f"{SITE}/#business", "name": "1acrefarms", "url": f"{SITE}/"}  # the same form as the guides
 
 
 def ga_tag():
@@ -70,10 +76,19 @@ def iso(secs):
     return f"PT{secs}S"
 
 
+def say(title, line):
+    """The reel's title and its line as one description: no full stop after a question mark."""
+    return f"{title}{'' if title[-1] in '?!.' else '.'} {line}"
+
+
+def cover_of(s):
+    return s.get("cover", s["parts"][0][0])
+
+
 def video_ld(part, url):
     name, vid, title, line = part
     v = VIDEOS[name]
-    return {"@type": "VideoObject", "@id": f"{url}#{name}", "name": title, "description": f"{title}. {line}",
+    return {"@type": "VideoObject", "@id": f"{url}#{name}", "name": title, "description": say(title, line),
             "thumbnailUrl": [f"{SITE}/assets/history/{name}.webp"], "uploadDate": v["date"], "duration": iso(v["secs"]),
             "embedUrl": f"https://www.youtube.com/embed/{vid}", "url": f"https://www.youtube.com/shorts/{vid}",
             "publisher": {"@id": f"{SITE}/#business"}}
@@ -83,36 +98,49 @@ def reel(part, i, n, first):
     name, vid, title, line = part
     label = f"Part {i} of {n}"
     load = 'fetchpriority="high"' if first else 'loading="lazy"'
+    at = f' style="top:{PLAY_AT[name]}%"' if name in PLAY_AT else ""
     return f"""        <li class="reel-card">
           <a class="hr-reel" href="https://www.youtube.com/shorts/{vid}" data-yt="{vid}" data-title="{e(title)}" target="_blank" rel="noopener">
             <img src="/assets/history/{name}.webp" alt="Reel: {e(title)}" width="540" height="960" {load} decoding="async" />
-            <span class="reel-play" aria-hidden="true"></span>
+            <span class="reel-play"{at} aria-hidden="true"></span>
           </a>
           <p class="reel-t"><span class="reel-n">{label} · {VIDEOS[name]['secs']} seconds</span>{e(title)}</p>
           <p class="reel-l">{e(line)}</p>
         </li>"""
 
 
+def watch_on(words):
+    return f"""        <p class="hs-watch">{words}</p>
+        <p class="hs-on"><a href="https://www.youtube.com/@1acrefarms" target="_blank" rel="noopener">YouTube</a> <a href="https://www.instagram.com/1acrefarms/" target="_blank" rel="noopener">Instagram</a> <a href="https://www.facebook.com/1acrefarmsindia" target="_blank" rel="noopener">Facebook</a></p>"""
+
+
 def buy_href(p):
     return f"/checkout/?buy={p['code']}" if bp.direct(p) else f"/{p['slug']}/"
 
 
+def price(p):
+    """Today's website price, switched by date like on the pack page (bp.short_price); nothing while a pack is not on sale."""
+    return f"{bp.short_price(p)} " if bp.shows_price(p) else ""
+
+
 def pack_block(s):
     if s["buy"] == "ALL":
+        seven = "\n".join(f"""          <li><a href="/{p['slug']}/"><img src="/assets/packs/{p['pack']}" alt="" width="800" height="1122" loading="lazy" decoding="async" /><span>{p['name']}</span></a></li>""" for p in bp.PACKS if bp.is_live(p))
+        n = sum(1 for p in bp.PACKS if bp.is_live(p))
         return f"""      <section class="hs-packs" aria-label="Our packs">
-        <div class="hs-pack">
-          <img src="/assets/packs/{PACK['TEJA']['pack']}" alt="Teja Chilli Powder 540 g pack" width="800" height="1122" loading="lazy" decoding="async" />
-          <div>
-            <p class="eyebrow">From this town</p>
-            <h2 class="hs-name">Our 7 packs</h2>
-            <p class="hs-sub">Turmeric, chilli, jaggery and cashew. Packed in Narasaraopet.</p>
-            <p class="hs-acts"><a class="btn btn-green hs-buy" href="/#spices">Shop all packs</a></p>
-          </div>
+        <div class="hs-pack hs-all">
+          <p class="eyebrow">Packed in this town</p>
+          <h2 class="hs-name">Our {n} packs</h2>
+          <p class="hs-sub">540 g each · Free delivery</p>
+          <ul class="hs-seven">
+{seven}
+          </ul>
+          <p class="hs-acts"><a class="btn btn-green hs-buy" href="/#spices">Shop all packs</a></p>
         </div>
       </section>"""
     p, others = PACK[s["buy"]], [PACK[c] for c in s["packs"] if c != s["buy"]]
     free = " · Free delivery" if bp.direct(p) else ""
-    rows = "\n".join(f"""        <li><a class="hs-o" href="/{q['slug']}/"><img src="/assets/packs/{q['pack']}" alt="" width="800" height="1122" loading="lazy" decoding="async" /><span><b>{q['name']}</b><small>{q['origin']}</small></span></a><a class="btn btn-ghost" href="{buy_href(q)}" rel="nofollow" aria-label="Buy now: {q['name']}">Buy now</a></li>""" for q in others)
+    rows = "\n".join(f"""        <li><a class="hs-o" href="/{q['slug']}/"><img src="/assets/packs/{q['pack']}" alt="" width="800" height="1122" loading="lazy" decoding="async" /><span><b>{q['name']}</b><small>{q['origin']}</small>{price(q)}</span></a><a class="btn btn-ghost" href="{buy_href(q)}" rel="nofollow" aria-label="Buy now: {q['name']}">Buy now</a></li>""" for q in others)
     also = f'\n        <ul class="hs-also">\n{rows}\n        </ul>' if others else ""
     return f"""      <section class="hs-packs" aria-label="Packs for this story">
         <div class="hs-pack">
@@ -121,7 +149,7 @@ def pack_block(s):
             <p class="eyebrow">{e(s.get('packs_title', 'For your kitchen'))}</p>
             <h2 class="hs-name">{p['name']}</h2>
             <p class="hs-te"><span lang="te">{p['te']}</span> · {p['local']}</p>
-            <p class="hs-sub">{p['g']} g{free}</p>
+            <p class="hs-sub">{price(p)}{p['g']} g{free}</p>
             <p class="hs-or">{p['origin']}. Packed in Narasaraopet.</p>
             <p class="hs-acts"><a class="btn btn-green hs-buy" href="{buy_href(p)}" rel="nofollow">Buy now</a> <a class="hs-see" href="/{p['slug']}/">See the pack</a></p>
           </div>
@@ -139,13 +167,28 @@ def credits_html(s):
     return "\n".join("          " + x for x in out)
 
 
+def cook_html(s):
+    """The green "Tonight" box: the dish links to its recipe."""
+    words, slug = s.get("dish", ("", ""))
+    return e(s["cook"]).replace(e(words), f'<a href="/recipes/{slug}/">{e(words)}</a>', 1) if words else e(s["cook"])
+
+
+def next_card(s):
+    return f"""      <section class="hs-next" aria-label="Next story">
+        <a class="hs-nx" href="/history/{s['slug']}/">
+          <img src="/assets/history/{cover_of(s)}.webp" alt="" width="540" height="960" loading="lazy" decoding="async" />
+          <span><span class="hs-place">Next story · {e(s['place'])}</span><b>{e(s['h1'])}</b><small>{len(s['parts'])} reels</small></span>
+        </a>
+      </section>"""
+
+
 def story_page(s, i, live):
     url, n = url_of(s), len(s["parts"])
-    prev, nxt = STORIES[i - 1], STORIES[(i + 1) % len(STORIES)]
+    nxt = STORIES[(i + 1) % len(STORIES)]
     ld = json.dumps({"@context": "https://schema.org", "@graph": [
         {"@type": "Article", "@id": url + "#article", "headline": s["h1"], "description": s["desc"], "inLanguage": "en-IN",
          "mainEntityOfPage": url, "image": [f"{SITE}/assets/history/og-{s['slug']}.jpg"], "datePublished": "2026-12-24",
-         "dateModified": UPDATED, "author": {"@id": f"{SITE}/#business"}, "publisher": {"@id": f"{SITE}/#business"},
+         "dateModified": UPDATED, "author": AUTHOR, "publisher": {"@id": f"{SITE}/#business"},
          "video": [{"@id": f"{url}#{p[0]}"} for p in s["parts"]]},
         *[video_ld(p, url) for p in s["parts"]],
         br.crumbs_ld(("Home", f"{SITE}/"), ("History", f"{SITE}/history/"), (s["h1"], url)),
@@ -176,18 +219,32 @@ def story_page(s, i, live):
       <div class="hs-text">
         <p class="hs-lede">{e(s['lede'])} <span lang="te">{s['te']}</span></p>
 {text}
-        <p class="hs-cook">{e(s['cook'])}</p>
+        <p class="hs-cook">{cook_html(s)}</p>
       </div>
 
 {pack_block(s)}
 
       <section class="hs-share" aria-label="Share this story">
-        <h2>Know someone from there?</h2>
+        <h2>{e(s.get('share', SHARE))}</h2>
         <p class="hs-acts"><a class="btn btn-green" href="https://wa.me/?text={msg}" target="_blank" rel="noopener">Share on WhatsApp</a>
           <a class="btn btn-ghost" href="https://www.facebook.com/sharer/sharer.php?u={quote(url, safe='')}" target="_blank" rel="noopener">Facebook</a>
-          <button class="btn btn-ghost" type="button" data-copy="{url}">Copy link</button></p>
-        <p class="hs-watch">More reels on <a href="https://www.youtube.com/@1acrefarms" target="_blank" rel="noopener">YouTube</a>, <a href="https://www.instagram.com/1acrefarms/" target="_blank" rel="noopener">Instagram</a> and <a href="https://www.facebook.com/1acrefarmsindia" target="_blank" rel="noopener">Facebook</a></p>
+          <button class="btn btn-ghost" type="button" data-copy="{url}" hidden>Copy link</button></p>
+{watch_on("More reels on")}
       </section>
+
+{next_card(nxt)}
+
+    <section class="rcp-more">
+      <h2>Cook from this story</h2>
+      <div class="rcp-grid">
+{recipes}
+      </div>
+      <h2 class="hs-gh">Read next</h2>
+      <ul class="hs-guides">
+{guides}
+          <li><a href="/history/">All {len(STORIES)} stories</a></li>
+      </ul>
+    </section>
 
       <section class="hs-src">
         <h2>Where this comes from</h2>
@@ -200,23 +257,10 @@ def story_page(s, i, live):
         </ul>
       </section>
     </article>
-
-    <section class="rcp-more">
-      <h2>Cook from this story</h2>
-      <div class="rcp-grid">
-{recipes}
-      </div>
-      <h2 class="hs-gh">Read next</h2>
-      <ul class="hs-guides">
-{guides}
-          <li><a href="/history/{nxt['slug']}/">Next story: {e(nxt['h1'])}</a></li>
-          <li><a href="/history/{prev['slug']}/">Story before this: {e(prev['h1'])}</a></li>
-          <li><a href="/history/">All stories</a></li>
-      </ul>
-    </section>
   </main>
 
 {bp.footer(live)}
+{bp.OFFER_JS if s["buy"] != "ALL" and any(bp.offer_states(PACK[c]) for c in {s["buy"], *s["packs"]}) else ""}
   <script src="/reels.js" defer></script>
 </body>
 </html>
@@ -227,8 +271,8 @@ def card(s, first):
     n = len(s["parts"])
     load = 'fetchpriority="high"' if first else 'loading="lazy"'
     return f"""        <a class="hs-card" id="{s['slug']}" href="/history/{s['slug']}/">
-          <span class="hs-cover"><img src="/assets/history/{s['parts'][0][0]}.webp" alt="" width="540" height="960" {load} decoding="async" /><span class="hs-count">{n} reels</span></span>
-          <span class="hs-place">{e(s['place'])}</span>
+          <span class="hs-cover"><img src="/assets/history/{cover_of(s)}.webp" alt="" width="540" height="960" {load} decoding="async" /></span>
+          <span class="hs-place">{e(s['place'])} · {n}&nbsp;reels</span>
           <span class="hs-title">{e(s['h1'])}</span>
         </a>"""
 
@@ -243,13 +287,9 @@ def hub_page(live):
         br.crumbs_ld(("Home", f"{SITE}/"), ("History", url)),
     ]}, ensure_ascii=False, indent=2)
     cards = "\n".join(card(s, i == 0) for i, s in enumerate(STORIES))
-    rows = []
-    for p in bp.PACKS:
-        ss = [s for s in STORIES if p["code"] in s["packs"]]
-        if ss:
-            links = ", ".join(f'<a href="/history/{s["slug"]}/">{e(s["place"])}</a>' if s["buy"] != p["code"] else
-                              f'<a href="/history/{s["slug"]}/"><b>{e(s["h1"].split(":")[0])}</b></a>' for s in sorted(ss, key=lambda s: s["buy"] != p["code"]))
-            rows.append(f'          <li><span>{p["name"]} <span lang="te">{p["te"]}</span></span><span>{links}</span></li>')
+    towns = "\n".join(f'        <li><a href="/history/{s["slug"]}/">{e(s["town"])}</a></li>' for s in STORIES if "town" in s)
+    rows = "\n".join(f"        <h3>{g}</h3>\n        <ul>\n" + "\n".join(
+        f'          <li><a href="/history/{s["slug"]}/">{e(s["h1"])}</a></li>' for s in STORIES if s["spice"] == g) + "\n        </ul>" for g in SPICES)
     reels = sum(len(s["parts"]) for s in STORIES)
     desc = f"{len(STORIES)} stories in {reels} short reels: Nizamabad, Narasaraopet, Rayalaseema, Nellore, Araku and more, and how chilli, turmeric, bellam and cashew reached our kitchens."
     return head("Andhra and Telangana Food History in Short Reels | 1acrefarms", desc, url, "website", "Andhra and Telangana food history, in short reels",
@@ -263,14 +303,17 @@ def hub_page(live):
     <section class="hs-hub">
       <h1>Andhra and Telangana food history, told in short reels</h1>
       <p class="hs-lede">Where a town’s name came from, how a spice crossed an ocean, why Amma puts pasupu first. {len(STORIES)} stories, {reels} reels, about half a minute each.</p>
+      <ul class="hs-towns" aria-label="Find your town">
+{towns}
+      </ul>
       <div class="hs-grid">
 {cards}
       </div>
-      <h2>By spice or pack</h2>
-      <ul class="hs-by">
-{chr(10).join(rows)}
-      </ul>
-      <p class="hs-watch">New reels go up on <a href="https://www.youtube.com/@1acrefarms" target="_blank" rel="noopener">YouTube</a>, <a href="https://www.instagram.com/1acrefarms/" target="_blank" rel="noopener">Instagram</a> and <a href="https://www.facebook.com/1acrefarmsindia" target="_blank" rel="noopener">Facebook</a>.</p>
+      <h2>Stories by spice</h2>
+      <div class="hs-by">
+{rows}
+      </div>
+{watch_on("New reels go up on")}
     </section>
   </main>
 
@@ -287,7 +330,7 @@ def sitemap():
     <video:video>
       <video:thumbnail_loc>{SITE}/assets/history/{name}.webp</video:thumbnail_loc>
       <video:title>{e(title)}</video:title>
-      <video:description>{e(title)}. {e(line)}</video:description>
+      <video:description>{e(say(title, line))}</video:description>
       <video:player_loc>https://www.youtube.com/embed/{vid}</video:player_loc>
       <video:duration>{VIDEOS[name]['secs']}</video:duration>
       <video:publication_date>{VIDEOS[name]['date']}</video:publication_date>
@@ -316,6 +359,10 @@ def check():
             sys.exit(f"build_history: {s['slug']}: title or description too long")
         for r in s["recipes"]:
             RECIPE[r]
+        if s["spice"] not in SPICES or cover_of(s) not in [p[0] for p in s["parts"]]:
+            sys.exit(f"build_history: {s['slug']}: unknown spice or cover")
+        if s.get("dish") and (s["dish"][0] not in s["cook"] or s["dish"][1] not in RECIPE):
+            sys.exit(f"build_history: {s['slug']}: the dish is not in the cook line, or has no recipe")
         for g in s["guides"]:
             GUIDE[g]
     if seen != set(VIDEOS):
