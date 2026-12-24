@@ -963,7 +963,7 @@ a.reel:focus-visible, .hs-card:focus-visible .hs-cover { outline: 3px solid var(
   .eyebrow, .pdp-guide span, .pdp-facts span, .pdp-dl dt { font-size: .8125rem; letter-spacing: .1em; }
 
   /* thumb-sized targets */
-  .crumbs { padding-top: 6px; }
+  .crumbs { padding-top: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }  /* one line, so nothing below moves when the font arrives */
   .crumbs a { display: inline-flex; align-items: center; min-height: 44px; }
   .footer-col a { display: flex; align-items: center; min-height: 44px; margin-bottom: 0; }
   .footer-col h4 { margin-bottom: 6px; font-size: .8125rem; }
