@@ -993,6 +993,7 @@ html[lang="ur"] .rcp-hero h1, html[lang="ks"] .rcp-hero h1 { line-height: 1.8; }
   .bb-info .mrp { font-size: .9375rem; white-space: nowrap; }
   .bb-info .mrp .offer-price { font-size: 1.0625rem; }
   .bb-sub.bb-total { font-size: 1.0625rem; color: var(--ink); }
+  .bb-name, .bb-sub { padding-block: 8px; margin-block: -8px; }  /* tall letters (Urdu, Kashmiri) keep their tops and tails */
   .bb-sub { font-size: .875rem; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .bb-buy { flex: none; max-width: 52%; min-height: 48px; display: inline-flex; align-items: center; justify-content: center; text-align: center; padding: 6px 26px; border-radius: 999px; background: var(--green-deep); color: var(--cream); font-weight: 600; font-size: 1rem; line-height: 1.2; }
   .has-phonebar .lang-banner { bottom: calc(82px + env(safe-area-inset-bottom)); }
