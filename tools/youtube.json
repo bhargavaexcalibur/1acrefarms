@@ -215,7 +215,15 @@
   },
   "recipe-andhra-kodi-kura": {
    "video": "https://youtu.be/yinkRazkyG4",
-   "short": "https://youtube.com/shorts/VN3Iv9g_CPw"
+   "short": "https://youtube.com/shorts/VN3Iv9g_CPw",
+   "reel": {
+    "url": "https://youtube.com/shorts/gduqjbsSpGA",
+    "title": "Who told everyone it’s chicken?",
+    "desc": "The smell did: first the neighbour, then the cousins, then the whole street. Andhra chicken curry with Teja chilli powder and turmeric powder.",
+    "date": "2026-12-25T18:29:00+05:30",
+    "secs": 27,
+    "cover": "/assets/recipes/reel-andhra-kodi-kura.webp"
+   }
   },
   "recipe-kodi-vepudu": {
    "video": "https://youtu.be/gR-o1Vwtf1A",
