@@ -415,7 +415,15 @@
   },
   "recipe-royyala-iguru": {
    "short": "https://youtube.com/shorts/CgqMaS61xi4",
-   "video": "https://youtu.be/Jbucfu4bdiM"
+   "video": "https://youtu.be/Jbucfu4bdiM",
+   "reel": {
+    "url": "https://youtube.com/shorts/ARfmjNSjxRQ",
+    "title": "Ask the prawn",
+    "desc": "Royyala iguru in 27 seconds, with Teja chilli powder and hill turmeric: grey means wait; no grey inside and a loose C means flame off.",
+    "date": "2026-12-25T08:40:00+05:30",
+    "secs": 27,
+    "cover": "/assets/recipes/reel-royyala-iguru.webp"
+   }
   },
   "recipe-pasupu-annam-te": {
    "short": "https://youtube.com/shorts/nlSmK03krdg",
