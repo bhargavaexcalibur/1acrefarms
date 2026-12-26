@@ -602,7 +602,7 @@ def head(code, title, desc, url, og_type, og_image, ld):
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family={L['font'][1]}{'' if L['font'] == DEVA else '&family=' + DEVA[1]}&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
-  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />
+{bp.ICON_LINKS}
   <style>html[lang="{code}"] body {{ font-family: "Inter", "{L['font'][0]}", system-ui, sans-serif; }}</style>
 </head>"""
 
@@ -787,7 +787,7 @@ def voice_page(langs):
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="robots" content="noindex, nofollow" />
   <title>WhatsApp | 1acrefarms</title>
-  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />
+{bp.ICON_LINKS}
   {ga}
   <style>
     body {{ margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #f7f4ec;
@@ -1223,7 +1223,7 @@ def home2_page(code, t, packs, pages=()):
               "name": t[f"pack.{p['code']}.name"]} for i, p in enumerate(packs, 1)]}},
     ]}, ensure_ascii=False, indent=2)
     extra = re.search(r'  <link rel="preload" as="image".*?<script src="/home\.js\?v=[0-9a-f]+" defer></script>\n', page, re.S).group(0)
-    extra = extra.replace('  <link rel="stylesheet" href="/styles.css" />\n', "").replace('  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />\n', "")
+    extra = extra.replace('  <link rel="stylesheet" href="/styles.css" />\n', "").replace(bp.ICON_LINKS + "\n", "")
     fonts = (f'  <style>html[lang="{code}"] {{ --sans: "Inter", "{L["font"][0]}", system-ui, sans-serif; '
              f'--serif: "DM Serif Display", "{L["font"][0]}", Georgia, serif; }}</style>\n')
     head_html = head(code, f"{t['ui.l_title']} | 1acrefarms", t["ui.l_desc"], url, "website", f"{SITE}/assets/og-image.jpg", ld)
