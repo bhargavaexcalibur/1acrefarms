@@ -258,6 +258,8 @@ RECIPES = [
             "Cook the rice until fully soft before the jaggery goes in; the grains do not soften further "
             "once it is sweetened.",
             "Grate the jaggery finely so it melts in the hot milk without going back on the stove.",
+            "For children under 5, crush the cashews finely or leave them out; "
+            "they can choke on whole cashews and large pieces.",
         ],
         variations=[
             "Palm jaggery: use the same amount of grated palm jaggery for a darker colour and a deeper, "
