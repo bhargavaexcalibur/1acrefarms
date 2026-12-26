@@ -1648,8 +1648,8 @@
   },
   "seg.15b67235d087": {
    "src": "Milder cup: leave out the pepper and add a pinch of cardamom powder instead.",
-   "t": "ہلکہٕ کپ: مَرٕژ ترٲوِو تہٕ اَمہِ بدلہٕ ژٕھنِو اَکھ چُٹکی الٲچی پوڈر۔",
-   "back": "Light cup: leave out the pepper and in its place add a pinch of cardamom powder."
+   "t": "ہلکہٕ کپ: مَرٕژ مہٕ ژٕھنِو تہٕ اَمہِ بدلہٕ ژٕھنِو اَکھ چُٹکی الٲچی پوڈر۔",
+   "back": "Light cup: do not put in pepper, and in its place put in a pinch of cardamom powder."
   },
   "seg.d80219c8a51f": {
    "src": "Serve warm in a tumbler or mug, on a cool evening or after the Karthika Somavaram puja.",
@@ -1683,13 +1683,13 @@
   },
   "seg.3dc4d1edd4f9": {
    "src": "Can I skip the black pepper?",
-   "t": "کیا مَرٕژ ہیٚکہٕ ترٲوِتھ؟",
-   "back": "Can the pepper be left out?"
+   "t": "کیا یہ ہیٚکہٕ مَرژِ ورٲے بنٲوِتھ؟",
+   "back": "Can I make this without pepper?"
   },
   "seg.166b3a44e11d": {
    "src": "Yes. The pepper adds a little heat to the taste; leave it out, or use a pinch of cardamom instead, for a milder cup.",
-   "t": "آ۔ مَرٕژ چھےٚ مزس ذرا تیزی انان؛ ہلکہٕ کپس خٲطرٕ ترٲوِو یہ، یا اَمہِ بدلہٕ ژٕھنِو اَکھ چُٹکی الٲچی۔",
-   "back": "Yes. Pepper brings a little sharpness to the taste; for a light cup leave it out, or in its place add a pinch of cardamom."
+   "t": "آ۔ مَرٕژ چھےٚ مزس ذرا تیزی انان؛ ہلکہٕ کپس خٲطرٕ مہٕ ژٕھنِو یہ، یا اَمہِ بدلہٕ ژٕھنِو اَکھ چُٹکی الٲچی۔",
+   "back": "Yes. Pepper brings a little sharpness to the taste; for a light cup do not put it in, or in its place put in a pinch of cardamom."
   },
   "seg.2184adfd31b0": {
    "src": "Should I use palm jaggery or cane jaggery?",
@@ -4283,8 +4283,8 @@
   },
   "seg.dd0da0936d87": {
    "src": "Kodi guddu pulusu is the Andhra egg curry that many homes make when there is no meat in the house: hard-boiled eggs simmered in a tangy gravy of tamarind and slow-fried onions. It is thinner and sourer than a North Indian egg curry, made to be mixed into plenty of hot rice.",
-   "t": "کوڈی گُڈّو پُلوسو چھُ آندھرا ہُند سُہ ٹھۄلٕ سالن یُس واریاہ گرٕ تیلہِ بناوان چھِ یُتھ گرس منٛز ماز آسہِ نہٕ: سَخ اُبلٲوِتھ ٹھۄل اِملی تہٕ لوٚتہِ نارس پیٹھ بُزمٕتین گنڈن ہٕنزِ ترٛش گریوی منٛز رَنِتھ۔ یہ چھُ شمالی ہِندوستانُک ٹھۄلٕ سالنٕ کھۄتہٕ پتلہٕ تہٕ زیادٕ ترٛش، تہٕ واریاہس گرم بَتس منٛز رَلٲوِتھ کھیٚنہٕ خٲطرٕ بنان۔",
-   "back": "Kodi guddu pulusu is that Andhra egg curry which many homes make when there is no meat in the house: hard-boiled eggs cooked in a sour gravy of tamarind and onions fried on low flame. It is thinner and more sour than north India's egg curry, and is made for eating mixed into plenty of hot rice."
+   "t": "کوڈی گُڈّو پُلوسو چھُ آندھرا ہُند سُہ ٹھۄلٕ سالن یُس واریاہ گرٕ تیٚلہِ بناوان چھِ ییٚلہِ گرس منٛز ماز آسہِ نہٕ: سَخ اُبلٲوِتھ ٹھۄل اِملی تہٕ لوٚتہِ نارس پیٹھ بُزمٕتین گنڈن ہٕنزِ ترٛش گریوی منٛز رَنِتھ۔ یہ چھُ شمالی ہِندوستانُک ٹھۄلٕ سالنٕ کھۄتہٕ پتلہٕ تہٕ زیادٕ ترٛش، تہٕ واریاہس گرم بَتس منٛز رَلٲوِتھ کھیٚنہٕ خٲطرٕ بنان۔",
+   "back": "Kodi guddu pulusu is that egg curry of Andhra which many homes make when there is no meat in the house: hard-boiled eggs cooked in a sour gravy of tamarind and onions roasted [?: or 'fried'] on a gentle fire. It is thinner and more sour than the egg curry of north India, and is made for eating mixed into a lot of hot rice."
   },
   "seg.27588d5a0d73": {
    "src": "Our Sannam chilli powder gives the pulusu its red colour and a steady medium heat, and our turmeric powder (Pasupu) gives the golden base. A little jaggery rounds off the sourness.",
@@ -4358,8 +4358,8 @@
   },
   "seg.4b88dbe5eb6d": {
    "src": "Soak the tamarind in the warm water for 15 minutes. Squeeze it well, strain and keep the tamarind water; discard the fibres and seeds.",
-   "t": "اِملی بِگرٲوِو ووشنِس آبس منٛز 15 مِنَٹ۔ جان پٲٹھۍ مَلِو، چھٲنِو تہٕ اِملی آب تھٲوِو؛ ریشہٕ تہٕ بیول ترٲوِو۔",
-   "back": "Soak tamarind in lukewarm water 15 minutes. Squeeze well, strain and keep the tamarind water; throw away fibres and seeds."
+   "t": "اِملی بِگرٲوِو ووشنِس آبس منٛز 15 مِنَٹ۔ جان پٲٹھۍ مَلِو، چھٲنِو تہٕ اِملی آب تھٲوِو؛ ریشہٕ تہٕ بیول کڈِو۔",
+   "back": "Soak [?: 'بِگرٲوِو' is an unclear word, it looks close to 'spoil'; 'soak' is the likely meaning from 'in water 15 minutes'] the tamarind in warm water for 15 minutes. Rub it well, strain it and keep the tamarind water; take out the fibres and seeds."
   },
   "seg.e7eefe0a36b0": {
    "src": "Boil the eggs 10 minutes, peel them and make 3–4 shallow slits on each. Start them in room-temperature water, count 10 minutes from the boil, then cool them in water before peeling. The yolk should be firm and pale yellow right through.",
@@ -4703,8 +4703,8 @@
   },
   "seg.abde9958c7fa": {
    "src": "Without coconut: leave out the coconut and use 1 tbsp more peanuts and sesame.",
-   "t": "نارجیٖلہٕ ورٲے: نارجیٖل ترٲوِو تہٕ ہیٚیِو 1 بوٚڑ چَمچ مۄنگ پھلی تہٕ تِل زیادٕ۔",
-   "back": "Without coconut: leave out the coconut and take 1 tablespoon more groundnut and sesame."
+   "t": "نارجیٖلہٕ ورٲے: نارجیٖل مہٕ ژٕھنِو تہٕ ہیٚیِو 1 بوٚڑ چَمچ مۄنگ پھلی تہٕ تِل زیادٕ۔",
+   "back": "Without coconut: do not put in coconut, and take 1 big spoon more of peanuts and sesame [?: not clear if 1 spoon of each or 1 spoon together]."
   },
   "seg.b9a6b34c8c73": {
    "src": "Gravy style: add 1 cup water in place of ½ cup in the last step for a thinner curry to mix into rice.",
@@ -5273,8 +5273,8 @@
   },
   "seg.3c98bb62770b": {
    "src": "Roasting the rava first keeps each grain separate; skip it and the upma turns sticky.",
-   "t": "سوجی گوڈٕ بُزنہٕ سٟتۍ چھُ پرٛتھ دانہٕ الگ روزان؛ یہ ترٲوِو تہٕ اُپما چھُ چپچپہٕ گژھان۔",
-   "back": "Roasting semolina first keeps every grain separate; leave this out and the upma becomes sticky."
+   "t": "سوجی گوڈٕ بُزنہٕ سٟتۍ چھُ پرٛتھ دانہٕ الگ روزان؛ بُزنہٕ ورٲے چھُ اُپما چپچپہٕ گژھان۔",
+   "back": "By roasting the semolina first, each grain stays separate; without roasting, the upma becomes sticky."
   },
   "seg.fc5bc0e0bf4e": {
    "src": "Fry the cashews on medium-low heat and lift them out as soon as they turn golden; they keep darkening in the hot ghee.",
@@ -6078,8 +6078,8 @@
   },
   "seg.394d01a50207": {
    "src": "Hill turmeric powder colours strongly; start with ½ tsp for 1 cup of rice and add a pinch more only if you want a deeper yellow.",
-   "t": "پہاڑی لیدُر پوڈر چھُ زیادٕ رنگ دِوان؛ 1 کپ تومُلن خٲطرٕ کٔرِو ½ لۄکٕٹ چَمچہٕ سٟتۍ شروٗع تہٕ صرف تیلہِ ژٕھنِو اَکھ چُٹکی بیٚیہِ ییلہِ گاڑھ پیٖلہٕ یژھِو۔",
-   "back": "Hill turmeric powder gives more colour; for 1 cup rice start with ½ teaspoon and only add one more pinch when you want deep yellow."
+   "t": "پہاڑی لیدُر پوڈر چھُ زیادٕ رنگ دِوان؛ 1 کپ تومُلن خٲطرٕ کٔرِو ½ لۄکٕٹ چَمچہٕ سٟتۍ شروٗع تہٕ صرف تیٚلہِ ژٕھنِو اَکھ چُٹکی بیٚیہِ ییٚلہِ گاڑھ پیٖلہٕ یژھِو۔",
+   "back": "Hill turmeric powder gives more colour; for 1 cup rice start with ½ small spoon, and put in one more pinch only when you want a deep yellow."
   },
   "seg.505872469eb9": {
    "src": "Leftover rice from the morning works well, as long as the grains are separate.",
@@ -6648,8 +6648,8 @@
   },
   "seg.8c9c12b68361": {
    "src": "Use 1 tsp Teja chilli powder for medium heat or ½ tsp for mild, and skip the green chillies. A tablespoon of curd or coconut milk at the end also softens the heat.",
-   "t": "درمیانہٕ ٹیٚٹھرِ خٲطرٕ ہیٚیِو 1 لۄکٕٹ چَمچ تیجا مَرچہٕ وانٛگن پوڈر یا کم ٹیٚٹھرِ خٲطرٕ ½ لۄکٕٹ چَمچ، تہٕ سبز مَرچہٕ وانٛگن ترٲوِو۔ آخرس پیٹھ اَکھ بوٚڑ چَمچ دٔہۍ یا نارجیٖلٕ دۄد تہِ چھُ ٹیٚٹھر نرم کران۔",
-   "back": "For medium heat take 1 teaspoon Teja chilli powder or for less heat ½ teaspoon, and leave out green chillies. At the end a tablespoon of curd or coconut milk also softens the heat."
+   "t": "درمیانہٕ ٹیٚٹھرِ خٲطرٕ ہیٚیِو 1 لۄکٕٹ چَمچ تیجا مَرچہٕ وانٛگن پوڈر یا کم ٹیٚٹھرِ خٲطرٕ ½ لۄکٕٹ چَمچ، تہٕ سبز مَرچہٕ وانٛگن مہٕ ژٕھنِو۔ آخرس پیٹھ اَکھ بوٚڑ چَمچ دٔہۍ یا نارجیٖلٕ دۄد تہِ چھُ ٹیٚٹھر نرم کران۔",
+   "back": "For medium heat [?: 'ٹیٚٹھر' is literally 'bitterness', also used for chilli heat] take 1 small spoon Teja chilli powder, or for less heat ½ small spoon, and do not put in green chilli [?: not clear if this goes with 'less heat' only or with both]. At the end, a big spoon of curd or coconut milk also makes the heat softer."
   },
   "seg.d024c66a11b8": {
    "src": "Can I use frozen prawns?",
@@ -7063,8 +7063,8 @@
   },
   "seg.f07d8b97d1db": {
    "src": "Grind the dals, garlic, tamarind, chilli powder and tomatoes coarsely. In a mixer, add the garlic, chilli powder and cooked tomatoes to the dal powder and pulse 4–5 times without water; stop while it still has texture. Stir in the coriander leaves, if using.",
-   "t": "دال، رۄہن، اِملی، مَرچہٕ وانٛگن پوڈر تہٕ ٹماٹر پیٖہِو موٹ۔ مکسرس منٛز ژٕھنِو دالِ ہٕندِس پوڈرس منٛز رۄہن، مَرچہٕ وانٛگن پوڈر تہٕ رٔنِتھ ٹماٹر تہٕ آبہٕ ورٲے دِیِو 4–5 جھٹکہٕ؛ تیلہِ روٗکِو یُتھ یہ وُنہِ دانہٕ دار آسہِ۔ اگر ورتاوان چھِو تیٚلہِ رَلٲوِو دَنِوال۔",
-   "back": "Grind dal, garlic, tamarind, chilli powder and tomatoes coarse. In the mixer add to the dal powder garlic, chilli powder and cooked tomatoes and without water give 4–5 pulses; stop when it is still grainy. If you are using, mix coriander."
+   "t": "دال، رۄہن، اِملی، مَرچہٕ وانٛگن پوڈر تہٕ ٹماٹر پیٖہِو موٹ۔ مکسرس منٛز ژٕھنِو دالِ ہٕندِس پوڈرس منٛز رۄہن، مَرچہٕ وانٛگن پوڈر تہٕ رٔنِتھ ٹماٹر تہٕ آبہٕ ورٲے دِیِو 4–5 جھٹکہٕ؛ تیٚلہِ روٗکِو ییٚلہِ یہ وُنہِ دانہٕ دار آسہِ۔ اگر ورتاوان چھِو تیٚلہِ رَلٲوِو دَنِوال۔",
+   "back": "Grind the dal, garlic, tamarind, chilli powder and tomato thick [?: i.e. coarse]. In the mixer put the garlic, chilli powder and cooked tomato into the dal powder and, without water, give 4–5 jolts [?: i.e. short pulses]; stop when it is still grainy. If you are using it, then mix in coriander."
   },
   "seg.6675d75425f6": {
    "src": "Taste and adjust: a pinch more salt, or a little more chilli powder pulsed in, if you want it hotter.",
@@ -7123,8 +7123,8 @@
   },
   "seg.aab608a427a9": {
    "src": "Without garlic: leave out the garlic and add a pinch more asafoetida to the tempering.",
-   "t": "رۄہنہٕ ورٲے: رۄہن ترٲوِو تہٕ تڑکس منٛز ژٕھنِو اَکھ چُٹکی یَنٛگ زیادٕ۔",
-   "back": "Without garlic: leave out garlic and add one more pinch of asafoetida in the tempering."
+   "t": "رۄہنہٕ ورٲے: رۄہن مہٕ ژٕھنِو تہٕ تڑکس منٛز ژٕھنِو اَکھ چُٹکی یَنٛگ زیادٕ۔",
+   "back": "Without garlic: do not put in garlic, and in the tempering put in a pinch more asafoetida."
   },
   "seg.62d9491c4e58": {
    "src": "Mix a spoonful into hot rice with a little ghee, or serve alongside dosa, idli, pesarattu or upma.",
@@ -8208,8 +8208,8 @@
   },
   "seg.15ef8686cc9e": {
    "src": "Grate the coconut, leaving out the brown skin so the laddus stay light in colour.",
-   "t": "نارجیٖل کٔرِو کدوکش، بھورٕ چھوٚل تراوِو تاکہ لڈوٗ ہُند رنگ روزِ ہلکہٕ۔",
-   "back": "Grate the coconut, leave the brown skin so that the laddoos' colour stays light."
+   "t": "نارجیٖل کٔرِو کدوکش، بھورٕ چھوٚل مہٕ رَلٲوِو تاکہ لڈوٗ ہُند رنگ روزِ ہلکہٕ۔",
+   "back": "Grate the coconut; do not mix in the brown skin, so that the colour of the laddu stays light."
   },
   "seg.00b442d7f507": {
    "src": "Pound or grate the cane jaggery into small pieces so it melts evenly.",
