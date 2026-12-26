@@ -268,7 +268,7 @@ RECIPES = [
         ],
         serving="Serve warm as naivedyam at the Diwali or Lakshmi puja, then as the sweet at the festive "
                 "meal. Some like it chilled the next day.",
-        storage="Keep leftovers covered in the fridge and eat within 2 days. It sets thick when chilled; "
+        storage="Cool leftovers quickly, put them in the fridge within 2 hours and eat them within 1 day. It sets thick when chilled; "
                 "stir in a little warm milk, off the heat, before serving.",
         faq=[
             ("Why did my paramannam curdle after adding jaggery?",
@@ -1138,6 +1138,20 @@ def card_after_quick(r, img):
     return "\n" + "\n".join(line[2:] for line in fig.split("\n")) + "\n"  # two spaces less: it sits in <article>
 
 
+def care_block(r):
+    """Optional "care" list above the method: hot-oil care for fried dishes (26-12-2026, first on kajjikayalu)."""
+    if not r.get("care"):
+        return ""
+    return f"""          <section class="rcp-section">
+            <h2>Care with hot oil</h2>
+            <ul class="rcp-bullets">
+{bullets(r['care'])}
+            </ul>
+          </section>
+
+"""
+
+
 def recipe_page(r, live):
     url = f"{SITE}/recipes/{r['slug']}/"
     img = f"/assets/recipes/{r['slug']}.png"
@@ -1204,7 +1218,7 @@ def recipe_page(r, live):
         </aside>
 
         <div class="rcp-rest">
-          <section class="rcp-section">
+{care_block(r)}          <section class="rcp-section">
             <h2>Method</h2>
             <ol class="rcp-steps">
 {steps}
