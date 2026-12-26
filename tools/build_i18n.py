@@ -607,7 +607,13 @@ def head(code, title, desc, url, og_type, og_image, ld):
 </head>"""
 
 
-LTR_BITS = re.compile(r"₹\s?\d[\d,.]*|\d[\d,.]*\s?g\b|\d[\d,.]*\+?")
+# Kept together, left to right, on the right-to-left pages (ur, sd, ks): a price (₹1,125), a grade (W240, S4), and an
+# amount with its fraction (1½), its range (10–15, 2011-12) and its sign (12%, 180°C, 540 g, 100+). Until 26-12-2026 only
+# the digits were wrapped, so 1½ showed as ½1, 10–15 as 15–10 and W240 as 240W.
+_N = r"\d+(?:[.,]\d+)*"
+_Q = rf"{_N}[½¼¾⅓⅔⅛]?"
+LTR_BITS = re.compile(rf"₹\s?{_N}(?:[–-]₹?{_N})*|(?<![A-Za-z])[A-Z]{{1,2}}{_N}|"
+                      rf"(?:[½¼¾⅓⅔⅛][–-])?{_Q}(?:[–-](?:{_Q}|[½¼¾⅓⅔⅛]))*(?:\s?g\b|%|\s?°C|\+)?")
 
 
 def x(code, s):
