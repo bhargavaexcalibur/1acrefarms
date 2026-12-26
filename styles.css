@@ -540,15 +540,15 @@ svg.veg-mark { display: inline-block; vertical-align: middle; margin: -2px 4px 0
 .rcp-rest { grid-column: 1; grid-row: 2; }
 .rcp-section { margin-top: 36px; }
 .rcp-section h2, .rcp-more h2 { font-size: 1.2rem; margin-bottom: 14px; }
-.rcp-yield { font-size: 0.8rem; font-weight: 500; color: var(--ink-faint); letter-spacing: 0; margin-left: 6px; }
+.rcp-yield { font-size: 0.8rem; font-weight: 500; color: var(--ink-faint); letter-spacing: 0; margin-inline-start: 6px; }
 .rcp-group { font-size: 0.66rem; text-transform: uppercase; letter-spacing: .14em; font-weight: 600; color: var(--gold); margin: 18px 0 4px; }
 .rcp-ing { list-style: none; border-top: 1px solid var(--hairline); max-width: 38em; }
 .rcp-ing li { padding: 10px 0; border-bottom: 1px solid var(--hairline); }
 .rcp-note { display: block; font-size: 0.8rem; color: var(--ink-faint); }
 .rcp-steps { list-style: none; counter-reset: step; max-width: 38em; }
-.rcp-steps li { counter-increment: step; position: relative; padding: 3px 0 18px 46px; }
-.rcp-steps li::before { content: counter(step); position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--green-deep); color: var(--cream); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; justify-content: center; }
-.rcp-bullets { padding-left: 20px; max-width: 38em; }
+.rcp-steps li { counter-increment: step; position: relative; padding: 3px 0 18px; padding-inline-start: 46px; }
+.rcp-steps li::before { content: counter(step); position: absolute; inset-inline-start: 0; top: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--green-deep); color: var(--cream); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; justify-content: center; }
+.rcp-bullets { padding-inline-start: 20px; max-width: 38em; }
 .rcp-bullets li { margin-bottom: 8px; }
 .rcp-bullets li::marker { color: var(--gold); }
 .rcp-two { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; max-width: 46em; }
@@ -624,7 +624,7 @@ svg.veg-mark { display: inline-block; vertical-align: middle; margin: -2px 4px 0
 .gd-skip + .gd-skip { margin-top: 16px; }
 .gd-skip h3 { font-size: 1rem; margin-bottom: 4px; letter-spacing: -0.01em; }
 .gd-skip p { color: var(--ink-soft); font-size: 0.95rem; }
-.gd-sources ul { padding-left: 20px; font-size: 0.85rem; color: var(--ink-soft); max-width: 44em; }
+.gd-sources ul { padding-inline-start: 20px; font-size: 0.85rem; color: var(--ink-soft); max-width: 44em; }
 .gd-sources li { margin-bottom: 6px; }
 .gd-sources a { color: var(--green); text-decoration: underline; text-underline-offset: 2px; overflow-wrap: anywhere; }
 .gd-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 24px; }
@@ -652,7 +652,7 @@ svg.veg-mark { display: inline-block; vertical-align: middle; margin: -2px 4px 0
 .gd-packfig span [lang="te"], .gd-packfig span [lang="sa"] { font-weight: 500; color: var(--ink-soft); }
 .gd-table-wrap { overflow-x: auto; max-width: 44em; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
 .gd-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
-.gd-table th, .gd-table td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--hairline); }
+.gd-table th, .gd-table td { text-align: start; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--hairline); }
 .gd-table tbody tr:last-child th, .gd-table tbody tr:last-child td { border-bottom: 0; }
 .gd-table thead th { font-size: 0.85rem; background: var(--card-bg); }
 .gd-table thead th span { display: block; font-weight: 500; color: var(--ink-soft); }

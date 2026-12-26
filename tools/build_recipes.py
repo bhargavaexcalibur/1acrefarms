@@ -239,7 +239,8 @@ RECIPES = [
             "Add the drained rice to the boiling milk and turn the heat to low.",
             "Cook the washed rice in the milk on a low flame till soft and creamy, about 30 minutes. "
             "Stir often, scraping the bottom and sides of the pan each time.",
-            "Check the rice: a grain should mash easily between your fingers, and the milk should have "
+            "Check the rice: take out a grain with a spoon and let it cool for a moment; it should mash easily "
+            "between your fingers, and the milk should have "
             "thickened slightly. For a creamier paramannam, lightly mash a few grains against the side of "
             "the pan.",
             "Switch off and let it rest 5 minutes. This brings the milk below the boil, so the jaggery "
@@ -354,7 +355,7 @@ RECIPES = [
             "Grind the sesame coarsely in short pulses. Use the small jar of the mixer and pulse 3–4 times, "
             "a second or two at a time; stop while you can still see broken seeds.",
             "Add the jaggery and cardamom; pulse till it comes together. This takes 4–6 more short pulses; "
-            "scrape down the sides once. A pinch pressed between your fingers should hold its shape.",
+            "switch off the mixie and scrape down the sides once. A pinch pressed between your fingers should hold its shape.",
             "If the mixture is too dry to hold, add 1–2 tsp more grated jaggery and pulse once or twice "
             "again.",
             "Tip the mixture into a bowl and grease your palms lightly with ghee.",
@@ -423,7 +424,7 @@ RECIPES = [
             "Pasupu paalu is warm milk simmered with a little turmeric and a pinch of black pepper, then "
             "sweetened with jaggery. It is an everyday cup in many Telugu homes, made on cool evenings and "
             "often through Karthika masam, the month of Somavaram (Monday) pujas and evening lamps.",
-            "The turmeric turns the milk golden and gives it an earthy, slightly bitter edge, the pepper adds "
+            "The turmeric turns the milk golden and gives it its own, slightly bitter taste, the pepper adds "
             "a little heat, and the jaggery rounds it off with a caramel sweetness. This recipe makes one cup "
             "in about 5 minutes.",
         ],
@@ -451,7 +452,7 @@ RECIPES = [
             "Add the turmeric and pepper (and the cardamom, if using) and stir until no specks of turmeric "
             "float on top. They mix in more evenly before the milk is heated.",
             "Set the pan on medium-low heat. Warm the milk with the turmeric and pepper; simmer 2 minutes. "
-            "Once small bubbles appear around the edge, turn the heat to low and let it bubble gently.",
+            "Count the 2 minutes once small bubbles appear around the edge and you have turned the heat to low.",
             "Stir now and then and keep an eye on the pan, as milk rises fast once it boils. If it starts to "
             "climb, lift the pan off the heat for a few seconds.",
             "It is ready when the milk is an even golden yellow and the raw smell of turmeric has gone.",
@@ -483,7 +484,7 @@ RECIPES = [
              "about a minute, then stir in the grated jaggery."),
             ("How much turmeric should I use for one cup of milk?",
              "¼ tsp turmeric powder for 1 cup (about 240 ml) of milk. More than that makes the taste sharp "
-             "and earthy."),
+             "and bitter."),
             ("Can I skip the black pepper?",
              "Yes. The pepper adds a little heat to the taste; leave it out, or use a pinch of cardamom "
              "instead, for a milder cup."),
@@ -1211,8 +1212,8 @@ def recipe_page(r, live):
       <section class="rcp-quick" aria-label="In short">
         <p class="eyebrow">In short</p>
         <p>{e(r['quick'])}</p>
-        <p class="pdp-lang" lang="te">{r['te_line']} {r['te_more']}</p>
-        <p class="pdp-lang" lang="hi">{r['hi_line']} {r['hi_more']}</p>
+        <p class="pdp-lang" lang="te" dir="ltr">{r['te_line']} {r['te_more']}</p>
+        <p class="pdp-lang" lang="hi" dir="ltr">{r['hi_line']} {r['hi_more']}</p>
       </section>
 {card_after_quick(r, img)}
       <div class="rcp-body">

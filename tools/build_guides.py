@@ -373,7 +373,7 @@ GUIDES = [
             </div>
             <p><strong>Why it works.</strong> Turmeric's own yellow, curcumin, hardly dissolves in water, so the powder sinks and only tints the water. Dyes such as metanil yellow dissolve easily and colour the water fast.</p>
             <p><strong>What it misses.</strong> Lead chromate and chalk do not dissolve in water either, so turmeric mixed with them can pass this check. Only a lab test can rule them out.</p>
-            <p class="gd-note">Very fine powder can keep the water cloudy for a while. Cloudy is fine; a clear, strong yellow is what to look for.</p>"""),
+            <p class="gd-note">Very fine powder can keep the water cloudy for a while. Cloudy is fine; a strong yellow colour in the water is a sign of added colour.</p>"""),
             ("whole", "Check 2: if you buy whole turmeric", """            <p>Snap a finger of dried turmeric in half. Turmeric is yellow-orange right through, so the inside should look much like the outside. A bright yellow skin over a pale or dull core can mean colour was added to the surface. Ask the seller about it, or get it tested.</p>"""),
             ("skip", "Two tests to skip", """            <div class="gd-skip">
               <h3>The iodine test</h3>
