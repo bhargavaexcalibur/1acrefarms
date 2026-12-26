@@ -696,11 +696,6 @@
    "t": "कृष्णतिलाः (नल्ल नुव्वुलु): तान् अपि तथैव भर्जयित्वा पिनष्टु; गोलकाः श्यामतराः तीव्रतरस्वादाः च भवन्ति।",
    "back": "Black sesame (nalla nuvvulu): roast and grind them too in the same way; the balls become darker and of stronger taste."
   },
-  "seg.da0d1a9b6378": {
-   "src": "Peanut or coconut: pulse in 2 tbsp roasted peanuts or grated dry coconut with the jaggery.",
-   "t": "भूचणकाः नारिकेलं वा: गुडेन सह 2 महाचमसान् भृष्टभूचणकान् घृष्टशुष्कनारिकेलं वा आवर्तयतु।",
-   "back": "Groundnuts or coconut: pulse 2 big spoons of roasted groundnuts or grated dry coconut with the jaggery."
-  },
   "seg.32d41fc0994e": {
    "src": "Without a mixer: pound the warm sesame and jaggery together in a stone mortar (rolu) until the mixture holds, then shape.",
    "t": "मिश्रकयन्त्रं विना: उष्णतिलान् गुडं च पाषाणोलूखले (रोलु) सह कुट्टयतु यावत् मिश्रणं बध्यते, ततः आकारं ददातु।",
@@ -1348,8 +1343,8 @@
   },
   "seg.e10b7192c157": {
    "src": "Serve warm. Paramannam thickens as it stands; loosen it with a few spoons of warm milk, off the heat, if needed.",
-   "t": "उष्णं परिवेषयतु। स्थितं परमान्नं घनीभवति; आवश्यकं चेत् अग्नेः दूरे कतिपयचमसमितेन उष्णदुग्धेन तत् तरलीकरोतु।",
-   "back": "Serve warm. Paramannam that stands becomes thick; if needed, make it liquid away from the fire with a few spoonfuls of warm milk."
+   "t": "कोष्णं परिवेषयतु। स्थितं परमान्नं घनीभवति; आवश्यकं चेत् अग्नेः दूरे कतिपयचमसमितेन कोष्णदुग्धेन तत् तरलीकरोतु।",
+   "back": "Serve lukewarm. Rice pudding that has stood becomes thick; if necessary, away from the fire, make it thinner with a few spoons of lukewarm milk."
   },
   "seg.d30196cf6b28": {
    "src": "Jaggery goes in off the heat so the milk does not split.",
@@ -1386,11 +1381,6 @@
    "t": "नारिकेलम्: काजूतकैः सह घृते 2 महाचमसान् शुष्कनारिकेलस्य तनुखण्डान् भर्जयतु।",
    "back": "Coconut: roast 2 big spoons of thin pieces of dry coconut in ghee with the cashews."
   },
-  "seg.988ab75b5ccb": {
-   "src": "Serve warm as naivedyam at the Diwali or Lakshmi puja, then as the sweet at the festive meal. Some like it chilled the next day.",
-   "t": "दीपावल्यां लक्ष्मीपूजायां वा नैवेद्यरूपेण उष्णं परिवेषयतु, ततः उत्सवभोजने मिष्टान्नरूपेण। केचन परेद्युः शीतलं तत् इच्छन्ति।",
-   "back": "Serve warm as an offering (naivedya) at Deepavali or Lakshmi puja, then as the sweet at the festival meal. Some people like it cold the next day."
-  },
   "seg.2949774c7efb": {
    "src": "Why did my paramannam curdle after adding jaggery?",
    "t": "गुडयोजनानन्तरं मम परमान्नं किमर्थं भिन्नम्?",
@@ -1423,8 +1413,8 @@
   },
   "seg.9ffeabf346fa": {
    "src": "Stir in a few spoons of warm milk, off the heat, until it loosens. It thickens as it cools, so stop when it is a little thinner than you want.",
-   "t": "अग्नेः दूरे कतिपयचमसमितम् उष्णदुग्धं मिश्रयतु यावत् तत् तरलं भवति। शीतलीभवत् तत् घनीभवति, अतः यदा इष्टात् किञ्चित् तनुतरं भवति तदा स्थगयतु।",
-   "back": "Away from the fire mix in a few spoonfuls of warm milk until it becomes liquid. As it cools it thickens, so stop when it is a little thinner than desired."
+   "t": "अग्नेः दूरे कतिपयचमसमितम् कोष्णं दुग्धं मिश्रयतु यावत् तत् तरलं भवति। शीतलीभवत् तत् घनीभवति, अतः यदा इष्टात् किञ्चित् तनुतरं भवति तदा स्थगयतु।",
+   "back": "Away from the fire, mix in a few spoons of lukewarm milk until it becomes fluid. As it cools it becomes thick, so stop when it is a little thinner than wanted."
   },
   "seg.43e6183ba82c": {
    "src": "బెల్లం పరమాన్నం · Bellam Paramannam Recipe | 1acrefarms",
@@ -2916,11 +2906,6 @@
    "t": "उष्णं परिवेषयतु, बाष्पपक्वेन ओदनेन चमसमात्रेण घृतेन च सह, रविवासरस्य रीत्या। चपात्या, दोसया, रागि-सङ्गट्या वा सह अपि सम्यक् भवति।",
    "back": "Serve hot, with steamed rice and a spoonful of ghee, in the Sunday way. Also good with chapati, dosa or ragi sangati."
   },
-  "seg.45cb0a9558e6": {
-   "src": "Keep covered in the fridge for up to 2 days; reheat until steaming hot all the way through. The curry tastes deeper the next day.",
-   "t": "आच्छाद्य शीतकपेटिकायां 2 दिनानि यावत् स्थापयतु; अन्तः यावत् सम्पूर्णतया बाष्पोष्णं न भवति तावत् पुनः तापयतु। परदिने व्यञ्जनस्य स्वादः गभीरतरः भवति।",
-   "back": "Cover and keep in the refrigerator up to 2 days; reheat until it is completely steaming hot inside. The next day the curry's flavour becomes deeper."
-  },
   "seg.bc11ae48bfcf": {
    "src": "How do I make Andhra chicken curry less spicy?",
    "t": "आन्ध्र-कुक्कुटमांसव्यञ्जनं न्यूनतीक्ष्णं कथं करवाणि?",
@@ -3211,11 +3196,6 @@
    "t": "चक्केर पोंगलि: पाण्डुवर्णायै शर्करामधुरायै पोंगल्यै गुडस्य स्थाने ¾ चषकं शर्करां प्रयुङ्क्ताम्।",
    "back": "Chakkera Pongali: for a pale, sugar-sweet pongali use ¾ cup sugar in place of the jaggery."
   },
-  "seg.44acc6e45d4b": {
-   "src": "Offer it as naivedyam on Sankranti morning, then serve it warm with the festive meal, alongside pulihora and garelu.",
-   "t": "सङ्क्रान्तेः प्रातः नैवेद्यरूपेण अर्पयतु, ततः उत्सवभोजने पुलिहोरया गारेलुभिः च सह कोष्णां परिवेषयतु।",
-   "back": "Offer as naivedyam on Sankranti morning, then serve lukewarm at the festival meal with pulihora and garelu."
-  },
   "seg.70c91f153ba8": {
    "src": "What is the difference between pongali and chakkera pongali?",
    "t": "पोंगल्याः चक्केर-पोंगल्याः च कः भेदः?",
@@ -3240,11 +3220,6 @@
    "src": "Why did my pongali turn hard after cooling?",
    "t": "शीतलीभवनानन्तरं मम पोंगलिः किमर्थं कठिना जाता?",
    "back": "Why did my pongali become hard after cooling?"
-  },
-  "seg.696811a7ce7d": {
-   "src": "Pongali sets as it cools, and simmering too long after the jaggery goes in makes it firmer. Take it off while it is still a little loose, and loosen leftovers with hot water.",
-   "t": "पोंगलिः शीतलीभवन्ती घनीभवति, गुडयोजनात् परं दीर्घकालं क्वाथनेन च कठिनतरा भवति। यावत् किञ्चित् तरला अस्ति, तावत् एव ताम् अवतारयतु, अवशिष्टां च उष्णजलेन तनूकरोतु।",
-   "back": "Pongali thickens as it cools, and becomes harder if boiled for a long time after the jaggery is added. Take it down while it is still somewhat liquid, and thin the leftover with hot water."
   },
   "seg.b0499dbc1bd0": {
    "src": "Can I use palm jaggery for pongali?",
@@ -3811,11 +3786,6 @@
    "t": "उष्णं परिवेषयतु, बाष्पपक्वेन ओदनेन चमसमात्रेण घृतेन च सह, अथवा जोन्न रोट्टे (यवनालरोटिका) सह। पार्श्वे एकः अपक्वः पलाण्डुः इति गुण्टूरस्य रीतिः।",
    "back": "Serve hot, with steamed rice and a spoonful of ghee, or with jonna rotte (sorghum flatbread). A raw onion on the side is Guntur's way."
   },
-  "seg.a4e072616940": {
-   "src": "Keep covered in the fridge for up to 3 days; reheat until steaming hot all the way through. Like most sour curries, it tastes better the next day.",
-   "t": "आच्छाद्य शीतकपेटिकायां 3 दिनानि यावत् स्थापयतु; अन्तः यावत् सम्पूर्णतया बाष्पोष्णं न भवति तावत् पुनः तापयतु। बहूनाम् अम्लव्यञ्जनानाम् इव परदिने स्वादुतरं लगति।",
-   "back": "Cover and keep in the refrigerator up to 3 days; reheat until it is completely steaming hot inside. Like many sour dishes it tastes better the next day."
-  },
   "seg.056a57b2c0f8": {
    "src": "What is gongura in English?",
    "t": "आङ्ग्लभाषायां गोंगूरं किम् उच्यते?",
@@ -3930,11 +3900,6 @@
    "src": "Total includes cooling the leaves and spices before grinding.",
    "t": "पेषणात् पूर्वं पत्राणां मसालानां च शीतलीकरणं समग्रकाले गणितम्।",
    "back": "The cooling of the leaves and spices before grinding is counted in the total time."
-  },
-  "seg.b4b21c43d6d9": {
-   "src": "Fry gongura leaves in oil till they turn to a dark mash, then grind them with roasted coriander, fenugreek, garlic, Teja chilli powder and salt. Finish with a mustard and dal tempering.",
-   "t": "गोंगूरपत्राणि तैले गाढमर्दितत्वपर्यन्तं भर्जयतु, ततः भृष्टधान्यकेन, मेथिकया, लशुनेन, तेजा-रक्तमरिचचूर्णेन, लवणेन च सह पिनष्टु। अन्ते सर्षप-दाल-संस्कारं ददातु।",
-   "back": "Fry the gongura leaves in oil until thoroughly mashed, then grind with roasted coriander, fenugreek, garlic, Teja red chilli powder and salt. At the end give a mustard-dal tempering."
   },
   "seg.0a0cbf52224d": {
    "src": "Ingredients ⟦1⟧serves 6⟦/1⟧",
@@ -4085,11 +4050,6 @@
    "src": "Pulse, do not grind smooth: gongura pachadi should be coarse, with bits of leaf you can see.",
    "t": "अल्पावर्तनैः पिनष्टु, मसृणं मा पिनष्टु: गोंगूर पच्चडि स्थूला भवेत्, दृश्यमानैः पत्रखण्डैः सह।",
    "back": "Grind in short pulses, do not grind smooth: gongura pachadi should be coarse, with visible pieces of leaf."
-  },
-  "seg.70ea8f84244b": {
-   "src": "Do not skimp on the oil; the layer of oil on top helps the pachadi keep.",
-   "t": "तैले कार्पण्यं मा करोतु; उपरि तैलस्तरः पच्चडिं दीर्घकालं रक्षितुं साहाय्यं करोति।",
-   "back": "Do not be stingy with the oil; the oil layer on top helps keep the pachadi a long time."
   },
   "seg.bd2018335c09": {
    "src": "With onion: stir 1 small onion, finely chopped, into a portion just before serving, and eat it the same day.",
@@ -4345,11 +4305,6 @@
    "src": "Sannam chilli powder gives a medium heat; for a hotter pulusu add ½ tsp Teja chilli powder along with it.",
    "t": "सन्नम-रक्तमरिचचूर्णं मध्यमां तीक्ष्णतां ददाति; अधिकतीक्ष्णाय पुलुसवे तेन सह ½ लघुचमसं तेजा-रक्तमरिचचूर्णं योजयतु।",
    "back": "Sannam red chilli powder gives medium heat; for a hotter pulusu add ½ teaspoon Teja red chilli powder with it."
-  },
-  "seg.fc1643db807e": {
-   "src": "Pulusu tastes better after it rests, and even more the next day, as the eggs soak up the tamarind.",
-   "t": "स्थापितः पुलुसुः स्वादुतरः भवति, परदिने ततोऽपि अधिकः, यतः अण्डानि चिञ्चाम् अवशोषयन्ति।",
-   "back": "A pulusu that has rested becomes tastier, the next day even more, because the eggs absorb the tamarind."
   },
   "seg.b19fe3919add": {
    "src": "Tomato: add 1 chopped tomato after the onions for a softer, less sour gravy.",
@@ -5481,11 +5436,6 @@
    "t": "रसम्-ओदनेन, पप्पु-ओदनेन, साम्बार्-ओदनेन वा सह पार्श्वव्यञ्जनरूपेण, अथवा कर्तितपलाण्डुना जम्बीरखण्डैः च सह केवलं प्रथमव्यञ्जनरूपेण उष्णं परिवेषयतु।",
    "back": "Serve hot as a side dish with rasam-rice, pappu-rice or sambar-rice, or just as a starter with cut onion and lemon pieces."
   },
-  "seg.b7598301bd86": {
-   "src": "Keep covered in the fridge for up to 2 days. Reheat in a hot pan with a few drops of oil until steaming hot all the way through; it crisps up again.",
-   "t": "आच्छाद्य शीतकपेटिकायां 2 दिनानि यावत् स्थापयतु। उष्णस्थाल्यां कतिपयैः तैलबिन्दुभिः सह अन्तः यावत् सम्पूर्णतया बाष्पोष्णं न भवति तावत् पुनः तापयतु; पुनः कुरकुरं भवति।",
-   "back": "Cover and keep in the refrigerator for up to 2 days. Reheat in a hot pan with a few drops of oil until it is completely steaming hot inside; it becomes crisp again."
-  },
   "seg.551573b4b443": {
    "src": "What is the difference between chicken fry and chicken curry in Andhra?",
    "t": "आन्ध्रे भृष्टकुक्कुटमांसस्य कुक्कुटमांसव्यञ्जनस्य च कः भेदः?",
@@ -5565,11 +5515,6 @@
    "src": "⟦#1⟧ · ⟦#2⟧ · Nimmakaya Pulihora · Nimbu Chawal",
    "t": "⟦#1⟧ · ⟦#2⟧ · निम्मकाय पुलिहोरा · नींबू चावल",
    "back": "⟦#1⟧ · ⟦#2⟧ · Nimmakaya Pulihora · Nimbu Chawal"
-  },
-  "seg.f9771e2222df": {
-   "src": "Nimmakaya pulihora is the bright yellow lemon rice of Andhra homes: cooked rice tossed with a crackling tempering of peanuts, chana dal, urad dal, mustard seeds, green chillies and curry leaves, then soured with lemon juice. It is the rice packed for train journeys, school tiffin boxes and temple days, and it is made in big batches for festivals and pujas.",
-   "t": "निम्मकाय पुलिहोरा इति आन्ध्रगृहाणां दीप्तपीतं जम्बीरौदनम्: पक्वम् ओदनं भूचणक-चणकदाल-माषदाल-सर्षप-हरितमरिच-कृष्णनिम्बपत्राणां चटचटायमानेन संस्कारेण सह मिश्रयित्वा जम्बीररसेन अम्लीक्रियते। एतत् रेलयात्रायै, विद्यालयभोजनपेटिकाभ्यः, देवालयदिनेभ्यः च बध्यमानम् ओदनम्, उत्सवेभ्यः पूजाभ्यः च बृहत्प्रमाणेन क्रियते।",
-   "back": "Nimmakaya pulihora is the bright yellow lemon rice of Andhra homes: cooked rice is mixed with a crackling tempering of groundnuts, chana dal, urad dal, mustard seeds, green chillies and curry leaves and soured with lemon juice. It is the rice packed for train journeys, school lunch boxes and temple days, and made in large quantity for festivals and pujas."
   },
   "seg.ac569e0882d5": {
    "src": "Our turmeric powder goes into the hot oil for a few seconds, which turns every grain an even golden yellow and takes away its raw edge. This recipe serves 4.",
@@ -5721,11 +5666,6 @@
    "t": "घृष्टनारिकेलम्: मृदुतराय ओदनाय जम्बीररसेन सह 2 महाचमसौ घृष्टनारिकेलं योजयतु।",
    "back": "Grated coconut: for a milder rice add 2 tablespoons grated coconut with the lemon juice."
   },
-  "seg.88b87529b506": {
-   "src": "Serve at room temperature with curd, a pickle or appadams. It is a classic tiffin-box and travel rice.",
-   "t": "कक्षतापमाने दध्ना, सन्धानेन, पर्पटैः वा सह परिवेषयतु। एतत् भोजनपेटिकायाः यात्रायाः च प्रसिद्धम् ओदनम्।",
-   "back": "Serve at room temperature with curd, pickle or papads. This is the famous rice of lunch boxes and journeys."
-  },
   "seg.9791f1c7a8e4": {
    "src": "It keeps well at room temperature for about 6 hours, which is why it travels. Keep leftovers covered in the fridge and eat within a day.",
    "t": "कक्षतापमाने प्रायः 6 होराः सम्यक् तिष्ठति, अतः यात्रायां नीयते। अवशिष्टम् आच्छाद्य शीतकपेटिकायां स्थापयतु एकस्मिन् दिने च भक्षयतु।",
@@ -5840,11 +5780,6 @@
    "src": "⟦#1⟧ · ⟦#2⟧ · Pasupu Annam · Haldi Wale Chawal",
    "t": "⟦#1⟧ · ⟦#2⟧ · पसुपु अन्नम् · हल्दी वाले चावल",
    "back": "⟦#1⟧ · ⟦#2⟧ · Pasupu Annam · Haldi wale Chawal"
-  },
-  "seg.8922ef1e3767": {
-   "src": "Pasupu annam is plain rice turned bright yellow with turmeric and tossed in a crackling tempering of mustard seeds, chana dal, curry leaves and green chillies, with fried cashews on top. Andhra homes make it for lunch boxes, for quick weekday meals and as a prasadam on puja days, often with the morning's leftover rice.",
-   "t": "पसुपु अन्नम् इति हरिद्रया दीप्तपीतीकृतं साधारणम् ओदनं, सर्षप-चणकदाल-कृष्णनिम्बपत्र-हरितमरिचानां चटचटायमानेन संस्कारेण सह मिश्रितम्, उपरि भृष्टकाजूतकैः सह। आन्ध्रगृहेषु भोजनपेटिकाभ्यः, सप्ताहदिनानां शीघ्रभोजनाय, पूजादिनेषु प्रसादरूपेण च क्रियते, प्रायः प्रातःकालस्य अवशिष्टेन ओदनेन।",
-   "back": "Pasupu annam is plain rice made bright yellow with turmeric, mixed with a crackling tempering of mustard seeds, chana dal, curry leaves and green chillies, with roasted cashews on top. In Andhra homes it is made for lunch boxes, for quick weekday meals and as prasadam on puja days, usually with leftover rice from the morning."
   },
   "seg.510252086556": {
    "src": "Our hill turmeric powder (Konda Pasupu) gives the rice its deep yellow colour and an earthy turmeric smell, so half a teaspoon is enough for 4. Whole cashews (Jeedipappu) fried in the same oil add the crunch.",
@@ -5985,11 +5920,6 @@
    "src": "Coconut: toss in 2 tbsp grated coconut along with the rice.",
    "t": "नारिकेलम्: ओदनेन सह 2 महाचमसौ घृष्टनारिकेलं मिश्रयतु।",
    "back": "Coconut: mix 2 tablespoons grated coconut with the rice."
-  },
-  "seg.d541a1d237fc": {
-   "src": "Serve warm or at room temperature with curd, appadalu or a dry potato fry. It also packs well for lunch boxes and travel.",
-   "t": "दध्ना, अप्पडालु इत्यनेन, शुष्कालुकभर्जितेन वा सह कोष्णं कक्षतापमानं वा परिवेषयतु। भोजनपेटिकाभ्यः यात्रायै च सम्यक् बध्यते।",
-   "back": "Serve lukewarm or at room temperature with curd, appadalu or a dry potato fry. It packs well for lunch boxes and journeys."
   },
   "seg.54acb7b11b4c": {
    "src": "How do you make pasupu annam?",
@@ -6221,11 +6151,6 @@
    "t": "टम्ब्लरात् पानाय तनुतरायै जावायै 2 महाचमसौ रागिपिष्टं प्रयुङ्क्ताम्; चमसेन भक्षणीयायै यवाग्वै ⅓ चषकम्।",
    "back": "For a thinner java for drinking from a tumbler use 2 tablespoons ragi flour; for a porridge to be eaten with a spoon ⅓ cup."
   },
-  "seg.146636ba6c2e": {
-   "src": "With dry fruit: stir in a few chopped cashews or almonds and a spoon of raisins at the end.",
-   "t": "शुष्कफलैः सह: अन्ते कतिपयानि कर्तितानि काजूतकानि वातादानि वा चमसमात्राः शुष्कद्राक्षाः च मिश्रयतु।",
-   "back": "With dry fruits: at the end mix in a few cut cashews or almonds and a spoonful of raisins."
-  },
   "seg.6fc3ada569ad": {
    "src": "Without milk: cook the ragi in 2½ cups water and stir in the jaggery once it has stopped bubbling, for a thinner, darker java.",
    "t": "दुग्धं विना: तनुतरायै गाढवर्णायै जावायै रागिं 2½ चषकेषु जलेषु पचतु, क्वथने स्थगिते गुडं मिश्रयतु।",
@@ -6235,11 +6160,6 @@
    "src": "Serve warm in a steel tumbler or bowl for breakfast, or as an evening drink with a few biscuits or murukulu. Some like it chilled in summer.",
    "t": "प्रातराशाय स्टील्-टम्ब्लरे पात्रे वा कोष्णां परिवेषयतु, अथवा सायंपेयरूपेण कतिपयैः बिस्कुटैः मुरुकुलु इत्यनेन वा सह। ग्रीष्मे केचन शीतलां पिबन्ति।",
    "back": "For breakfast serve lukewarm in a steel tumbler or bowl, or as an evening drink with a few biscuits or murukulu. In summer some drink it cold."
-  },
-  "seg.e770a9eec01e": {
-   "src": "Best drunk the day it is made. Keep leftovers covered in the fridge for up to 1 day and stir in a little warm milk, off the heat, when reheating.",
-   "t": "निर्माणदिने एव पानं श्रेष्ठम्। अवशिष्टाम् आच्छाद्य शीतकपेटिकायां 1 दिनं यावत् स्थापयतु, पुनस्तापनसमये अग्नेः बहिः किञ्चित् कोष्णदुग्धं मिश्रयतु।",
-   "back": "Drinking it on the day of making is best. Cover the leftover and keep in the refrigerator up to 1 day, and when reheating mix in a little warm milk off the fire."
   },
   "seg.a10b6147a5ac": {
    "src": "How do I make ragi java without lumps?",
@@ -6831,11 +6751,6 @@
    "t": "⟦1⟧परिमाणम्⟦/1⟧प्रायः 1½ चषकौ",
    "back": "⟦1⟧Quantity⟦/1⟧about 1½ cups"
   },
-  "seg.827e4421a48d": {
-   "src": "Fry dals and methi in oil, cook tomatoes down with turmeric and salt, then grind coarsely with Sannam chilli powder, garlic and tamarind. Finish with a mustard and curry-leaf tempering.",
-   "t": "दालानि मेथिकां च तैले भर्जयतु, टमाटाः हरिद्रया लवणेन च सह विलापयतु, ततः सन्नम-रक्तमरिचचूर्णेन, लशुनेन, चिञ्चया च सह स्थूलं पिनष्टु। अन्ते सर्षप-कृष्णनिम्बपत्र-संस्कारं ददातु।",
-   "back": "Fry the dals and fenugreek in oil, melt down the tomatoes with turmeric and salt, then grind coarse with Sannam red chilli powder, garlic and tamarind. At the end give a mustard-curry leaf tempering."
-  },
   "seg.009122dbb206": {
    "src": "Ingredients ⟦1⟧makes about 1½ cups⟦/1⟧",
    "t": "सामग्री ⟦1⟧प्रायः 1½ चषकौ भवतः⟦/1⟧",
@@ -7020,11 +6935,6 @@
    "src": "How long does tomato pachadi last?",
    "t": "टमाटा पच्चडि कियत्कालं तिष्ठति?",
    "back": "How long does tomato pachadi keep?"
-  },
-  "seg.a35105e3a4af": {
-   "src": "About 4 days in the fridge in a clean, dry jar, as long as the tomatoes were cooked down well and you use a dry spoon.",
-   "t": "यदि टमाटाः सम्यक् विलापिताः शुष्कः चमसः च प्रयुज्यते, तर्हि स्वच्छे शुष्के पात्रे शीतकपेटिकायां प्रायः 4 दिनानि।",
-   "back": "If the tomatoes are properly melted down and a dry spoon is used, then about 4 days in a clean dry container in the refrigerator."
   },
   "seg.4dbd4103e7fb": {
    "src": "టమాటా పచ్చడి · Tomato Pachadi Recipe | 1acrefarms",
@@ -7256,11 +7166,6 @@
    "t": "उष्णं परिवेषयतु, बाष्पपक्वेन ओदनेन, चमसमात्रेण घृतेन, पार्श्वे पर्पटेन आवकाय (आम्रसन्धानम्) इत्यनेन वा सह। चपात्या सह अपि सम्यक् भवति।",
    "back": "Serve hot, with steamed rice, a spoonful of ghee, and a papad or avakaya (mango pickle) on the side. Also good with chapati."
   },
-  "seg.29a23e2fa864": {
-   "src": "Keep leftovers covered in the fridge and eat within 2 days. The dal thickens when chilled; add a little hot water and heat through before serving.",
-   "t": "अवशिष्टम् आच्छाद्य शीतकपेटिकायां स्थापयतु 2 दिनेषु च भक्षयतु। शीतलीकृतं दालं घनीभवति; परिवेषणात् पूर्वं किञ्चित् उष्णजलं योजयित्वा सम्यक् तापयतु।",
-   "back": "Cover the leftover, keep it in the refrigerator and eat within 2 days. Cooled dal thickens; before serving add a little hot water and heat well."
-  },
   "seg.8e56f1d7c871": {
    "src": "How many whistles for toor dal in a pressure cooker?",
    "t": "प्रेशर-कुकरे आढकीदालाय कति फूत्काराः?",
@@ -7355,11 +7260,6 @@
    "src": "⟦#1⟧ · ⟦#2⟧ · Vellulli Kaaram · Lahsun Ki Sookhi Chutney",
    "t": "⟦#1⟧ · ⟦#2⟧ · वेल्लुल्लि कारम् · लहसुन की सूखी चटनी",
    "back": "⟦#1⟧ · ⟦#2⟧ · Vellulli Karam · Lahsun ki Sookhi Chutney"
-  },
-  "seg.464f01dcf4e8": {
-   "src": "Vellulli kaaram is the garlic chilli podi kept on Andhra dining tables: red chilli powder pounded with plenty of garlic, roasted coriander and cumin, and salt. Mixed into the first handful of hot rice with ghee, or sprinkled over idli and dosa with a little oil, it is a quick meal on busy days and a staple in tiffin boxes.",
-   "t": "वेल्लुल्लि कारम् इति आन्ध्रभोजनपीठेषु स्थापितं लशुन-रक्तमरिच-पोडि: रक्तमरिचचूर्णं प्रचुरेण लशुनेन, भृष्टधान्यकेन जीरकेण च, लवणेन च सह कुट्यते। उष्णौदनस्य प्रथमग्रासे घृतेन सह मिश्रितम्, इड्ली-दोसयोः उपरि स्वल्पतैलेन सह प्रकीर्णं वा, व्यस्तदिनेषु शीघ्रभोजनं भोजनपेटिकासु नित्यवस्तु च भवति।",
-   "back": "Vellulli karam is the garlic-red chilli podi kept on Andhra dining tables: red chilli powder is pounded with plenty of garlic, roasted coriander and cumin, and salt. Mixed with ghee into the first mouthful of hot rice, or sprinkled over idli and dosa with a little oil, it is a quick meal on busy days and a regular item in lunch boxes."
   },
   "seg.a9654adade5e": {
    "src": "Our Teja chilli powder makes it deep red and very hot, the way Guntur homes like it. For less heat, use half Sannam chilli powder.",
@@ -7516,11 +7416,6 @@
    "t": "वेल्लुल्लि कारम् कथं क्रियते?",
    "back": "How is vellulli karam made?"
   },
-  "seg.0ecd3203de93": {
-   "src": "Roast coriander and cumin seeds, grind them, add chilli powder and salt, then pulse in peeled garlic cloves to a coarse, moist powder. Andhra homes often pound it in a stone mortar.",
-   "t": "धान्यकं जीरकं च भर्जयित्वा पिनष्टु, रक्तमरिचचूर्णं लवणं च योजयतु, ततः त्वग्रहिताः लशुनकलिकाः योजयित्वा अल्पावर्तनैः स्थूलम् आर्द्रं चूर्णं कुरुताम्। आन्ध्रगृहेषु प्रायः शिलाखले कुट्यते।",
-   "back": "Roast and grind coriander and cumin, add red chilli powder and salt, then add the peeled garlic cloves and make a coarse moist powder in short pulses. In Andhra homes it is usually pounded in a stone mortar."
-  },
   "seg.727d415cb888": {
    "src": "How do I make garlic podi less spicy?",
    "t": "लशुन-पोडिं न्यूनतीक्ष्णं कथं करवाणि?",
@@ -7611,20 +7506,10 @@
    "t": "40 g चिञ्चा ⟦1⟧प्रायः जम्बीरप्रमाणौ द्वौ गोलौ, 2 चषकेषु कोष्णजलेषु 15 निमेषान् आर्द्रीकृतौ⟦/1⟧",
    "back": "40 g tamarind ⟦1⟧about two lemon-sized balls, soaked 15 minutes in 2 cups of lukewarm water⟦/1⟧"
   },
-  "seg.6efbfa504170": {
-   "src": "Keep leftovers covered in the fridge and eat within 2 days. Reheat gently in the pan without stirring, until steaming hot all the way through.",
-   "t": "अवशिष्टम् आच्छाद्य शीतकपेटिकायां स्थापयतु 2 दिनेषु च भक्षयतु। स्थाल्याम् अचालयन् मन्दं पुनः तापयतु, यावत् अन्तः अपि सर्वत्र बाष्पायमानम् उष्णं भवति।",
-   "back": "Cover the leftover, keep in the refrigerator and eat within 2 days. In a pan, without stirring, reheat gently until it becomes steaming hot everywhere, even inside."
-  },
   "seg.379b410c6994": {
    "src": "Firm river or sea fish cut into thick steaks: rohu, catla (bochcha), murrel (korameenu) or seer fish. Bony small fish also work but need gentle handling.",
    "t": "स्थूलखण्डेषु कर्तिताः नदीसमुद्रयोः दृढमांसाः मत्स्याः: रोहितः, कतला (बोच्चा), मरेल् (कोरमीनु), सीर्-मत्स्यः वा। कण्टकयुक्ताः लघुमत्स्याः अपि उपयुज्यन्ते, किन्तु मृदु व्यवहर्तव्याः।",
    "back": "Firm-fleshed river and sea fish cut into thick pieces: rohu, catla (boccha), murrel (korameenu), or seer fish. Small bony fish are also usable, but must be handled gently."
-  },
-  "seg.3af5b68fc2e1": {
-   "src": "Keep leftovers covered in the fridge and eat within 2 days. Warm the pulusu in a pan with a splash of water until steaming hot all the way through.",
-   "t": "अवशिष्टम् आच्छाद्य शीतकपेटिकायां स्थापयतु 2 दिनेषु च भक्षयतु। पुलुसुं स्थाल्यां स्वल्पेन जलेन सह तापयतु, यावत् अन्तः अपि सर्वत्र बाष्पायमानम् उष्णं भवति।",
-   "back": "Cover the leftover, keep in the refrigerator and eat within 2 days. Heat the pulusu in a pan with a little water until it becomes steaming hot everywhere, even inside."
   },
   "seg.b4d28033bb05": {
    "src": "Mutton vepudu: pressure-cook 500 g boneless mutton with the marinade and ½ cup water for 5–6 whistles, until tender, then fry it the same way.",
@@ -7655,11 +7540,6 @@
    "src": "Yes. Use the same amount of grated cane jaggery (cheruku bellam) and stir it in after switching off the stove, so the milk does not split. It gives a lighter colour and a milder, caramel-like sweetness.",
    "t": "आम्। तावत्प्रमाणं घृष्टम् इक्षुगुडं (चेरुकु बेल्लम) गृहीत्वा चुल्लीनिर्वापणात् परं मिश्रयतु, येन दुग्धं न भिद्यते। तत् लघुवर्णं मृदु कैरमेल्-सदृशं माधुर्यं च ददाति।",
    "back": "Yes. Take the same amount of grated sugarcane jaggery (cheruku bellam) and mix it in after putting out the stove, so that the milk does not split. It gives a light colour and a mild, caramel-like sweetness."
-  },
-  "seg.e7cb15cc47e2": {
-   "src": "Keep leftovers covered in the fridge and eat within 1 day. Reheat in a pan only until steaming hot all the way through; longer reheating makes the prawns tough.",
-   "t": "अवशिष्टम् आच्छाद्य शीतकपेटिकायां स्थापयतु 1 दिने च भक्षयतु। स्थाल्यां केवलं तावत् तापयतु यावत् अन्तः अपि सर्वत्र बाष्पायमानम् उष्णं भवति; ततः अधिकेन पुनस्तापनेन चिङ्गटाः कठिनाः भवन्ति।",
-   "back": "Cover the leftover, keep in the refrigerator and eat within 1 day. In a pan heat only until it becomes steaming hot everywhere, even inside; reheating longer than that makes the prawns hard."
   },
   "seg.ea5408ec0853": {
    "src": "Can I make sunnundalu with cane jaggery?",
@@ -7881,11 +7761,6 @@
    "t": "कृष्णाष्टम्यां नैवेद्यरूपेण परिवेषयतु, अथवा विद्यालयात् आगतेभ्यः बालेभ्यः शीघ्रं मिष्टान्नरूपेण ददातु।",
    "back": "Serve as naivedyam on Krishnashtami, or give to children after school as a quick sweet."
   },
-  "seg.1170385c1b79": {
-   "src": "Best eaten the day it is made. Keep leftovers covered in the fridge and eat them the next day; the poha firms up as it stands.",
-   "t": "निर्माणदिने एव भक्षणं श्रेष्ठम्। अवशिष्टम् आच्छाद्य शीतकपेटिकायां स्थापयतु, परदिने च भक्षयतु; स्थिताः पृथुकाः कठिनतराः भवन्ति।",
-   "back": "Best eaten the same day it is made. Cover the leftover, keep in the fridge and eat the next day; when kept, the flattened rice becomes hard."
-  },
   "seg.6acb206e9df4": {
    "src": "Which poha is best for bellam atukulu?",
    "t": "बेल्लम अटुकुलु-निमित्तं के पृथुकाः श्रेष्ठाः?",
@@ -8001,11 +7876,6 @@
    "t": "संग्रहणात् पूर्वं लड्डुकानां शीतलीभवनाय अपरान् 15 निमेषान् ददातु।",
    "back": "Give the laddus another 15 minutes to cool before storing."
   },
-  "seg.80b59063a128": {
-   "src": "Melt cane jaggery, cook it with grated coconut till it comes together, add cardamom and ghee, and roll into laddus.",
-   "t": "इक्षुगुडं द्रावयित्वा घृष्टनारिकेलेन सह यावत् संहतं भवति तावत् पचतु, एलां घृतं च योजयित्वा लड्डुकान् वर्तुलीकरोतु।",
-   "back": "Melt the sugarcane jaggery, cook with the grated coconut until it comes together, add cardamom and ghee, and roll the laddus."
-  },
   "seg.9bb95574c6d5": {
    "src": "Ingredients ⟦1⟧makes 14⟦/1⟧",
    "t": "सामग्री ⟦1⟧14 भवन्ति⟦/1⟧",
@@ -8076,11 +7946,6 @@
    "t": "लड्डुकान् घृतलिप्तायां स्थाल्यां स्थापयित्वा संग्रहणात् पूर्वं पूर्णतया शीतलीभवितुं ददातु।",
    "back": "Place the laddus on a ghee-greased plate and let them cool completely before storing."
   },
-  "seg.fb3de84de9f6": {
-   "src": "If the mix won't hold a shape, cook it 2 minutes more. If it sets too hard, sprinkle in a spoon of warm milk and press again.",
-   "t": "यदि मिश्रणम् आकारं न धारयति, अपरौ 2 निमेषौ पचतु। यदि अतिकठिनं भवति, एकं चमसम् ईषदुष्णं दुग्धं सिञ्चित्वा पुनः निपीडयतु।",
-   "back": "If the mixture does not hold shape, cook 2 more minutes. If it becomes too hard, sprinkle a spoon of lukewarm milk and press again."
-  },
   "seg.71475e1a7345": {
    "src": "Keep the flame at medium-low; on a high flame the jaggery darkens and the laddus turn hard.",
    "t": "अग्निं मध्यम-मन्दं रक्षतु; तीव्राग्नौ गुडः श्यामः भवति लड्डुकाः च कठिनाः भवन्ति।",
@@ -8130,11 +7995,6 @@
    "src": "Why did my laddus turn hard?",
    "t": "मम लड्डुकाः किमर्थं कठिनाः जाताः?",
    "back": "Why did my laddus become hard?"
-  },
-  "seg.ee988ba3472f": {
-   "src": "The jaggery was cooked too long or on too high a flame. Sprinkle in a spoon of warm milk, mix and press again. Next time, take the pan off the heat as soon as the mix holds together.",
-   "t": "गुडः अतिदीर्घकालम् अतितीव्राग्नौ वा पक्वः। एकं चमसम् ईषदुष्णं दुग्धं सिञ्चित्वा मिश्रयित्वा पुनः निपीडयतु। अग्रिमवारं, यदा एव मिश्रणं संहतं भवति, तदा एव स्थालीम् अग्नेः अवतारयतु।",
-   "back": "The jaggery cooked too long or on too high a flame. Sprinkle a spoon of lukewarm milk, mix and press again. Next time, as soon as the mixture comes together, take the pan off the flame immediately."
   },
   "seg.d830316a6adb": {
    "src": "Can I make kobbari undalu with palm jaggery?",
@@ -12126,11 +11986,6 @@
    "t": "काजूतकानि, शुष्कद्राक्षाः, घृतं च पोंगल्याः उपरि पातयतु, एलाचूर्णं, प्रयुज्यते चेत् भक्ष्यकर्पूरं च, प्रकीर्य सम्यक् चालयतु।",
    "back": "Pour the cashews, raisins and ghee over the pongali, sprinkle the cardamom powder and, if it is used, the edible camphor, and stir well."
   },
-  "seg.9fc0f88c01b6": {
-   "src": "Cool leftovers quickly, put them in the fridge within 2 hours and eat them within 1 day. Reheat only once, with a splash of hot water and a little ghee, stirring, until steaming hot.",
-   "t": "अवशिष्टम् अन्नं शीघ्रं शीतलीकरोतु, 2 होराणाम् अन्तः शीतकपेटिकायां स्थापयतु, 1 दिनस्य अन्तः च भक्षयतु। केवलम् एकवारम् एव पुनः तापयतु: किञ्चित् उष्णजलं स्वल्पं घृतं च योजयित्वा चालयन्, यावत् सर्वम् अन्तः अपि उष्णं न भवति, बाष्पः च न उद्गच्छति, तावत् तापयतु।",
-   "back": "Cool leftover food quickly, put it in the fridge within 2 hours, and eat it within 1 day. Reheat it only once: adding a little hot water and a very little ghee, stirring, heat it until all of it is hot on the inside too and steam rises."
-  },
   "seg.40a98a6faba9": {
    "src": "Chepala pulusu is the tamarind fish curry of coastal Andhra, made with special care in the Godavari districts: thick fish steaks simmered in a sour, red tamarind gravy with onions, green chillies and curry leaves. It is a Sunday lunch dish, and many homes cook it in a clay pot and keep it in the fridge for the next day, when the gravy has soaked into the fish.",
    "t": "चेपल पुलुसु इति तटीय-आन्ध्रस्य चिञ्चा-मत्स्यव्यञ्जनम्, गोदावरी-मण्डलेषु विशेषयत्नेन क्रियते: स्थूलाः मत्स्यखण्डाः पलाण्डुभिः हरितमरिचैः कृष्णनिम्बपत्रैः च सह अम्ले रक्तवर्णे चिञ्चारसे मन्दं क्वाथ्यन्ते। एतत् रविवासरस्य मध्याह्नभोजनस्य व्यञ्जनम्, बहुषु गृहेषु मृद्भाण्डे पक्त्वा परदिनाय शीतकपेटिकायां रक्ष्यते, यदा रसः मत्स्येषु प्रविष्टः भवति।",
@@ -12146,20 +12001,10 @@
    "t": "उष्णेन बाष्पपक्वेन ओदनेन कर्तितपलाण्डुभिः च सह परिवेषयतु। बहुषु गोदावरी-गृहेषु परदिने परिवेष्यते, यदा स्वादाः स्थिराः भवन्ति; तावत्पर्यन्तं तत् शीतकपेटिकायां स्थापयतु।",
    "back": "Serve with hot steamed rice and cut onions. In many Godavari homes it is served the next day, when the tastes become steady; keep it in the fridge until then."
   },
-  "seg.8bb0a79925f4": {
-   "src": "Resting gives the fish time to soak up the tamarind and chilli gravy, and the sourness and heat even out. If you cook it ahead, put it in the fridge within 2 hours and reheat it until steaming hot.",
-   "t": "स्थापनेन मत्स्याः चिञ्चा-रक्तमरिच-रसम् अवशोषयितुं कालं लभन्ते, अम्लता तीक्ष्णता च समीभवतः। पूर्वमेव पचति चेत् 2 होराणाम् अन्तः तत् शीतकपेटिकायां स्थापयतु; पुनस्तापनसमये च यावत् सर्वम् अन्तः अपि उष्णं न भवति, बाष्पः च न उद्गच्छति, तावत् तापयतु।",
-   "back": "By standing, the fish get time to absorb the tamarind and red chilli gravy, and the sourness and the sharpness become even. If you cook it ahead, put it in the fridge within 2 hours; and when reheating, heat it until all of it is hot on the inside too and steam rises."
-  },
   "seg.5057e39dcb33": {
    "src": "750 g mutton ⟦1⟧bone-in curry cut⟦/1⟧",
    "t": "750 g अजमांसम् ⟦1⟧सास्थि व्यञ्जनखण्डाः⟦/1⟧",
    "back": "750 g goat meat ⟦1⟧with bone, curry pieces⟦/1⟧"
-  },
-  "seg.a097b5c03399": {
-   "src": "Once the pressure has dropped on its own, open the cooker and check a piece: the mutton is done when it is tender and pulls away from the bone easily with a spoon. If not, cook for 1–2 more whistles.",
-   "t": "बाष्पे स्वयमेव पूर्णतया निर्गते एव कुकरम् उद्घाट्य एकं खण्डं परीक्षताम्: यदा अजमांसं मृदु भवति चमसेन अस्थ्नः सुलभं पृथक् भवति, तदा पक्वम्। अन्यथा प्रेशर-कुकरे 1–2 अधिकफूत्कारपर्यन्तं पचतु।",
-   "back": "Open the cooker only when the steam has gone out completely by itself, and examine one piece: when the goat meat is soft and separates easily from the bone with a spoon, it is cooked. Otherwise cook in the pressure cooker until 1–2 more hisses."
   },
   "seg.b34009507cbe": {
    "src": "Keep it in a clean, dry glass jar in the fridge for up to 4 days, always using a dry spoon.",
@@ -12170,11 +12015,6 @@
    "src": "Up to 4 days in the fridge in a dry glass jar, if the leaves were dried well and you always use a dry spoon. Do not keep it outside the fridge, as it has raw garlic and oil in it.",
    "t": "यदि पत्राणि सम्यक् शोषितानि सर्वदा शुष्कः चमसः च प्रयुज्यते, तर्हि शुष्के काचपात्रे शीतकपेटिकायां 4 दिनानि यावत्। शीतकपेटिकायाः बहिः न स्थापयतु, यतः तस्मिन् अपक्वं लशुनं तैलं च अस्ति।",
    "back": "If the leaves were dried well and a dry spoon is always used, then in a dry glass jar in the fridge for up to 4 days. Do not keep it outside the fridge, because it has raw garlic and oil in it."
-  },
-  "seg.40ee9966c4c2": {
-   "src": "Keep covered in the fridge and eat within 2 days. Reheat with a splash of water until steaming hot.",
-   "t": "आच्छाद्य शीतकपेटिकायां स्थापयतु 2 दिनेषु च भक्षयतु। पुनस्तापनसमये स्वल्पं जलं योजयित्वा, यावत् सर्वम् अन्तः अपि उष्णं न भवति, बाष्पः च न उद्गच्छति, तावत् तापयतु।",
-   "back": "Cover and put in the fridge and eat within 2 days. When reheating, add a little water and heat it until all of it is hot on the inside too and steam rises."
   },
   "seg.6f908404ea20": {
    "src": "Care with hot oil",
@@ -12206,11 +12046,6 @@
    "t": "सन्नम-रक्तमरिचचूर्णं मध्यमतीक्ष्णतां सुन्दरं रक्तवर्णं च ददाति; बालेभ्यः ½ लघुचमसं प्रयुङ्क्ताम्। 5 वर्षेभ्यः न्यूनवयस्केभ्यः बालेभ्यः अखण्डानि काजूतकानि न ददातु; तानि लग्नानि चेत् तेषां श्वासः अवरुध्येत।",
    "back": "Sannam red chilli powder gives medium sharpness and a beautiful red colour; for children, use ½ small spoon. Do not give whole cashews to children younger than 5 years; if they get stuck, their breath may be blocked."
   },
-  "seg.aeb2284451bb": {
-   "src": "Upma is best eaten hot, soon after it is made. Keep leftovers covered in the fridge for up to 1 day; sprinkle with water and reheat until steaming hot.",
-   "t": "उप्मा निर्माणात् परं शीघ्रम् उष्णा एव भक्षणीया। अवशिष्टाम् आच्छाद्य शीतकपेटिकायां 1 दिनं यावत् स्थापयतु; पुनस्तापनसमये जलं प्रोक्ष्य, यावत् सर्वम् अन्तः अपि उष्णं न भवति, बाष्पः च न उद्गच्छति, तावत् तापयतु।",
-   "back": "Upma should be eaten hot, soon after it is made. Cover what is left over and keep it in the fridge for up to 1 day; when reheating, sprinkle water and heat it until all of it is hot on the inside too and steam rises."
-  },
   "seg.cc8450d113b4": {
    "src": "Pat the chicken dry so the marinade sticks.",
    "t": "लेपनं लगेत् इति कुक्कुटमांसं मृदु प्रमृज्य शुष्कं करोतु।",
@@ -12220,31 +12055,6 @@
    "src": "Marinate the chicken in Teja chilli powder, turmeric, ginger-garlic paste, lemon juice and salt, 30 minutes. Mix well with your hands so every piece is coated. Cover the bowl and keep it in the fridge while it rests.",
    "t": "कुक्कुटमांसं तेजा-रक्तमरिचचूर्णेन, हरिद्रया, आर्द्रक-लशुन-पिष्टेन, जम्बीररसेन, लवणेन च 30 निमेषान् लेपयतु। हस्ताभ्यां सम्यक् मिश्रयतु येन प्रत्येकः खण्डः लिप्तः भवति। एतस्मिन् काले पात्रम् आच्छाद्य शीतकपेटिकायां स्थापयतु।",
    "back": "Coat the chicken meat with Teja red chilli powder, turmeric, ginger-garlic paste, lemon juice and salt for 30 minutes. Mix well with your hands so that every piece is coated. During this time cover the bowl and keep it in the fridge."
-  },
-  "seg.c7c5aa6da241": {
-   "src": "Leftover rice works well if it went into the fridge soon after cooking and is less than 24 hours old.",
-   "t": "अवशिष्टम् ओदनं सम्यक् उपयुज्यते, यदि तत् पाकात् परं शीघ्रमेव शीतकपेटिकायां स्थापितं, पाकात् च 24 होराभ्यः न्यूनः कालः अतीतः।",
-   "back": "Leftover rice can be used well, if it was put in the fridge soon after cooking and less than 24 hours have passed since cooking."
-  },
-  "seg.44b71db9f623": {
-   "src": "In a lunch box, eat it within 4 hours of cooking the rice; throw away what is left in the box. At home, cool leftover rice quickly, put it in the fridge within 2 hours and eat it within 1 day.",
-   "t": "भोजनपेटिकायां नयति चेत् ओदनस्य पाकात् 4 होराणाम् अन्तः भक्षयतु; भोजनपेटिकायां यत् अवशिष्यते तत् त्यजतु। गृहे भाण्डे अवशिष्टम् ओदनं शीघ्रं शीतलीकरोतु, 2 होराणाम् अन्तः शीतकपेटिकायां स्थापयतु, 1 दिनस्य अन्तः च भक्षयतु।",
-   "back": "If you take it in a lunch box, eat it within 4 hours of cooking the rice; discard whatever is left over in the lunch box. Cool the rice left over in the pot at home quickly, put it in the fridge within 2 hours, and eat it within 1 day."
-  },
-  "seg.b6777eef62c0": {
-   "src": "Cool leftovers quickly, put them in the fridge within 2 hours and eat them within 1 day. It sets thick when chilled; stir in a little warm milk, off the heat, before serving.",
-   "t": "अवशिष्टम् अन्नं शीघ्रं शीतलीकरोतु, 2 होराणाम् अन्तः शीतकपेटिकायां स्थापयतु, 1 दिनस्य अन्तः च भक्षयतु। शीतलं सत् परमान्नं घनं भवति; परिवेषणात् पूर्वम् अग्नेः दूरे किञ्चित् कोष्णं दुग्धं मिश्रयतु।",
-   "back": "Cool leftover food quickly, put it in the fridge within 2 hours, and eat it within 1 day. When cold, paramannam becomes thick; before serving, away from the fire, mix in a little lukewarm milk."
-  },
-  "seg.35482e2f2e84": {
-   "src": "In a lunch box, eat it within 4 hours of cooking the rice; throw away what is left in the box. At home, cool leftover rice quickly, put it in the fridge within 2 hours and eat it within 1 day. Reheat it with a sprinkle of water until steaming hot.",
-   "t": "भोजनपेटिकायां नयति चेत् ओदनस्य पाकात् 4 होराणाम् अन्तः भक्षयतु; भोजनपेटिकायां यत् अवशिष्यते तत् त्यजतु। गृहे भाण्डे अवशिष्टम् ओदनं शीघ्रं शीतलीकरोतु, 2 होराणाम् अन्तः शीतकपेटिकायां स्थापयतु, 1 दिनस्य अन्तः च भक्षयतु। पुनस्तापनसमये किञ्चित् जलं प्रोक्ष्य, यावत् सर्वम् अन्तः अपि उष्णं न भवति, बाष्पः च न उद्गच्छति, तावत् तापयतु।",
-   "back": "If you take it in a lunch box, eat it within 4 hours of cooking the rice; discard whatever is left over in the lunch box. Cool the rice left over in the pot at home quickly, put it in the fridge within 2 hours, and eat it within 1 day. When reheating, sprinkle a little water and heat it until all of it is hot on the inside too and steam rises."
-  },
-  "seg.26085d5a623e": {
-   "src": "Yes, if it went into the fridge soon after cooking and is less than 24 hours old. Break up any lumps with your fingers before tossing it in the tempering.",
-   "t": "आम्, यदि तत् पाकात् परं शीघ्रमेव शीतकपेटिकायां स्थापितं, पाकात् च 24 होराभ्यः न्यूनः कालः अतीतः। संस्कारे (पोपु) मिश्रणात् पूर्वम् अङ्गुलीभिः पिण्डान् भिनत्तु।",
-   "back": "Yes, if it was put in the fridge soon after cooking and less than 24 hours have passed since cooking. Before mixing it into the tempering (popu), break the lumps with your fingers."
   },
   "seg.8e3d91df4c6e": {
    "src": "Sunnundalu are the urad dal laddus of Andhra: split urad dal roasted till nutty, ground fine with jaggery, stirred with hot ghee, and pressed into balls once the mix is cool enough to touch. There is no cooking of syrup, so they come together in about 40 minutes. Andhra homes make a tin for Sankranti and Diwali, pack them for relatives travelling abroad, and keep them for an evening sweet with tea.",
@@ -12280,6 +12090,206 @@
    "src": "About 4 whistles on medium heat, then let the pressure drop on its own before you open it. Older dal may need 5.",
    "t": "प्रेशर-कुकरे मध्यमाग्नौ प्रायः 4 फूत्काराः, ततः बाष्पः स्वयमेव निर्गच्छतु, बाष्पे पूर्णतया निर्गते एव पिधानम् उद्घाटयतु। पुराणं दालं 5 अपेक्षेत।",
    "back": "In the pressure cooker on medium heat about 4 hisses, then let the steam go out by itself, and open the lid only when the steam has gone out completely. Old dal may need 5."
+  },
+  "seg.42f1c943cc42": {
+   "src": "Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 2 days. Reheat until steaming hot all the way through. The curry tastes deeper the next day.",
+   "t": "अवशिष्टम् अन्नम् आच्छाद्य पाकात् परं 2 होरयोः अन्तः शीतकपेटिकायां स्थापयतु, 2 दिनयोः अन्तः च भक्षयतु। अन्तः यावत् सम्पूर्णतया बाष्पोष्णं न भवति तावत् पुनः तापयतु। परदिने व्यञ्जनस्य स्वादः गभीरतरः भवति।",
+   "back": "Cover the leftover food, put it in the fridge within 2 hours after cooking, and eat it within 2 days. Reheat until it is completely steaming hot inside. On the next day the taste of the dish is deeper."
+  },
+  "seg.c3c6e4e3b3be": {
+   "src": "Best eaten soon after it is made. Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 1 day. The poha firms up as it stands.",
+   "t": "निर्माणात् परं शीघ्रमेव भक्षयतु; तदा एतत् स्वादुतरं भवति। अवशिष्टम् अन्नम् आच्छाद्य पाकात् परं 2 होरयोः अन्तः शीतकपेटिकायां स्थापयतु, 1 दिनस्य अन्तः च भक्षयतु। स्थिताः पृथुकाः कठिनतराः भवन्ति।",
+   "back": "Eat it soon after making; then it is tastier. Cover the leftover food, put it in the fridge within 2 hours after cooking, and eat it within 1 day. Flattened rice that has stood becomes harder."
+  },
+  "seg.915cd8aab4db": {
+   "src": "For children under 5, crush the cashews finely or leave them out; they can choke on whole cashews and large pieces.",
+   "t": "5 वर्षेभ्यः न्यूनवयस्केभ्यः बालेभ्यः काजूतकानि सूक्ष्मचूर्णं यावत् पिनष्टु, अथवा तानि न योजयतु; अखण्डानि काजूतकानि बृहत्खण्डाः च लग्नाः चेत् तेषां श्वासः अवरुध्येत।",
+   "back": "For children younger than 5 years grind the cashews to a fine powder, or do not add them; if whole cashews and big pieces get stuck their breath may be blocked."
+  },
+  "seg.17b1941dde0e": {
+   "src": "Offer it as naivedyam on Sankranti morning, then serve it warm with the festive meal, within 2 hours of cooking, alongside pulihora and garelu.",
+   "t": "सङ्क्रान्तेः प्रातः नैवेद्यरूपेण अर्पयतु, ततः पाकात् परं 2 होरयोः अन्तः उत्सवभोजने पुलिहोरया गारेलुभिः च सह कोष्णां परिवेषयतु।",
+   "back": "Offer it as naivedya on the morning of Sankranti, then within 2 hours after cooking serve it lukewarm in the festival meal with pulihora and garelu."
+  },
+  "seg.af72187914cf": {
+   "src": "Cool leftovers quickly, put them in the fridge within 2 hours of cooking and eat them within 1 day. Reheat only once, with a splash of hot water and a little ghee, stirring, until steaming hot.",
+   "t": "अवशिष्टम् अन्नं शीघ्रं शीतलीकरोतु, पाकात् परं 2 होरयोः अन्तः शीतकपेटिकायां स्थापयतु, 1 दिनस्य अन्तः च भक्षयतु। केवलम् एकवारम् एव पुनः तापयतु: किञ्चित् उष्णजलं स्वल्पं घृतं च योजयित्वा चालयन्, यावत् सर्वम् अन्तः अपि उष्णं न भवति, बाष्पः च न उद्गच्छति, तावत् तापयतु।",
+   "back": "Cool the leftover food quickly, put it in the fridge within 2 hours after cooking, and eat it within 1 day. Reheat it only once: add a little hot water and a little ghee and, stirring, heat until all of it is hot inside too and steam rises."
+  },
+  "seg.ee8e6a0550a2": {
+   "src": "Pongali sets as it cools, and simmering too long after the jaggery goes in makes it firmer. Take it off while it is still a little loose, and reheat leftovers with a splash of hot water until steaming hot.",
+   "t": "पोंगलिः शीतलीभवन्ती घनीभवति, गुडयोजनात् परं दीर्घकालं क्वाथनेन च कठिनतरा भवति। यावत् किञ्चित् तरला अस्ति, तावत् एव ताम् अवतारयतु, अवशिष्टायां च किञ्चित् उष्णजलं योजयित्वा, यावत् सा सर्वा अन्तः अपि उष्णा न भवति, बाष्पः च न उद्गच्छति, तावत् पुनः तापयतु।",
+   "back": "Pongali thickens as it cools, and becomes harder by long boiling after the jaggery is added. Take it down while it is still somewhat runny, and add a little hot water to the leftover and reheat until all of it is hot inside too and steam rises."
+  },
+  "seg.60cf2fbc10d0": {
+   "src": "Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 2 days. Reheat gently in the pan without stirring, until steaming hot all the way through.",
+   "t": "अवशिष्टम् अन्नम् आच्छाद्य पाकात् परं 2 होरयोः अन्तः शीतकपेटिकायां स्थापयतु, 2 दिनयोः अन्तः च भक्षयतु। स्थाल्याम् अचालयन् मन्दं पुनः तापयतु, यावत् अन्तः अपि सर्वत्र बाष्पायमानम् उष्णं भवति।",
+   "back": "Cover the leftover food, put it in the fridge within 2 hours after cooking, and eat it within 2 days. Reheat it gently in the pan without stirring, until it is steaming hot everywhere, inside too."
+  },
+  "seg.faae808129fa": {
+   "src": "Resting gives the fish time to soak up the tamarind and chilli gravy, and the sourness and heat even out. If you cook it ahead, put it in the fridge within 2 hours of cooking and reheat it until steaming hot.",
+   "t": "स्थापनेन मत्स्याः चिञ्चा-रक्तमरिच-रसम् अवशोषयितुं कालं लभन्ते, अम्लता तीक्ष्णता च समीभवतः। पूर्वमेव पचति चेत् पाकात् परं 2 होरयोः अन्तः तत् शीतकपेटिकायां स्थापयतु; पुनस्तापनसमये च यावत् सर्वम् अन्तः अपि उष्णं न भवति, बाष्पः च न उद्गच्छति, तावत् तापयतु।",
+   "back": "By standing, the fish get time to absorb the tamarind and red chilli gravy, and the sourness and heat become even. If you cook ahead, put it in the fridge within 2 hours after cooking; and when reheating, heat until all of it is hot inside too and steam rises."
+  },
+  "seg.bdde3d14c5e3": {
+   "src": "Peanut or coconut: pulse in 2 tbsp roasted peanuts or grated dry coconut with the jaggery. For children under 5, crush the peanuts finely or leave them out.",
+   "t": "भूचणकाः नारिकेलं वा: गुडेन सह 2 महाचमसान् भृष्टभूचणकान् घृष्टशुष्कनारिकेलं वा आवर्तयतु। 5 वर्षेभ्यः न्यूनवयस्केभ्यः बालेभ्यः भूचणकान् सूक्ष्मचूर्णं यावत् पिनष्टु, अथवा तान् न योजयतु।",
+   "back": "Peanuts or coconut: with the jaggery spin in 2 big spoons of roasted peanuts or grated dry coconut. For children younger than 5 years grind the peanuts to a fine powder, or do not add them."
+  },
+  "seg.457015b67744": {
+   "src": "Once the pressure has dropped on its own, open the cooker and check a piece: the mutton is done when it is tender and pulls away from the bone easily with a spoon. If not, cook for 1–2 more whistles and let the pressure drop on its own again.",
+   "t": "बाष्पे स्वयमेव पूर्णतया निर्गते एव कुकरम् उद्घाट्य एकं खण्डं परीक्षताम्: यदा अजमांसं मृदु भवति चमसेन अस्थ्नः सुलभं पृथक् भवति, तदा पक्वम्। अन्यथा प्रेशर-कुकरे 1–2 अधिकफूत्कारपर्यन्तं पचतु, ततः बाष्पः पुनः स्वयमेव निर्गच्छतु।",
+   "back": "Only when the steam has gone out completely by itself, open the cooker and check one piece: when the goat meat is soft and comes away easily from the bone with a spoon, then it is cooked. Otherwise cook in the pressure cooker for 1–2 more whistles, then let the steam go out by itself again."
+  },
+  "seg.e8cb94a327cc": {
+   "src": "Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 3 days. Reheat until steaming hot all the way through. Like most sour curries, it tastes better the next day.",
+   "t": "अवशिष्टम् अन्नम् आच्छाद्य पाकात् परं 2 होरयोः अन्तः शीतकपेटिकायां स्थापयतु, 3 दिनानाम् अन्तः च भक्षयतु। अन्तः यावत् सम्पूर्णतया बाष्पोष्णं न भवति तावत् पुनः तापयतु। बहूनाम् अम्लव्यञ्जनानाम् इव परदिने स्वादुतरं लगति।",
+   "back": "Cover the leftover food, put it in the fridge within 2 hours after cooking, and eat it within 3 days. Reheat until it is completely steaming hot inside. Like many sour dishes it tastes better on the next day."
+  },
+  "seg.a2080ab03381": {
+   "src": "Fry gongura leaves in oil till they turn to a dark mash, let them cool, then grind them with roasted coriander, fenugreek, garlic, Teja chilli powder and salt. Finish with a mustard and dal tempering.",
+   "t": "गोंगूरपत्राणि तैले तावत् भर्जयतु यावत् तानि मृदूनि गाढवर्णानि मर्दितानि इव च भवन्ति, तानि शीतलीभवितुं ददातु, ततः भृष्टधान्यकेन, मेथिकया, लशुनेन, तेजा-रक्तमरिचचूर्णेन, लवणेन च सह पिनष्टु। अन्ते सर्षप-दाल-संस्कारं ददातु।",
+   "back": "Fry the gongura leaves in oil until they become soft, deep-coloured and as if mashed, let them cool, then grind them with roasted coriander seed, fenugreek, garlic, Teja red chilli powder and salt. At the end give a tempering of mustard and dal."
+  },
+  "seg.52cf4a78ed5d": {
+   "src": "Do not skimp on the oil.",
+   "t": "तैले कार्पण्यं मा करोतु।",
+   "back": "Do not be stingy with the oil."
+  },
+  "seg.2e4eafd448c3": {
+   "src": "Pulusu tastes better after it rests, and even more the next day, as the eggs soak up the tamarind; keep it in the fridge until then.",
+   "t": "स्थापितः पुलुसुः स्वादुतरः भवति, परदिने ततोऽपि अधिकः, यतः अण्डानि चिञ्चाम् अवशोषयन्ति; तावत्कालं पुलुसुं शीतकपेटिकायां स्थापयतु।",
+   "back": "Pulusu that has stood becomes tastier, and even more on the next day, because the eggs absorb the tamarind; for that time keep the pulusu in the fridge."
+  },
+  "seg.1c16b2d61d43": {
+   "src": "Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 2 days. Warm the pulusu in a pan with a splash of water until steaming hot all the way through.",
+   "t": "अवशिष्टम् अन्नम् आच्छाद्य पाकात् परं 2 होरयोः अन्तः शीतकपेटिकायां स्थापयतु, 2 दिनयोः अन्तः च भक्षयतु। पुलुसुं स्थाल्यां स्वल्पेन जलेन सह तापयतु, यावत् अन्तः अपि सर्वत्र बाष्पायमानम् उष्णं भवति।",
+   "back": "Cover the leftover food, put it in the fridge within 2 hours after cooking, and eat it within 2 days. Heat the pulusu in the pan with a little water, until it is steaming hot everywhere, inside too."
+  },
+  "seg.873ba2c1a3e1": {
+   "src": "Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 2 days. Reheat with a splash of water until steaming hot.",
+   "t": "अवशिष्टम् अन्नम् आच्छाद्य पाकात् परं 2 होरयोः अन्तः शीतकपेटिकायां स्थापयतु, 2 दिनयोः अन्तः च भक्षयतु। पुनस्तापनसमये स्वल्पं जलं योजयित्वा, यावत् सर्वम् अन्तः अपि उष्णं न भवति, बाष्पः च न उद्गच्छति, तावत् तापयतु।",
+   "back": "Cover the leftover food, put it in the fridge within 2 hours after cooking, and eat it within 2 days. When reheating, add a little water and heat until all of it is hot inside too and steam rises."
+  },
+  "seg.051be14bf55f": {
+   "src": "Upma is best eaten hot, soon after it is made. Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 1 day. Sprinkle with water and reheat until steaming hot.",
+   "t": "उप्मा निर्माणात् परं शीघ्रम् उष्णा एव भक्षणीया। अवशिष्टम् अन्नम् आच्छाद्य पाकात् परं 2 होरयोः अन्तः शीतकपेटिकायां स्थापयतु, 1 दिनस्य अन्तः च भक्षयतु। पुनस्तापनसमये जलं प्रोक्ष्य, यावत् सर्वम् अन्तः अपि उष्णं न भवति, बाष्पः च न उद्गच्छति, तावत् तापयतु।",
+   "back": "Upma should be eaten soon after making, while hot. Cover the leftover food, put it in the fridge within 2 hours after cooking, and eat it within 1 day. When reheating, sprinkle water and heat until all of it is hot inside too and steam rises."
+  },
+  "seg.f586e7bd8008": {
+   "src": "Melt cane jaggery, cook it with grated coconut till it comes together, add cardamom and ghee and, once it is cool enough to touch, roll into laddus.",
+   "t": "इक्षुगुडं द्रावयित्वा घृष्टनारिकेलेन सह यावत् संहतं भवति तावत् पचतु, एलां घृतं च योजयतु, यदा च स्पर्शयोग्यं शीतलं भवति तदा लड्डुकान् वर्तुलीकरोतु।",
+   "back": "Melt the sugarcane jaggery and cook it with the grated coconut until it holds together, add cardamom and ghee, and when it is cool enough to touch, roll it into round laddus."
+  },
+  "seg.afae37214754": {
+   "src": "If the mix won't hold a shape, cook it 2 minutes more. If it sets too hard, sprinkle in a spoon of warm milk, press again and keep these laddus in the fridge.",
+   "t": "यदि मिश्रणम् आकारं न धारयति, अपरौ 2 निमेषौ पचतु। यदि अतिकठिनं भवति, एकं चमसम् ईषदुष्णं दुग्धं सिञ्चित्वा पुनः निपीडयतु, एतान् लड्डुकान् च शीतकपेटिकायां स्थापयतु।",
+   "back": "If the mixture does not hold its shape, cook another 2 minutes. If it becomes too hard, sprinkle one spoon of slightly warm milk and press again, and put these laddus in the fridge."
+  },
+  "seg.7149921077b8": {
+   "src": "The jaggery was cooked too long or on too high a flame. Sprinkle in a spoon of warm milk, mix, press again and keep these laddus in the fridge. Next time, take the pan off the heat as soon as the mix holds together.",
+   "t": "गुडः अतिदीर्घकालम् अतितीव्राग्नौ वा पक्वः। एकं चमसम् ईषदुष्णं दुग्धं सिञ्चित्वा मिश्रयित्वा पुनः निपीडयतु, एतान् लड्डुकान् च शीतकपेटिकायां स्थापयतु। अग्रिमवारं, यदा एव मिश्रणं संहतं भवति, तदा एव स्थालीम् अग्नेः अवतारयतु।",
+   "back": "The jaggery was cooked for too long or on too strong a fire. Sprinkle one spoon of slightly warm milk, mix and press again, and put these laddus in the fridge. Next time, just when the mixture holds together, take the pan off the fire."
+  },
+  "seg.40469c9ccd2a": {
+   "src": "Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 2 days. Reheat in a hot pan with a few drops of oil until steaming hot all the way through; it crisps up again.",
+   "t": "अवशिष्टम् अन्नम् आच्छाद्य पाकात् परं 2 होरयोः अन्तः शीतकपेटिकायां स्थापयतु, 2 दिनयोः अन्तः च भक्षयतु। उष्णस्थाल्यां कतिपयैः तैलबिन्दुभिः सह अन्तः यावत् सम्पूर्णतया बाष्पोष्णं न भवति तावत् पुनः तापयतु; पुनः कुरकुरं भवति।",
+   "back": "Cover the leftover food, put it in the fridge within 2 hours after cooking, and eat it within 2 days. Reheat it in a hot pan with a few drops of oil until it is completely steaming hot inside; it becomes crisp again."
+  },
+  "seg.15ea3d8e7f19": {
+   "src": "Nimmakaya pulihora is the bright yellow lemon rice of Andhra homes: cooked rice tossed with a crackling tempering of peanuts, chana dal, urad dal, mustard seeds, green chillies and curry leaves, then soured with lemon juice. It is the rice packed for school tiffin boxes, short trips and temple days, and it is made in big batches for festivals and pujas.",
+   "t": "निम्मकाय पुलिहोरा इति आन्ध्रगृहाणां दीप्तपीतं जम्बीरौदनम्: पक्वम् ओदनं भूचणक-चणकदाल-माषदाल-सर्षप-हरितमरिच-कृष्णनिम्बपत्राणां चटचटायमानेन संस्कारेण सह मिश्रयित्वा जम्बीररसेन अम्लीक्रियते। एतत् विद्यालयभोजनपेटिकाभ्यः, लघुयात्राभ्यः, देवालयदिनेभ्यः च बध्यमानम् ओदनम्, उत्सवेभ्यः पूजाभ्यः च बृहत्प्रमाणेन क्रियते।",
+   "back": "Nimmakaya pulihora is the bright yellow lemon rice of Andhra homes: cooked rice is mixed with a crackling tempering of peanuts, chana dal, urad dal, mustard, green chilli and curry leaves and made sour with lemon juice. This is the rice packed for school lunch boxes, short trips and temple days, and it is made in large quantity for festivals and pujas."
+  },
+  "seg.94f847b05700": {
+   "src": "Leftover rice works well for a meal at home if it went into the fridge within 2 hours of cooking and is less than 24 hours old; eat the dish at once and do not store it again. For a lunch box, use newly cooked rice only.",
+   "t": "अवशिष्टम् ओदनं गृहे भोजनाय सम्यक् उपयुज्यते, यदि तत् पाकात् परं 2 होरयोः अन्तः शीतकपेटिकायां स्थापितं, पाकात् च 24 होराभ्यः न्यूनः कालः अतीतः; सिद्धम् अन्नं तत्क्षणम् एव भक्षयतु, पुनः रक्षणाय मा स्थापयतु। भोजनपेटिकायै तु तस्मिन् एव समये पक्वम् ओदनं केवलं प्रयुङ्क्ताम्, न तु अवशिष्टम्।",
+   "back": "Leftover rice is well used for a meal at home, if it was put in the fridge within 2 hours after cooking and less than 24 hours have passed since cooking; eat the finished food at that very moment, do not put it away again for keeping. But for the lunch box use only rice cooked at that very time, not leftover rice."
+  },
+  "seg.a71fca36477e": {
+   "src": "For children under 5, crush the peanuts and cashews finely or leave them out; they can choke on whole peanuts, whole cashews and large pieces.",
+   "t": "5 वर्षेभ्यः न्यूनवयस्केभ्यः बालेभ्यः भूचणकान् काजूतकानि च सूक्ष्मचूर्णं यावत् पिनष्टु, अथवा तानि न योजयतु; अखण्डाः भूचणकाः, अखण्डानि काजूतकानि, बृहत्खण्डाः च लग्नाः चेत् तेषां श्वासः अवरुध्येत।",
+   "back": "For children younger than 5 years grind the peanuts and cashews to a fine powder, or do not add them; if whole peanuts, whole cashews and big pieces get stuck their breath may be blocked."
+  },
+  "seg.5db3af376384": {
+   "src": "Serve at room temperature with curd, a pickle or appadams. It is a classic rice for tiffin boxes and short trips.",
+   "t": "कक्षतापमाने दध्ना, सन्धानेन, पर्पटैः वा सह परिवेषयतु। एतत् भोजनपेटिकायाः लघुयात्रायाः च प्रसिद्धम् ओदनम्।",
+   "back": "Serve at room temperature with curd, pickle or papads. This is a well-known rice for the lunch box and the short trip."
+  },
+  "seg.6896fd2fee51": {
+   "src": "In a lunch box, eat it within 4 hours of cooking the rice; throw away what is left in the box. At home, cool leftover rice quickly, put it in the fridge within 2 hours of cooking and eat it within 1 day.",
+   "t": "भोजनपेटिकायां नयति चेत् ओदनस्य पाकात् 4 होराणाम् अन्तः भक्षयतु; भोजनपेटिकायां यत् अवशिष्यते तत् त्यजतु। गृहे भाण्डे अवशिष्टम् ओदनं शीघ्रं शीतलीकरोतु, पाकात् परं 2 होरयोः अन्तः शीतकपेटिकायां स्थापयतु, 1 दिनस्य अन्तः च भक्षयतु।",
+   "back": "If you take it in the lunch box, eat it within 4 hours of the rice being cooked; throw away what is left in the lunch box. Cool the rice left in the pot at home quickly, put it in the fridge within 2 hours after cooking, and eat it within 1 day."
+  },
+  "seg.4d2b2d17f121": {
+   "src": "Serve warm as naivedyam at the Diwali or Lakshmi puja, then as the sweet at the festive meal, within 2 hours of cooking. Some like it chilled the next day.",
+   "t": "दीपावल्यां लक्ष्मीपूजायां वा नैवेद्यरूपेण कोष्णं परिवेषयतु, ततः पाकात् परं 2 होरयोः अन्तः उत्सवभोजने मिष्टान्नरूपेण। केचन परेद्युः शीतलं तत् इच्छन्ति।",
+   "back": "On Dipavali or in Lakshmi puja serve it lukewarm as naivedya, then within 2 hours after cooking, as a sweet in the festival meal. Some people like it cold the next day."
+  },
+  "seg.70dcc665132f": {
+   "src": "Cool leftovers quickly, put them in the fridge within 2 hours of cooking and eat them within 1 day. It sets thick when chilled; stir in a little warm milk, off the heat, before serving.",
+   "t": "अवशिष्टम् अन्नं शीघ्रं शीतलीकरोतु, पाकात् परं 2 होरयोः अन्तः शीतकपेटिकायां स्थापयतु, 1 दिनस्य अन्तः च भक्षयतु। शीतलं सत् परमान्नं घनं भवति; परिवेषणात् पूर्वम् अग्नेः दूरे किञ्चित् कोष्णं दुग्धं मिश्रयतु।",
+   "back": "Cool the leftover food quickly, put it in the fridge within 2 hours after cooking, and eat it within 1 day. When cold the paramannam becomes thick; before serving, away from the fire, mix in a little lukewarm milk."
+  },
+  "seg.0ba5099eb49c": {
+   "src": "Pasupu annam is plain rice turned bright yellow with turmeric and tossed in a crackling tempering of mustard seeds, chana dal, curry leaves and green chillies, with fried cashews on top. Andhra homes make it for lunch boxes, as a prasadam on puja days and for quick weekday meals at home, when leftover rice from the fridge can go in.",
+   "t": "पसुपु अन्नम् इति हरिद्रया दीप्तपीतीकृतं साधारणम् ओदनं, सर्षप-चणकदाल-कृष्णनिम्बपत्र-हरितमरिचानां चटचटायमानेन संस्कारेण सह मिश्रितम्, उपरि भृष्टकाजूतकैः सह। आन्ध्रगृहेषु भोजनपेटिकाभ्यः, पूजादिनेषु प्रसादरूपेण, सप्ताहदिनेषु गृहे शीघ्रभोजनाय च क्रियते; गृहे एतस्मिन् शीघ्रभोजने शीतकपेटिकायां स्थापितम् अवशिष्टम् ओदनम् अपि योजयितुं शक्यते।",
+   "back": "Pasupu annam is plain rice made bright yellow with turmeric, mixed with a crackling tempering of mustard, chana dal, curry leaves and green chilli, with fried cashews on top. In Andhra homes it is made for lunch boxes, as prasad on puja days, and for a quick meal at home on weekdays; in this quick meal at home leftover rice kept in the fridge can also be added."
+  },
+  "seg.62a458229bda": {
+   "src": "Serve warm or at room temperature with curd, appadalu or a dry potato fry. It also packs well for lunch boxes and short trips.",
+   "t": "दध्ना, अप्पडालु इत्यनेन, शुष्कालुकभर्जितेन वा सह कोष्णं कक्षतापमानं वा परिवेषयतु। भोजनपेटिकाभ्यः लघुयात्राभ्यः च अपि सम्यक् बध्यते।",
+   "back": "Serve lukewarm or at room temperature with curd, with appadalu, or with dry potato fry. It also packs well for lunch boxes and short trips."
+  },
+  "seg.757687089e93": {
+   "src": "In a lunch box, eat it within 4 hours of cooking the rice; throw away what is left in the box. At home, cool leftover rice quickly, put it in the fridge within 2 hours of cooking and eat it within 1 day. Reheat it with a sprinkle of water until steaming hot.",
+   "t": "भोजनपेटिकायां नयति चेत् ओदनस्य पाकात् 4 होराणाम् अन्तः भक्षयतु; भोजनपेटिकायां यत् अवशिष्यते तत् त्यजतु। गृहे भाण्डे अवशिष्टम् ओदनं शीघ्रं शीतलीकरोतु, पाकात् परं 2 होरयोः अन्तः शीतकपेटिकायां स्थापयतु, 1 दिनस्य अन्तः च भक्षयतु। पुनस्तापनसमये किञ्चित् जलं प्रोक्ष्य, यावत् सर्वम् अन्तः अपि उष्णं न भवति, बाष्पः च न उद्गच्छति, तावत् तापयतु।",
+   "back": "If you take it in the lunch box, eat it within 4 hours of the rice being cooked; throw away what is left in the lunch box. Cool the rice left in the pot at home quickly, put it in the fridge within 2 hours after cooking, and eat it within 1 day. When reheating, sprinkle a little water and heat until all of it is hot inside too and steam rises."
+  },
+  "seg.15000ed0a7bc": {
+   "src": "Yes, for a meal at home, if it went into the fridge within 2 hours of cooking and is less than 24 hours old. Break up any lumps with your fingers before tossing it in the tempering, eat the dish at once and do not store it again.",
+   "t": "आम्, गृहे भोजनाय, यदि तत् पाकात् परं 2 होरयोः अन्तः शीतकपेटिकायां स्थापितं, पाकात् च 24 होराभ्यः न्यूनः कालः अतीतः। संस्कारे (पोपु) मिश्रणात् पूर्वम् अङ्गुलीभिः पिण्डान् भिनत्तु, सिद्धम् अन्नं तत्क्षणम् एव भक्षयतु, पुनः रक्षणाय मा स्थापयतु।",
+   "back": "Yes, for a meal at home, if it was put in the fridge within 2 hours after cooking, and less than 24 hours have passed since cooking. Before mixing into the tempering (popu) break the lumps with the fingers, eat the prepared food at that very moment, do not put it away for keeping again."
+  },
+  "seg.b71a5e4a298e": {
+   "src": "With dry fruit: stir in a few chopped cashews or almonds and a spoon of raisins at the end. For children under 5, crush the nuts finely or leave them out.",
+   "t": "शुष्कफलैः सह: अन्ते कतिपयानि कर्तितानि काजूतकानि वातादानि वा चमसमात्राः शुष्कद्राक्षाः च मिश्रयतु। 5 वर्षेभ्यः न्यूनवयस्केभ्यः बालेभ्यः काजूतकानि वातादानि वा सूक्ष्मचूर्णं यावत् पिनष्टु, अथवा तानि न योजयतु।",
+   "back": "With dry fruits: at the end mix in a few cut cashews or almonds and a spoonful of raisins. For children younger than 5 years grind the cashews or almonds to a fine powder, or do not add them."
+  },
+  "seg.7f1977ee6ca3": {
+   "src": "Best drunk soon after it is made. Put leftovers in the fridge, covered, within 2 hours of cooking and drink them within 1 day. Stir in a little warm milk, off the heat, just before serving.",
+   "t": "निर्माणात् परं शीघ्रमेव पिबतु; तदा एषा स्वादुतरा भवति। अवशिष्टां जावाम् आच्छाद्य पाकात् परं 2 होरयोः अन्तः शीतकपेटिकायां स्थापयतु, 1 दिनस्य अन्तः च पिबतु। परिवेषणात् सद्यः पूर्वम् एव अग्नेः दूरे स्वल्पं कोष्णं दुग्धं मिश्रयतु।",
+   "back": "Drink it soon after making; then it is tastier. Cover the leftover java, put it in the fridge within 2 hours after cooking, and drink it within 1 day. Only right before serving, away from the fire, mix in a little lukewarm milk."
+  },
+  "seg.eef5a8396f0c": {
+   "src": "Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 1 day. Reheat in a pan only until steaming hot all the way through; longer reheating makes the prawns tough.",
+   "t": "अवशिष्टम् अन्नम् आच्छाद्य पाकात् परं 2 होरयोः अन्तः शीतकपेटिकायां स्थापयतु, 1 दिनस्य अन्तः च भक्षयतु। स्थाल्यां केवलं तावत् तापयतु यावत् अन्तः अपि सर्वत्र बाष्पायमानम् उष्णं भवति; ततः अधिकेन पुनस्तापनेन चिङ्गटाः कठिनाः भवन्ति।",
+   "back": "Cover the leftover food, put it in the fridge within 2 hours after cooking, and eat it within 1 day. Heat it in the pan only until it is steaming hot everywhere, inside too; with more reheating than that the prawns become hard."
+  },
+  "seg.d4f0513107ca": {
+   "src": "Fry dals and methi in oil, cook tomatoes down with turmeric and salt, let them cool, then grind coarsely with Sannam chilli powder, garlic and tamarind. Finish with a mustard and curry-leaf tempering.",
+   "t": "दालानि मेथिकाबीजानि च तैले भर्जयतु, टमाटाः हरिद्रया लवणेन च सह तावत् पचतु यावत् ताः कोमलाः घनाः च भवन्ति, तत् सर्वं शीतलीभवितुं ददातु, ततः तत् सर्वं सन्नम-रक्तमरिचचूर्णेन, लशुनेन, चिञ्चया च सह स्थूलं पिनष्टु। अन्ते सर्षप-कृष्णनिम्बपत्र-संस्कारं ददातु।",
+   "back": "Fry the dals and the fenugreek seeds in oil, cook the tomatoes with turmeric and salt until they become soft and thick, let all of that become cool, then grind all of that coarsely with Sannam red chilli powder, garlic and tamarind. At the end give a tempering of mustard seeds and curry leaves."
+  },
+  "seg.c53aa799db92": {
+   "src": "Up to 4 days in the fridge in a clean, dry jar, as long as the tomatoes were cooked down well and you use a dry spoon.",
+   "t": "यदि टमाटाः सम्यक् पक्वाः कोमलाः घनाः च जाताः, शुष्कः चमसः च प्रयुज्यते, तर्हि स्वच्छे शुष्के पात्रे शीतकपेटिकायां 4 दिनानि यावत्।",
+   "back": "If the tomatoes are well cooked and have become soft and thick, and a dry spoon is used, then in a clean dry vessel in the fridge up to 4 days."
+  },
+  "seg.d352d334557f": {
+   "src": "Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 2 days. The dal thickens when chilled; add a little hot water and reheat until steaming hot.",
+   "t": "अवशिष्टम् अन्नम् आच्छाद्य पाकात् परं 2 होरयोः अन्तः शीतकपेटिकायां स्थापयतु, 2 दिनयोः अन्तः च भक्षयतु। शीतलीकृतं दालं घनीभवति; किञ्चित् उष्णजलं योजयित्वा, यावत् सर्वम् अन्तः अपि उष्णं न भवति, बाष्पः च न उद्गच्छति, तावत् पुनः तापयतु।",
+   "back": "Cover the leftover food, put it in the fridge within 2 hours after cooking, and eat it within 2 days. Cooled dal thickens; add a little hot water and reheat until all of it is hot inside too and steam rises."
+  },
+  "seg.f24d8ebbe4e6": {
+   "src": "Vellulli kaaram is the garlic chilli podi served at Andhra dining tables: red chilli powder pounded with plenty of garlic, roasted coriander and cumin, and salt. Mixed into the first handful of hot rice with ghee, or sprinkled over idli and dosa with a little oil, it is a quick meal on busy days and a staple in tiffin boxes.",
+   "t": "वेल्लुल्लि कारम् इति आन्ध्रभोजनपीठेषु परिवेष्यमाणं लशुन-रक्तमरिच-पोडि: रक्तमरिचचूर्णं प्रचुरेण लशुनेन, भृष्टधान्यकेन जीरकेण च, लवणेन च सह कुट्यते। उष्णौदनस्य प्रथमग्रासे घृतेन सह मिश्रितम्, इड्ली-दोसयोः उपरि स्वल्पतैलेन सह प्रकीर्णं वा, व्यस्तदिनेषु शीघ्रभोजनं भोजनपेटिकासु नित्यवस्तु च भवति।",
+   "back": "Vellulli karam is the garlic and red chilli podi served at Andhra dining tables: red chilli powder is pounded with plenty of garlic, roasted coriander and cumin, and salt. Mixed with ghee into the first mouthful of hot rice, or scattered over idli and dosa with a little oil, it is a quick meal on busy days and a constant thing in lunch boxes."
+  },
+  "seg.f021e5c00178": {
+   "src": "Roast coriander and cumin seeds, grind them, add chilli powder and salt, then pulse in peeled garlic cloves, warmed in a little oil and cooled, to a coarse, moist powder. Andhra homes often pound it in a stone mortar.",
+   "t": "धान्यकं जीरकं च भर्जयित्वा पिनष्टु, रक्तमरिचचूर्णं लवणं च योजयतु, ततः त्वग्रहिताः, स्वल्पे तैले तापयित्वा शीतलीकृताः लशुनकलिकाः योजयित्वा अल्पावर्तनैः स्थूलम् आर्द्रं चूर्णं कुरुताम्। आन्ध्रगृहेषु प्रायः शिलाखले कुट्यते।",
+   "back": "Roast and grind the coriander and cumin, add red chilli powder and salt, then add the garlic cloves, skinless, heated in a little oil and cooled, and with short spins make a coarse moist powder. In Andhra homes it is usually pounded in a stone mortar."
   }
  }
 }

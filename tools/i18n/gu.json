@@ -696,11 +696,6 @@
    "t": "કાળા તલ (નલ્લા નુવ્વુલુ): એ જ રીતે શેકીને દળો, તો લાડુ ઘેરા રંગના અને વધુ તેજ સ્વાદવાળા બનશે.",
    "back": "Black sesame (nalla nuvvulu): roast and grind the same way, and the laddus will be dark-coloured and sharper in taste."
   },
-  "seg.da0d1a9b6378": {
-   "src": "Peanut or coconut: pulse in 2 tbsp roasted peanuts or grated dry coconut with the jaggery.",
-   "t": "શીંગ કે નાળિયેર: ગોળ સાથે 2 મોટી ચમચી શેકેલી શીંગ કે ખમણેલું સૂકું નાળિયેર નાખીને ચલાવો.",
-   "back": "Peanut or coconut: add 2 tablespoons roasted peanuts or grated dry coconut along with the jaggery and run."
-  },
   "seg.32d41fc0994e": {
    "src": "Without a mixer: pound the warm sesame and jaggery together in a stone mortar (rolu) until the mixture holds, then shape.",
    "t": "મિક્સર વગર: ગરમ તલ અને ગોળને પથ્થરની ખાંડણી (રોલુ)માં સાથે ખાંડો, મિશ્રણ બંધાય ત્યાં સુધી, પછી લાડુ વાળો.",
@@ -1348,8 +1343,8 @@
   },
   "seg.e10b7192c157": {
    "src": "Serve warm. Paramannam thickens as it stands; loosen it with a few spoons of warm milk, off the heat, if needed.",
-   "t": "ગરમ પીરસો. પરમાન્નમ રાખી મૂકતાં ઘટ્ટ થાય છે; જરૂર પડે તો ગેસ પરથી દૂર રાખીને થોડી ચમચી ગરમ દૂધ નાખીને પાતળું કરો.",
-   "back": "Serve hot. Paramannam thickens on standing; if needed, keeping it away from the gas, thin it by adding a few spoons of hot milk."
+   "t": "સહેજ ગરમ પીરસો. પરમાન્નમ રાખી મૂકતાં ઘટ્ટ થાય છે; જરૂર પડે તો ગેસ પરથી દૂર રાખીને થોડી ચમચી હૂંફાળું દૂધ નાખીને પાતળું કરો.",
+   "back": "Serve slightly warm. Paramannam thickens when it is kept; if needed, keep it away from the gas and thin it by adding a few spoons of lukewarm milk."
   },
   "seg.d30196cf6b28": {
    "src": "Jaggery goes in off the heat so the milk does not split.",
@@ -1386,11 +1381,6 @@
    "t": "નાળિયેર: કાજુ સાથે જ 2 મોટી ચમચી સૂકા નાળિયેરની પાતળી ચીરીઓ ઘીમાં તળો.",
    "back": "Coconut: fry 2 tablespoons thin slivers of dry coconut in ghee together with the cashews."
   },
-  "seg.988ab75b5ccb": {
-   "src": "Serve warm as naivedyam at the Diwali or Lakshmi puja, then as the sweet at the festive meal. Some like it chilled the next day.",
-   "t": "દિવાળી કે લક્ષ્મી પૂજામાં નૈવેદ્ય તરીકે ગરમ ધરાવો, પછી તહેવારના ભોજનમાં મીઠાઈ તરીકે પીરસો. કેટલાકને બીજે દિવસે ઠંડું કરેલું ગમે છે.",
-   "back": "Offer it hot as naivedyam in Diwali or Lakshmi puja, then serve as a sweet in the festival meal. Some like it chilled the next day."
-  },
   "seg.2949774c7efb": {
    "src": "Why did my paramannam curdle after adding jaggery?",
    "t": "ગોળ નાખ્યા પછી મારું પરમાન્નમ કેમ ફાટી ગયું?",
@@ -1423,8 +1413,8 @@
   },
   "seg.9ffeabf346fa": {
    "src": "Stir in a few spoons of warm milk, off the heat, until it loosens. It thickens as it cools, so stop when it is a little thinner than you want.",
-   "t": "ગેસ પરથી દૂર રાખીને થોડી ચમચી ગરમ દૂધ ભેળવો, પાતળું થાય ત્યાં સુધી. ઠંડું થતાં તે ઘટ્ટ થાય છે, એટલે તમને જોઈએ તેના કરતાં સહેજ પાતળું હોય ત્યારે જ અટકી જાઓ.",
-   "back": "Keeping it away from the gas, mix in a few spoons of hot milk, until it becomes thinner. It thickens as it cools, so stop when it is slightly thinner than you want."
+   "t": "ગેસ પરથી દૂર રાખીને થોડી ચમચી હૂંફાળું દૂધ ભેળવો, પાતળું થાય ત્યાં સુધી. ઠંડું થતાં તે ઘટ્ટ થાય છે, એટલે તમને જોઈએ તેના કરતાં સહેજ પાતળું હોય ત્યારે જ અટકી જાઓ.",
+   "back": "Keeping it away from the gas flame, mix in a few spoons of lukewarm milk, until it becomes thin. It thickens as it cools, so stop when it is slightly thinner than you want."
   },
   "seg.43e6183ba82c": {
    "src": "బెల్లం పరమాన్నం · Bellam Paramannam Recipe | 1acrefarms",
@@ -2916,11 +2906,6 @@
    "t": "રવિવારની જેમ, બાફેલા ભાત અને એક ચમચી ઘી સાથે ગરમ પીરસો. રોટલી, ઢોસા કે રાગી સંગટી સાથે પણ સરસ લાગે છે.",
    "back": "As on Sunday, serve hot with steamed rice and a spoon of ghee. Also good with roti, dosa or ragi sangati."
   },
-  "seg.45cb0a9558e6": {
-   "src": "Keep covered in the fridge for up to 2 days; reheat until steaming hot all the way through. The curry tastes deeper the next day.",
-   "t": "ઢાંકીને ફ્રિજમાં 2 દિવસ સુધી રાખો; અંદર સુધી વરાળ નીકળે એટલું ગરમ કરો. બીજા દિવસે કરીનો સ્વાદ વધુ ઊંડો લાગે છે.",
-   "back": "Keep covered in the fridge up to 2 days; heat until steam comes out right through. The next day the curry tastes deeper."
-  },
   "seg.bc11ae48bfcf": {
    "src": "How do I make Andhra chicken curry less spicy?",
    "t": "આંધ્ર ચિકન કરી ઓછી તીખી કેવી રીતે બનાવવી?",
@@ -3211,11 +3196,6 @@
    "t": "ચક્કેરા પોંગલી: આછા રંગની, ખાંડની મીઠાશવાળી પોંગલી માટે ગોળને બદલે ¾ કપ ખાંડ વાપરો.",
    "back": "Chakkera pongali: for a light-coloured, sugar-sweetened pongali use ¾ cup sugar instead of jaggery."
   },
-  "seg.44acc6e45d4b": {
-   "src": "Offer it as naivedyam on Sankranti morning, then serve it warm with the festive meal, alongside pulihora and garelu.",
-   "t": "સંક્રાંતિની સવારે નૈવેદ્ય તરીકે ધરાવો, પછી તહેવારના જમણ સાથે પુલિહોરા અને ગારેલુ સાથે ગરમ પીરસો.",
-   "back": "Offer as naivedyam on Sankranti morning, then serve warm with the festival meal along with pulihora and garelu."
-  },
   "seg.70c91f153ba8": {
    "src": "What is the difference between pongali and chakkera pongali?",
    "t": "પોંગલી અને ચક્કેરા પોંગલીમાં શું ફરક છે?",
@@ -3240,11 +3220,6 @@
    "src": "Why did my pongali turn hard after cooling?",
    "t": "ઠંડી થયા પછી મારી પોંગલી કડક કેમ થઈ ગઈ?",
    "back": "Why did my pongali become hard after cooling?"
-  },
-  "seg.696811a7ce7d": {
-   "src": "Pongali sets as it cools, and simmering too long after the jaggery goes in makes it firmer. Take it off while it is still a little loose, and loosen leftovers with hot water.",
-   "t": "પોંગલી ઠંડી થતાં ઘટ્ટ થાય છે, અને ગોળ નાખ્યા પછી બહુ લાંબો સમય ઉકાળવાથી તે વધુ કડક બને છે. હજુ સહેજ ઢીલી હોય ત્યારે ઉતારી લો, અને વધેલી પોંગલી ગરમ પાણીથી ઢીલી કરો.",
-   "back": "Pongali thickens as it cools, and simmering too long after adding the jaggery makes it harder. Take it off while still slightly loose, and loosen leftover pongali with hot water."
   },
   "seg.b0499dbc1bd0": {
    "src": "Can I use palm jaggery for pongali?",
@@ -3811,11 +3786,6 @@
    "t": "બાફેલા ભાત અને એક ચમચી ઘી સાથે, કે જોન્ના રોટ્ટે સાથે ગરમ પીરસો. સાથે કાચી ડુંગળી એ ગુંટુરની રીત છે.",
    "back": "Serve hot with steamed rice and a spoon of ghee, or with jonna rotte. Raw onion on the side is the Guntur way."
   },
-  "seg.a4e072616940": {
-   "src": "Keep covered in the fridge for up to 3 days; reheat until steaming hot all the way through. Like most sour curries, it tastes better the next day.",
-   "t": "ઢાંકીને ફ્રિજમાં 3 દિવસ સુધી રાખો; અંદર સુધી વરાળ નીકળે એટલું ગરમ કરો. મોટા ભાગની ખાટી કરીની જેમ, બીજા દિવસે વધુ સ્વાદિષ્ટ લાગે છે.",
-   "back": "Keep covered in the fridge up to 3 days; heat until steam comes out right through. Like most sour curries, it tastes more delicious the next day."
-  },
   "seg.056a57b2c0f8": {
    "src": "What is gongura in English?",
    "t": "ગોંગુરાને અંગ્રેજીમાં શું કહે છે?",
@@ -3930,11 +3900,6 @@
    "src": "Total includes cooling the leaves and spices before grinding.",
    "t": "કુલ સમયમાં પીસતાં પહેલાં પાન અને મસાલા ઠંડા થવાનો સમય પણ ગણેલો છે.",
    "back": "The total time also counts the time for the leaves and spices to cool before grinding."
-  },
-  "seg.b4b21c43d6d9": {
-   "src": "Fry gongura leaves in oil till they turn to a dark mash, then grind them with roasted coriander, fenugreek, garlic, Teja chilli powder and salt. Finish with a mustard and dal tempering.",
-   "t": "ગોંગુરાનાં પાન તેલમાં ઘેરો માવો બને ત્યાં સુધી સાંતળો, પછી શેકેલા ધાણા, મેથી, લસણ, તેજા મરચું પાવડર અને મીઠા સાથે પીસો. છેલ્લે રાઈ અને દાળનો વઘાર કરો.",
-   "back": "Sauté the gongura leaves in oil until they become a dark mash, then grind with roasted coriander, fenugreek, garlic, Teja chilli powder and salt. Finally temper with mustard and dals."
   },
   "seg.0a0cbf52224d": {
    "src": "Ingredients ⟦1⟧serves 6⟦/1⟧",
@@ -4085,11 +4050,6 @@
    "src": "Pulse, do not grind smooth: gongura pachadi should be coarse, with bits of leaf you can see.",
    "t": "થોડું થોડું ચલાવો, સાવ લીસું ન પીસો: ગોંગુરા પચ્ચડી કરકરી હોવી જોઈએ, જેમાં પાનના ટુકડા દેખાય.",
    "back": "Pulse a little at a time, do not grind completely smooth: gongura pachchadi should be coarse, with pieces of leaf visible."
-  },
-  "seg.70ea8f84244b": {
-   "src": "Do not skimp on the oil; the layer of oil on top helps the pachadi keep.",
-   "t": "તેલમાં કંજૂસાઈ ન કરો; ઉપરની તેલની પરત પચ્ચડીને ટકાવવામાં મદદ કરે છે.",
-   "back": "Do not be stingy with the oil; the layer of oil on top helps the pachchadi keep."
   },
   "seg.bd2018335c09": {
    "src": "With onion: stir 1 small onion, finely chopped, into a portion just before serving, and eat it the same day.",
@@ -4345,11 +4305,6 @@
    "src": "Sannam chilli powder gives a medium heat; for a hotter pulusu add ½ tsp Teja chilli powder along with it.",
    "t": "સન્નમ મરચું પાવડર મધ્યમ તીખાશ આપે છે; વધુ તીખા પુલુસુ માટે સાથે ½ ચમચી તેજા મરચું પાવડર નાખો.",
    "back": "Sannam chilli powder gives medium heat; for a hotter pulusu add ½ teaspoon Teja chilli powder along with it."
-  },
-  "seg.fc1643db807e": {
-   "src": "Pulusu tastes better after it rests, and even more the next day, as the eggs soak up the tamarind.",
-   "t": "પુલુસુ રહેવા દીધા પછી વધુ સ્વાદિષ્ટ લાગે છે, અને બીજા દિવસે તો એથીય વધુ, કારણ કે ઈંડાં આમલી શોષી લે છે.",
-   "back": "The pulusu tastes more delicious after resting, and even more the next day, because the eggs absorb the tamarind."
   },
   "seg.b19fe3919add": {
    "src": "Tomato: add 1 chopped tomato after the onions for a softer, less sour gravy.",
@@ -5481,11 +5436,6 @@
    "t": "રસમ-ભાત, પપ્પુ-ભાત કે સાંભાર-ભાતની બાજુમાં ગરમ પીરસો, કે સમારેલી ડુંગળી અને લીંબુની ચીરીઓ સાથે એકલું સ્ટાર્ટર તરીકે.",
    "back": "Serve hot beside rasam-rice, pappu-rice or sambar-rice, or alone as a starter with chopped onion and lemon wedges."
   },
-  "seg.b7598301bd86": {
-   "src": "Keep covered in the fridge for up to 2 days. Reheat in a hot pan with a few drops of oil until steaming hot all the way through; it crisps up again.",
-   "t": "ઢાંકીને ફ્રિજમાં 2 દિવસ સુધી રાખો. ગરમ પેનમાં તેલનાં થોડાં ટીપાં સાથે અંદર સુધી વરાળ નીકળે એટલું ગરમ કરો; તે ફરી કરકરું થાય છે.",
-   "back": "Keep covered in the fridge up to 2 days. Heat in a hot pan with a few drops of oil until steam comes out right through; it turns crisp again."
-  },
   "seg.551573b4b443": {
    "src": "What is the difference between chicken fry and chicken curry in Andhra?",
    "t": "આંધ્રમાં ચિકન ફ્રાય અને ચિકન કરીમાં શું ફરક છે?",
@@ -5565,11 +5515,6 @@
    "src": "⟦#1⟧ · ⟦#2⟧ · Nimmakaya Pulihora · Nimbu Chawal",
    "t": "⟦#1⟧ · ⟦#2⟧ · નિમ્મકાયા પુલિહોરા · નીંબુ ચાવલ",
    "back": "⟦#1⟧ · ⟦#2⟧ · Nimmakaya Pulihora · nimbu chawal"
-  },
-  "seg.f9771e2222df": {
-   "src": "Nimmakaya pulihora is the bright yellow lemon rice of Andhra homes: cooked rice tossed with a crackling tempering of peanuts, chana dal, urad dal, mustard seeds, green chillies and curry leaves, then soured with lemon juice. It is the rice packed for train journeys, school tiffin boxes and temple days, and it is made in big batches for festivals and pujas.",
-   "t": "નિમ્મકાયા પુલિહોરા એ આંધ્રનાં ઘરોના ચમકતા પીળા લીંબુવાળા ભાત છે: રાંધેલા ભાતને શીંગ, ચણાની દાળ, અડદની દાળ, રાઈ, લીલાં મરચાં અને મીઠા લીમડાના તતડતા વઘાર સાથે ભેળવીને, લીંબુના રસથી ખાટા કરાય છે. ટ્રેનની મુસાફરી, શાળાના ટિફિન બોક્સ અને મંદિરના દિવસો માટે આ ભાત ભરાય છે, અને તહેવારો અને પૂજા માટે મોટા પ્રમાણમાં બને છે.",
-   "back": "Nimmakaya pulihora is the bright yellow lemon rice of Andhra homes: cooked rice mixed with a crackling tempering of peanuts, chana dal, urad dal, mustard, green chillies and curry leaves, soured with lemon juice. This rice is packed for train journeys, school tiffin boxes and temple days, and is made in large quantities for festivals and puja."
   },
   "seg.ac569e0882d5": {
    "src": "Our turmeric powder goes into the hot oil for a few seconds, which turns every grain an even golden yellow and takes away its raw edge. This recipe serves 4.",
@@ -5721,11 +5666,6 @@
    "t": "ખમણેલું નાળિયેર: હળવા ભાત માટે લીંબુના રસ સાથે 2 મોટી ચમચી ખમણેલું નાળિયેર નાખો.",
    "back": "Grated coconut: for a milder rice add 2 tablespoons grated coconut with the lemon juice."
   },
-  "seg.88b87529b506": {
-   "src": "Serve at room temperature with curd, a pickle or appadams. It is a classic tiffin-box and travel rice.",
-   "t": "દહીં, અથાણું કે અપ્પડમ (પાપડ) સાથે રૂમના તાપમાને પીરસો. ટિફિન બોક્સ અને મુસાફરી માટેના આ જાણીતા ભાત છે.",
-   "back": "Serve at room temperature with curd, pickle or appadam (papad). This is the well-known rice for tiffin boxes and travel."
-  },
   "seg.9791f1c7a8e4": {
    "src": "It keeps well at room temperature for about 6 hours, which is why it travels. Keep leftovers covered in the fridge and eat within a day.",
    "t": "રૂમના તાપમાને આશરે 6 કલાક સારા રહે છે, એટલે જ મુસાફરીમાં લઈ જવાય છે. વધેલા ઢાંકીને ફ્રિજમાં રાખો અને એક દિવસમાં ખાઈ લો.",
@@ -5840,11 +5780,6 @@
    "src": "⟦#1⟧ · ⟦#2⟧ · Pasupu Annam · Haldi Wale Chawal",
    "t": "⟦#1⟧ · ⟦#2⟧ · પસુપુ અન્નમ · હલ્દી વાલે ચાવલ",
    "back": "⟦#1⟧ · ⟦#2⟧ · Pasupu Annam · haldi wale chawal"
-  },
-  "seg.8922ef1e3767": {
-   "src": "Pasupu annam is plain rice turned bright yellow with turmeric and tossed in a crackling tempering of mustard seeds, chana dal, curry leaves and green chillies, with fried cashews on top. Andhra homes make it for lunch boxes, for quick weekday meals and as a prasadam on puja days, often with the morning's leftover rice.",
-   "t": "પસુપુ અન્નમ એ સાદા ભાત છે, જેને હળદરથી ચમકતા પીળા કરીને રાઈ, ચણાની દાળ, મીઠા લીમડા અને લીલાં મરચાંના તતડતા વઘારમાં ભેળવાય છે, અને ઉપર તળેલા કાજુ મૂકાય છે. આંધ્રનાં ઘરોમાં તે લંચ બોક્સ માટે, અઠવાડિયાના ઝડપી જમણ માટે અને પૂજાના દિવસે પ્રસાદ તરીકે બને છે, ઘણી વાર સવારના વધેલા ભાતમાંથી.",
-   "back": "Pasupu annam is plain rice, made bright yellow with turmeric and mixed into a crackling tempering of mustard, chana dal, curry leaves and green chillies, with fried cashews placed on top. In Andhra homes it is made for lunch boxes, for quick weekday meals and as prasad on puja days, often from the morning's leftover rice."
   },
   "seg.510252086556": {
    "src": "Our hill turmeric powder (Konda Pasupu) gives the rice its deep yellow colour and an earthy turmeric smell, so half a teaspoon is enough for 4. Whole cashews (Jeedipappu) fried in the same oil add the crunch.",
@@ -5985,11 +5920,6 @@
    "src": "Coconut: toss in 2 tbsp grated coconut along with the rice.",
    "t": "નાળિયેર: ભાત સાથે 2 મોટી ચમચી ખમણેલું નાળિયેર ભેળવો.",
    "back": "Coconut: mix 2 tablespoons grated coconut in with the rice."
-  },
-  "seg.d541a1d237fc": {
-   "src": "Serve warm or at room temperature with curd, appadalu or a dry potato fry. It also packs well for lunch boxes and travel.",
-   "t": "દહીં, અપ્પડાલુ (પાપડ) કે બટાકાના કોરા શાક સાથે ગરમ કે રૂમના તાપમાને પીરસો. લંચ બોક્સ અને મુસાફરી માટે પણ સારા ભરાય છે.",
-   "back": "Serve hot or at room temperature with curd, appadalu (papad) or a dry potato curry. Also packs well for lunch boxes and travel."
   },
   "seg.54acb7b11b4c": {
    "src": "How do you make pasupu annam?",
@@ -6221,11 +6151,6 @@
    "t": "ટમ્બલરમાંથી પીવા માટે પાતળી જાવા માટે 2 મોટી ચમચી રાગીનો લોટ વાપરો; ચમચીથી ખવાય એવી રાબ માટે ⅓ કપ વાપરો.",
    "back": "For a thin java to drink from a tumbler use 2 tablespoons ragi flour; for a porridge eaten with a spoon use ⅓ cup."
   },
-  "seg.146636ba6c2e": {
-   "src": "With dry fruit: stir in a few chopped cashews or almonds and a spoon of raisins at the end.",
-   "t": "સૂકા મેવા સાથે: છેલ્લે થોડા સમારેલા કાજુ કે બદામ અને એક ચમચી કિસમિસ ભેળવો.",
-   "back": "With dry fruits: at the end mix in a few chopped cashews or almonds and a spoon of raisins."
-  },
   "seg.6fc3ada569ad": {
    "src": "Without milk: cook the ragi in 2½ cups water and stir in the jaggery once it has stopped bubbling, for a thinner, darker java.",
    "t": "દૂધ વગર: વધુ પાતળી, ઘેરી જાવા માટે રાગીને 2½ કપ પાણીમાં રાંધો અને ઉકળવાનું બંધ થાય પછી ગોળ ભેળવો.",
@@ -6235,11 +6160,6 @@
    "src": "Serve warm in a steel tumbler or bowl for breakfast, or as an evening drink with a few biscuits or murukulu. Some like it chilled in summer.",
    "t": "સવારના નાસ્તામાં સ્ટીલના ટમ્બલર કે વાટકામાં હૂંફાળી પીરસો, કે સાંજના પીણા તરીકે થોડાં બિસ્કિટ કે મુરુકુલુ સાથે. ઉનાળામાં કેટલાકને ઠંડી ગમે છે.",
    "back": "Serve warm in a steel tumbler or bowl at breakfast, or as an evening drink with a few biscuits or murukulu. In summer some like it cold."
-  },
-  "seg.e770a9eec01e": {
-   "src": "Best drunk the day it is made. Keep leftovers covered in the fridge for up to 1 day and stir in a little warm milk, off the heat, when reheating.",
-   "t": "એ જ દિવસે પીવી સૌથી સારી. વધેલી ઢાંકીને ફ્રિજમાં 1 દિવસ સુધી રાખો અને ફરી ગરમ કરો ત્યારે તાપ પરથી ઉતારીને થોડું હૂંફાળું દૂધ ભેળવો.",
-   "back": "Best drunk the same day. Keep leftovers covered in the fridge up to 1 day and when reheating, take off the heat and mix in a little warm milk."
   },
   "seg.a10b6147a5ac": {
    "src": "How do I make ragi java without lumps?",
@@ -6831,11 +6751,6 @@
    "t": "⟦1⟧કેટલું બને⟦/1⟧આશરે 1½ કપ",
    "back": "⟦1⟧How much it makes⟦/1⟧about 1½ cups"
   },
-  "seg.827e4421a48d": {
-   "src": "Fry dals and methi in oil, cook tomatoes down with turmeric and salt, then grind coarsely with Sannam chilli powder, garlic and tamarind. Finish with a mustard and curry-leaf tempering.",
-   "t": "દાળ અને મેથી તેલમાં સાંતળો, ટામેટાંને હળદર અને મીઠા સાથે ગળી જાય ત્યાં સુધી રાંધો, પછી સન્નમ મરચું પાવડર, લસણ અને આમલી સાથે કરકરાં પીસો. છેલ્લે રાઈ અને મીઠા લીમડાનો વઘાર કરો.",
-   "back": "Sauté the dals and fenugreek in oil, cook the tomatoes with turmeric and salt until melted down, then grind coarse with Sannam chilli powder, garlic and tamarind. Finally temper with mustard and curry leaves."
-  },
   "seg.009122dbb206": {
    "src": "Ingredients ⟦1⟧makes about 1½ cups⟦/1⟧",
    "t": "સામગ્રી ⟦1⟧આશરે 1½ કપ બને છે⟦/1⟧",
@@ -7020,11 +6935,6 @@
    "src": "How long does tomato pachadi last?",
    "t": "ટોમેટો પચ્ચડી કેટલા દિવસ ટકે?",
    "back": "How many days does tomato pachchadi keep?"
-  },
-  "seg.a35105e3a4af": {
-   "src": "About 4 days in the fridge in a clean, dry jar, as long as the tomatoes were cooked down well and you use a dry spoon.",
-   "t": "ટામેટાં સારી રીતે રાંધ્યાં હોય અને કોરી ચમચી વાપરો તો ચોખ્ખી, કોરી બરણીમાં ફ્રિજમાં આશરે 4 દિવસ.",
-   "back": "About 4 days in a clean, dry jar in the fridge if the tomatoes were cooked well and you use a dry spoon."
   },
   "seg.4dbd4103e7fb": {
    "src": "టమాటా పచ్చడి · Tomato Pachadi Recipe | 1acrefarms",
@@ -7256,11 +7166,6 @@
    "t": "બાફેલા ભાત, એક ચમચી ઘી અને બાજુમાં અપ્પડમ (પાપડ) કે આવકાયા (કેરીનું અથાણું) સાથે ગરમ પીરસો. રોટલી સાથે પણ સરસ લાગે છે.",
    "back": "Serve hot with steamed rice, a spoon of ghee and appadam (papad) or avakaya (mango pickle) on the side. Also good with roti."
   },
-  "seg.29a23e2fa864": {
-   "src": "Keep leftovers covered in the fridge and eat within 2 days. The dal thickens when chilled; add a little hot water and heat through before serving.",
-   "t": "વધેલી ઢાંકીને ફ્રિજમાં રાખો અને 2 દિવસમાં ખાઈ લો. ઠંડી થતાં દાળ ઘટ્ટ થાય છે; પીરસતાં પહેલાં થોડું ગરમ પાણી નાખીને અંદર સુધી ગરમ કરો.",
-   "back": "Keep leftovers covered in the fridge and eat within 2 days. The dal thickens as it cools; before serving add a little hot water and heat right through."
-  },
   "seg.8e56f1d7c871": {
    "src": "How many whistles for toor dal in a pressure cooker?",
    "t": "પ્રેશર કૂકરમાં તુવેરની દાળ માટે કેટલી સીટી?",
@@ -7355,11 +7260,6 @@
    "src": "⟦#1⟧ · ⟦#2⟧ · Vellulli Kaaram · Lahsun Ki Sookhi Chutney",
    "t": "⟦#1⟧ · ⟦#2⟧ · વેલ્લુલ્લી કારમ · લહસુન કી સૂખી ચટની",
    "back": "⟦#1⟧ · ⟦#2⟧ · Vellulli Karam · lahsun ki sookhi chutney"
-  },
-  "seg.464f01dcf4e8": {
-   "src": "Vellulli kaaram is the garlic chilli podi kept on Andhra dining tables: red chilli powder pounded with plenty of garlic, roasted coriander and cumin, and salt. Mixed into the first handful of hot rice with ghee, or sprinkled over idli and dosa with a little oil, it is a quick meal on busy days and a staple in tiffin boxes.",
-   "t": "વેલ્લુલ્લી કારમ એ આંધ્રના જમવાના ટેબલ પર રહેતી લસણ-મરચાંની પોડી છે: લાલ મરચું પાવડર ભરપૂર લસણ, શેકેલા ધાણા અને જીરું, અને મીઠા સાથે ખાંડેલો. ગરમ ભાતના પહેલા કોળિયામાં ઘી સાથે ભેળવીને, કે ઇડલી અને ઢોસા પર થોડા તેલ સાથે ભભરાવીને, તે ભાગદોડના દિવસોમાં ઝડપી જમણ છે અને ટિફિન બોક્સમાં હંમેશાં હોય છે.",
-   "back": "Vellulli karam is the garlic-chilli podi that stays on the Andhra dining table: red chilli powder pounded with plenty of garlic, roasted coriander and cumin, and salt. Mixed with ghee into the first mouthful of hot rice, or sprinkled on idli and dosa with a little oil, it is a quick meal on busy days and is always in the tiffin box."
   },
   "seg.a9654adade5e": {
    "src": "Our Teja chilli powder makes it deep red and very hot, the way Guntur homes like it. For less heat, use half Sannam chilli powder.",
@@ -7516,11 +7416,6 @@
    "t": "વેલ્લુલ્લી કારમ કેવી રીતે બને?",
    "back": "How is vellulli karam made?"
   },
-  "seg.0ecd3203de93": {
-   "src": "Roast coriander and cumin seeds, grind them, add chilli powder and salt, then pulse in peeled garlic cloves to a coarse, moist powder. Andhra homes often pound it in a stone mortar.",
-   "t": "ધાણા અને જીરું શેકીને પીસો, મરચું પાવડર અને મીઠું નાખો, પછી ફોલેલી લસણની કળીઓ નાખીને થોડું થોડું ચલાવી કરકરો, ભેજવાળો પાવડર બનાવો. આંધ્રનાં ઘરોમાં ઘણી વાર તેને પથ્થરના ખાંડણિયામાં ખાંડાય છે.",
-   "back": "Roast and grind coriander and cumin, add chilli powder and salt, then add peeled garlic cloves and pulse a little at a time into a coarse, moist powder. In Andhra homes it is often pounded in a stone mortar."
-  },
   "seg.727d415cb888": {
    "src": "How do I make garlic podi less spicy?",
    "t": "લસણની પોડી ઓછી તીખી કેવી રીતે બનાવવી?",
@@ -7611,20 +7506,10 @@
    "t": "40 g આમલી ⟦1⟧લીંબુ જેવડા આશરે બે ગોળા, 2 કપ હૂંફાળા પાણીમાં 15 મિનિટ પલાળેલા⟦/1⟧",
    "back": "40 g tamarind ⟦1⟧about two lemon-sized balls, soaked 15 minutes in 2 cups warm water⟦/1⟧"
   },
-  "seg.6efbfa504170": {
-   "src": "Keep leftovers covered in the fridge and eat within 2 days. Reheat gently in the pan without stirring, until steaming hot all the way through.",
-   "t": "વધેલું ઢાંકીને ફ્રિજમાં રાખો અને 2 દિવસમાં ખાઈ લો. પેનમાં હળવે તાપે, હલાવ્યા વગર, અંદર સુધી બધું વરાળ નીકળે એટલું ગરમ થાય ત્યાં સુધી ગરમ કરો.",
-   "back": "Cover the leftovers, keep in the fridge and eat within 2 days. Reheat gently in a pan, without stirring, until it is steaming hot all the way through."
-  },
   "seg.379b410c6994": {
    "src": "Firm river or sea fish cut into thick steaks: rohu, catla (bochcha), murrel (korameenu) or seer fish. Bony small fish also work but need gentle handling.",
    "t": "જાડા ટુકડામાં કાપેલી કડક માંસવાળી નદી કે દરિયાની માછલી: રોહુ, કતલા (બોચ્ચા), મરલ (કોરમીનુ) કે સુરમઈ. કાંટાવાળી નાની માછલી પણ ચાલે, પણ હળવેથી સંભાળવી પડે.",
    "back": "Firm river or sea fish cut into thick pieces: rohu, catla (boccha), murrel (koramenu) or surmai. Small bony fish also work, but must be handled gently."
-  },
-  "seg.3af5b68fc2e1": {
-   "src": "Keep leftovers covered in the fridge and eat within 2 days. Warm the pulusu in a pan with a splash of water until steaming hot all the way through.",
-   "t": "વધેલું ઢાંકીને ફ્રિજમાં રાખો અને 2 દિવસમાં ખાઈ લો. પુલુસુને પેનમાં થોડું પાણી નાખીને અંદર સુધી બધું વરાળ નીકળે એટલું ગરમ થાય ત્યાં સુધી ગરમ કરો.",
-   "back": "Cover the leftovers, keep in the fridge and eat within 2 days. Reheat the pulusu in a pan with a little water until it is steaming hot all the way through."
   },
   "seg.b4d28033bb05": {
    "src": "Mutton vepudu: pressure-cook 500 g boneless mutton with the marinade and ½ cup water for 5–6 whistles, until tender, then fry it the same way.",
@@ -7655,11 +7540,6 @@
    "src": "Yes. Use the same amount of grated cane jaggery (cheruku bellam) and stir it in after switching off the stove, so the milk does not split. It gives a lighter colour and a milder, caramel-like sweetness.",
    "t": "હા. એટલો જ ખમણેલો શેરડીનો ગોળ (ચેરુકુ બેલ્લમ) લો અને ગેસ બંધ કર્યા પછી ભેળવો, જેથી દૂધ ફાટે નહીં. તે આછો રંગ અને હળવી, કેરેમલ જેવી મીઠાશ આપે છે.",
    "back": "Yes. Take the same amount of grated sugarcane jaggery (cheruku bellam) and stir it in after switching off the stove, so the milk does not curdle. It gives a lighter colour and a soft, caramel-like sweetness."
-  },
-  "seg.e7cb15cc47e2": {
-   "src": "Keep leftovers covered in the fridge and eat within 1 day. Reheat in a pan only until steaming hot all the way through; longer reheating makes the prawns tough.",
-   "t": "વધેલું ઢાંકીને ફ્રિજમાં રાખો અને 1 દિવસમાં ખાઈ લો. પેનમાં ફક્ત એટલું જ ગરમ કરો કે અંદર સુધી બધું વરાળ નીકળે એટલું ગરમ થાય; વધુ વાર ગરમ કરવાથી ઝીંગા કડક થઈ જાય છે.",
-   "back": "Cover the leftovers, keep in the fridge and eat within 1 day. Reheat in a pan only until it is steaming hot all the way through; heating too long makes the prawns tough."
   },
   "seg.ea5408ec0853": {
    "src": "Can I make sunnundalu with cane jaggery?",
@@ -7881,11 +7761,6 @@
    "t": "કૃષ્ણાષ્ટમી પર નૈવેદ્ય તરીકે પીરસો, અથવા શાળા પછી બાળકો માટે ઝટપટ મીઠાઈ તરીકે.",
    "back": "Serve as naivedyam on Krishnashtami, or as a quick sweet for children after school."
   },
-  "seg.1170385c1b79": {
-   "src": "Best eaten the day it is made. Keep leftovers covered in the fridge and eat them the next day; the poha firms up as it stands.",
-   "t": "બનાવ્યાના દિવસે જ ખાવા સૌથી સારા. વધેલા પૌંઆ ઢાંકીને ફ્રિજમાં રાખો અને બીજા દિવસે ખાઈ લો; રાખી મૂકતાં પૌંઆ કઠણ થઈ જાય છે.",
-   "back": "Best eaten on the day it is made. Keep leftovers covered in the fridge and eat the next day; the poha becomes hard when kept."
-  },
   "seg.6acb206e9df4": {
    "src": "Which poha is best for bellam atukulu?",
    "t": "બેલ્લમ અટુકુલુ માટે કયા પૌંઆ સૌથી સારા?",
@@ -8001,11 +7876,6 @@
    "t": "ભરતાં પહેલાં લાડુ ઠંડા થવા માટે બીજી 15 મિનિટ આપો.",
    "back": "Before filling (storing), give the laddus another 15 minutes to cool."
   },
-  "seg.80b59063a128": {
-   "src": "Melt cane jaggery, cook it with grated coconut till it comes together, add cardamom and ghee, and roll into laddus.",
-   "t": "શેરડીના ગોળને ઓગાળો, ખમણેલા નાળિયેર સાથે મિશ્રણ એકસાથે ચોંટે ત્યાં સુધી રાંધો, એલચી અને ઘી ઉમેરો, અને લાડુ વાળો.",
-   "back": "Melt the sugarcane jaggery, cook it with the grated coconut until the mixture joins together, add cardamom and ghee, and shape the laddus."
-  },
   "seg.9bb95574c6d5": {
    "src": "Ingredients ⟦1⟧makes 14⟦/1⟧",
    "t": "સામગ્રી ⟦1⟧14 બને છે⟦/1⟧",
@@ -8076,11 +7946,6 @@
    "t": "લાડુને ઘી લગાવેલી થાળીમાં મૂકો અને ભરતાં પહેલાં પૂરા ઠંડા થવા દો.",
    "back": "Put the laddus on a ghee-greased plate and let them cool completely before filling (storing)."
   },
-  "seg.fb3de84de9f6": {
-   "src": "If the mix won't hold a shape, cook it 2 minutes more. If it sets too hard, sprinkle in a spoon of warm milk and press again.",
-   "t": "મિશ્રણ આકાર ન પકડે તો તેને 2 મિનિટ વધુ રાંધો. જો તે બહુ કઠણ જામી જાય, તો એક ચમચી ગરમ દૂધ છાંટીને ફરી દબાવો.",
-   "back": "If the mixture does not hold shape, cook it 2 more minutes. If it sets very hard, sprinkle a spoon of hot milk and press again."
-  },
   "seg.71475e1a7345": {
    "src": "Keep the flame at medium-low; on a high flame the jaggery darkens and the laddus turn hard.",
    "t": "તાપ મધ્યમ-ધીમો રાખો; તેજ તાપે ગોળ ઘેરો થઈ જાય છે અને લાડુ કઠણ બને છે.",
@@ -8130,11 +7995,6 @@
    "src": "Why did my laddus turn hard?",
    "t": "મારા લાડુ કઠણ કેમ થઈ ગયા?",
    "back": "Why did my laddus become hard?"
-  },
-  "seg.ee988ba3472f": {
-   "src": "The jaggery was cooked too long or on too high a flame. Sprinkle in a spoon of warm milk, mix and press again. Next time, take the pan off the heat as soon as the mix holds together.",
-   "t": "ગોળ બહુ વાર કે બહુ તેજ તાપે રંધાઈ ગયો હતો. એક ચમચી ગરમ દૂધ છાંટો, ભેળવો અને ફરી દબાવો. આવતી વખતે મિશ્રણ એકસાથે ચોંટતાં જ પેનને તાપ પરથી ઉતારી લો.",
-   "back": "The jaggery was cooked too long or on too high heat. Sprinkle a spoon of hot milk, mix and press again. Next time, take the pan off the heat as soon as the mixture sticks together."
   },
   "seg.d830316a6adb": {
    "src": "Can I make kobbari undalu with palm jaggery?",
@@ -12126,11 +11986,6 @@
    "t": "કાજુ, કિસમિસ અને ઘી પોંગલી પર રેડો, એલચી પાવડર અને વાપરતા હો તો ખાવાનું કપૂર ભભરાવો, અને સારી રીતે હલાવો.",
    "back": "Pour the cashews, raisins and ghee over the pongali, sprinkle the cardamom powder and, if you are using it, the edible camphor, and stir well."
   },
-  "seg.9fc0f88c01b6": {
-   "src": "Cool leftovers quickly, put them in the fridge within 2 hours and eat them within 1 day. Reheat only once, with a splash of hot water and a little ghee, stirring, until steaming hot.",
-   "t": "વધેલું ખાવાનું જલદી ઠંડું કરો, 2 કલાકની અંદર ફ્રિજમાં મૂકો અને 1 દિવસની અંદર ખાઈ લો. ફક્ત એક જ વાર ફરી ગરમ કરો: થોડું ગરમ પાણી અને થોડું ઘી નાખીને, હલાવતાં, અંદર સુધી વરાળ નીકળે એટલું ગરમ કરો.",
-   "back": "Cool leftover food quickly, put it in the fridge within 2 hours and eat it within 1 day. Reheat it only once: adding a little hot water and a little ghee, stirring, heat it so much that steam comes out right through to the inside."
-  },
   "seg.40a98a6faba9": {
    "src": "Chepala pulusu is the tamarind fish curry of coastal Andhra, made with special care in the Godavari districts: thick fish steaks simmered in a sour, red tamarind gravy with onions, green chillies and curry leaves. It is a Sunday lunch dish, and many homes cook it in a clay pot and keep it in the fridge for the next day, when the gravy has soaked into the fish.",
    "t": "ચેપલા પુલુસુ એ દરિયાકાંઠાના આંધ્રની આમલીવાળી માછલીની કરી છે, જે ગોદાવરી જિલ્લાઓમાં ખાસ કાળજીથી બને છે: માછલીના જાડા ટુકડા ડુંગળી, લીલાં મરચાં અને મીઠા લીમડા સાથે ખાટી, લાલ આમલીની ગ્રેવીમાં ધીમે ઉકાળાય છે. આ રવિવારના બપોરના જમણની વાનગી છે, અને ઘણાં ઘરોમાં તે માટીના વાસણમાં બને છે અને બીજા દિવસ માટે ફ્રિજમાં રખાય છે, ત્યારે ગ્રેવી માછલીમાં ઊતરી ગઈ હોય છે.",
@@ -12146,20 +12001,10 @@
    "t": "ગરમ બાફેલા ભાત અને સમારેલી ડુંગળી સાથે પીરસો. ગોદાવરીનાં ઘણાં ઘરોમાં તે બીજા દિવસે પીરસાય છે, જ્યારે સ્વાદ બરાબર ભળી ગયો હોય; ત્યાં સુધી તેને ફ્રિજમાં રાખો.",
    "back": "Serve with hot boiled rice and chopped onion. In many homes of Godavari it is served the next day, when the taste has blended properly; keep it in the fridge until then."
   },
-  "seg.8bb0a79925f4": {
-   "src": "Resting gives the fish time to soak up the tamarind and chilli gravy, and the sourness and heat even out. If you cook it ahead, put it in the fridge within 2 hours and reheat it until steaming hot.",
-   "t": "રહેવા દેવાથી માછલીને આમલી અને મરચાંની ગ્રેવી શોષવાનો સમય મળે છે, અને ખટાશ તથા તીખાશ એકસરખી થઈ જાય છે. અગાઉથી બનાવી રાખો તો 2 કલાકની અંદર ફ્રિજમાં મૂકો, અને ફરી ગરમ કરતી વખતે અંદર સુધી વરાળ નીકળે એટલું ગરમ કરો.",
-   "back": "Letting it stand gives the fish time to absorb the tamarind and chilli gravy, and the sourness and hotness become even. If you make it ahead, put it in the fridge within 2 hours, and when reheating, heat it so much that steam comes out right through to the inside."
-  },
   "seg.5057e39dcb33": {
    "src": "750 g mutton ⟦1⟧bone-in curry cut⟦/1⟧",
    "t": "750 g મટન ⟦1⟧હાડકાંવાળું કરી-કટ⟦/1⟧",
    "back": "750 g mutton ⟦1⟧with bones, curry-cut⟦/1⟧"
-  },
-  "seg.a097b5c03399": {
-   "src": "Once the pressure has dropped on its own, open the cooker and check a piece: the mutton is done when it is tender and pulls away from the bone easily with a spoon. If not, cook for 1–2 more whistles.",
-   "t": "પ્રેશર જાતે પૂરું ઊતરી જાય પછી જ કૂકર ખોલીને એક ટુકડો તપાસો: મટન નરમ થાય અને ચમચીથી હાડકાંથી સહેલાઈથી છૂટું પડે ત્યારે તૈયાર છે. ન થયું હોય તો 1–2 સીટી વધુ વગાડો.",
-   "back": "Open the cooker only after the pressure has come down completely by itself, and check one piece: it is ready when the mutton becomes soft and comes off the bone easily with a spoon. If it is not done, sound 1–2 more whistles."
   },
   "seg.b34009507cbe": {
    "src": "Keep it in a clean, dry glass jar in the fridge for up to 4 days, always using a dry spoon.",
@@ -12170,11 +12015,6 @@
    "src": "Up to 4 days in the fridge in a dry glass jar, if the leaves were dried well and you always use a dry spoon. Do not keep it outside the fridge, as it has raw garlic and oil in it.",
    "t": "પાન સારી રીતે કોરાં કર્યાં હોય અને હંમેશાં કોરી ચમચી વાપરો, તો કોરી કાચની બરણીમાં ફ્રિજમાં 4 દિવસ સુધી. તેને ફ્રિજની બહાર ન રાખો, કારણ કે તેમાં કાચું લસણ અને તેલ છે.",
    "back": "If the leaves were dried well and you always use a dry spoon, then in a dry glass jar in the fridge for up to 4 days. Do not keep it outside the fridge, because it has raw garlic and oil in it."
-  },
-  "seg.40ee9966c4c2": {
-   "src": "Keep covered in the fridge and eat within 2 days. Reheat with a splash of water until steaming hot.",
-   "t": "ઢાંકીને ફ્રિજમાં રાખો અને 2 દિવસમાં ખાઈ લો. ફરી ગરમ કરતી વખતે થોડું પાણી નાખીને અંદર સુધી વરાળ નીકળે એટલું ગરમ કરો.",
-   "back": "Cover and keep in the fridge and eat within 2 days. When reheating, add a little water and heat it so much that steam comes out right through to the inside."
   },
   "seg.6f908404ea20": {
    "src": "Care with hot oil",
@@ -12206,11 +12046,6 @@
    "t": "સન્નમ મરચું પાવડર મધ્યમ તીખાશ અને સારો લાલ રંગ આપે છે; બાળકો માટે ½ ચમચી વાપરો. 5 વર્ષથી નાનાં બાળકોને આખા કાજુ ન આપો; તે અટકી જાય તો શ્વાસ રૂંધાઈ શકે છે.",
    "back": "Sannam chilli powder gives medium heat and a good red colour; for children, use ½ spoon. Do not give whole cashews to children younger than 5 years; if they get stuck, the breath can be choked."
   },
-  "seg.aeb2284451bb": {
-   "src": "Upma is best eaten hot, soon after it is made. Keep leftovers covered in the fridge for up to 1 day; sprinkle with water and reheat until steaming hot.",
-   "t": "ઉપમા બન્યા પછી તરત ગરમ ખાવો સૌથી સારો. વધેલો ઢાંકીને ફ્રિજમાં 1 દિવસ સુધી રાખો; ફરી ગરમ કરતી વખતે પાણી છાંટો અને અંદર સુધી વરાળ નીકળે એટલું ગરમ કરો.",
-   "back": "Upma is best eaten hot right after it is made. Cover what is left over and keep it in the fridge for up to 1 day; when reheating, sprinkle water and heat it so much that steam comes out right through to the inside."
-  },
   "seg.cc8450d113b4": {
    "src": "Pat the chicken dry so the marinade sticks.",
    "t": "ચિકનને હળવેથી લૂછીને કોરું કરો, જેથી મેરીનેડ ચોંટે.",
@@ -12220,31 +12055,6 @@
    "src": "Marinate the chicken in Teja chilli powder, turmeric, ginger-garlic paste, lemon juice and salt, 30 minutes. Mix well with your hands so every piece is coated. Cover the bowl and keep it in the fridge while it rests.",
    "t": "ચિકનને તેજા મરચું પાવડર, હળદર, આદુ-લસણની પેસ્ટ, લીંબુનો રસ અને મીઠામાં 30 મિનિટ મેરીનેટ કરો. હાથથી સારી રીતે ભેળવો જેથી દરેક ટુકડા પર લાગે. ચિકન મેરીનેટ થતું હોય ત્યારે વાટકો ઢાંકીને ફ્રિજમાં રાખો.",
    "back": "Marinate the chicken in Teja chilli powder, turmeric, ginger-garlic paste, lemon juice and salt for 30 minutes. Mix well by hand so that it gets onto every piece. While the chicken is marinating, cover the bowl and keep it in the fridge."
-  },
-  "seg.c7c5aa6da241": {
-   "src": "Leftover rice works well if it went into the fridge soon after cooking and is less than 24 hours old.",
-   "t": "વધેલા ભાત સરસ ચાલે છે, પણ જો તે રાંધ્યા પછી જલદી ફ્રિજમાં મૂક્યા હોય અને રાંધ્યાને 24 કલાકથી ઓછો સમય થયો હોય તો જ.",
-   "back": "Leftover rice works nicely, but only if it was put in the fridge soon after cooking and less than 24 hours have passed since cooking."
-  },
-  "seg.44b71db9f623": {
-   "src": "In a lunch box, eat it within 4 hours of cooking the rice; throw away what is left in the box. At home, cool leftover rice quickly, put it in the fridge within 2 hours and eat it within 1 day.",
-   "t": "ટિફિન બોક્સમાં લઈ જાઓ તો ભાત રાંધ્યા પછી 4 કલાકની અંદર ખાઈ લો; ટિફિન બોક્સમાં જે વધે તે ફેંકી દો. ઘરે તપેલીમાં વધેલા ભાત જલદી ઠંડા કરો, 2 કલાકની અંદર ફ્રિજમાં મૂકો અને 1 દિવસની અંદર ખાઈ લો.",
-   "back": "If you take it in a tiffin box, eat it within 4 hours after cooking the rice; throw away whatever is left over in the tiffin box. Cool the rice left over in the pot at home quickly, put it in the fridge within 2 hours and eat it within 1 day."
-  },
-  "seg.b6777eef62c0": {
-   "src": "Cool leftovers quickly, put them in the fridge within 2 hours and eat them within 1 day. It sets thick when chilled; stir in a little warm milk, off the heat, before serving.",
-   "t": "વધેલું ખાવાનું જલદી ઠંડું કરો, 2 કલાકની અંદર ફ્રિજમાં મૂકો અને 1 દિવસની અંદર ખાઈ લો. ઠંડું થતાં પરમાન્નમ ઘટ્ટ જામી જાય છે; પીરસતાં પહેલાં ગેસ પરથી દૂર રાખીને થોડું હૂંફાળું દૂધ ભેળવો.",
-   "back": "Cool leftover food quickly, put it in the fridge within 2 hours and eat it within 1 day. On cooling, paramannam sets thick; before serving, keep it away from the gas and mix in a little lukewarm milk."
-  },
-  "seg.35482e2f2e84": {
-   "src": "In a lunch box, eat it within 4 hours of cooking the rice; throw away what is left in the box. At home, cool leftover rice quickly, put it in the fridge within 2 hours and eat it within 1 day. Reheat it with a sprinkle of water until steaming hot.",
-   "t": "ટિફિન બોક્સમાં લઈ જાઓ તો ભાત રાંધ્યા પછી 4 કલાકની અંદર ખાઈ લો; ટિફિન બોક્સમાં જે વધે તે ફેંકી દો. ઘરે તપેલીમાં વધેલા ભાત જલદી ઠંડા કરો, 2 કલાકની અંદર ફ્રિજમાં મૂકો અને 1 દિવસની અંદર ખાઈ લો. ફરી ગરમ કરતી વખતે થોડું પાણી છાંટો અને અંદર સુધી વરાળ નીકળે એટલું ગરમ કરો.",
-   "back": "If you take it in a tiffin box, eat it within 4 hours after cooking the rice; throw away whatever is left over in the tiffin box. Cool the rice left over in the pot at home quickly, put it in the fridge within 2 hours and eat it within 1 day. When reheating, sprinkle a little water and heat it so much that steam comes out right through to the inside."
-  },
-  "seg.26085d5a623e": {
-   "src": "Yes, if it went into the fridge soon after cooking and is less than 24 hours old. Break up any lumps with your fingers before tossing it in the tempering.",
-   "t": "હા, જો તે રાંધ્યા પછી જલદી ફ્રિજમાં મૂક્યા હોય અને રાંધ્યાને 24 કલાકથી ઓછો સમય થયો હોય તો. વઘારમાં ભેળવતાં પહેલાં ગઠ્ઠા આંગળીઓથી છૂટા કરો.",
-   "back": "Yes, if it was put in the fridge soon after cooking and less than 24 hours have passed since cooking. Before mixing it into the tempering, loosen the lumps with your fingers."
   },
   "seg.8e3d91df4c6e": {
    "src": "Sunnundalu are the urad dal laddus of Andhra: split urad dal roasted till nutty, ground fine with jaggery, stirred with hot ghee, and pressed into balls once the mix is cool enough to touch. There is no cooking of syrup, so they come together in about 40 minutes. Andhra homes make a tin for Sankranti and Diwali, pack them for relatives travelling abroad, and keep them for an evening sweet with tea.",
@@ -12280,6 +12090,206 @@
    "src": "About 4 whistles on medium heat, then let the pressure drop on its own before you open it. Older dal may need 5.",
    "t": "મધ્યમ તાપે આશરે 4 સીટી, પછી પ્રેશર જાતે ઊતરવા દો અને પૂરું ઊતરી જાય પછી જ ઢાંકણ ખોલો. જૂની દાળને 5 લાગી શકે.",
    "back": "About 4 whistles on medium heat, then let the pressure come down by itself and open the lid only after it has come down completely. Old dal can take 5."
+  },
+  "seg.42f1c943cc42": {
+   "src": "Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 2 days. Reheat until steaming hot all the way through. The curry tastes deeper the next day.",
+   "t": "વધેલું ખાવાનું ઢાંકીને, રાંધ્યા પછી 2 કલાકની અંદર, ફ્રિજમાં મૂકો અને 2 દિવસની અંદર ખાઈ લો. ફરી ગરમ કરતી વખતે અંદર સુધી વરાળ નીકળે એટલું ગરમ કરો. બીજા દિવસે કરીનો સ્વાદ વધુ ઊંડો લાગે છે.",
+   "back": "Cover the leftover food and put it in the fridge within 2 hours after cooking, and eat it within 2 days. When reheating, heat it so much that steam comes out right through to the inside. The next day the taste of the curry seems deeper."
+  },
+  "seg.c3c6e4e3b3be": {
+   "src": "Best eaten soon after it is made. Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 1 day. The poha firms up as it stands.",
+   "t": "પૌંઆ બનાવ્યા પછી થોડી જ વારમાં ખાઓ તો વધુ સ્વાદિષ્ટ લાગે છે. વધેલું ખાવાનું ઢાંકીને, રાંધ્યા પછી 2 કલાકની અંદર, ફ્રિજમાં મૂકો અને 1 દિવસની અંદર ખાઈ લો. રાખી મૂકતાં પૌંઆ કઠણ થઈ જાય છે.",
+   "back": "Poha tastes better if you eat it within a short time of making it. Cover the leftover food and put it in the fridge within 2 hours after cooking, and eat it up within 1 day. Poha becomes hard when it is kept."
+  },
+  "seg.915cd8aab4db": {
+   "src": "For children under 5, crush the cashews finely or leave them out; they can choke on whole cashews and large pieces.",
+   "t": "5 વર્ષથી નાનાં બાળકો માટે કાજુનો ઝીણો ભૂકો કરી લો અથવા કાજુ નાખો જ નહીં; આખા કાજુ અને મોટા ટુકડા અટકી જાય તો બાળકોનો શ્વાસ રૂંધાઈ શકે છે.",
+   "back": "For children younger than 5 years, crush the cashews to a fine powder or do not put in cashews at all; if whole cashews and big pieces get stuck, children's breath can be choked."
+  },
+  "seg.17b1941dde0e": {
+   "src": "Offer it as naivedyam on Sankranti morning, then serve it warm with the festive meal, within 2 hours of cooking, alongside pulihora and garelu.",
+   "t": "સંક્રાંતિની સવારે નૈવેદ્ય તરીકે ધરાવો, ત્યાર બાદ, રાંધ્યા પછી 2 કલાકની અંદર, તહેવારના જમણ સાથે પુલિહોરા અને ગારેલુ સાથે સહેજ ગરમ પીરસો.",
+   "back": "Offer it as naivedya on the morning of Sankranti, and after that, within 2 hours after cooking, serve it slightly warm with the festival meal, along with pulihora and garelu."
+  },
+  "seg.af72187914cf": {
+   "src": "Cool leftovers quickly, put them in the fridge within 2 hours of cooking and eat them within 1 day. Reheat only once, with a splash of hot water and a little ghee, stirring, until steaming hot.",
+   "t": "વધેલું ખાવાનું જલદી ઠંડું કરો, રાંધ્યા પછી 2 કલાકની અંદર ફ્રિજમાં મૂકો અને 1 દિવસની અંદર ખાઈ લો. ફક્ત એક જ વાર ફરી ગરમ કરો: થોડું ગરમ પાણી અને થોડું ઘી નાખીને, હલાવતાં, અંદર સુધી વરાળ નીકળે એટલું ગરમ કરો.",
+   "back": "Cool the leftover food quickly, put it in the fridge within 2 hours after cooking and eat it within 1 day. Reheat it only one single time: add a little hot water and a little ghee and, while stirring, heat it so much that steam comes out right through to the inside."
+  },
+  "seg.ee8e6a0550a2": {
+   "src": "Pongali sets as it cools, and simmering too long after the jaggery goes in makes it firmer. Take it off while it is still a little loose, and reheat leftovers with a splash of hot water until steaming hot.",
+   "t": "પોંગલી ઠંડી થતાં ઘટ્ટ થાય છે, અને ગોળ નાખ્યા પછી બહુ લાંબો સમય ઉકાળવાથી તે વધુ કડક બને છે. હજુ સહેજ ઢીલી હોય ત્યારે ઉતારી લો, અને વધેલી પોંગલીમાં થોડું ગરમ પાણી નાખીને અંદર સુધી વરાળ નીકળે એટલી ફરી ગરમ કરો.",
+   "back": "Pongali thickens as it cools, and boiling it for too long after the jaggery is added makes it harder. Take it off the heat when it is still slightly loose, and reheat leftover pongali with a little hot water added, so much that steam comes out right through to the inside."
+  },
+  "seg.60cf2fbc10d0": {
+   "src": "Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 2 days. Reheat gently in the pan without stirring, until steaming hot all the way through.",
+   "t": "વધેલું ખાવાનું ઢાંકીને, રાંધ્યા પછી 2 કલાકની અંદર, ફ્રિજમાં મૂકો અને 2 દિવસની અંદર ખાઈ લો. પેનમાં હળવે તાપે, હલાવ્યા વગર, અંદર સુધી બધું વરાળ નીકળે એટલું ગરમ થાય ત્યાં સુધી ફરી ગરમ કરો.",
+   "back": "Cover the leftover food and put it in the fridge within 2 hours after cooking, and eat it within 2 days. Reheat it in a pan on gentle heat, without stirring, until all of it, right through to the inside, is so hot that steam comes out."
+  },
+  "seg.faae808129fa": {
+   "src": "Resting gives the fish time to soak up the tamarind and chilli gravy, and the sourness and heat even out. If you cook it ahead, put it in the fridge within 2 hours of cooking and reheat it until steaming hot.",
+   "t": "રહેવા દેવાથી માછલીને આમલી અને મરચાંની ગ્રેવી શોષવાનો સમય મળે છે, અને ખટાશ તથા તીખાશ એકસરખી થઈ જાય છે. અગાઉથી બનાવી રાખો તો રાંધ્યા પછી 2 કલાકની અંદર ફ્રિજમાં મૂકો, અને ફરી ગરમ કરતી વખતે અંદર સુધી વરાળ નીકળે એટલું ગરમ કરો.",
+   "back": "Letting it stand gives the fish time to soak up the tamarind and chilli gravy, and the sourness and heat even out. If you make it in advance and keep it, put it in the fridge within 2 hours after cooking, and when reheating, heat it so much that steam comes out right through to the inside."
+  },
+  "seg.bdde3d14c5e3": {
+   "src": "Peanut or coconut: pulse in 2 tbsp roasted peanuts or grated dry coconut with the jaggery. For children under 5, crush the peanuts finely or leave them out.",
+   "t": "શીંગ કે નાળિયેર: ગોળ સાથે 2 મોટી ચમચી શેકેલી શીંગ કે ખમણેલું સૂકું નાળિયેર નાખીને ચલાવો. 5 વર્ષથી નાનાં બાળકો માટે શીંગનો ઝીણો ભૂકો કરી લો અથવા શીંગ નાખો જ નહીં.",
+   "back": "Peanuts or coconut: with the jaggery, add 2 tablespoons of roasted peanuts or grated dry coconut and run the mixer. For children younger than 5 years, crush the peanuts to a fine powder or do not put in peanuts at all."
+  },
+  "seg.457015b67744": {
+   "src": "Once the pressure has dropped on its own, open the cooker and check a piece: the mutton is done when it is tender and pulls away from the bone easily with a spoon. If not, cook for 1–2 more whistles and let the pressure drop on its own again.",
+   "t": "પ્રેશર જાતે પૂરું ઊતરી જાય પછી જ કૂકર ખોલીને એક ટુકડો તપાસો: મટન નરમ થાય અને ચમચીથી હાડકાંથી સહેલાઈથી છૂટું પડે ત્યારે તૈયાર છે. ન થયું હોય તો 1–2 સીટી વધુ વગાડો અને ફરીથી પ્રેશર જાતે ઊતરવા દો.",
+   "back": "Only after the pressure has gone down fully on its own, open the cooker and check one piece: the mutton is ready when it is soft and comes away from the bone easily with a spoon. If it is not done, cook for 1–2 more whistles and let the pressure go down on its own again."
+  },
+  "seg.e8cb94a327cc": {
+   "src": "Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 3 days. Reheat until steaming hot all the way through. Like most sour curries, it tastes better the next day.",
+   "t": "વધેલું ખાવાનું ઢાંકીને, રાંધ્યા પછી 2 કલાકની અંદર, ફ્રિજમાં મૂકો અને 3 દિવસની અંદર ખાઈ લો. ફરી ગરમ કરતી વખતે અંદર સુધી વરાળ નીકળે એટલું ગરમ કરો. મોટા ભાગની ખાટી કરીની જેમ, આ પણ બીજા દિવસે વધુ સ્વાદિષ્ટ લાગે છે.",
+   "back": "Cover the leftover food and put it in the fridge within 2 hours after cooking, and eat it within 3 days. When reheating, heat it so much that steam comes out right through to the inside. Like most sour curries, this too tastes better the next day."
+  },
+  "seg.a2080ab03381": {
+   "src": "Fry gongura leaves in oil till they turn to a dark mash, let them cool, then grind them with roasted coriander, fenugreek, garlic, Teja chilli powder and salt. Finish with a mustard and dal tempering.",
+   "t": "ગોંગુરાનાં પાન તેલમાં ઘેરો માવો બને ત્યાં સુધી સાંતળો, ઠંડાં થવા દો, પછી શેકેલા ધાણા, મેથી, લસણ, તેજા મરચું પાવડર અને મીઠા સાથે પીસો. છેલ્લે રાઈ અને દાળનો વઘાર કરો.",
+   "back": "Sauté the gongura leaves in oil until they become a dark pulp, let them cool, then grind them with roasted coriander seeds, fenugreek, garlic, Teja chilli powder and salt. At the end, temper with mustard seeds and dal."
+  },
+  "seg.52cf4a78ed5d": {
+   "src": "Do not skimp on the oil.",
+   "t": "તેલમાં કંજૂસાઈ ન કરો.",
+   "back": "Do not be stingy with the oil."
+  },
+  "seg.2e4eafd448c3": {
+   "src": "Pulusu tastes better after it rests, and even more the next day, as the eggs soak up the tamarind; keep it in the fridge until then.",
+   "t": "પુલુસુ રહેવા દીધા પછી વધુ સ્વાદિષ્ટ લાગે છે, અને બીજા દિવસે તો એથીય વધુ, કારણ કે ઈંડાં આમલી શોષી લે છે; બીજા દિવસ સુધી તેને ફ્રિજમાં રાખો.",
+   "back": "Pulusu tastes better after it has been left to stand, and even better than that the next day, because the eggs soak up the tamarind; keep it in the fridge until the next day."
+  },
+  "seg.1c16b2d61d43": {
+   "src": "Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 2 days. Warm the pulusu in a pan with a splash of water until steaming hot all the way through.",
+   "t": "વધેલું ખાવાનું ઢાંકીને, રાંધ્યા પછી 2 કલાકની અંદર, ફ્રિજમાં મૂકો અને 2 દિવસની અંદર ખાઈ લો. પુલુસુને પેનમાં થોડું પાણી નાખીને અંદર સુધી બધું વરાળ નીકળે એટલું ગરમ થાય ત્યાં સુધી ગરમ કરો.",
+   "back": "Cover the leftover food and put it in the fridge within 2 hours after cooking, and eat it within 2 days. Heat the pulusu in a pan with a little water added until all of it, right through to the inside, is so hot that steam comes out."
+  },
+  "seg.873ba2c1a3e1": {
+   "src": "Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 2 days. Reheat with a splash of water until steaming hot.",
+   "t": "વધેલું ખાવાનું ઢાંકીને, રાંધ્યા પછી 2 કલાકની અંદર, ફ્રિજમાં મૂકો અને 2 દિવસની અંદર ખાઈ લો. ફરી ગરમ કરતી વખતે થોડું પાણી નાખીને અંદર સુધી વરાળ નીકળે એટલું ગરમ કરો.",
+   "back": "Cover the leftover food and put it in the fridge within 2 hours after cooking, and eat it within 2 days. When reheating, add a little water and heat it so much that steam comes out right through to the inside."
+  },
+  "seg.051be14bf55f": {
+   "src": "Upma is best eaten hot, soon after it is made. Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 1 day. Sprinkle with water and reheat until steaming hot.",
+   "t": "ઉપમા બન્યા પછી થોડી જ વારમાં, ગરમ હોય ત્યારે ખાઓ તો વધુ સ્વાદિષ્ટ લાગે છે. વધેલું ખાવાનું ઢાંકીને, રાંધ્યા પછી 2 કલાકની અંદર, ફ્રિજમાં મૂકો અને 1 દિવસની અંદર ખાઈ લો. ફરી ગરમ કરતી વખતે પાણી છાંટો અને અંદર સુધી વરાળ નીકળે એટલું ગરમ કરો.",
+   "back": "Upma tastes better if you eat it within a short time of its being made, while it is hot. Cover the leftover food and put it in the fridge within 2 hours after cooking, and eat it up within 1 day. When reheating, sprinkle water and heat it enough that steam comes out right through to the inside."
+  },
+  "seg.f586e7bd8008": {
+   "src": "Melt cane jaggery, cook it with grated coconut till it comes together, add cardamom and ghee and, once it is cool enough to touch, roll into laddus.",
+   "t": "શેરડીના ગોળને ઓગાળો, ખમણેલા નાળિયેર સાથે મિશ્રણ એકસાથે ચોંટે ત્યાં સુધી રાંધો, એલચી અને ઘી ઉમેરો, અને મિશ્રણ અડી શકાય એટલું ઠંડું થાય એટલે લાડુ વાળો.",
+   "back": "Melt the cane jaggery, cook it with grated coconut until the mixture sticks together, add cardamom and ghee, and when the mixture is cool enough to touch, roll laddus."
+  },
+  "seg.afae37214754": {
+   "src": "If the mix won't hold a shape, cook it 2 minutes more. If it sets too hard, sprinkle in a spoon of warm milk, press again and keep these laddus in the fridge.",
+   "t": "મિશ્રણ આકાર ન પકડે તો તેને 2 મિનિટ વધુ રાંધો. જો તે બહુ કઠણ જામી જાય, તો એક ચમચી હૂંફાળું દૂધ છાંટીને ફરી દબાવો અને આ લાડુ ફ્રિજમાં રાખો.",
+   "back": "If the mixture does not hold its shape, cook it for 2 minutes more. If it sets too hard, sprinkle one spoon of lukewarm milk and press again, and keep these laddus in the fridge."
+  },
+  "seg.7149921077b8": {
+   "src": "The jaggery was cooked too long or on too high a flame. Sprinkle in a spoon of warm milk, mix, press again and keep these laddus in the fridge. Next time, take the pan off the heat as soon as the mix holds together.",
+   "t": "ગોળ બહુ વાર કે બહુ તેજ તાપે રંધાઈ ગયો હતો. એક ચમચી હૂંફાળું દૂધ છાંટો, ભેળવો, ફરી દબાવો અને આ લાડુ ફ્રિજમાં રાખો. આવતી વખતે મિશ્રણ એકસાથે ચોંટતાં જ પેનને તાપ પરથી ઉતારી લો.",
+   "back": "The jaggery was cooked for too long or on too high a heat. Sprinkle one spoon of lukewarm milk, mix, press again and keep these laddus in the fridge. Next time, take the pan off the heat as soon as the mixture sticks together."
+  },
+  "seg.40469c9ccd2a": {
+   "src": "Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 2 days. Reheat in a hot pan with a few drops of oil until steaming hot all the way through; it crisps up again.",
+   "t": "વધેલું ખાવાનું ઢાંકીને, રાંધ્યા પછી 2 કલાકની અંદર, ફ્રિજમાં મૂકો અને 2 દિવસની અંદર ખાઈ લો. ગરમ પેનમાં તેલનાં થોડાં ટીપાં સાથે અંદર સુધી વરાળ નીકળે એટલું ફરી ગરમ કરો; તે ફરી કરકરું થાય છે.",
+   "back": "Cover the leftover food and put it in the fridge within 2 hours after cooking, and eat it within 2 days. Reheat it in a hot pan with a few drops of oil so much that steam comes out right through to the inside; it becomes crunchy again."
+  },
+  "seg.15ea3d8e7f19": {
+   "src": "Nimmakaya pulihora is the bright yellow lemon rice of Andhra homes: cooked rice tossed with a crackling tempering of peanuts, chana dal, urad dal, mustard seeds, green chillies and curry leaves, then soured with lemon juice. It is the rice packed for school tiffin boxes, short trips and temple days, and it is made in big batches for festivals and pujas.",
+   "t": "નિમ્મકાયા પુલિહોરા એ આંધ્રનાં ઘરોના ચમકતા પીળા લીંબુવાળા ભાત છે: રાંધેલા ભાતને શીંગ, ચણાની દાળ, અડદની દાળ, રાઈ, લીલાં મરચાં અને મીઠા લીમડાના તતડતા વઘાર સાથે ભેળવીને, લીંબુના રસથી ખાટા કરાય છે. શાળાના ટિફિન બોક્સ, ટૂંકી મુસાફરી અને મંદિરના દિવસો માટે આ ભાત ભરાય છે, અને તહેવારો અને પૂજા માટે મોટા પ્રમાણમાં બને છે.",
+   "back": "Nimmakaya pulihora is the bright yellow lemon rice of Andhra homes: cooked rice is mixed with a crackling tempering of peanuts, chana dal, urad dal, mustard seeds, green chillies and curry leaves, and made sour with lemon juice. This rice is packed for school tiffin boxes, short journeys and temple days, and it is made in large quantity for festivals and puja."
+  },
+  "seg.94f847b05700": {
+   "src": "Leftover rice works well for a meal at home if it went into the fridge within 2 hours of cooking and is less than 24 hours old; eat the dish at once and do not store it again. For a lunch box, use newly cooked rice only.",
+   "t": "ઘરે જમવા માટે વધેલા ભાત સરસ ચાલે છે, પણ જો તે રાંધ્યા પછી 2 કલાકની અંદર ફ્રિજમાં મૂક્યા હોય અને રાંધ્યાને 24 કલાકથી ઓછો સમય થયો હોય તો જ; બનેલી વાનગી તરત ખાઈ લો અને તેને બીજી વાર રાખી ન મૂકો. લંચ બોક્સ માટે ફક્ત હમણાં જ રાંધેલા ભાત વાપરો.",
+   "back": "For eating at home, leftover rice works well, but only if it was put in the fridge within 2 hours after cooking and less than 24 hours have passed since it was cooked; eat the finished dish straight away and do not keep it a second time. For a lunch box use only rice cooked just now."
+  },
+  "seg.a71fca36477e": {
+   "src": "For children under 5, crush the peanuts and cashews finely or leave them out; they can choke on whole peanuts, whole cashews and large pieces.",
+   "t": "5 વર્ષથી નાનાં બાળકો માટે શીંગ અને કાજુનો ઝીણો ભૂકો કરી લો અથવા તે નાખો જ નહીં; આખી શીંગ, આખા કાજુ અને મોટા ટુકડા અટકી જાય તો બાળકોનો શ્વાસ રૂંધાઈ શકે છે.",
+   "back": "For children younger than 5 years, crush the peanuts and cashews to a fine powder or do not put them in at all; if whole peanuts, whole cashews and big pieces get stuck, children's breath can be choked."
+  },
+  "seg.5db3af376384": {
+   "src": "Serve at room temperature with curd, a pickle or appadams. It is a classic rice for tiffin boxes and short trips.",
+   "t": "દહીં, અથાણું કે અપ્પડમ (પાપડ) સાથે રૂમના તાપમાને પીરસો. ટિફિન બોક્સ અને ટૂંકી મુસાફરી માટેના આ જાણીતા ભાત છે.",
+   "back": "Serve at room temperature with curd, pickle or appadam (papad). This is a well-known rice for tiffin boxes and short journeys."
+  },
+  "seg.6896fd2fee51": {
+   "src": "In a lunch box, eat it within 4 hours of cooking the rice; throw away what is left in the box. At home, cool leftover rice quickly, put it in the fridge within 2 hours of cooking and eat it within 1 day.",
+   "t": "ટિફિન બોક્સમાં લઈ જાઓ તો ભાત રાંધ્યા પછી 4 કલાકની અંદર ખાઈ લો; ટિફિન બોક્સમાં જે વધે તે ફેંકી દો. ઘરે તપેલીમાં વધેલા ભાત જલદી ઠંડા કરો, રાંધ્યા પછી 2 કલાકની અંદર ફ્રિજમાં મૂકો અને 1 દિવસની અંદર ખાઈ લો.",
+   "back": "If you carry it in a tiffin box, eat it within 4 hours after the rice was cooked; throw away whatever is left in the tiffin box. Cool the rice left in the pot at home quickly, put it in the fridge within 2 hours after cooking and eat it within 1 day."
+  },
+  "seg.4d2b2d17f121": {
+   "src": "Serve warm as naivedyam at the Diwali or Lakshmi puja, then as the sweet at the festive meal, within 2 hours of cooking. Some like it chilled the next day.",
+   "t": "દિવાળી કે લક્ષ્મી પૂજામાં નૈવેદ્ય તરીકે સહેજ ગરમ ધરાવો, ત્યાર બાદ, રાંધ્યા પછી 2 કલાકની અંદર, તહેવારના ભોજનમાં મીઠાઈ તરીકે પીરસો. કેટલાકને બીજે દિવસે ઠંડું કરેલું ગમે છે.",
+   "back": "Offer it slightly warm as naivedya at Diwali or Lakshmi puja, and after that, within 2 hours after cooking, serve it as a sweet in the festival meal. Some people like it chilled the next day."
+  },
+  "seg.70dcc665132f": {
+   "src": "Cool leftovers quickly, put them in the fridge within 2 hours of cooking and eat them within 1 day. It sets thick when chilled; stir in a little warm milk, off the heat, before serving.",
+   "t": "વધેલું ખાવાનું જલદી ઠંડું કરો, રાંધ્યા પછી 2 કલાકની અંદર ફ્રિજમાં મૂકો અને 1 દિવસની અંદર ખાઈ લો. ઠંડું થતાં પરમાન્નમ ઘટ્ટ જામી જાય છે; પીરસતાં પહેલાં ગેસ પરથી દૂર રાખીને થોડું હૂંફાળું દૂધ ભેળવો.",
+   "back": "Cool the leftover food quickly, put it in the fridge within 2 hours after cooking and eat it within 1 day. Paramannam sets thick as it cools; before serving, mix in a little lukewarm milk, keeping it away from the gas flame."
+  },
+  "seg.0ba5099eb49c": {
+   "src": "Pasupu annam is plain rice turned bright yellow with turmeric and tossed in a crackling tempering of mustard seeds, chana dal, curry leaves and green chillies, with fried cashews on top. Andhra homes make it for lunch boxes, as a prasadam on puja days and for quick weekday meals at home, when leftover rice from the fridge can go in.",
+   "t": "પસુપુ અન્નમ એ સાદા ભાત છે, જેને હળદરથી ચમકતા પીળા કરીને રાઈ, ચણાની દાળ, મીઠા લીમડા અને લીલાં મરચાંના તતડતા વઘારમાં ભેળવાય છે, અને ઉપર તળેલા કાજુ મૂકાય છે. આંધ્રનાં ઘરોમાં તે લંચ બોક્સ માટે, પૂજાના દિવસે પ્રસાદ તરીકે અને અઠવાડિયાના ચાલુ દિવસોમાં ઘરના ઝડપી જમણ માટે બને છે; ઘરના આ જમણમાં ફ્રિજમાં રાખેલા વધેલા ભાત વાપરી શકાય છે.",
+   "back": "Pasupu annam is plain rice that is made bright yellow with turmeric and mixed into a crackling tempering of mustard seeds, chana dal, curry leaves and green chillies, and fried cashews are put on top. In Andhra homes it is made for the lunch box, as prasad on a puja day, and for a quick meal at home on ordinary weekdays; in this meal at home, leftover rice kept in the fridge can be used."
+  },
+  "seg.62a458229bda": {
+   "src": "Serve warm or at room temperature with curd, appadalu or a dry potato fry. It also packs well for lunch boxes and short trips.",
+   "t": "દહીં, અપ્પડાલુ (પાપડ) કે બટાકાના કોરા શાક સાથે સહેજ ગરમ અથવા રૂમના તાપમાને પીરસો. લંચ બોક્સ અને ટૂંકી મુસાફરી માટે પણ આ ભાત સારા ભરાય છે.",
+   "back": "Serve slightly warm or at room temperature with curd, appadalu (papad) or a dry potato curry. This rice also packs well for lunch boxes and short journeys."
+  },
+  "seg.757687089e93": {
+   "src": "In a lunch box, eat it within 4 hours of cooking the rice; throw away what is left in the box. At home, cool leftover rice quickly, put it in the fridge within 2 hours of cooking and eat it within 1 day. Reheat it with a sprinkle of water until steaming hot.",
+   "t": "ટિફિન બોક્સમાં લઈ જાઓ તો ભાત રાંધ્યા પછી 4 કલાકની અંદર ખાઈ લો; ટિફિન બોક્સમાં જે વધે તે ફેંકી દો. ઘરે તપેલીમાં વધેલા ભાત જલદી ઠંડા કરો, રાંધ્યા પછી 2 કલાકની અંદર ફ્રિજમાં મૂકો અને 1 દિવસની અંદર ખાઈ લો. ફરી ગરમ કરતી વખતે થોડું પાણી છાંટો અને અંદર સુધી વરાળ નીકળે એટલું ગરમ કરો.",
+   "back": "If you carry it in a tiffin box, eat it within 4 hours after the rice was cooked; throw away whatever is left in the tiffin box. Cool the rice left in the pot at home quickly, put it in the fridge within 2 hours after cooking and eat it within 1 day. When reheating, sprinkle a little water and heat it so much that steam comes out right through to the inside."
+  },
+  "seg.15000ed0a7bc": {
+   "src": "Yes, for a meal at home, if it went into the fridge within 2 hours of cooking and is less than 24 hours old. Break up any lumps with your fingers before tossing it in the tempering, eat the dish at once and do not store it again.",
+   "t": "હા, ઘરે જમવા માટે, જો તે રાંધ્યા પછી 2 કલાકની અંદર ફ્રિજમાં મૂક્યા હોય અને રાંધ્યાને 24 કલાકથી ઓછો સમય થયો હોય તો. વઘારમાં ભેળવતાં પહેલાં ગઠ્ઠા આંગળીઓથી છૂટા કરો, બનેલી વાનગી તરત ખાઈ લો અને તેને બીજી વાર રાખી ન મૂકો.",
+   "back": "Yes, for eating at home, if it was put in the fridge within 2 hours after cooking and less than 24 hours have passed since it was cooked. Before mixing it into the tempering, break up the lumps with your fingers, eat the finished dish straight away and do not keep it a second time."
+  },
+  "seg.b71a5e4a298e": {
+   "src": "With dry fruit: stir in a few chopped cashews or almonds and a spoon of raisins at the end. For children under 5, crush the nuts finely or leave them out.",
+   "t": "સૂકા મેવા સાથે: છેલ્લે થોડા સમારેલા કાજુ કે બદામ અને એક ચમચી કિસમિસ ભેળવો. 5 વર્ષથી નાનાં બાળકો માટે કાજુ-બદામનો ઝીણો ભૂકો કરી લો અથવા તે નાખો જ નહીં.",
+   "back": "With dry fruits and nuts: at the end mix in a few chopped cashews or almonds and one spoon of raisins. For children younger than 5 years, crush the cashews and almonds to a fine powder or do not put them in at all."
+  },
+  "seg.7f1977ee6ca3": {
+   "src": "Best drunk soon after it is made. Put leftovers in the fridge, covered, within 2 hours of cooking and drink them within 1 day. Stir in a little warm milk, off the heat, just before serving.",
+   "t": "જાવા બનાવ્યા પછી થોડી જ વારમાં પીઓ તો વધુ સ્વાદિષ્ટ લાગે છે. વધેલી જાવા ઢાંકીને, રાંધ્યા પછી 2 કલાકની અંદર, ફ્રિજમાં મૂકો અને 1 દિવસની અંદર પી લો. પીરસતાં પહેલાં જ, ગેસ પરથી દૂર રાખીને, થોડું હૂંફાળું દૂધ ભેળવો.",
+   "back": "Java tastes better if you drink it within a short time of making it. Cover the leftover java and put it in the fridge within 2 hours after cooking, and drink it up within 1 day. Just before serving, keeping it away from the gas, mix in a little lukewarm milk."
+  },
+  "seg.eef5a8396f0c": {
+   "src": "Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 1 day. Reheat in a pan only until steaming hot all the way through; longer reheating makes the prawns tough.",
+   "t": "વધેલું ખાવાનું ઢાંકીને, રાંધ્યા પછી 2 કલાકની અંદર, ફ્રિજમાં મૂકો અને 1 દિવસની અંદર ખાઈ લો. પેનમાં ફક્ત એટલું જ ફરી ગરમ કરો કે અંદર સુધી બધું વરાળ નીકળે એટલું ગરમ થાય; વધુ વાર ગરમ કરવાથી ઝીંગા કડક થઈ જાય છે.",
+   "back": "Cover the leftover food and put it in the fridge within 2 hours after cooking, and eat it within 1 day. Reheat it in a pan only so much that all of it, right through to the inside, is hot enough for steam to come out; heating it longer makes the prawns tough."
+  },
+  "seg.d4f0513107ca": {
+   "src": "Fry dals and methi in oil, cook tomatoes down with turmeric and salt, let them cool, then grind coarsely with Sannam chilli powder, garlic and tamarind. Finish with a mustard and curry-leaf tempering.",
+   "t": "દાળ અને મેથી તેલમાં સાંતળો, ટામેટાંને હળદર અને મીઠા સાથે ગળી જાય ત્યાં સુધી રાંધો, ઠંડાં થવા દો, પછી સન્નમ મરચું પાવડર, લસણ અને આમલી સાથે કરકરાં પીસો. છેલ્લે રાઈ અને મીઠા લીમડાનો વઘાર કરો.",
+   "back": "Sauté the dal and fenugreek in oil, cook the tomatoes with turmeric and salt until they turn soft, let them cool, then grind them coarse with Sannam chilli powder, garlic and tamarind. At the end, temper with mustard seeds and curry leaves."
+  },
+  "seg.c53aa799db92": {
+   "src": "Up to 4 days in the fridge in a clean, dry jar, as long as the tomatoes were cooked down well and you use a dry spoon.",
+   "t": "ટામેટાં રસ સુકાઈ જાય ત્યાં સુધી સારી રીતે રાંધ્યાં હોય અને કોરી ચમચી વાપરો તો ચોખ્ખી, કોરી બરણીમાં ફ્રિજમાં 4 દિવસ સુધી.",
+   "back": "In a clean, dry jar in the fridge for up to 4 days, if the tomatoes have been cooked well until the juice dries up and you use a dry spoon."
+  },
+  "seg.d352d334557f": {
+   "src": "Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 2 days. The dal thickens when chilled; add a little hot water and reheat until steaming hot.",
+   "t": "વધેલું ખાવાનું ઢાંકીને, રાંધ્યા પછી 2 કલાકની અંદર, ફ્રિજમાં મૂકો અને 2 દિવસની અંદર ખાઈ લો. ઠંડી થતાં દાળ ઘટ્ટ થાય છે; થોડું ગરમ પાણી નાખીને અંદર સુધી વરાળ નીકળે એટલી ફરી ગરમ કરો.",
+   "back": "Cover the leftover food and put it in the fridge within 2 hours after cooking, and eat it within 2 days. Dal thickens as it cools; add a little hot water and reheat it so much that steam comes out right through to the inside."
+  },
+  "seg.f24d8ebbe4e6": {
+   "src": "Vellulli kaaram is the garlic chilli podi served at Andhra dining tables: red chilli powder pounded with plenty of garlic, roasted coriander and cumin, and salt. Mixed into the first handful of hot rice with ghee, or sprinkled over idli and dosa with a little oil, it is a quick meal on busy days and a staple in tiffin boxes.",
+   "t": "વેલ્લુલ્લી કારમ એ આંધ્રમાં જમવાના ટેબલ પર પીરસાતી લસણ-મરચાંની પોડી છે: લાલ મરચું પાવડર ભરપૂર લસણ, શેકેલા ધાણા અને જીરું, અને મીઠા સાથે ખાંડેલો. ગરમ ભાતના પહેલા કોળિયામાં ઘી સાથે ભેળવીને, કે ઇડલી અને ઢોસા પર થોડા તેલ સાથે ભભરાવીને, તે ભાગદોડના દિવસોમાં ઝડપી જમણ છે અને ટિફિન બોક્સમાં હંમેશાં હોય છે.",
+   "back": "Vellulli karam is the garlic-chilli podi served at the dining table in Andhra: red chilli powder pounded with plenty of garlic, roasted coriander seeds and cumin, and salt. Mixed with ghee in the first mouthful of hot rice, or sprinkled over idli and dosa with a little oil, it is a quick meal on busy days and is always there in the tiffin box."
+  },
+  "seg.f021e5c00178": {
+   "src": "Roast coriander and cumin seeds, grind them, add chilli powder and salt, then pulse in peeled garlic cloves, warmed in a little oil and cooled, to a coarse, moist powder. Andhra homes often pound it in a stone mortar.",
+   "t": "ધાણા અને જીરું શેકીને પીસો, મરચું પાવડર અને મીઠું નાખો, પછી થોડા તેલમાં ગરમ કરીને ઠંડી કરેલી ફોલેલી લસણની કળીઓ નાખીને થોડું થોડું ચલાવી કરકરો, ભેજવાળો પાવડર બનાવો. આંધ્રનાં ઘરોમાં ઘણી વાર તેને પથ્થરના ખાંડણિયામાં ખાંડાય છે.",
+   "back": "Roast and grind the coriander seeds and cumin, add chilli powder and salt, then add peeled garlic cloves that have been heated in a little oil and cooled, and run the mixer a little at a time to make a coarse, moist powder. In Andhra homes it is often pounded in a stone mortar."
   }
  }
 }
