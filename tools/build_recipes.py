@@ -14,8 +14,10 @@ Everything else is plain home-cooking detail, marked ADDED below. No claim words
 nutrition or benefit talk: checked on every build.
 
 docs/ is not in git, so the copy lives here. When docs/ is present, the build warns if the approved
-copy has changed or is no longer inside the page, and refreshes /assets/recipes/<slug>.png from the
-post's feed.png render. Every build also keeps /assets/recipes/<slug>.webp in step with the PNG (cwebp).
+copy has changed or is no longer inside the page, and copies the post's feed.png render to
+/assets/recipes/<slug>.png for a recipe that has no card yet. A card that is already on the site is
+never replaced by a build: social posts get their own text, so a newer feed.png is only reported
+(26-12-2026). To use it, copy it by hand and check it. Every build also keeps /assets/recipes/<slug>.webp in step with the PNG (cwebp).
 
 Run from the repo root:
   python3 tools/build_pages.py     # packs, sitemap, homepage links AND these recipe pages
@@ -632,10 +634,12 @@ def dish(r):
 
 
 def refresh_image(r):
-    """Copy the post's feed.png render to /assets/recipes/<slug>.png (when docs/ is here and newer)."""
+    """Copy the post's feed.png render to /assets/recipes/<slug>.png when the site has no card yet (and docs/ is here)."""
     dst = ROOT / "assets" / "recipes" / f"{r['slug']}.png"
     src = SOCIAL / "posts_v2" / r["post"] / "feed.png"
-    if src.exists() and (not dst.exists() or src.stat().st_mtime > dst.stat().st_mtime):
+    if src.exists() and dst.exists() and src.stat().st_mtime > dst.stat().st_mtime and src.read_bytes() != dst.read_bytes():
+        print(f"note: {r['slug']}: the post's feed.png is newer than the site card; the site card stays")
+    if src.exists() and not dst.exists():
         dst.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(src, dst)
         if dst.stat().st_size > IMG_LIMIT:
