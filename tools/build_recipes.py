@@ -269,8 +269,8 @@ RECIPES = [
             "Coconut: fry 2 tbsp thin slivers of dry coconut in the ghee along with the cashews.",
         ],
         serving="Serve warm as naivedyam at the Diwali or Lakshmi puja, then as the sweet at the festive "
-                "meal. Some like it chilled the next day.",
-        storage="Cool leftovers quickly, put them in the fridge within 2 hours and eat them within 1 day. It sets thick when chilled; "
+                "meal, within 2 hours of cooking. Some like it chilled the next day.",
+        storage="Cool leftovers quickly, put them in the fridge within 2 hours of cooking and eat them within 1 day. It sets thick when chilled; "
                 "stir in a little warm milk, off the heat, before serving.",
         faq=[
             ("Why did my paramannam curdle after adding jaggery?",
@@ -372,7 +372,8 @@ RECIPES = [
             "Palm jaggery: use the same amount of grated palm jaggery for darker chimmili with a smoky "
             "sweetness.",
             "Black sesame (nalla nuvvulu): roast and grind it the same way for darker, stronger-tasting balls.",
-            "Peanut or coconut: pulse in 2 tbsp roasted peanuts or grated dry coconut with the jaggery.",
+            "Peanut or coconut: pulse in 2 tbsp roasted peanuts or grated dry coconut with the jaggery. "
+            "For children under 5, crush the peanuts finely or leave them out.",
             "Without a mixer: pound the warm sesame and jaggery together in a stone mortar (rolu) until the "
             "mixture holds, then shape.",
         ],
