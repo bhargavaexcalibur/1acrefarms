@@ -6736,10 +6736,10 @@
    "t": "அரைக்கும் முன் வறுத்த பருப்பு ஆறும் நேரமும் மொத்தத்தில் அடங்கும்.",
    "back": "The time for the roasted dal to cool before grinding is included in the total."
   },
-  "seg.6c6369238635": {
-   "src": "Roast urad dal till golden, cool and grind fine, then grind in palm jaggery and cardamom. Mix with hot ghee and shape into laddus.",
-   "t": "உளுந்தைப் பொன்னிறமாக வறுத்து, ஆறவைத்து நைசாக அரைத்து, பிறகு பனை வெல்லமும் ஏலக்காயும் சேர்த்து அரையுங்கள். சூடான நெய்யுடன் கலந்து லட்டுகளாகப் பிடியுங்கள்.",
-   "back": "Roast the urad dal golden, cool and grind fine, then add palm jaggery and cardamom and grind. Mix with hot ghee and shape into laddus."
+  "seg.edb2efd23186": {
+   "src": "Roast urad dal till golden, cool and grind fine, then grind in palm jaggery and cardamom. Stir in hot ghee with a spoon and, once it is cool enough to touch, shape into laddus.",
+   "t": "உளுந்தைப் பொன்னிறமாக வறுத்து, ஆறவைத்து நைசாக அரைத்து, பிறகு பனை வெல்லமும் ஏலக்காயும் சேர்த்து அரையுங்கள். சூடான நெய்யை ஊற்றி ஸ்பூனால் கலந்து, கையால் தொடும் அளவு ஆறியதும் லட்டுகளாகப் பிடியுங்கள்.",
+   "back": "Roast the urad (black gram) [?: ulundhu = urad in general, the text does not say whole or split] until golden, cool it and grind it fine, then add palm jaggery and cardamom and grind. Pour in the hot ghee, mix with a spoon, and once it has cooled enough to touch by hand, shape into laddus."
   },
   "seg.32d6acfebeb9": {
    "src": "Ingredients ⟦1⟧makes 15⟦/1⟧",
@@ -6806,15 +6806,15 @@
    "t": "ஒரு சிறிய வாணலியில் நெய்யைப் புகை வராமல் சூடாகும் வரை உருக்குங்கள்.",
    "back": "Melt the ghee in a small pan until hot but not smoking."
   },
-  "seg.0b0ec921a239": {
-   "src": "Pour in the hot ghee, mix well and press into small balls. Start with most of the ghee, mix with a spoon, then use your hands once it is cool enough to touch.",
-   "t": "சூடான நெய்யை ஊற்றி, நன்றாகக் கலந்து, சிறிய உருண்டைகளாகப் பிடியுங்கள். பெரும்பாலான நெய்யை முதலில் ஊற்றி, ஸ்பூனால் கலந்து, தொடும் அளவு ஆறியதும் கைகளால் பிசையுங்கள்.",
-   "back": "Pour in the hot ghee, mix well, and shape into small balls. Pour in most of the ghee first, mix with a spoon, and once cool enough to touch, knead with your hands."
+  "seg.5d3bbb05e0d3": {
+   "src": "Stir in the hot ghee with a spoon; when it is cool enough to touch, press into small balls. Start with most of the ghee and keep a little back. The mix should be warm, not hot, before your hands go in.",
+   "t": "சூடான நெய்யை ஊற்றி ஸ்பூனால் கலக்குங்கள்; கையால் தொடும் அளவு ஆறியதும் சிறிய உருண்டைகளாக அழுத்திப் பிடியுங்கள். பெரும்பாலான நெய்யை முதலில் ஊற்றி, கொஞ்சத்தைத் தனியே எடுத்து வையுங்கள். கைகளை வைக்கும் முன் கலவை சூடாக இல்லாமல், வெதுவெதுப்பாக இருக்க வேண்டும்.",
+   "back": "Pour in the hot ghee and mix with a spoon; once it has cooled enough to touch by hand, press and shape into small balls. Pour in most of the ghee first and set a little aside separately. Before you put your hands in, the mixture should be lukewarm, not hot."
   },
-  "seg.0c005163369c": {
-   "src": "Take a small handful and squeeze it firmly in your fist, then roll it round between your palms. If it crumbles, add a spoon more hot ghee to the bowl and mix.",
-   "t": "ஒரு சிறிய கைப்பிடி எடுத்து உள்ளங்கையில் இறுக்கமாக அழுத்தி, பிறகு இரு உள்ளங்கைகளுக்கு இடையே உருட்டுங்கள். உதிர்ந்தால், கிண்ணத்தில் இன்னும் ஒரு ஸ்பூன் சூடான நெய் சேர்த்துக் கலந்துகொள்ளுங்கள்.",
-   "back": "Take a small handful, press it tightly in your palm, then roll between both palms. If it crumbles, add one more spoon of hot ghee to the bowl and mix."
+  "seg.2371c92e2c22": {
+   "src": "Take a small handful and squeeze it firmly in your fist, then roll it round between your palms. If it crumbles, stir one more spoon of hot ghee into the bowl and wait until it is cool enough to touch again.",
+   "t": "ஒரு சிறிய கைப்பிடி எடுத்து உள்ளங்கையில் இறுக்கமாக அழுத்தி, பிறகு இரு உள்ளங்கைகளுக்கு இடையே உருட்டுங்கள். உதிர்ந்தால், கிண்ணத்தில் இன்னும் ஒரு ஸ்பூன் சூடான நெய் சேர்த்து ஸ்பூனால் கலந்து, மீண்டும் கையால் தொடும் அளவு ஆறும் வரை காத்திருங்கள்.",
+   "back": "Take a small handful, press it tightly in the palm, then roll it between the two palms. If it crumbles, add one more spoon of hot ghee to the bowl, mix with a spoon, and wait again until it has cooled enough to touch by hand."
   },
   "seg.7ac27bb5fb12": {
    "src": "Set the laddus on a plate to firm up for 15–20 minutes before storing.",

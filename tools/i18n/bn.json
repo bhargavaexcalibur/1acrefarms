@@ -6736,10 +6736,10 @@
    "t": "মোট সময়ের মধ্যে গুঁড়ো করার আগে ভাজা ডাল ঠান্ডা করার সময়ও ধরা আছে।",
    "back": "The total time also includes the time for cooling the roasted dal before grinding."
   },
-  "seg.6c6369238635": {
-   "src": "Roast urad dal till golden, cool and grind fine, then grind in palm jaggery and cardamom. Mix with hot ghee and shape into laddus.",
-   "t": "বিউলির ডাল সোনালি করে ভেজে ঠান্ডা করে মিহি গুঁড়ো করুন, তারপর তালের গুড় আর এলাচ দিয়ে আবার ঘুরিয়ে নিন। গরম ঘিয়ে মেখে লাড্ডু পাকান।",
-   "back": "Roast urad dal golden, cool and grind to a fine powder, then pulse again with palm jaggery and cardamom. Mix with hot ghee and roll laddus."
+  "seg.edb2efd23186": {
+   "src": "Roast urad dal till golden, cool and grind fine, then grind in palm jaggery and cardamom. Stir in hot ghee with a spoon and, once it is cool enough to touch, shape into laddus.",
+   "t": "বিউলির ডাল সোনালি করে ভেজে ঠান্ডা করে মিহি গুঁড়ো করুন, তারপর তালের গুড় আর এলাচ দিয়ে আবার ঘুরিয়ে নিন। গরম ঘি ঢেলে চামচ দিয়ে মেশান, আর হাত দেওয়ার মতো ঠান্ডা হলে লাড্ডু পাকান।",
+   "back": "Roast the urad (biuli) dal until golden, cool it and make a fine powder, then with palm jaggery and cardamom turn/spin it again [?: ghuriye nin = give it a turn; probably in a grinder, but no grinder is named]. Pour in hot ghee and mix with a spoon, and when it is cool enough to put your hand to, roll laddus."
   },
   "seg.32d6acfebeb9": {
    "src": "Ingredients ⟦1⟧makes 15⟦/1⟧",
@@ -6806,15 +6806,15 @@
    "t": "ছোট প্যানে ঘি গলিয়ে গরম করুন, কিন্তু ধোঁয়া যেন না ওঠে।",
    "back": "Melt and heat the ghee in a small pan, but it must not smoke."
   },
-  "seg.0b0ec921a239": {
-   "src": "Pour in the hot ghee, mix well and press into small balls. Start with most of the ghee, mix with a spoon, then use your hands once it is cool enough to touch.",
-   "t": "গরম ঘি ঢেলে ভালো করে মিশিয়ে ছোট ছোট গোল্লা পাকান। প্রথমে বেশিরভাগ ঘি দিয়ে চামচে মেশান, তারপর হাত দেওয়ার মতো ঠান্ডা হলে হাত দিয়ে মাখুন।",
-   "back": "Pour the hot ghee, mix well and roll small balls. First mix with a spoon with most of the ghee, then when cool enough to touch mix by hand."
+  "seg.5d3bbb05e0d3": {
+   "src": "Stir in the hot ghee with a spoon; when it is cool enough to touch, press into small balls. Start with most of the ghee and keep a little back. The mix should be warm, not hot, before your hands go in.",
+   "t": "গরম ঘি ঢেলে চামচ দিয়ে মেশান; হাত দেওয়ার মতো ঠান্ডা হলে চেপে চেপে ছোট ছোট গোল্লা পাকান। প্রথমে বেশিরভাগ ঘি দিন, অল্প একটু সরিয়ে রাখুন। হাত দেওয়ার আগে মিশ্রণটা কুসুম গরম হতে হবে, গরম থাকলে চলবে না।",
+   "back": "Pour in hot ghee and mix with a spoon; when it is cool enough to put your hand to, press and press it and roll small round balls. First put in most of the ghee and set just a little aside. Before you put your hand in, the mixture has to be lukewarm; it will not do if it is hot."
   },
-  "seg.0c005163369c": {
-   "src": "Take a small handful and squeeze it firmly in your fist, then roll it round between your palms. If it crumbles, add a spoon more hot ghee to the bowl and mix.",
-   "t": "এক মুঠো নিয়ে মুঠোয় শক্ত করে চাপুন, তারপর দুই তালুর মধ্যে গোল করে নিন। ঝুরঝুরে হয়ে গেলে বাটিতে আরও এক চামচ গরম ঘি দিয়ে মেখে নিন।",
-   "back": "Take a handful and press firmly in the fist, then roll round between both palms. If it turns crumbly add one more spoon of hot ghee to the bowl and mix."
+  "seg.2371c92e2c22": {
+   "src": "Take a small handful and squeeze it firmly in your fist, then roll it round between your palms. If it crumbles, stir one more spoon of hot ghee into the bowl and wait until it is cool enough to touch again.",
+   "t": "ছোট এক মুঠো নিয়ে মুঠোয় শক্ত করে চাপুন, তারপর দুই তালুর মধ্যে গোল করে নিন। ঝুরঝুরে হয়ে গেলে বাটিতে আরও এক চামচ গরম ঘি ঢেলে চামচ দিয়ে মেশান, তারপর আবার হাত দেওয়ার মতো ঠান্ডা না হওয়া পর্যন্ত অপেক্ষা করুন।",
+   "back": "Take one small handful and press it hard in the fist, then make it round between the two palms. If it turns crumbly, pour another spoon of hot ghee into the bowl and mix with a spoon, then wait again until it is cool enough to put your hand to."
   },
   "seg.7ac27bb5fb12": {
    "src": "Set the laddus on a plate to firm up for 15–20 minutes before storing.",
