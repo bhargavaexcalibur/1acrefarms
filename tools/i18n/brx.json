@@ -443,8 +443,8 @@
   },
   "pack.CASH.use0": {
    "src": "Eat as they are, or toast lightly in a dry pan.",
-   "t": "जेरै दं बेरैनो जा, एबा गोरान सरायआव इसे साव.",
-   "back": "Eat it as it is, or roast (burn) a little in a dry saray [pan?]."
+   "t": "जेरै दं बेरैनो जा, एबा गोरान कराइआव इसे साव.",
+   "back": "Eat them just as they are, or roast them a little in a dry kadai."
   },
   "pack.CASH.use1": {
    "src": "Add to payasam, pulao, upma and sweets.",
@@ -493,13 +493,13 @@
   },
   "seg.4fea7db714b7": {
    "src": "Chimmili is a small Telugu sweet of roasted sesame and jaggery, ground coarsely and rolled into balls. It is one of the offerings made on Nagula Chavithi in Karthika masam, along with chalimidi and the milk poured at the snake anthill (putta). Sesame and jaggery sweets like it are made again at Sankranti.",
-   "t": "चिम्मिलि आ तेलुगु न'फोरनि मोनसे फिसा मिथाय. सावनाय सिबिं आरो गुरखौ खरखरै गुन्दै खालामनानै लाडु बानायो. कार्तिक मासआव नागुला चविथिआव होनाय होनायफोरनि गेजेराव बे मोनसे, चालिमिडि आरो जिबौनि बिलाव (पुट्टा) फोनांनाय गाइखेरनि लोगोसे. संक्रान्तिआवबो सिबिं आरो गुरनि बे बादि मिथाय बानायो.",
-   "back": "Chimmili is a small sweet of Telugu homes. Roasted sesame and jaggery are made into a coarse powder and made into laddu. In the month of Karthika, on Nagula Chavithi, among the offerings is this one, together with chalimidi and milk poured into the snake's hole (putta). On Sankranti too this kind of sesame and jaggery sweet is made."
+   "t": "चिम्मिलि आ तेलुगु न'फोरनि मोनसे फिसा मिथाय. सावनाय सिबिं आरो गुरखौ खरखरै गुन्दै खालामनानै लाडु बानायो. कार्तिक मासआव नागुला चविथिआव होनाय होनायफोरनि गेजेराव बे मोनसे, चालिमिडि आरो जिबौनि बिलाव (तेलुगुआव पुट्ट) होनाय गाइखेरनि लोगोसे. संक्रान्तिआवबो सिबिं आरो गुरनि बे बादि मिथाय बानायो.",
+   "back": "Chimmili is a small sweet of Telugu homes. Roasted [?: 'saw' is first of all 'burn'] sesame and jaggery are made into a coarse powder and shaped into laddus. In the month of Kartik it is one of the offerings given on Nagula Chavithi, together with chalimidi and the milk given at the snake's bil [?: hole, or pond] (in Telugu putta). At Sankranti too this kind of sweet is made from sesame and jaggery."
   },
   "seg.6e104d560e56": {
    "src": "Roasted sesame gives it a nutty, toasty taste, and cane jaggery a caramel sweetness. The texture is soft and a little crumbly, and each ball is gone in two bites. This recipe makes about 12.",
-   "t": "सावनाय सिबिंआ बादाम बादि, सावनाय सोवाद होयो, आरो खुसेरनि गुरआ केरामेल बादि गोदैथि होयो. बेयो गुदुर आरो इसे गुन्दै गुन्दै बायो, आरो मोनफ्रोमबो लाडु नै खामिनाव जाजोबो. बे संनाय आदबआव मोटामुटि 12 जायो.",
-   "back": "Roasted sesame gives a nutty, roasted taste, and the sugarcane jaggery gives a caramel-like sweetness. It is soft and breaks a little crumbly, and each laddu is finished in two bites. This recipe makes about 12."
+   "t": "सावनाय सिबिंआ मोजां सावनाय सोवाद होयो, आरो खुसेरनि गुरआ केरामेल बादि गोदैथि होयो. बेयो गुदुर आरो इसे गुन्दै गुन्दै बायो, आरो मोनफ्रोमबो लाडु नै खामिनाव जाजोबो. बे संनाय आदबआव मोटामुटि 12 जायो.",
+   "back": "Roasted (burnt) sesame gives a well-roasted taste, and the cane jaggery is sweet like caramel. It is gudur [?: not known to me; perhaps soft or smooth] and breaks a little into powder, and every laddu is eaten up in two khamin [?: not known to me; bites seem meant]. This recipe makes about 12."
   },
   "seg.3243a5b994ae": {
    "src": "⟦1⟧Prep⟦/1⟧15 min",
@@ -553,8 +553,8 @@
   },
   "seg.ac56800c5ad4": {
    "src": "¾ cup grated cane jaggery ⟦1⟧lightly packed; soft jaggery binds best⟦/1⟧",
-   "t": "¾ कप रुखुनाय खुसेरनि गुर ⟦1⟧गुरै नेनानै; गुदुर गुरआ खोब मोजां फोनांजायो⟦/1⟧",
-   "back": "¾ cup grated sugarcane jaggery ⟦1⟧pressed lightly; soft jaggery binds very well⟦/1⟧"
+   "t": "¾ कप रुखुनाय खुसेरनि गुर ⟦1⟧गुरै नेसेनानै; गुदुर गुरआ खोब मोजां फोनांजायो⟦/1⟧",
+   "back": "¾ cup grated cane jaggery ⟦1⟧softly pressed; soft jaggery sticks together best⟦/1⟧"
   },
   "seg.4c5b602f21f3": {
    "src": "¼ tsp cardamom powder",
@@ -613,13 +613,13 @@
   },
   "seg.cfb9d281b47f": {
    "src": "Heat a heavy kadai or pan on low heat for a minute. Add the sesame; no oil or ghee is needed.",
-   "t": "मोनसे गोरोंथि कराइ एबा सरायखौ गुरै अराव मिनिट मोनसे गुदुं खालाम. सिबिं दोन; थाउ एबा घि नाङा.",
-   "back": "Heat a heavy kadai or pan on low fire for one minute. Add the sesame; oil or ghee is not needed."
+   "t": "मोनसे गिलिर कराइ एबा हाण्डिखौ गुरै अराव मिनिट मोनसे गुदुं खालाम. सिबिं दोन; थाउ एबा घि नाङा.",
+   "back": "Heat a heavy kadai or pot on a soft fire for one minute. Put in the sesame; oil or ghee is not needed."
   },
   "seg.89a51ce5355c": {
    "src": "Dry-roast the sesame on a low flame till it crackles and turns light golden. Stir all the time; the seeds start to pop and smell nutty after 4–6 minutes. Do not let them turn brown.",
-   "t": "सिबिंखौ गुरै अराव फट फट जानो आरो इसे सोनानि गाब जानो सिम थाउ गैयै साव. सारासे लोरसोर; 4–6 मिनिटनि उनाव बिजिफोरा फुटिनो आरो बादामनि मुसुं होनो जागायो. बादामि गाब जानो हो नाङा.",
-   "back": "Roast the sesame on low fire without oil until it crackles and turns a little golden colour. Stir all the time; after 4–6 minutes the seeds begin to pop and give a nutty smell. Do not let it become brown."
+   "t": "सिबिंखौ गुरै अराव फट फट जानो आरो इसे सोनानि गाब जानो सिम थाउ गैयै साव. सारासे लोरसोर; 4–6 मिनिटनि उनाव बिजिफोरा फुटिनो आरो मोजां सावनाय मुसुं होनो जागायो. बादामि गाब जानो दा हो.",
+   "back": "Roast [?: 'saw' is first of all 'burn'] the sesame without oil on a soft fire until it goes 'phat phat' and becomes slightly gold in colour. Sarase [?: not known to me; perhaps always] stir; after 4–6 minutes the seeds begin to pop and to give a good roasted musung [?: not known to me; smell seems meant]. Do not let it become brown."
   },
   "seg.999792547560": {
    "src": "Tip the sesame onto a wide plate straight away so it stops browning. Cool it for about 5 minutes, until it is just warm to the touch.",
@@ -633,13 +633,13 @@
   },
   "seg.175aeced5810": {
    "src": "Add the jaggery and cardamom; pulse till it comes together. This takes 4–6 more short pulses; scrape down the sides once. A pinch pressed between your fingers should hold its shape.",
-   "t": "गुर आरो एलाची दोन; गासै फोनांजानो सिम मिक्सिआव गिदिं. बेनि थाखाय गुबुन 4–6 फिसा गिदिं नांगौ; मोनसे मोन जारनि सेरफोरखौ खुरुन. आसुगुनि गेजेराव इसे नेनानै नायोब्ला बेयो मोनसे महर लानानै थानांगौ.",
-   "back": "Add the jaggery and cardamom; grind in the mixie until everything binds. For this another 4–6 short grinds are needed; scrape the sides of the jar once. When pressed a little between the fingers it should hold a shape."
+   "t": "गुर आरो एलाची दोन; गासै फोनांजानो सिम मिक्सिआव गिदिं. बेनि थाखाय गुबुन 4–6 फिसा गिदिं नांगौ; मोनसे मोन जारनि सेरफोरखौ खुरुन. आसुगुनि गेजेराव इसे नेसेनानै नायोब्ला बेयो मोनसे महर लानानै थानांगौ.",
+   "back": "Put in jaggery and cardamom; turn (run) it in the mixie until it all sticks together. This needs another 4–6 short turns; once, scrape the sides of the jar [?: does not say to switch off the mixie first]. When a little is pressed between the 'asugu' [?: not sure of this word; fingers or nails] it should hold one shape."
   },
   "seg.6f94cb46b9ab": {
    "src": "If the mixture is too dry to hold, add 1–2 tsp more grated jaggery and pulse once or twice again.",
-   "t": "गासै फोनांजानो खाबु गोरान जायोब्ला, गुबुन 1–2 फिसा सामुस रुखुनाय गुर दोननानै मोनसे एबा नै मोन गिदिं.",
-   "back": "If the mixture is too dry to bind, add another 1–2 teaspoons of grated jaggery and grind one or two times."
+   "t": "गासै फोनांजानो खाबु गोरान जायोब्ला, गुबुन 1–2 फिसा सामुस रुखुनाय गुर दोननानै मिक्सिआव फिसा समाव फिन मोनसे एबा नै मोन गुन्दै खालाम.",
+   "back": "If it is all too [?: khabu, not known to me; too seems meant] dry to stick together, put in another 1–2 small spoons of grated jaggery and grind it once or twice more for a short time in the mixie."
   },
   "seg.226f137c9449": {
    "src": "Tip the mixture into a bowl and grease your palms lightly with ghee.",
@@ -648,8 +648,8 @@
   },
   "seg.ff3eb71729c2": {
    "src": "Shape into small balls. Take a heaped tablespoon at a time, press it firmly in your fist, then roll it smooth. Work quickly while the mixture is still warm, as it turns crumbly when it cools.",
-   "t": "फिसा फिसा लाडु बानाय. मोनफ्रोम सोमाव मोनसे बुं गेदेर सामुस ला, आखाय मुथियाव गोरोंयै नेन, बेनि उनाव मिनिखौ गुदुं खालामनानै फिफ्रा. गासैआ गुदुं थानाय समाव गोख्रोंयै खामानि मावनो नांगौ, मानोना गुसुयोब्ला बेयो गुन्दै गुन्दै बायो.",
-   "back": "Make small laddus. Each time take about one tablespoon, press firmly in the fist, then roll it round. Work quickly while the mixture is warm, because when it cools it crumbles."
+   "t": "फिसा फिसा लाडु बानाय. मोनफ्रोम सोमाव मोनसे बुं गेदेर सामुस ला, आखाय मुथियाव गोख्रोंयै सिप, बेनि उनाव आखायनि गेजेराव गुलुम बानायनानै बोलाय. गासैआ इसे गुदुं थानाय समाव गोख्रोंयै खामानि मावनो नांगौ, मानोना गुसुयोब्ला बेयो गुन्दै गुन्दै बायो.",
+   "back": "Make small laddus. Each time take one full big spoon, squeeze it strongly in the fist, after that roll it round between the hands. You need to work quickly while it is all still a little warm, because when it cools it breaks into powder."
   },
   "seg.ee9e027268aa": {
    "src": "Leave the balls on a plate until they cool completely, about 15 minutes, then store them in an airtight jar.",
@@ -663,8 +663,8 @@
   },
   "seg.7fe633314020": {
    "src": "Roast on a low flame and keep stirring; sesame goes from golden to burnt quickly, and burnt sesame tastes bitter.",
-   "t": "गुरै अराव साव आरो लोरसोरनो थाद'; सिबिंआ सोनानि गाबनिफ्राय गोख्रोंयै साथिनो हायो, आरो साथिनाय सिबिंआ गोखा सोवाद होयो.",
-   "back": "Roast on low fire and keep stirring; sesame can burn quickly from golden, and burnt sesame gives a bitter taste."
+   "t": "गुरै अराव साव आरो सारासे लोरसोर; सिबिंआ सोनानि गाबनिफ्राय गोख्रोंयै साथिनो हायो, आरो साथिनाय सिबिंआ गोखा सोवाद होयो.",
+   "back": "Roast on a soft fire and stir sarase [?: not known to me; all the time seems meant]; from gold in colour the sesame can quickly sathi [?: not known to me; burn seems meant], and sesame that has gone sathi [?: not known to me] gets a bitter taste."
   },
   "seg.d50b37351252": {
    "src": "Grind in short pulses only; long runs turn sesame into an oily paste.",
@@ -673,8 +673,8 @@
   },
   "seg.75f5428655c4": {
    "src": "Shape while the mixture is warm. If it turns crumbly, pulse it once more with a teaspoon of grated jaggery.",
-   "t": "गासैआ गुदुं थानाय समावनो लाडु बानाय. गुन्दै गुन्दै बायोब्ला, फिसा सामुस मोनसे रुखुनाय गुरजों गुबुन मोनसे मोन गिदिं.",
-   "back": "Make the laddus while the mixture is warm. If it crumbles, grind once more with another one teaspoon of grated jaggery."
+   "t": "गासैआ इसे गुदुं थानाय समावनो लाडु बानाय. गुन्दै गुन्दै बायोब्ला, फिसा सामुस मोनसे रुखुनाय गुरजों मिक्सिआव फिसा समाव फिन मोनसे मोन गुन्दै खालाम.",
+   "back": "Make the laddus while it is all a little warm. If it breaks into powder, grind it once more for a short time in the mixie with one small spoon of grated jaggery."
   },
   "seg.1d42a24453d2": {
    "src": "Soft jaggery binds best. If yours is hard, grate it finely so it blends in evenly.",
@@ -713,8 +713,8 @@
   },
   "seg.2fa9aaef4425": {
    "src": "On Nagula Chavithi morning, offer chimmili with milk at the snake anthill (putta) or in your puja, then share them as prasadam. They also go well with evening tea.",
-   "t": "नागुला चविथिनि फुंआव, चिम्मिलिखौ गाइखेरजों जिबौनि बिलाव (पुट्टा) एबा नोंनि पुजायाव होनाय हो, बेनि उनाव प्रसाद महरै राननानै हो. बेलासिनि साहाजोंबो बेयो मोजां लागो.",
-   "back": "On the day of Nagula Chavithi, offer the chimmili with milk at the snake's hole (putta) or in your puja, then share it out as prasad. It is also nice with evening tea."
+   "t": "नागुला चविथिनि फुंआव, चिम्मिलिखौ गाइखेरजों जिबौनि बिलाव (तेलुगुआव पुट्ट) एबा नोंनि पुजायाव होनाय हो, बेनि उनाव प्रसाद महरै राननानै हो. बेलासिनि साहाजोंबो बेयो मोजां लागो.",
+   "back": "On the morning of Nagula Chavithi, give the chimmili with milk as an offering at the snake's bil [?: 'bil' can also be read as pond or lake; the hole is clear only through the bracket] (in Telugu putta) or in your puja, after that share it out as prasad. It is also nice with evening tea."
   },
   "seg.9e092dda4f0e": {
    "src": "Storage",
@@ -738,8 +738,8 @@
   },
   "seg.7fed90d1ebe0": {
    "src": "The sesame may be under-ground, or the mixture may have cooled. Pulse it once more with 1–2 tsp extra grated jaggery and shape it while it is still warm.",
-   "t": "सिबिंखौ गोनां बादि गुन्दै खालामा जानो हागौ, एबा गासैआ गुसुबाय जानो हागौ. गुबुन 1–2 फिसा सामुस रुखुनाय गुरजों मोनसे मोन गिदिं आरो गुदुं थानाय समावनो लाडु बानाय.",
-   "back": "The sesame may not have been powdered enough, or the mixture may have cooled. Grind once with another 1–2 teaspoons of grated jaggery and make the laddus while it is warm."
+   "t": "सिबिंखौ गोनां बादि गुन्दै खालामा जानो हागौ, एबा गासैआ गुसुबाय जानो हागौ. गुबुन 1–2 फिसा सामुस रुखुनाय गुरजों मिक्सिआव फिसा समाव फिन मोनसे मोन गुन्दै खालाम आरो इसे गुदुं थानाय समावनो लाडु बानाय.",
+   "back": "It may be that the sesame has not been ground as needed, or that it has all cooled. Grind once more for a short time in the mixie with another 1–2 small spoons of grated jaggery and make the laddus while it is a little warm."
   },
   "seg.694d2b416f39": {
    "src": "Why does my chimmili taste bitter?",
@@ -768,8 +768,8 @@
   },
   "seg.bae4fc214e74": {
    "src": "Nagula Chavithi falls on Friday, 13 November 2026, in Karthika masam, a few days after Deepavali. Chimmili, chalimidi and milk are among the offerings made at the snake anthill (putta) that morning.",
-   "t": "नागुला चविथिआ सुक्रबार, 13 नभेम्बर 2026 आव, कार्तिक मासआव, दीपावलिनि सान खायसे उनाव. बे फुंआव जिबौनि बिलाव (पुट्टा) होनाय होनायफोरनि गेजेराव चिम्मिलि, चालिमिडि आरो गाइखेर थायो.",
-   "back": "Nagula Chavithi is on Friday, 13 November 2026, in the month of Karthika, a few days after Deepavali. On this day, among the offerings at the snake's hole (putta) are chimmili, chalimidi and milk."
+   "t": "नागुला चविथिआ सुक्रबार, 13 नभेम्बर 2026 आव, कार्तिक मासआव, दीपावलिनि सान खायसे उनाव. बे फुंआव जिबौनि बिलाव (तेलुगुआव पुट्ट) होनाय होनायफोरनि गेजेराव चिम्मिलि, चालिमिडि आरो गाइखेर थायो.",
+   "back": "Nagula Chavithi is on Friday, 13 November 2026, in the month of Kartik, some days after Deepavali. On this morning, chimmili, chalimidi and milk are among the offerings given at the snake's bil [?: hole, or pond] (in Telugu putta)."
   },
   "seg.fd075189cdf7": {
    "src": "More recipes",
@@ -923,8 +923,8 @@
   },
   "seg.4b090c2ce3d3": {
    "src": "Filter coffee is how many Telugu homes start the day: a strong decoction dripped through a steel filter, topped up with hot milk and frothed between a tumbler and davara. This version is sweetened with grated palm jaggery (thati bellam) in place of sugar.",
-   "t": "गोबां तेलुगु न'आव सान फिल्टार कफिजों जागायो: स्टिलनि फिल्टारजों थुबुर थुबुर गोग्लैनाय गोहो डिककसन, गुदुं गाइखेर दोननाय, आरो टाम्बलार आरो दवरानि गेजेराव फोनांनानै फेनस' खालामनाय. बे रोखोमआव चिनिनि सोलायाव रुखुनाय तालनि गुर (ताटि बेल्लम)जों गोदै खालामो.",
-   "back": "Many Telugu homes begin the morning with filter coffee: strong decoction dripped slowly through a steel filter, hot milk added, and made frothy by pouring between a tumbler and a davara. In this version it is sweetened with grated palm jaggery (tati bellam) instead of sugar."
+   "t": "गोबां तेलुगु न'आव सान फिल्टार कफिजों जागायो: स्टिलनि फिल्टारजों थुबुर थुबुर गोग्लैनाय गोहो डिककसन, गुदुं गाइखेर दोननाय, आरो टाम्बलार आरो दवरानि गेजेराव फेनस' खालामनाय. बे रोखोमआव चिनिनि सोलायाव रुखुनाय तालनि गुर (ताटि बेल्लम)जों गोदै खालामो.",
+   "back": "In many Telugu homes the day begins with filter coffee: strong decoction that has dripped drop by drop through a steel filter, hot milk put in, and foam made between the tumbler and the davara. In this kind it is sweetened with grated palm jaggery (Thati Bellam) instead of sugar."
   },
   "seg.cff6d2079da1": {
    "src": "Palm jaggery gives the cup a deep, slightly smoky caramel sweetness that sits well with the bitterness of the decoction. Once the decoction is ready it takes about 5 minutes, and it suits a slow morning as much as an evening break.",
@@ -953,8 +953,8 @@
   },
   "seg.9ad0a1e24d76": {
    "src": "Boil the milk, add it to the decoction, then stir in grated palm jaggery off the heat. Froth it between tumbler and davara.",
-   "t": "गाइखेरखौ फुदुं, डिककसनआव दोन, बेनि उनाव अरनिफ्राय बेखार लानानै रुखुनाय तालनि गुर दोननानै लोरसोर. टाम्बलार आरो दवरानि गेजेराव फोनांनानै फेनस' खालाम.",
-   "back": "Boil the milk, add it to the decoction, then taking it off the fire add grated palm jaggery and stir. Make it frothy by pouring between the tumbler and the davara."
+   "t": "गाइखेरखौ फुदुं, डिककसनआव दोन, बेनि उनाव अर गैयै रुखुनाय तालनि गुर दोननानै लोरसोर. टाम्बलार आरो दवरानि गेजेराव फेनस' खालाम.",
+   "back": "Boil the milk, put it into the decoction, after that, without fire, stir in the grated palm jaggery. Make foam between the tumbler and the davara."
   },
   "seg.c726c3e9bee8": {
    "src": "Ingredients ⟦1⟧makes 1 tumbler⟦/1⟧",
@@ -1013,8 +1013,8 @@
   },
   "seg.95d91fecafcb": {
    "src": "Make the decoction: put 2 tbsp filter coffee powder in the top chamber of a South Indian coffee filter, set the perforated press on it and pour in ½ cup water just off the boil. Cover and leave it to drip for 10–15 minutes.",
-   "t": "डिककसन बानाय: दक्खिन भारतनि कफि फिल्टारनि सायनि बाखुआव 2 गेदेर सामुस फिल्टार कफि गुन्दै दोन, बेनि सायाव खोर थानाय प्रेसखौ दोन आरो दासिम फुदुंनाय ½ कप दै फोनां. खुबुमनानै 10–15 मिनिट थुबुर थुबुर गोग्लैनो हो.",
-   "back": "Make the decoction: put 2 tablespoons filter coffee powder in the upper chamber of a South Indian coffee filter, put the press that has holes on top of it and pour ½ cup just-boiled water. Cover and let it drip slowly 10–15 minutes."
+   "t": "डिककसन बानाय: दक्खिन भारतनि कफि फिल्टारनि सायनि बाखुआव 2 गेदेर सामुस फिल्टार कफि गुन्दै दोन, बेनि सायाव खोर थानाय प्रेसखौ दोन आरो दासिम फुदुंनाय ½ कप दै दोन. खुबुमनानै 10–15 मिनिट थुबुर थुबुर गोग्लैनो हो.",
+   "back": "Make decoction: put 2 big spoons of filter coffee powder in the upper chamber of a south Indian coffee filter, put the press with holes on top of it and put in ½ cup water that has just boiled. Cover and let it drip for 10–15 minutes."
   },
   "seg.9024c8716b54": {
    "src": "While it drips, grate the palm jaggery finely so it dissolves in seconds.",
@@ -1023,18 +1023,18 @@
   },
   "seg.24689e3dd311": {
    "src": "Pour the milk into a small saucepan and set it on medium heat.",
-   "t": "गाइखेरखौ मोनसे फिसा सस्पेनआव फोनां आरो गेजेर अराव दोन.",
-   "back": "Pour the milk into a small saucepan and put it on medium fire."
+   "t": "गाइखेरखौ मोनसे फिसा सस्पेनआव दोन आरो गेजेर अराव दोन.",
+   "back": "Put the milk in a small saucepan and put it on a medium fire."
   },
   "seg.4d8e3042dc81": {
    "src": "Bring the milk to a boil. As soon as it froths up the sides of the pan, switch off the heat.",
-   "t": "गाइखेरखौ फुदुं. सरायनि सेरफोराव फेनस' गोजौ उदोंनो जागायनाय समावनो अरखौ थाद'.",
-   "back": "Boil the milk. At the moment froth begins to rise at the edges of the pan, stop (turn off) the fire."
+   "t": "गाइखेरखौ फुदुं. हाण्डिनि सेरफोराव फेनस' गोजौ उदोंनो जागायनाय समावनो अरखौ बन्द खालाम.",
+   "back": "Boil the milk. At the very time when foam begins to rise at the sides of the pot, turn off the fire."
   },
   "seg.a124a0d34983": {
    "src": "Pour the decoction into a tumbler and add the hot milk. Use 2 tbsp decoction for a mild cup and 3 tbsp for a strong one.",
-   "t": "डिककसनखौ मोनसे टाम्बलारआव फोनां आरो गुदुं गाइखेर दोन. गुरै कपनि थाखाय 2 गेदेर सामुस डिककसन आरो गोहो कपनि थाखाय 3 गेदेर सामुस बाहाय.",
-   "back": "Pour the decoction into a tumbler and add the hot milk. For a light cup use 2 tablespoons of decoction and for a strong cup 3 tablespoons."
+   "t": "डिककसनखौ मोनसे टाम्बलारआव दोन आरो गुदुं गाइखेर दोन. गुरै कपनि थाखाय 2 गेदेर सामुस डिककसन आरो गोहो कपनि थाखाय 3 गेदेर सामुस बाहाय.",
+   "back": "Put the decoction in a tumbler and put in hot milk. Use 2 big spoons of decoction for a soft (mild) cup and 3 big spoons for a strong cup."
   },
   "seg.85570720618b": {
    "src": "Let it stand for about a minute, so the milk is just off the boil.",
@@ -1043,8 +1043,8 @@
   },
   "seg.eacea0d7cf43": {
    "src": "Stir in the palm jaggery off the heat. Keep stirring for 20–30 seconds, until no grains are left at the bottom of the tumbler.",
-   "t": "अरनिफ्राय बेखार लानानै तालनि गुर दोननानै लोरसोर. 20–30 सेकेन्ड लोरसोरनो थाद', टाम्बलारनि गाहायाव मोनसेबो दानाय थायाखै सिम.",
-   "back": "Off the fire, add the palm jaggery and stir. Keep stirring 20–30 seconds, until not even one grain remains at the bottom of the tumbler."
+   "t": "अरनिफ्राय बेखार लानानै तालनि गुर दोननानै लोरसोर. 20–30 सेकेन्ड सारासे लोरसोर, टाम्बलारनि गाहायाव मोनसेबो दानाय थायाखै सिम.",
+   "back": "Take it off the fire, put in the palm jaggery and stir. Stir 20–30 seconds sarase [?: not known to me; all the time seems meant], until not a single grain is left at the bottom of the tumbler."
   },
   "seg.08b600da2ef8": {
    "src": "Taste, and add a little more jaggery if you like it sweeter.",
@@ -1088,8 +1088,8 @@
   },
   "seg.0ada954bebfe": {
    "src": "Palm jaggery tea: make your usual milk tea, switch off the heat, wait a minute, then stir in the palm jaggery the same way.",
-   "t": "तालनि गुरनि साहा: नोंनि सरासनस्राय गाइखेर साहा बानाय, अरखौ थाद', मिनिट मोनसे नेथ', बेनि उनाव तालनि गुरखौ समान आदबै लोरसोर.",
-   "back": "Palm jaggery tea: make your usual milk tea, stop the fire, wait one minute, then stir in the palm jaggery in the same way."
+   "t": "तालनि गुरनि साहा: नोंनि सरासनस्राय गाइखेर साहा बानाय, अरखौ बन्द खालाम, मिनिट मोनसे नेथ', बेनि उनाव तालनि गुरखौ समान आदबै लोरसोर.",
+   "back": "Palm jaggery tea: make your usual milk tea, turn off the fire, wait one minute, after that stir in the palm jaggery in the same way."
   },
   "seg.6512d133d4c0": {
    "src": "No coffee filter: dissolve 1 tsp instant coffee in 2 tbsp hot water and use it in place of the decoction.",
@@ -1268,8 +1268,8 @@
   },
   "seg.ee0c3b96837f": {
    "src": "¾ cup grated cane jaggery ⟦1⟧lightly packed; up to 2 tbsp more if you like it sweeter⟦/1⟧",
-   "t": "¾ कप रुखुनाय खुसेरनि गुर ⟦1⟧गुरै नेनानै; गोबां गोदै मोनो लुबैयोब्ला गुबुन 2 गेदेर सामुस सिम⟦/1⟧",
-   "back": "¾ cup grated sugarcane jaggery ⟦1⟧pressed lightly; if you want it sweeter, up to another 2 tablespoons⟦/1⟧"
+   "t": "¾ कप रुखुनाय खुसेरनि गुर ⟦1⟧गुरै नेसेनानै; गोबां गोदै मोनो लुबैयोब्ला गुबुन 2 गेदेर सामुस सिम⟦/1⟧",
+   "back": "¾ cup grated cane jaggery ⟦1⟧softly pressed; up to another 2 big spoons if you want it to feel very sweet⟦/1⟧"
   },
   "seg.77b811a6e0f1": {
    "src": "To finish",
@@ -1303,8 +1303,8 @@
   },
   "seg.d5b0fc46818a": {
    "src": "Pour the milk into a heavy-bottomed pan and bring it to a boil on medium heat, about 8–10 minutes. Stir now and then so it does not catch at the bottom.",
-   "t": "गाइखेरखौ गाहाय गोरोंथि मोनसे सरायाव फोनां आरो गेजेर अराव फुदुं, मोटामुटि 8–10 मिनिट. गाहायाव गोजोम जायाखै थाखाय समाव समाव लोरसोर.",
-   "back": "Pour the milk into a pan with a heavy bottom and boil on medium fire, about 8–10 minutes. Stir from time to time so the bottom does not stick."
+   "t": "गाइखेरखौ गाहाय गिलिर मोनसे हाण्डिआव दोन आरो गेजेर अराव फुदुं, मोटामुटि 8–10 मिनिट. गाहायाव गोजोम जायाखै थाखाय समाव समाव लोरसोर.",
+   "back": "Put the milk in a pot that is heavy at the bottom and heat it on a medium fire, about 8–10 minutes. Stir from time to time so that it does not become gwjwm [?: not known to me; scorched seems meant] at the bottom."
   },
   "seg.b8f9c8c6758b": {
    "src": "Add the drained rice to the boiling milk and turn the heat to low.",
@@ -1313,23 +1313,23 @@
   },
   "seg.9ae9baab76d7": {
    "src": "Cook the washed rice in the milk on a low flame till soft and creamy, about 30 minutes. Stir often, scraping the bottom and sides of the pan each time.",
-   "t": "सुनाय मायरंखौ गाइखेराव गुरै अराव गुदुर आरो क्रिम बादि जानो सिम सं, मोटामुटि 30 मिनिट. गोबां मोन लोरसोर, मोनफ्रोम मोन सरायनि गाहाय आरो सेरफोरखौ खुरुन.",
-   "back": "Cook the washed rice in the milk on low fire until soft and cream-like, about 30 minutes. Stir many times, each time scraping the pan's bottom and sides."
+   "t": "सुनाय मायरंखौ गाइखेराव गुरै अराव गुदुर आरो क्रिम बादि जानो सिम सं, मोटामुटि 30 मिनिट. गोबां मोन लोरसोर, मोनफ्रोम मोन हाण्डिनि गाहाय आरो सेरफोरखौ खुरुन.",
+   "back": "Cook the washed rice in milk on a soft fire until gudur [?: not known to me for certain; soft seems meant] and like cream, about 30 minutes. Stir many times, each time scraping the bottom and sides of the pot."
   },
   "seg.ec1509a08b4c": {
    "src": "Check the rice: a grain should mash easily between your fingers, and the milk should have thickened slightly. For a creamier paramannam, lightly mash a few grains against the side of the pan.",
-   "t": "मायरंखौ नाय: मोनसे बिजिआ आसुगुनि गेजेराव गोरलैयै नानो हानांगौ, आरो गाइखेरआ इसे गाढा जानांगौ. गोबां क्रिम बादि परमान्नमनि थाखाय, सरायनि सेराव बिजि खायसेखौ गुरै नानानै हो.",
-   "back": "Check the rice: one grain should press easily between the fingers, and the milk should be a little thick. For a very creamy paramannam, gently press a few grains against the side of the pan."
+   "t": "मायरंखौ नाय: मोनसे बिजिआ आसुगुनि गेजेराव गोरलैयै नानो हानांगौ, आरो गाइखेरआ इसे गाढा जानांगौ. गोबां क्रिम बादि परमान्नमनि थाखाय, हाण्डिनि सेराव बिजि खायसेखौ सामुसजों गुरैयै निसि.",
+   "back": "Look at the rice: one grain should mash easily between the 'asugu' [?: not sure of this word; fingers or nails], and the milk should have become a little thick. For a paramannam more like cream, softly press a few grains with a spoon at the side of the pot."
   },
   "seg.d8ba0a82f4ec": {
    "src": "Switch off and let it rest 5 minutes. This brings the milk below the boil, so the jaggery will not split it.",
-   "t": "अरखौ थाद' आरो 5 मिनिट जिरायनो हो. बेनि गेजेरजों गाइखेरआ फुदुंनायनिफ्राय खमायो, अब्ला गुरआ बेखौ बायनो हाया.",
-   "back": "Stop the fire and let it rest 5 minutes. In that time the milk cools from boiling, so the jaggery cannot break it."
+   "t": "अरखौ बन्द खालाम आरो 5 मिनिट जिरायनो हो. बेनि गेजेरजों गाइखेरआ फुदुंनायनिफ्राय खमायो, अब्ला गुरआ बेखौ बायनो हाया.",
+   "back": "Turn off the fire and let it rest for 5 minutes. In that time the milk comes down from boiling, so the jaggery cannot break (split) it."
   },
   "seg.ca16c98d9b18": {
    "src": "Stir in the jaggery till it melts, about 1–2 minutes, keeping the pan off the heat.",
-   "t": "सरायखौ अरनिफ्राय बेखार लानानै गुरआ गलायनो सिम लोरसोर, मोटामुटि 1–2 मिनिट.",
-   "back": "Taking the pan off the fire, stir until the jaggery melts, about 1–2 minutes."
+   "t": "हाण्डिखौ अरनिफ्राय बेखार लानानै गुरआ गलायनो सिम लोरसोर, मोटामुटि 1–2 मिनिट.",
+   "back": "Take the pot off the fire and stir until the jaggery melts, about 1–2 minutes."
   },
   "seg.74412a8cc141": {
    "src": "Taste, and stir in a little more grated jaggery if you want it sweeter.",
@@ -1338,13 +1338,13 @@
   },
   "seg.92b56df40ea6": {
    "src": "Heat the ghee in a small pan on medium-low heat.",
-   "t": "मोनसे फिसा सरायाव घिखौ गेजेर-गुरै अराव गुदुं खालाम.",
-   "back": "Heat the ghee in a small pan on medium-low fire."
+   "t": "मोनसे फिसा कराइआव घिखौ गेजेर-गुरै अराव गुदुं खालाम.",
+   "back": "Heat the ghee in a small kadai on a medium-soft fire."
   },
   "seg.1bb1f411e4d0": {
    "src": "Fry the cashews in ghee; add with the cardamom. Stir the cashews until golden, about 1 minute, adding the raisins for the last few seconds until they puff up. Pour the nuts and ghee into the paramannam, sprinkle in the cardamom powder and stir.",
-   "t": "खाजुखौ घियाव साव; एलाचीजों लोगोसे दोन. खाजुखौ सोनानि गाब जानो सिम लोरसोर, मोटामुटि 1 मिनिट, आरो जोबनायनि सेकेन्ड खायसेआव किसमिस दोन, बेफोरा गोब्लाब जानो सिम. खाजु आरो घिखौ परमान्नमआव फोनां, एलाची गुन्दै सिथ आरो लोरसोर.",
-   "back": "Roast the cashews in ghee; add together with the cardamom. Stir the cashews until golden colour, about 1 minute, and in the last few seconds add raisins, until they puff up. Pour the cashews and ghee into the paramannam, sprinkle cardamom powder and stir."
+   "t": "खाजुखौ घियाव साव; एलाचीजों लोगोसे दोन. खाजुखौ सोनानि गाब जानो सिम लोरसोर, मोटामुटि 1 मिनिट, आरो जोबनायनि सेकेन्ड खायसेआव किसमिस दोन, बेफोरा गोब्लाब जानो सिम. खाजु आरो घिखौ परमान्नमआव दोन, एलाची गुन्दै सिथ आरो लोरसोर.",
+   "back": "Fry the cashews in ghee; put them in together with the cardamom. Stir the cashews until gold in colour, about 1 minute, and in the last few seconds put in raisins, until they swell. Put the cashews and ghee into the paramannam, sith [?: not known to me; sprinkle seems meant] cardamom powder and stir."
   },
   "seg.e10b7192c157": {
    "src": "Serve warm. Paramannam thickens as it stands; loosen it with a few spoons of warm milk, off the heat, if needed.",
@@ -1358,8 +1358,8 @@
   },
   "seg.d4a9c2ee09bf": {
    "src": "Use a heavy-bottomed pan and scrape the bottom each time you stir; milk catches easily during the long simmer.",
-   "t": "गाहाय गोरोंथि सराय बाहाय आरो लोरसोरनाय मोनफ्रोम मोन गाहायखौ खुरुन; गोलाव समाव लासै संनाय समाव गाइखेरआ गोरलैयै गोजोम जायो.",
-   "back": "Use a heavy-bottomed pan and scrape the bottom every time you stir; when cooking slowly for a long time the milk easily sticks."
+   "t": "गाहाय गिलिर हाण्डि बाहाय आरो लोरसोरनाय मोनफ्रोम मोन गाहायखौ खुरुन; गोलाव समाव लासै संनाय समाव गाइखेरआ गोरलैयै गोजोम जायो.",
+   "back": "Use a pot that is heavy at the bottom and scrape the bottom every time you stir; when cooked slowly for a long time the milk easily becomes gwjwm [?: not known to me; scorched seems meant]."
   },
   "seg.a01441abc0b6": {
    "src": "Cook the rice until fully soft before the jaggery goes in; the grains do not soften further once it is sweetened.",
@@ -1403,8 +1403,8 @@
   },
   "seg.283626ae50fc": {
    "src": "Jaggery stirred into milk that is still on the heat or boiling can make it split. Switch off, let the paramannam rest for about 5 minutes, then stir in the grated jaggery.",
-   "t": "दासिम अराव थानाय एबा फुदुंनो थानाय गाइखेराव गुर दोननानै लोरसोरोब्ला बेयो बायनो हायो. अरखौ थाद', परमान्नमखौ मोटामुटि 5 मिनिट जिरायनो हो, बेनि उनाव रुखुनाय गुर दोननानै लोरसोर.",
-   "back": "If jaggery is added and stirred into milk that is still on the fire or still boiling, it can break. Stop the fire, let the paramannam rest about 5 minutes, then add grated jaggery and stir."
+   "t": "दासिम अराव थानाय एबा फुदुंनो थानाय गाइखेराव गुर दोननानै लोरसोरोब्ला बेयो बायनो हायो. अरखौ बन्द खालाम, परमान्नमखौ मोटामुटि 5 मिनिट जिरायनो हो, बेनि उनाव रुखुनाय गुर दोननानै लोरसोर.",
+   "back": "If jaggery is stirred into milk that is still on the fire or still boiling, it can break (split). Turn off the fire, let the paramannam rest for about 5 minutes, after that stir in the grated jaggery."
   },
   "seg.7df6976d1e83": {
    "src": "Yes. Use the same amount of grated palm jaggery (thati bellam). The paramannam turns darker and tastes deeper and slightly smoky.",
@@ -1493,8 +1493,8 @@
   },
   "seg.7d5fe2bc79e0": {
    "src": "The turmeric turns the milk golden and gives it an earthy, slightly bitter edge, the pepper adds a little heat, and the jaggery rounds it off with a caramel sweetness. This recipe makes one cup in about 5 minutes.",
-   "t": "हालदैआ गाइखेरखौ सोनानि गाब होयो आरो हानि बादि, इसे गोखा सोवाद होयो, जालुकआ इसे झाल सोवाद होयो, आरो गुरआ केरामेल बादि गोदैथिजों बेखौ जोबनो खालामो. बे संनाय आदबजों मोटामुटि 5 मिनिटआव कप मोनसे जायो.",
-   "back": "Turmeric gives the milk a golden colour and an earth-like, slightly bitter taste, the pepper gives a slightly hot (spicy) taste, and the jaggery finishes it with a caramel-like sweetness. With this recipe one cup is made in about 5 minutes."
+   "t": "हालदैआ गाइखेरखौ सोनानि गाब होयो आरो गावनि इसे गोखा सोवाद होयो, जालुकआ इसे झाल सोवाद होयो, आरो गुरआ केरामेल बादि गोदैथि होयो. बे संनाय आदबजों मोटामुटि 5 मिनिटआव कप मोनसे जायो.",
+   "back": "Turmeric gives the milk a gold colour and gives its own slightly bitter taste, black pepper gives a slightly hot taste, and jaggery gives sweetness like caramel. This recipe makes one cup in about 5 minutes."
   },
   "seg.8d84c28f29ee": {
    "src": "⟦1⟧Prep⟦/1⟧1 min",
@@ -1518,8 +1518,8 @@
   },
   "seg.8e4df121a859": {
    "src": "Simmer milk with turmeric and a pinch of pepper, switch off, then stir in a spoon of jaggery.",
-   "t": "गाइखेरखौ हालदै आरो इसे जालुकजों लासै लासै सं, अरखौ थाद', बेनि उनाव सामुस मोनसे गुर दोननानै लोरसोर.",
-   "back": "Cook the milk slowly with turmeric and a little pepper, stop the fire, then add a spoon of jaggery and stir."
+   "t": "गाइखेरखौ हालदै आरो इसे जालुकजों लासै लासै सं, अरखौ बन्द खालाम, बेनि उनाव सामुस मोनसे गुर दोननानै लोरसोर.",
+   "back": "Cook the milk slowly with turmeric and a little black pepper, turn off the fire, after that stir in one spoon of jaggery."
   },
   "seg.616c584b1f2d": {
    "src": "Ingredients ⟦1⟧makes 1 cup⟦/1⟧",
@@ -1578,8 +1578,8 @@
   },
   "seg.b0b3cf3b3c0d": {
    "src": "Pour the milk into a small steel saucepan.",
-   "t": "गाइखेरखौ मोनसे फिसा स्टिलनि सस्पेनआव फोनां.",
-   "back": "Pour the milk into a small steel saucepan."
+   "t": "गाइखेरखौ मोनसे फिसा स्टिलनि सस्पेनआव दोन.",
+   "back": "Put the milk in a small steel saucepan."
   },
   "seg.94d57531a741": {
    "src": "Add the turmeric and pepper (and the cardamom, if using) and stir until no specks of turmeric float on top. They mix in more evenly before the milk is heated.",
@@ -1588,13 +1588,13 @@
   },
   "seg.9da3932c6508": {
    "src": "Set the pan on medium-low heat. Warm the milk with the turmeric and pepper; simmer 2 minutes. Once small bubbles appear around the edge, turn the heat to low and let it bubble gently.",
-   "t": "सरायखौ गेजेर-गुरै अराव दोन. गाइखेरखौ हालदै आरो जालुकजों गुदुं खालाम; 2 मिनिट लासै लासै सं. सेरफोराव फिसा फिसा बुरबुरि नुजायोब्ला, अरखौ गुरै खालाम आरो लासै लासै बुरबुर जानो हो.",
-   "back": "Put the pan on medium-low fire. Heat the milk with the turmeric and pepper; cook slowly 2 minutes. When small bubbles appear at the edges, make the fire low and let it bubble slowly."
+   "t": "हाण्डिखौ गेजेर-गुरै अराव दोन. गाइखेरखौ हालदै आरो जालुकजों गुदुं खालाम; 2 मिनिट लासै लासै सं. सेरफोराव फिसा फिसा बुरबुरि नुजायोब्ला, अरखौ गुरै खालाम आरो लासै लासै बुरबुर जानो हो.",
+   "back": "Put the pot on a medium-soft fire. Heat the milk with turmeric and black pepper; cook slowly for 2 minutes. When small bubbles are seen at the sides, make the fire soft and let it bubble slowly."
   },
   "seg.c66cb9336ef5": {
    "src": "Stir now and then and keep an eye on the pan, as milk rises fast once it boils. If it starts to climb, lift the pan off the heat for a few seconds.",
-   "t": "समाव समाव लोरसोर आरो सरायखौ नायनो थाद', मानोना फुदुंयोब्ला गाइखेरआ गोख्रोंयै गोजौ उदोंयो. उदोंनो जागायोब्ला, सेकेन्ड खायसेनि थाखाय सरायखौ अरनिफ्राय बेखार ला.",
-   "back": "Stir from time to time and keep watching the pan, because when it boils the milk quickly rises up. If it begins rising, take the pan off the fire for a few seconds."
+   "t": "समाव समाव लोरसोर आरो हाण्डिखौ सारासे नाय, मानोना फुदुंयोब्ला गाइखेरआ गोख्रोंयै गोजौ उदोंयो. उदोंनो जागायोब्ला, सेकेन्ड खायसेनि थाखाय हाण्डिखौ अरनिफ्राय बेखार ला.",
+   "back": "Stir from time to time and watch the pot sarase [?: not known to me; all the time seems meant], because when it boils the milk quickly rises high. When it begins to rise, take the pot off the fire for a few seconds."
   },
   "seg.b567bc0c93c9": {
    "src": "It is ready when the milk is an even golden yellow and the raw smell of turmeric has gone.",
@@ -1603,13 +1603,13 @@
   },
   "seg.6e16c50d7c2a": {
    "src": "Switch off and wait a minute. The milk drops just below the boil, so the jaggery will not split it.",
-   "t": "अरखौ थाद' आरो मिनिट मोनसे नेथ'. गाइखेरआ फुदुंनायनिफ्राय इसे खमायो, अब्ला गुरआ बेखौ बायनो हाया.",
-   "back": "Stop the fire and wait one minute. The milk cools a little from boiling, so the jaggery cannot break it."
+   "t": "अरखौ बन्द खालाम आरो मिनिट मोनसे नेथ'. गाइखेरआ फुदुंनायनिफ्राय इसे खमायो, अब्ला गुरआ बेखौ बायनो हाया.",
+   "back": "Turn off the fire and wait one minute. The milk comes down a little from boiling, so the jaggery cannot break (split) it."
   },
   "seg.aa0d1bcf6802": {
    "src": "For a smooth cup, pour the milk through a fine sieve into a tumbler or mug.",
-   "t": "गुदुर कपनि थाखाय, गाइखेरखौ मिहि छाकनिजों मोनसे टाम्बलार एबा मगआव फोनां.",
-   "back": "For a smooth (soft) cup, pour the milk through a fine strainer into a tumbler or mug."
+   "t": "गुदुर कपनि थाखाय, गाइखेरखौ मिहि छाकनिजों मोनसे टाम्बलार एबा मगआव छाक.",
+   "back": "For a gudur [?: not known to me for certain; smooth seems meant] cup, strain the milk through a fine strainer into a tumbler or mug."
   },
   "seg.862cac523844": {
    "src": "Stir in the jaggery and serve warm. Stir for 20–30 seconds, until it dissolves, and taste for sweetness.",
@@ -1623,13 +1623,13 @@
   },
   "seg.018366193ef3": {
    "src": "Add the jaggery only after switching off; jaggery stirred into boiling milk can split it.",
-   "t": "अरखौ थादनायनि उनावसो गुर दोन; फुदुंनो थानाय गाइखेराव गुर दोननानै लोरसोरोब्ला बेयो बायनो हायो.",
-   "back": "Add the jaggery only after stopping the fire; if jaggery is added and stirred into boiling milk it can break."
+   "t": "अरखौ बन्द खालामनायनि उनावसो गुर दोन; फुदुंनो थानाय गाइखेराव गुर दोननानै लोरसोरोब्ला बेयो बायनो हायो.",
+   "back": "Put in the jaggery only after turning off the fire; if jaggery is stirred into boiling milk it can break (split)."
   },
   "seg.0e783ba83473": {
    "src": "Use a steel pan and spoon; turmeric stains plastic and wood.",
-   "t": "स्टिलनि सराय आरो सामुस बाहाय; हालदैआ प्लास्टिक आरो बोनखौ गाब होयो.",
-   "back": "Use a steel pan and spoon; turmeric colours (stains) plastic and wood(?) ('bon')."
+   "t": "स्टिलनि हाण्डि आरो सामुस बाहाय; हालदैआ प्लास्टिक आरो बोनखौ गाब होयो.",
+   "back": "Use a steel pot and spoon; turmeric colours plastic and wood."
   },
   "seg.dc2a0c79ccd5": {
    "src": "Making more? Use the same amounts for each cup of milk.",
@@ -1668,8 +1668,8 @@
   },
   "seg.d5f9c6fb2e27": {
    "src": "Jaggery stirred into milk that is still boiling can make it split. Switch off the heat, wait about a minute, then stir in the grated jaggery.",
-   "t": "दासिम फुदुंनो थानाय गाइखेराव गुर दोननानै लोरसोरोब्ला बेयो बायनो हायो. अरखौ थाद', मोटामुटि मिनिट मोनसे नेथ', बेनि उनाव रुखुनाय गुर दोननानै लोरसोर.",
-   "back": "If jaggery is added and stirred into milk that is still just boiling, it can break. Stop the fire, wait about one minute, then add grated jaggery and stir."
+   "t": "दासिम फुदुंनो थानाय गाइखेराव गुर दोननानै लोरसोरोब्ला बेयो बायनो हायो. अरखौ बन्द खालाम, मोटामुटि मिनिट मोनसे नेथ', बेनि उनाव रुखुनाय गुर दोननानै लोरसोर.",
+   "back": "If jaggery is stirred into milk that is still boiling it can break (split). Turn off the fire, wait about one minute, after that stir in the grated jaggery."
   },
   "seg.df4dbdd3102b": {
    "src": "How much turmeric should I use for one cup of milk?",
@@ -1678,8 +1678,8 @@
   },
   "seg.3ec50124bdd7": {
    "src": "¼ tsp turmeric powder for 1 cup (about 240 ml) of milk. More than that makes the taste sharp and earthy.",
-   "t": "1 कप (मोटामुटि 240 ml) गाइखेरनि थाखाय ¼ फिसा सामुस हालदै गुन्दै. बेनिख्रुइ बांसिन दोनोब्ला सोवादआ गोखा आरो हानि बादि जायो.",
-   "back": "¼ teaspoon turmeric powder for 1 cup (about 240 ml) milk. If more than that is added the taste becomes bitter and earth-like."
+   "t": "1 कप (मोटामुटि 240 ml) गाइखेरनि थाखाय ¼ फिसा सामुस हालदै गुन्दै. बेनिख्रुइ बांसिन दोनोब्ला सोवादआ गोखा जायो आरो हालदैनि मुसुंआ गोहो जायो.",
+   "back": "For 1 cup (about 240 ml) milk ¼ small spoon turmeric powder. If more than this is put in, the taste becomes bitter and the musung [?: not known to me; smell seems meant] of turmeric becomes strong."
   },
   "seg.3dc4d1edd4f9": {
    "src": "Can I skip the black pepper?",
@@ -1908,8 +1908,8 @@
   },
   "seg.db3bddd4a4fc": {
    "src": "Cane jaggery is made wherever sugarcane grows: the juice is pressed out of the cane and boiled down in open pans. In Andhra Pradesh, Anakapalli has the second largest jaggery market in India.",
-   "t": "बबेयाव खुसेर गायो, बेयावनो खुसेरनि गुर बानायो: खुसेरनिफ्राय रस सिबनानै गुवार सरायाव फुदुंनानै गाढा खालामो. आन्ध्र प्रदेशआव, अनकापल्लियाव भारतनि नैथि गेदेर गुरनि हाट दं.",
-   "back": "Where sugarcane grows, there sugarcane jaggery is made: juice is squeezed from sugarcane and boiled in wide pans to thicken. In Andhra Pradesh, at Anakapalli, is India's second biggest jaggery market."
+   "t": "बबेयाव खुसेर गायो, बेयावनो खुसेरनि गुर बानायो: खुसेरनिफ्राय रस सिबनानै गुवार कराइआव फुदुंनानै गाढा खालामो. आन्ध्र प्रदेशआव, अनकापल्लियाव भारतनि नैथि गेदेर गुरनि हाट दं.",
+   "back": "Where sugarcane grows, right there cane jaggery is made: the juice is pressed from the cane, boiled in a wide kadai and made thick. In Andhra Pradesh, Anakapalli has India's second biggest jaggery market."
   },
   "seg.31988f9e86fc": {
    "src": "Palm jaggery is made from the sap of the palmyra palm, thati chettu in Telugu. The sap is called neera, or thati neera, and it is boiled down until it sets.",
@@ -2193,8 +2193,8 @@
   },
   "seg.653731f2ed6f": {
    "src": "Sprinkle one level teaspoon of turmeric powder on top. Do not stir.",
-   "t": "सायाव समान खालामनाय मोनसे फिसा सामुस हालदै गुन्दै सिथ. लोरसोरनो नाङा.",
-   "back": "Sprinkle on top one levelled small spoon of turmeric powder. No need to stir."
+   "t": "सायाव समान खालामनाय मोनसे फिसा सामुस हालदै गुन्दै सिथ. दा लोरसोर.",
+   "back": "On top, sith [?: not known to me; sprinkle seems meant] one level small spoon of turmeric powder. Do not stir."
   },
   "seg.ea5b43cf8436": {
    "src": "Watch the first minute as the powder sinks. Look for coloured trails running down from it.",
@@ -2223,8 +2223,8 @@
   },
   "seg.ce06c8148072": {
    "src": "Possible added colour. Stop using that batch and get it tested.",
-   "t": "गाब दाजाबनाय जानो हागौ. बे बेचखौ बाहायनाय थाद' आरो बेखौ आनजाद खालाम.",
-   "back": "Colour may have been added. Stop using this batch and get it tested."
+   "t": "गाब दाजाबनाय जानो हागौ. बे बेचखौ बांसिन दा बाहाय आरो जानाय मुवा आनजाद खालामग्रा लेबआव बेनि नमुना फाथाय.",
+   "back": "Colour may have been added. Do not use this batch any more and send a sample of it to a lab that tests foods."
   },
   "seg.53d9c5db264d": {
    "src": "⟦1⟧Why it works.⟦/1⟧ Turmeric's own yellow, curcumin, hardly dissolves in water, so the powder sinks and only tints the water. Dyes such as metanil yellow dissolve easily and colour the water fast.",
@@ -2248,8 +2248,8 @@
   },
   "seg.3d4e366bb488": {
    "src": "Snap a finger of dried turmeric in half. Turmeric is yellow-orange right through, so the inside should look much like the outside. A bright yellow skin over a pale or dull core can mean colour was added to the surface. Ask the seller about it, or get it tested.",
-   "t": "गोरान हालदै आबुं मोनसेखौ खावलि बाय. हालदैआ सिङाव-बाहिरा गोमो-कमला गाबनि, बेनिखायनो सिङाव बाहागोआ बाहिरनि बादिनो नुजानांगौ. गाब गैयि एबा गुरै गोमो सिङाव बाहागोनि सायाव सोरांथि गोमो बिगुर थायोब्ला, सायाव गाब दाजाबनाय जानो हागौ. बेनि बागै फानग्राखौ सों, एबा बेखौ आनजाद खालाम.",
-   "back": "Break one dry whole turmeric in half. Turmeric is yellow-orange in colour inside and outside, so the inner part should look the same as the outside. If there is a bright yellow skin over a colourless or light yellow inner part, colour may have been added on top. Ask the seller about it, or get it tested."
+   "t": "गोरान हालदै आबुं मोनसेखौ खावलि बाय. हालदैआ सिङाव-बाहिरा गोमो-कमला गाबनि, बेनिखायनो सिङाव बाहागोआ बाहिरनि बादिनो नुजानांगौ. गाब गैयि एबा गुरै गोमो सिङाव बाहागोनि सायाव सोरांथि गोमो बिगुर थायोब्ला, सायाव गाब दाजाबनाय जानो हागौ. बेनि बागै फानग्राखौ सों, एबा जानाय मुवा आनजाद खालामग्रा लेबआव बेनि नमुना फाथाय.",
+   "back": "Break one whole dry turmeric khaoli [?: not known to me; in two seems meant]. Turmeric is yellow-orange inside and outside, so the inside part should look just like the outside. If there is a sorangthi [?: not known to me; bright seems meant] yellow skin over an inside part that is colourless or pale yellow, colour may have been added on top. Ask the seller about it, or send a sample of it to a lab that tests foods."
   },
   "seg.c62fa16e1d5f": {
    "src": "Two tests to skip",
@@ -2368,8 +2368,8 @@
   },
   "seg.e83aba6cc6df": {
    "src": "Stop using that batch, keep the pack, and contact the seller with the batch number. You can also report it to FSSAI through its Food Safety Connect app. If it is ours, WhatsApp us a photo of the pack and the glass.",
-   "t": "बे बेचखौ बाहायनाय थाद', पेकखौ लाखि, आरो बेच नम्बरजों फानग्राजों सोमोन्दो दाथाय. नों FSSAIनि Food Safety Connect एपजोंबो FSSAIनो खिथानो हायो. बेयो जोंनि जायोब्ला, पेक आरो गिलासनि फटो जोंनो WhatsAppजों फाथाय.",
-   "back": "Stop using this batch, keep the pack, and contact the seller with the batch number. You can also complain to FSSAI with FSSAI's Food Safety Connect app. If it is ours, send a photo of the pack and the glass to us by WhatsApp."
+   "t": "बे बेचखौ बांसिन दा बाहाय, पेकखौ लाखि, आरो बेच नम्बरजों फानग्राजों सोमोन्दो दाथाय. नों FSSAIनि Food Safety Connect एपजोंबो FSSAIनो खिथानो हायो. बेयो जोंनि जायोब्ला, पेक आरो गिलासनि फटो जोंनो WhatsAppजों फाथाय.",
+   "back": "Do not use this batch any more, keep the pack, and contact the seller with the batch number. You can also tell FSSAI with FSSAI's Food Safety Connect app. If it is ours, send us a photo of the pack and the glass by WhatsApp."
   },
   "seg.ba0682e12278": {
    "src": "Our turmeric",
@@ -2708,8 +2708,8 @@
   },
   "seg.2422ebb922bc": {
    "src": "The heat here comes from our Teja chilli powder, the extra-hot Guntur chilli that gives Andhra curries their bite and bright red colour, with our turmeric powder in the marinade. This recipe serves 4 and is properly fiery; the tips say how to scale it down.",
-   "t": "बेनि गुदुंआ जोंनि तेजा बानलु गुन्दैनिफ्राय फैयो, गुन्टुरनि जोबोद गुदुं बानलु, जाय आन्ध्रनि ओंख्रीफोरखौ बेनि जोबोद गुदुं सोवाद आरो गोजा रं होयो, आरो फोथेरनायाव जोंनि हालदै गुन्दै. बे संनाय आदबआ 4 मानसिनि थाखाय आरो सैमायै गुदुं; खामानि बाथ्राफोराव बेखौ माबोरै खमाय खालामनो हायो बुंनाय दं.",
-   "back": "Its heat comes from our Teja chilli powder, Guntur's very hot chilli, which gives Andhra curries their very hot taste and red colour, and our turmeric powder in the marinade. This recipe is for 4 people and properly hot; the tips say how it can be made less."
+   "t": "बेनि गुदुंआ जोंनि तेजा बानलु गुन्दैनिफ्राय फैयो, गुन्टुरनि जोबोद गुदुं बानलु, जाय आन्ध्रनि ओंख्रीफोरखौ बेनि जोबोद गुदुं सोवाद आरो गोजा रं होयो, आरो फोथेरनायाव जोंनि हालदै गुन्दै. बे संनाय आदबआ 4 मानसिनि थाखाय आरो जोबोद गुदुं; खामानि बाथ्राफोराव बेखौ माबोरै खमाय खालामनो हायो बुंनाय दं.",
+   "back": "Its heat comes from our Teja chilli powder, Guntur's very hot chilli, which gives Andhra's curries their very hot taste [?: 'gudung' is hot as in temperature; not sure it is understood as chilli-hot] and red colour, and in the fother-nai [?: not known to me; perhaps marinade] there is our turmeric powder. This recipe is for 4 people and very hot; in the 'work words' [?: literally words of work; not clear that this means the notes or tips] it is told how it can be made less."
   },
   "seg.ce90e680c905": {
    "src": "⟦1⟧Cook⟦/1⟧45 min",
@@ -2848,8 +2848,8 @@
   },
   "seg.217eb90c7dac": {
    "src": "Heat the oil in a heavy pan or kadai on medium heat. Add the cloves, cardamoms and cinnamon and let them sizzle for a few seconds.",
-   "t": "मोनसे गोरोंथि सराय एबा कराइआव माजारि अराव थाउखौ गुदुं खालाम. लोंग, एलाची आरो दालचिनि दोन आरो सेकेन्ड खायसे छिं छिं जानो हो.",
-   "back": "Heat the oil on medium flame in a heavy pan or kadai. Add cloves, cardamom and cinnamon and let them sizzle for a few seconds."
+   "t": "मोनसे गिलिर हाण्डि एबा कराइआव माजारि अराव थाउखौ गुदुं खालाम. लोंग, एलाची आरो दालचिनि दोन आरो सेकेन्ड खायसे छिं छिं जानो हो.",
+   "back": "Heat the oil on a medium fire in a heavy pot or kadai. Put in cloves, cardamom and cinnamon and let them go 'chhing chhing' for a few seconds."
   },
   "seg.41164e7a534a": {
    "src": "Add the onions, green chillies and curry leaves.",
@@ -2873,8 +2873,8 @@
   },
   "seg.461e7a0a9c22": {
    "src": "Add the chicken and cook covered on medium heat till no pink remains near the bone. Fry it uncovered for the first 5 minutes until the pieces turn opaque, then pour in the hot water, cover and cook for about 20 minutes, stirring now and then.",
-   "t": "दाव बेदोर दोन आरो बेगेरनि खाथियाव गोलाबि रं मोनसेबो गैयै जानो सिम माजारि अराव खुबुमनानै सं. गिबि 5 मिनिट खुबुमै साव, दुकुराफोरा गेजेरजों नुनो हायै जानो सिम, बेनि उनाव गुदुं दैखौ फोनां, खुबुम आरो मोटामुटि 20 मिनिट सं, खन खन लोरसोरनानै.",
-   "back": "Add the chicken meat and cook covered on medium flame until there is not a single pink colour near the bone. First fry 5 minutes uncovered, until the pieces cannot be seen through in the middle, then pour the hot water, cover and cook about 20 minutes, stirring now and then."
+   "t": "दाव बेदोर दोन आरो बेगेरनि खाथियाव गोलाबि रं मोनसेबो गैयै जानो सिम माजारि अराव खुबुमनानै सं. गिबि 5 मिनिट खुबुमै साव, दुकुराफोरा गेजेरजों नुनो हायै जानो सिम, बेनि उनाव गुदुं दैखौ दोन, खुबुम आरो मोटामुटि 20 मिनिट सं, खन खन लोरसोरनानै.",
+   "back": "Put in the chicken and cook it covered on a medium fire until no pink colour at all is left near the bone. First fry 5 minutes uncovered, until the pieces cannot be seen through, after that put in hot water, cover and cook about 20 minutes, stirring now and then."
   },
   "seg.22f96ed1f76e": {
    "src": "Check a thick piece: the chicken is cooked when no pink remains near the bone and the juices run clear. Taste the gravy and add salt if needed.",
@@ -2888,8 +2888,8 @@
   },
   "seg.a7c73631b2ca": {
    "src": "Switch off and rest the curry for 10 minutes before serving; the gravy settles and the flavour comes together.",
-   "t": "अरखौ थाद' आरो जानो होनायनि सिगां ओंख्रीखौ 10 मिनिट थादनो हो; झोलआ थिरो जायो आरो सोवादआ गासै गोरोबो.",
-   "back": "Stop the flame and let the curry rest 10 minutes before serving; the gravy settles and the taste all mixes."
+   "t": "अरखौ बन्द खालाम आरो जानो होनायनि सिगां ओंख्रीखौ 10 मिनिट थादनो हो; झोलआ थिरो जायो आरो सोवादआ गासै गोरोबो.",
+   "back": "Turn off the fire and let the curry stand 10 minutes before serving; the gravy becomes still and the taste all comes together."
   },
   "seg.0b948e3072fa": {
    "src": "Brown the onions deep golden; the gravy's colour and body come from them.",
@@ -3113,8 +3113,8 @@
   },
   "seg.9f8bf29ce704": {
    "src": "1 cup grated cane jaggery ⟦1⟧lightly packed, about 150 g; a little more if you like it sweeter⟦/1⟧",
-   "t": "1 कप रुखुनाय खुसेरनि गुर ⟦1⟧गुरै नेनानै, मोटामुटि 150 g; बांसिन गोदै मोजां मोनोब्ला इसे बांसिन⟦/1⟧",
-   "back": "1 cup grated sugarcane jaggery ⟦1⟧pressed lightly, about 150 g; a little more if you like it sweeter⟦/1⟧"
+   "t": "1 कप रुखुनाय खुसेरनि गुर ⟦1⟧गुरै नेसेनानै, मोटामुटि 150 g; बांसिन गोदै मोजां मोनोब्ला इसे बांसिन⟦/1⟧",
+   "back": "1 cup grated cane jaggery ⟦1⟧softly pressed, about 150 g; a little more if you like it sweeter⟦/1⟧"
   },
   "seg.8dff8f977372": {
    "src": "¼ cup water ⟦1⟧to melt the jaggery⟦/1⟧",
@@ -3163,8 +3163,8 @@
   },
   "seg.a6184e3e789c": {
    "src": "Roast the moong dal till light golden, then cook it with the rice till very soft and mushy. Start by dry-roasting the dal in a pressure cooker or heavy-bottomed pot on low heat, stirring, until it smells nutty and turns light golden, about 3–4 minutes.",
-   "t": "मुग दालखौ इसे सोनानि गाब जानो सिम साव, बेनि उनाव मायरंजों लोगोसे जोबोद गुदुर आरो लेबेलेबे जानो सिम सं. गिबियाव दालखौ प्रेसार कुकार एबा गोरोंथि हाण्डिआव गुरै अराव थाउ गैयै साव, लोरसोरनानै, बादाम बादि मुसुं होनो आरो इसे सोनानि गाब जानो सिम, मोटामुटि 3–4 मिनिट.",
-   "back": "Fry the moong dal until a little golden, then cook together with the rice until very soft and mushy. First, fry the dal in the pressure cooker or heavy pot on low flame without oil, stirring, to give a nut-like smell and until a little golden, about 3–4 minutes."
+   "t": "मुग दालखौ इसे सोनानि गाब जानो सिम साव, बेनि उनाव मायरंजों लोगोसे जोबोद गुदुर आरो लेबेलेबे जानो सिम सं. गिबियाव दालखौ प्रेसार कुकार एबा गिलिर सिंथार गोनां हाण्डिआव गुरै अराव थाउ गैयै साव, लोरसोरनानै, मोजां सावनाय मुसुं होनो आरो इसे सोनानि गाब जानो सिम, मोटामुटि 3–4 मिनिट.",
+   "back": "Roast [?: 'saw' is first of all 'burn'] the moong dal until it becomes slightly gold in colour, after that cook it together with the rice until very gudur [?: not known to me; perhaps soft] and mushy. First roast the dal without oil on a soft fire in a pressure cooker or a pot with a heavy sinthar [?: not known to me; bottom seems meant], stirring, until it gives a good roasted musung [?: not known to me; smell seems meant] and becomes slightly gold in colour, about 3–4 minutes."
   },
   "seg.03597768c72a": {
    "src": "Add the rice to the roasted dal, wash both together in 2–3 changes of water, and drain.",
@@ -3183,8 +3183,8 @@
   },
   "seg.41870045e57c": {
    "src": "Melt the jaggery in ¼ cup water and pour it into the rice. Warm the jaggery and water in a small pan on low heat, stirring, just until it dissolves, about 2–3 minutes; it does not need to boil.",
-   "t": "गुरखौ ¼ कप दैआव गलाय आरो मायरंआव फोनां. फिसा सरायआव गुर आरो दैखौ गुरै अराव लोरसोरनानै गलायनो सिम गुदुं खालाम, मोटामुटि 2–3 मिनिट; बेखौ फुदुंनो नाङा.",
-   "back": "Melt the jaggery in the ¼ cup water and pour into the rice. In a small pan heat the jaggery and water on low flame, stirring until it melts, about 2–3 minutes; it need not boil."
+   "t": "गुरखौ ¼ कप दैआव गलाय आरो मायरंआव दोन. फिसा हाण्डिआव गुर आरो दैखौ गुरै अराव लोरसोरनानै गलायनो सिम गुदुं खालाम, मोटामुटि 2–3 मिनिट; बेखौ फुदुंनो नाङा.",
+   "back": "Melt the jaggery in ¼ cup water and put it into the rice. Heat the jaggery and water in a small pot on a soft fire, stirring, until it melts, about 2–3 minutes; it need not boil."
   },
   "seg.ca9ed938d301": {
    "src": "Simmer, stirring, till thick and glossy, 5–7 minutes; stir in 2 tbsp ghee. Keep the heat low and stir all the way to the bottom, as the pongali catches easily once the jaggery is in.",
@@ -3198,18 +3198,18 @@
   },
   "seg.9eabfb77c3db": {
    "src": "Fry the cashews in the rest of the ghee; add with the cardamom. Heat the remaining 2 tbsp ghee in a small pan on medium-low heat and stir the cashews until golden, about 1 minute, adding the raisins for the last few seconds until they puff up.",
-   "t": "खाजुखौ बांसिन घिआव साव; एलाचीजों लोगोसे दोन. फिसा सरायआव बांसिन 2 गेदेर सामुस घिखौ माजारि-गुरै अराव गुदुं खालाम आरो खाजुफोरखौ सोनानि गाब जानो सिम लोरसोर, मोटामुटि 1 मिनिट, जोबथा सेकेन्ड खायसेआव किसमिस दोननानै बेफोरा फुलिनो सिम.",
-   "back": "Fry the cashews in the remaining ghee; add together with cardamom. In a small pan heat the remaining 2 tablespoons ghee on medium-low flame and stir the cashews until golden colour, about 1 minute, adding the raisins in the last few seconds until they swell."
+   "t": "खाजुखौ बांसिन घिआव साव; एलाचीजों लोगोसे दोन. फिसा कराइआव बांसिन 2 गेदेर सामुस घिखौ माजारि-गुरै अराव गुदुं खालाम आरो खाजुफोरखौ सोनानि गाब जानो सिम लोरसोर, मोटामुटि 1 मिनिट, जोबथा सेकेन्ड खायसेआव किसमिस दोननानै बेफोरा फुलिनो सिम.",
+   "back": "Fry the cashews in more ghee; put them in together with the cardamom. In a small kadai heat 2 big spoons more ghee on a medium-soft fire and stir the cashews until gold in colour, about 1 minute, putting in raisins in the last few seconds until they swell."
   },
   "seg.4f12a8dd8723": {
    "src": "Pour the cashews, raisins and ghee over the pongali, sprinkle in the cardamom powder and the camphor, if using, and stir well.",
-   "t": "खाजु, किसमिस आरो घिखौ पोंगलीनि सायाव फोनां, एलाची गुन्दै आरो कपुर, बाहायोब्ला, सिखार आरो मोजांङै लोरसोर.",
-   "back": "Pour the cashews, raisins and ghee on top of the pongali, sprinkle cardamom powder and camphor, if using, and stir well."
+   "t": "खाजु, किसमिस आरो घिखौ पोंगलीनि सायाव दोन, एलाची गुन्दै आरो जानो हानाय कपुर (पच्चा कर्पूरम), बाहायोब्ला, सिखार आरो मोजांङै लोरसोर.",
+   "back": "Put cashews, raisins and ghee over the pongali, scatter cardamom powder and camphor that can be eaten (pachcha karpooram), if used, and stir well."
   },
   "seg.25eb1725b7f2": {
    "src": "Switch off and serve warm. Pongali thickens as it stands; loosen it with a few spoons of hot water if needed.",
-   "t": "अरखौ थाद' आरो गुदुंयै जानो हो. पोंगलीआ थायोब्ला गाढा जायो; नांब्ला सामुस खायसे गुदुं दै दोननानै पातला खालाम.",
-   "back": "Turn off the fire and let it become warm. Pongali becomes thick when it sits; if needed, thin it by adding a few spoons of hot water."
+   "t": "अरखौ बन्द खालाम आरो गुदुंयै जानो हो. पोंगलीआ थायोब्ला गाढा जायो; नांब्ला सामुस खायसे गुदुं दै दोननानै पातला खालाम.",
+   "back": "Turn off the fire and serve hot. If it stands, pongali gets thick; if needed make it thin by stirring in a few spoons of hot water."
   },
   "seg.d8d20508ad3b": {
    "src": "Cook the rice and dal fully soft; they stop softening once the jaggery goes in.",
@@ -3218,13 +3218,13 @@
   },
   "seg.c5408f916731": {
    "src": "Roasting the moong dal gives pongali its nutty smell; keep the heat low so it turns golden, not brown.",
-   "t": "मुग दालखौ सावनायनि जाहोनआव पोंगलीआ बादाम बादि मुसुं होयो; अरखौ गुरै दोन, अब्ला बेयो सोनानि गाब जायो, बादामि नङा.",
-   "back": "Because the moong dal is fried, the pongali gives a nut-like smell; keep the flame low, then it becomes golden, not brown."
+   "t": "मुग दालखौ सावनायनि जाहोनआव पोंगलीआ मोजां सावनाय मुसुं होयो; अरखौ गुरै दोन, अब्ला बेयो सोनानि गाब जायो, बादामि नङा.",
+   "back": "Because the moong dal is roasted (burnt), the pongali gives a good roasted musung [?: not known to me; smell seems meant]; keep the fire soft, then it becomes gold in colour, not brown."
   },
   "seg.5ed9375ff107": {
    "src": "Use a heavy-bottomed pan and keep stirring once the jaggery is in; it catches and burns quickly.",
-   "t": "गोरोंथि सिंथार गोनां सराय बाहाय आरो गुर दोननायनि उनाव लोरसोरनो थाखो; बेयो गोख्रोंयै गोबाखांयो आरो सावखांयो.",
-   "back": "Use a heavy-bottomed pan and keep stirring after adding jaggery; it sticks quickly and burns."
+   "t": "गिलिर सिंथार गोनां हाण्डि बाहाय आरो गुर दोननायनि उनाव सारासे लोरसोर; बेयो गोख्रोंयै गोबाखांयो आरो सावखांयो.",
+   "back": "Use a pot with a heavy sinthar [?: not known to me; bottom seems meant] and after putting in the jaggery stir sarase [?: not known to me; all the time seems meant]; it quickly sticks and burns."
   },
   "seg.92b31a616baa": {
    "src": "Take the pongali off the heat while it is still a little loose; it sets as it cools.",
@@ -3508,8 +3508,8 @@
   },
   "seg.a8777ed4c461": {
    "src": "Heat the oil in a wide pan or clay pot on medium heat. Add the fenugreek seeds, mustard seeds and cumin seeds and let them splutter, taking care that the fenugreek does not turn dark.",
-   "t": "मोनसे गुवार सराय एबा हानि हाण्डिआव माजारि अराव थाउखौ गुदुं खालाम. मेथि, बेसोर आरो जिरा दोन आरो फुटिनो हो, मेथिआ खोमसि जायाखै होन्नानै नेनाननै.",
-   "back": "Heat the oil on medium flame in a wide pan or earthen pot. Add fenugreek, mustard and cumin and let them splutter, watching that the fenugreek does not turn dark."
+   "t": "मोनसे गुवार कराइ एबा हानि हाण्डिआव माजारि अराव थाउखौ गुदुं खालाम. मेथि, बेसोर आरो जिरा दोन आरो फुटिनो हो, नाथाय मेथिखौ खोमसि जानो दा हो.",
+   "back": "Heat the oil on a medium fire in a wide kadai or a 'hani' [?: not known to me; shallow seems meant] pot. Put in fenugreek, mustard and cumin and let them pop, but do not let the fenugreek become dark."
   },
   "seg.e87b5c1bcc02": {
    "src": "Fry the onions, chillies and curry leaves in oil till soft; add the spice powders. Fry the onions about 6–8 minutes until soft and light golden, add the ginger-garlic paste and tomato and cook 2 minutes, then add the remaining turmeric powder, the remaining Sannam chilli powder and the coriander powder and stir for 30 seconds.",
@@ -3518,8 +3518,8 @@
   },
   "seg.61e849535fa9": {
    "src": "Pour in the tamarind water and boil 10 minutes till the oil rises. Add the salt for the gravy; the raw tamarind smell should be gone and the gravy slightly thick.",
-   "t": "तेंतेलिनि दै फोनां आरो थाउआ सायाव उदोंनो सिम 10 मिनिट फुदुं. झोलनि थाखाय संख्रि दोन; तेंतेलिनि संजायि मुसुंआ थांनांगौ आरो झोलआ इसे गाढा जानांगौ.",
-   "back": "Pour in the tamarind water and boil 10 minutes until the oil separates on top. Add salt for the gravy; the raw smell of tamarind should go and the gravy should become a little thick."
+   "t": "तेंतेलिनि दै दोन आरो थाउआ सायाव उदोंनो सिम 10 मिनिट फुदुं. झोलनि थाखाय संख्रि दोन; तेंतेलिनि संजायि मुसुंआ थांनांगौ आरो झोलआ इसे गाढा जानांगौ.",
+   "back": "Put in the tamarind water and boil 10 minutes until the oil rises to the top. Put in salt for the gravy; the uncooked smell of the tamarind should go and the gravy should become a little thick."
   },
   "seg.65cb3d6833cd": {
    "src": "Taste the gravy. It should be clearly sour, salty and hot, as the fish will take in some of it.",
@@ -3528,23 +3528,23 @@
   },
   "seg.fc6f288cacf9": {
    "src": "Slide in the fish and simmer covered 10–12 minutes; swirl, do not stir. Lay the pieces in one layer, spoon gravy over them and keep the heat low.",
-   "t": "नाखौ गुरैयै हाबहो आरो खुबुमनानै 10–12 मिनिट गुरै अराव फुदुं; सरायखौ गिदिं, लोरसोरनो नङा. दुकुराफोरखौ मोनसे सारिआव दोन, बेफोरनि सायाव सामुसजों झोल फोनां आरो अरखौ गुरै दोन.",
-   "back": "Slide the fish in gently and boil covered 10–12 minutes on low flame; swirl the pan, do not stir. Put the pieces in one row, pour gravy on top of them with a spoon and keep the flame low."
+   "t": "नाखौ गुरैयै हाबहो आरो खुबुमनानै 10–12 मिनिट गुरै अराव फुदुं; कराइखौ हेन्डेलाव हमनानै गुरैयै गिदिंहो, लोरसोरनो नङा. दुकुराफोरखौ मोनसे सारिआव दोन, बेफोरनि सायाव सामुसजों झोल दोन आरो अरखौ गुरै दोन.",
+   "back": "Put in the fish softly, cover and boil 10–12 minutes on a soft fire; hold the kadai by the handle and turn it softly, do not stir. Put the pieces in one row, put gravy over them with a spoon and keep the fire soft."
   },
   "seg.9fed4db6e81b": {
    "src": "Check one piece at the thickest part: the fish is cooked when the flesh is white or opaque right through and comes away from the bone easily.",
-   "t": "मोनसे दुकुरानि खोब मोटा जायगाखौ नाय: बेदोरआ गेजेर सिम गुफुर एबा गेजेरजों नुनो हायै जायोब्ला आरो बेगेरनिफ्राय अंखाबै बारखांयोब्ला नाआ संजाबाय.",
-   "back": "Check the thickest part of one piece: the fish is cooked when the flesh is white or cannot be seen through to the centre, and comes away easily from the bone."
+   "t": "मोनसे दुकुरानि खोब मोटा जायगाखौ नाय: बेदोरआ गेजेर सिम गुफुर एबा गेजेरजों नुनो हायै जायोब्ला आरो बेगेरनिफ्राय गोरलैयै ओंखारोब्ला नाआ संजाबाय.",
+   "back": "Look at the thickest place of one piece: if the flesh is white right to the middle, or cannot be seen through in the middle, and comes off the bone easily, the fish is cooked."
   },
   "seg.8a5166c34dc3": {
    "src": "Sprinkle the coriander leaves, switch off and let the pulusu rest at least 30 minutes, covered, before serving.",
-   "t": "धनिया बिलाइ सिखार, अरखौ थाद' आरो जानो होनायनि सिगां पुलुसुखौ खुबुमनानै खमैबो 30 मिनिट थादनो हो.",
-   "back": "Sprinkle coriander leaves, stop the flame and before serving let the pulusu rest covered at least 30 minutes."
+   "t": "धनिया बिलाइ सिखार, अरखौ बन्द खालाम आरो जानो होनायनि सिगां पुलुसुखौ खुबुमनानै खमैबो 30 मिनिट थादनो हो.",
+   "back": "Scatter coriander leaves, turn off the fire and let the pulusu stand covered for at least 30 minutes before serving."
   },
   "seg.c6819a9980cc": {
    "src": "Swirl the pan instead of stirring so the fish stays whole.",
-   "t": "लोरसोरनायनि सोलायाव सरायखौ गिदिं, अब्ला नाआ आबुं थागोन.",
-   "back": "Swirl the pan instead of stirring, then the fish will stay whole."
+   "t": "लोरसोरनायनि सोलायाव कराइखौ हेन्डेलाव हमनानै गुरैयै गिदिंहो, अब्ला नाआ आबुं थागोन.",
+   "back": "Instead of stirring, hold the kadai by the handle and turn it softly, then the fish will stay whole."
   },
   "seg.1333bb67a0a8": {
    "src": "Pick a firm fish with thick steaks; thin fillets break up in the long simmer.",
@@ -3613,8 +3613,8 @@
   },
   "seg.adc2b712af00": {
    "src": "Use thick steaks, add them only after the gravy has boiled, keep the heat low and swirl the pan instead of stirring with a spoon.",
-   "t": "मोटा दुकुरा बाहाय, झोलआ फुदुंनायनि उनावसो दोन, अरखौ गुरै दोन आरो सामुसजों लोरसोरनायनि सोलायाव सरायखौ गिदिं.",
-   "back": "Use thick pieces, add them only after the gravy boils, keep the fire low and swirl the pan instead of stirring with a spoon."
+   "t": "मोटा दुकुरा बाहाय, झोलआ फुदुंनायनि उनावसो दोन, अरखौ गुरै दोन आरो सामुसजों लोरसोरनायनि सोलायाव कराइखौ हेन्डेलाव हमनानै गुरैयै गिदिंहो.",
+   "back": "Use thick pieces, put them in only after the gravy has boiled, keep the fire soft and instead of stirring with a spoon hold the kadai by the handle and turn it softly."
   },
   "seg.9f483b378e98": {
    "src": "How much tamarind for 500 g fish?",
@@ -3798,13 +3798,13 @@
   },
   "seg.c084351b01db": {
    "src": "Open the cooker and check a piece: the mutton is done when it is tender and pulls away from the bone easily with a spoon. If not, cook for 1–2 more whistles.",
-   "t": "कुकारखौ खेव आरो मोनसे दुकुरा नाय: बरमा बेदोरआ गुदुर जायोब्ला आरो सामुसजों बेगेरनिफ्राय अंखाबै बारखांयोब्ला संजाबाय. नङाब्ला, गुबुन 1–2 सिटि जानो सिम सं.",
-   "back": "Open the cooker and check one piece: the goat meat is cooked when it is soft and comes away easily from the bone with a spoon. Otherwise, cook until 1–2 more whistles."
+   "t": "कुकारखौ खेव आरो मोनसे दुकुरा नाय: बरमा बेदोरआ गुदुर जायोब्ला आरो सामुसजों बेगेरनिफ्राय गोरलैयै ओंखारोब्ला संजाबाय. नङाब्ला, गुबुन 1–2 सिटि जानो सिम सं.",
+   "back": "Open the cooker [?: does not say to let the pressure go first] and look at one piece: if the goat meat has become gudur [?: not known to me; perhaps soft] and comes off the bone easily with a spoon, it is cooked. If not, cook until another 1–2 whistles."
   },
   "seg.80af0da3b5a1": {
    "src": "While the mutton cooks, heat the 1 tbsp oil in a pan on medium heat.",
-   "t": "बरमा बेदोरआ संनाय समाव, मोनसे सरायआव माजारि अराव 1 गेदेर सामुस थाउखौ गुदुं खालाम.",
-   "back": "While the goat meat is cooking, heat 1 tablespoon oil on medium flame in a pan."
+   "t": "बरमा बेदोरआ संनाय समाव, मोनसे कराइआव माजारि अराव 1 गेदेर सामुस थाउखौ गुदुं खालाम.",
+   "back": "While the goat meat is cooking, heat 1 big spoon of oil in a kadai on a medium fire."
   },
   "seg.c59d6a34def2": {
    "src": "Saute the gongura with green chillies in a little oil till it melts to a dark paste. This takes 8–10 minutes; stir often and mash the leaves with the back of the spoon as they wilt.",
@@ -3813,8 +3813,8 @@
   },
   "seg.37056d0dd9cf": {
    "src": "Heat the 4 tbsp oil in a heavy kadai on medium heat and add the cloves, cardamoms and cinnamon.",
-   "t": "मोनसे गोरोंथि कराइआव माजारि अराव 4 गेदेर सामुस थाउखौ गुदुं खालाम आरो लोंग, एलाची आरो दालचिनि दोन.",
-   "back": "Heat 4 tablespoons oil on medium flame in a heavy kadai and add cloves, cardamom and cinnamon."
+   "t": "मोनसे गिलिर कराइआव माजारि अराव 4 गेदेर सामुस थाउखौ गुदुं खालाम आरो लोंग, एलाची आरो दालचिनि दोन.",
+   "back": "In a heavy kadai heat 4 big spoons of oil on a medium fire and put in cloves, cardamom and cinnamon."
   },
   "seg.26a945a9fad3": {
    "src": "Fry the onions with whole spices till golden. Add the curry leaves with the onions, and give them 10–12 minutes, stirring often.",
@@ -3833,8 +3833,8 @@
   },
   "seg.0abf0f798bd3": {
    "src": "Stir in garam masala. Cook 2 more minutes, then switch off and rest for 10 minutes before serving.",
-   "t": "गरम मसला दोननानै लोरसोर. गुबुन 2 मिनिट सं, बेनि उनाव अरखौ थाद' आरो जानो होनायनि सिगां 10 मिनिट थादनो हो.",
-   "back": "Add garam masala and stir. Cook 2 more minutes, then stop the flame and let it rest 10 minutes before serving."
+   "t": "गरम मसला दोननानै लोरसोर. गुबुन 2 मिनिट सं, बेनि उनाव अरखौ बन्द खालाम आरो जानो होनायनि सिगां 10 मिनिट थादनो हो.",
+   "back": "Stir in the garam masala. Cook another 2 minutes, after that turn off the fire and let it stand 10 minutes before serving."
   },
   "seg.c57eb6bfb001": {
    "src": "Taste after the gongura goes in; its sourness varies from bunch to bunch.",
@@ -3848,8 +3848,8 @@
   },
   "seg.62683a58a9fd": {
    "src": "Do not use an aluminium pan for the gongura; its sourness reacts with the metal and darkens the curry. Use steel or cast iron.",
-   "t": "गोंगुरानि थाखाय एलुमिनियामनि सराय बाहायनो नङा; बेनि खाखिआ धातुजों गलायो आरो ओंख्रीखौ खोमसि खालामो. स्टिल एबा लोहानि सराय बाहाय.",
-   "back": "Do not use an aluminium pan for gongura; its sourness melts with the metal and makes the curry dark. Use a steel or iron pan."
+   "t": "गोंगुरानि थाखाय एलुमिनियामनि कराइ बाहायनो नङा; बेनि खाखिआ धातुजों गलायो आरो ओंख्रीखौ खोमसि खालामो. स्टिल एबा लोहानि कराइ बाहाय.",
+   "back": "For gongura an aluminium kadai is not to be used; its khakhi [?: not known to me; sourness or acid seems meant] dissolves the metal and makes the curry dark. Use a steel or iron kadai."
   },
   "seg.d036336075e5": {
    "src": "If the gongura is very sour, add 1 more onion to the masala to balance it.",
@@ -3908,8 +3908,8 @@
   },
   "seg.5888ba63831a": {
    "src": "About 5–6 whistles on medium heat for bone-in curry-cut mutton. It is done when the meat pulls away from the bone easily; older mutton may need 1–2 more whistles.",
-   "t": "बेगेर थानाय ओंख्रीनि दुकुरा बरमा बेदोरनि थाखाय माजारि अराव मोटामुटि 5–6 सिटि. बेदोरआ बेगेरनिफ्राय अंखाबै बारखांयोब्ला संजाबाय; बुरै जानाय बरमानि बेदोरनि थाखाय गुबुन 1–2 सिटि नांनो हागौ.",
-   "back": "About 5–6 whistles on medium flame for bone-in curry-cut goat meat. The meat is cooked when it comes away easily from the bone; for old goat meat 1–2 more whistles may be needed."
+   "t": "बेगेर थानाय ओंख्रीनि दुकुरा बरमा बेदोरनि थाखाय माजारि अराव मोटामुटि 5–6 सिटि. बेदोरआ बेगेरनिफ्राय गोरलैयै ओंखारोब्ला संजाबाय; बांसिन बोसोरनि बरमानि बेदोरनि थाखाय गुबुन 1–2 सिटि नांनो हागौ.",
+   "back": "For goat meat pieces with bone for curry, about 5–6 whistles on a medium fire. If the meat comes off the bone easily, it is cooked; for meat of a goat of more years another [?: 'gubun' = other, different, rather than additional] 1–2 whistles may be needed."
   },
   "seg.5f47c430018f": {
    "src": "How do I make gongura mutton less spicy?",
@@ -4093,13 +4093,13 @@
   },
   "seg.1b214adb5a9c": {
    "src": "Roast the coriander, cumin and fenugreek till fragrant; let them cool. Use a dry pan on low heat and stir all the time: the fenugreek should turn one shade darker, about 2 minutes, but not brown.",
-   "t": "धनिया, जिरा आरो मेथिखौ मुसुं होनो सिम साव; गुसुनो हो. गोरान सरायखौ गुरै अराव बाहाय आरो सारासे लोरसोर: मेथिआ मोटामुटि 2 मिनिटआव इसे खोमसि जानांगौ, नाथाय बादामि नङा.",
-   "back": "Fry the coriander, cumin and fenugreek until they give smell; let cool. Use a dry pan on low flame and stir all the time: the fenugreek should become a little dark in about 2 minutes, but not brown."
+   "t": "धनिया, जिरा आरो मेथिखौ मुसुं होनो सिम साव; गुसुनो हो. गोरान कराइखौ गुरै अराव बाहाय आरो सारासे लोरसोर: मेथिआ मोटामुटि 2 मिनिटआव इसे खोमसि जानांगौ, नाथाय बादामि नङा.",
+   "back": "Roast coriander, cumin and fenugreek until they give a smell; let them cool. Use a dry kadai on a soft fire and stir sarase [?: not known to me; all the time seems meant]: the fenugreek should become slightly dark in about 2 minutes, but not brown."
   },
   "seg.6dd2ecdfbc2f": {
    "src": "Fry the gongura leaves in 1 tbsp oil till they wilt to a dark mash, 6–8 minutes. Use a wide pan on medium heat and stir often; the leaves shrink fast, turn from green to a dull olive-brown, and almost all their water cooks off.",
-   "t": "गोंगुरा बिलाइखौ 1 गेदेर सामुस थाउआव गुसुर जानानै खोमसि निसिनाय जानो सिम साव, 6–8 मिनिट. माजारि अराव मोनसे गुवार सराय बाहाय आरो खन खन लोरसोर; बिलाइफोरा गोख्रोंयै फिसा जायो, सोमखोरनिफ्राय सिखों जलपाइ-बादामि रं जायो, आरो बेफोरनि मोटामुटि गासै दैआ संनायाव गोमायो.",
-   "back": "Fry the gongura leaves in 1 tablespoon oil until wilted and dark mashed, 6–8 minutes. Use a wide pan on medium flame and stir now and then; the leaves become small quickly, turn from green to a deep olive-brown colour, and almost all their water is lost in the cooking."
+   "t": "गोंगुरा बिलाइखौ 1 गेदेर सामुस थाउआव गुसुर जानानै खोमसि निसिनाय जानो सिम साव, 6–8 मिनिट. माजारि अराव मोनसे गुवार कराइ बाहाय आरो खन खन लोरसोर; बिलाइफोरा गोख्रोंयै फिसा जायो, सोमखोरनिफ्राय सिखों जलपाइ-बादामि रं जायो, आरो बेफोरनि मोटामुटि गासै दैआ संनायाव गोमायो.",
+   "back": "Fry the gongura leaves in 1 big spoon of oil until they become gusur [?: not known to me; wilted seems meant] and dark 'nisinai' [?: not known to me], 6–8 minutes. Use a wide kadai on a medium fire and stir now and then; the leaves quickly get small, go from green to 'sikhong' [?: not known to me] olive-brown, and nearly all their water disappears in the cooking."
   },
   "seg.adc2540067f6": {
    "src": "Spread the leaves on a plate and let them cool completely, about 10 minutes.",
@@ -4123,8 +4123,8 @@
   },
   "seg.317793f8bd6d": {
    "src": "Temper mustard, dals, red chillies and curry leaves in the rest of the oil; mix it in. Heat the 2 tbsp sesame oil in a small pan, let the mustard seeds crackle, fry the chana dal and urad dal till golden, then add the red chillies, crushed garlic, curry leaves and asafoetida for a few seconds. Pour it over the pachadi and stir well.",
-   "t": "बेसोर, दाल, गोजा बानलु आरो करि बिलाइखौ बांसिन थाउआव फोरन हो; बेखौ गलाय. फिसा सरायआव 2 गेदेर सामुस सिबिं थाउखौ गुदुं खालाम, बेसोरखौ फट फट जानो हो, बुट दाल आरो उरद दालखौ सोनानि गाब जानो सिम साव, बेनि उनाव गोजा बानलु, सेबनाय सामब्राम गुफुर, करि बिलाइ आरो हिंगखौ सेकेन्ड खायसेनि थाखाय दोन. बेखौ पच्चडीनि सायाव फोनां आरो मोजांङै लोरसोर.",
-   "back": "Temper the mustard, dal, red chilli and curry leaves in the remaining oil; mix it in. In a small pan heat 2 tablespoons sesame oil, let the mustard crackle, fry the chana dal and urad dal until golden colour, then add red chilli, crushed garlic, curry leaves and hing for a few seconds. Pour it on top of the pachadi and stir well."
+   "t": "बेसोर, दाल, गोजा बानलु आरो करि बिलाइखौ बांसिन थाउआव फोरन हो; बेखौ गलाय. फिसा कराइआव 2 गेदेर सामुस सिबिं थाउखौ गुदुं खालाम, बेसोरखौ फट फट जानो हो, बुट दाल आरो उरद दालखौ सोनानि गाब जानो सिम साव, बेनि उनाव गोजा बानलु, सेबनाय सामब्राम गुफुर, करि बिलाइ आरो हिंगखौ सेकेन्ड खायसेनि थाखाय दोन. बेखौ पच्चडीनि सायाव दोन आरो मोजांङै लोरसोर.",
+   "back": "Temper mustard, dal, red chilli and curry leaves in more oil; mix it in. In a small kadai heat 2 big spoons sesame oil, let the mustard go 'phat phat', fry chana dal and urad dal until gold in colour, after that put in red chilli, crushed garlic, curry leaves and hing for a few seconds. Put it over the pachadi and stir well."
   },
   "seg.bd6dcf672985": {
    "src": "Let the pachadi sit for 30 minutes if you can, so the flavours come together, then spoon it into a clean, dry glass jar.",
@@ -4393,8 +4393,8 @@
   },
   "seg.74f1a1affff6": {
    "src": "Slide in the eggs and simmer 5 minutes more till the gravy thickens. Spoon the gravy over the eggs now and then.",
-   "t": "दाउदैफोरखौ गुरैयै हाबहो आरो झोलआ गाढा जानो सिम गुबुन 5 मिनिट गुरै अराव फुदुं. खन खन दाउदैनि सायाव सामुसजों झोल फोनां.",
-   "back": "Let the eggs soak in gently and simmer on low fire another 5 minutes until the gravy is thick. Occasionally spoon gravy over the eggs."
+   "t": "दाउदैफोरखौ गुरैयै हाबहो आरो झोलआ गाढा जानो सिम गुबुन 5 मिनिट गुरै अराव फुदुं. खन खन दाउदैनि सायाव सामुसजों झोल दोन.",
+   "back": "Put in the eggs softly and boil another 5 minutes on a soft fire until the gravy gets thick. Now and then put gravy over the eggs with a spoon."
   },
   "seg.299781c49104": {
    "src": "Stir in the jaggery, taste and adjust the salt or sourness, and scatter the coriander leaves.",
@@ -4403,8 +4403,8 @@
   },
   "seg.d0ce3c2b157a": {
    "src": "Switch off and let the pulusu rest for 10 minutes before serving so the eggs take on the gravy.",
-   "t": "अरखौ थाद' आरो जानो होनायनि सिगां पुलुसुखौ 10 मिनिट थादनो हो, अब्ला दाउदैफोरा झोलनि सोवाद लागोन.",
-   "back": "Stop the flame and let the pulusu rest 10 minutes before serving, so the eggs take the taste of the gravy."
+   "t": "अरखौ बन्द खालाम आरो जानो होनायनि सिगां पुलुसुखौ 10 मिनिट थादनो हो, अब्ला दाउदैफोरा झोलनि सोवाद लागोन.",
+   "back": "Turn off the fire and let the pulusu stand 10 minutes before serving, then the eggs will take on the taste of the gravy."
   },
   "seg.feebbb94999b": {
    "src": "Slits let the tangy gravy into the eggs.",
@@ -4433,8 +4433,8 @@
   },
   "seg.0d78d434249e": {
    "src": "Sesame: stir in 1 tbsp roasted sesame powder in the last 5 minutes for a thicker, nutty gravy.",
-   "t": "सिबिं: गाढा, बादाम बादि सोवाद गोनां झोलनि थाखाय जोबथा 5 मिनिटआव 1 गेदेर सामुस सावनाय सिबिं गुन्दै दोननानै लोरसोर.",
-   "back": "Sesame: for a thick, nutty-tasting gravy, add 1 tablespoon roasted sesame powder in the last 5 minutes and stir."
+   "t": "सिबिं: गाढा, मोजां सावनाय सोवाद गोनां झोलनि थाखाय जोबथा 5 मिनिटआव 1 गेदेर सामुस सावनाय सिबिं गुन्दै दोननानै लोरसोर.",
+   "back": "Sesame: for a thick gravy with a well-roasted [?: 'saw' is first of all 'burn'; so also 'well-burnt'] taste, in the last 5 minutes put in 1 big spoon of roasted (burnt) sesame powder and stir."
   },
   "seg.e4adab31c02b": {
    "src": "Mamidikaya: in summer, replace half the tamarind with a few pieces of raw mango cooked in the gravy.",
@@ -4548,8 +4548,8 @@
   },
   "seg.27fd58488499": {
    "src": "Our Sannam chilli powder gives the stuffing its red colour and medium heat, and turmeric powder rounds it off. Serve it with hot rice or chapati. This recipe serves 4.",
-   "t": "जोंनि सन्नम बानलु गुन्दैआ हाबहोनाय मसलाखौ गोजा रं आरो माजारि गुदुं होयो, आरो हालदै गुन्दैआ बेखौ जोबनो होयो. बेखौ गुदुं ओंखाम एबा चापातिजों जानो हो. बे संनाय आदबआ 4 मानसिनि थाखाय.",
-   "back": "Our Sannam chilli powder gives the stuffed masala red colour and medium heat, and turmeric powder finishes it. Serve it with hot rice or chapati. This recipe is for 4 people."
+   "t": "जोंनि सन्नम बानलु गुन्दैआ हाबहोनाय मसलाखौ गोजा रं आरो माजारि गुदुं होयो, आरो हालदै गुन्दैआ सोवादखौ आबुं खालामो. बेखौ गुदुं ओंखाम एबा चापातिजों जानो हो. बे संनाय आदबआ 4 मानसिनि थाखाय.",
+   "back": "Our sannam chilli powder gives the stuffing masala a red colour and medium heat, and turmeric powder makes the taste full. Serve this with hot rice or chapati. This recipe is for 4 people."
   },
   "seg.dea818e2c052": {
    "src": "Roast peanuts, sesame, dry coconut and coriander seeds, grind with Sannam chilli powder, turmeric powder and salt, stuff small brinjals and cook them slowly in oil until soft.",
@@ -4653,13 +4653,13 @@
   },
   "seg.3daa0935ccba": {
    "src": "Heat the oil in a wide, heavy pan on medium heat. Add the mustard seeds and, when they splutter, the curry leaves and onion, if using. Fry the onion until soft, about 3 minutes.",
-   "t": "मोनसे गुवार, गोरोंथि सरायआव माजारि अराव थाउखौ गुदुं खालाम. बेसोर दोन आरो फुटियोब्ला, करि बिलाइ आरो सामब्राम गोजा, बाहायोब्ला, दोन. सामब्राम गोजाखौ गुदुर जानो सिम साव, मोटामुटि 3 मिनिट.",
-   "back": "Heat the oil on medium flame in a wide, heavy pan. Add mustard and when it splutters, add curry leaves and onion, if using. Fry the onion until soft, about 3 minutes."
+   "t": "मोनसे गुवार, गिलिर कराइआव माजारि अराव थाउखौ गुदुं खालाम. बेसोर दोन आरो फुटियोब्ला, करि बिलाइ आरो सामब्राम गोजा, बाहायोब्ला, दोन. सामब्राम गोजाखौ गुदुर जानो सिम साव, मोटामुटि 3 मिनिट.",
+   "back": "Heat the oil on a medium fire in a wide, heavy kadai. Put in mustard and when it pops, put in curry leaves and red onion, if used. Fry the red onion until gudur [?: not known to me for certain; soft seems meant], about 3 minutes."
   },
   "seg.3a140b72d6a0": {
    "src": "Place the stuffed brinjals in a single layer in the pan.",
-   "t": "मसला हाबनाय फान्थावफोरखौ सरायआव मोनसे सारिआव दोन.",
-   "back": "Put the masala-stuffed brinjals in the pan in one row."
+   "t": "मसला हाबनाय फान्थावफोरखौ कराइआव मोनसे सारिआव दोन.",
+   "back": "Put the masala-filled brinjals in the kadai in one row."
   },
   "seg.1ae98f10b6ed": {
    "src": "Cook the brinjals in hot oil, covered, on a low flame, turning gently every 4–5 minutes. Use a spoon or tongs so the stuffing stays in, and cook for 15–18 minutes, until the skins wrinkle.",
@@ -4673,8 +4673,8 @@
   },
   "seg.2a2726cfebd5": {
    "src": "Check doneness: a knife should slide through the thickest brinjal with no resistance. Sprinkle the coriander leaves and switch off.",
-   "t": "संजाबाय नामा नाय: खोब मोटा फान्थावनि गेजेरजों छुरिआ हेंथा गैयै थांनांगौ. धनिया बिलाइ सिखार आरो अरखौ थाद'.",
-   "back": "Check if cooked: the knife should go without obstruction through the middle of the thickest brinjal. Sprinkle coriander leaves and turn off the fire."
+   "t": "संजाबाय नामा नाय: खोब मोटा फान्थावनि गेजेरजों छुरिआ हेंथा गैयै थांनांगौ. धनिया बिलाइ सिखार आरो अरखौ बन्द खालाम.",
+   "back": "See whether it is cooked: a knife should go through the middle of the thickest brinjal without anything stopping it. Scatter coriander leaves and turn off the fire."
   },
   "seg.c2e59cef6130": {
    "src": "Keep the stalks on so the brinjals hold together while they cook and turn.",
@@ -5008,8 +5008,8 @@
   },
   "seg.e2777b4dabb7": {
    "src": "Once fully cooled, keep them in an airtight jar at room temperature and eat within 4–5 days. If they soften, warm them in a dry pan on low heat for 2–3 minutes.",
-   "t": "आबुं गुसुनायनि उनाव, बार हाबनो हायि जारआव न'नि सिङाव गुदुंथिआव लाखि आरो 4–5 साननि सिङाव जा. गुदुर जायोब्ला, गोरान सरायआव गुरै अराव 2–3 मिनिट गुदुं खालाम.",
-   "back": "After fully cooling, keep in an airtight jar at room temperature and eat within 4–5 days. If they become soft, heat in a dry pan on low flame 2–3 minutes."
+   "t": "आबुं गुसुनायनि उनाव, बार हाबनो हायि जारआव न'नि सिङाव गुदुंथिआव लाखि आरो 4–5 साननि सिङाव जा. गुदुर जायोब्ला, गोरान कराइआव गुरै अराव 2–3 मिनिट गुदुं खालाम.",
+   "back": "After they have cooled completely, keep them in a jar that air cannot enter, in the warmth inside the house, and eat within 4–5 days. If they become gudur [?: not known to me for certain; soft seems meant], heat them in a dry kadai on a soft fire for 2–3 minutes."
   },
   "seg.f8c9120f7f67": {
    "src": "Why did my cashew pakodi turn soft?",
@@ -5223,18 +5223,18 @@
   },
   "seg.015e5d6ef88c": {
    "src": "Roast the rava in a dry pan till it smells toasty, about 5 minutes. Keep it pale. Stir all the time on medium-low heat, then tip it onto a plate.",
-   "t": "रवाखौ गोरान सरायआव सावनाय मुसुं होनो सिम साव, मोटामुटि 5 मिनिट. बेखौ फिका रंआव दोन. माजारि-गुरै अराव सारासे लोरसोर, बेनि उनाव मोनसे थालियाव दोन.",
-   "back": "Roast the rava in a dry pan until it gives a roasted smell, about 5 minutes. Put it at a pale colour [keep it pale]. Stir constantly on medium-low fire, then put it onto a plate."
+   "t": "रवाखौ गोरान कराइआव सावनाय मुसुं होनो सिम साव, मोटामुटि 5 मिनिट. बेखौ फिका रंआव दोन. माजारि-गुरै अराव सारासे लोरसोर, बेनि उनाव मोनसे थालियाव दोन.",
+   "back": "Roast the rava in a dry kadai until it gives a roasted smell, about 5 minutes. Keep it pale in colour. Stir sarase [?: not known to me; all the time seems meant] on a medium-soft fire, after that put it on a plate."
   },
   "seg.2ccb9bbfe373": {
    "src": "Heat the ghee in a wide, heavy pan on medium-low heat.",
-   "t": "मोनसे गुवार, गोरोंथि सरायआव माजारि-गुरै अराव घिखौ गुदुं खालाम.",
-   "back": "Heat the ghee on medium-low flame in a wide, heavy pan."
+   "t": "मोनसे गुवार, गिलिर कराइआव माजारि-गुरै अराव घिखौ गुदुं खालाम.",
+   "back": "Heat the ghee on a medium-soft fire in a wide, heavy kadai."
   },
   "seg.827cce77ebf1": {
    "src": "Fry the cashews in the ghee till golden; lift them out. This takes about 1–2 minutes; keep the ghee in the pan.",
-   "t": "खाजुखौ घिआव सोनानि गाब जानो सिम साव; बेफोरखौ बेखार ला. बेयो मोटामुटि 1–2 मिनिट लायो; घिखौ सरायआवनो दोन.",
-   "back": "Fry the cashews in the ghee until golden colour; take them out. This takes about 1–2 minutes; keep the ghee in the pan itself."
+   "t": "खाजुखौ घिआव सोनानि गाब जानो सिम साव; बेफोरखौ बेखार ला. बेयो मोटामुटि 1–2 मिनिट लायो; घिखौ कराइआवनो दोन.",
+   "back": "Fry the cashews in ghee until gold in colour; take them out. This takes about 1–2 minutes; leave the ghee in the kadai."
   },
   "seg.57b61920de4c": {
    "src": "Temper mustard, dals and curry leaves. Soften the onion and chillies, add water and salt, and boil. Let the mustard seeds splutter and the dals turn light golden before the curry leaves go in, then add the ginger with the onion and cook for 3–4 minutes till the onion is soft.",
@@ -5248,13 +5248,13 @@
   },
   "seg.b99b11495ead": {
    "src": "Turn the heat to low. Pour in the rava in a thin stream, stirring. Cover on low for 3 minutes; top with the cashews.",
-   "t": "अरखौ गुरै खालाम. रवाखौ पातला सारि बादि फोनां, लोरसोरनानै. गुरै अराव 3 मिनिट खुबुम; सायाव खाजु दोन.",
-   "back": "Make the flame low. Pour the rava in like a thin line, stirring. Cover on low flame 3 minutes; add the cashews on top."
+   "t": "अरखौ गुरै खालाम. रवाखौ पातला सारि बादि दोन, लोरसोरनानै. गुरै अराव 3 मिनिट खुबुम; सायाव खाजु दोन.",
+   "back": "Make the fire soft. Put in the rava like a thin line, stirring. Cover for 3 minutes on a soft fire; put cashews on top."
   },
   "seg.fbf1f55f7751": {
    "src": "Before adding the cashews, check the upma: the rava should be soft with no hard grains, and the upma should leave the sides of the pan. If it is still grainy, sprinkle in 2 tbsp hot water, cover and cook 1 minute more.",
-   "t": "खाजु दोननायनि सिगां, उपमाखौ नाय: रवाआ गोरा बिजि गैयै गुदुर जानांगौ, आरो उपमाआ सरायनि सेरनिफ्राय बारनांगौ. दासिमबो बिजि बिजि मोनोब्ला, 2 गेदेर सामुस गुदुं दै सिखार, खुबुम आरो गुबुन 1 मिनिट सं.",
-   "back": "Before adding the cashews, check the upma: the rava should be soft without hard grains, and the upma should come away from the side of the pan. If it still feels grainy, sprinkle 2 tablespoons hot water, cover and cook 1 more minute."
+   "t": "खाजु दोननायनि सिगां, उपमाखौ नाय: रवाआ गोरा बिजि गैयै गुदुर जानांगौ, आरो उपमाआ कराइनि सेरनिफ्राय बारनांगौ. दासिमबो बिजि बिजि मोनोब्ला, 2 गेदेर सामुस गुदुं दै सिखार, खुबुम आरो गुबुन 1 मिनिट सं.",
+   "back": "Before putting in the cashews, look at the upma: the rava should be gudur [?: not known to me for certain; soft seems meant] without hard grains, and the upma should come away from the sides of the kadai. If it still feels grainy, scatter 2 big spoons hot water, cover and cook another 1 minute."
   },
   "seg.28e90add4ba6": {
    "src": "Stir in the extra spoon of ghee and the coriander leaves, if using, along with most of the cashews.",
@@ -5268,8 +5268,8 @@
   },
   "seg.4643e12d303d": {
    "src": "Pour the rava in a thin stream while stirring so no lumps form.",
-   "t": "गुटि जायाखै होन्नानै रवाखौ पातला सारि बादि लोरसोरनानै फोनां.",
-   "back": "Pour the rava in like a thin line, stirring, so that it does not become lumps."
+   "t": "गुटि जायाखै होन्नानै रवाखौ पातला सारि बादि लोरसोरनानै दोन.",
+   "back": "So that no lumps form, put in the rava like a thin line while stirring."
   },
   "seg.3c98bb62770b": {
    "src": "Roasting the rava first keeps each grain separate; skip it and the upma turns sticky.",
@@ -5278,8 +5278,8 @@
   },
   "seg.fc5bc0e0bf4e": {
    "src": "Fry the cashews on medium-low heat and lift them out as soon as they turn golden; they keep darkening in the hot ghee.",
-   "t": "खाजुखौ माजारि-गुरै अराव साव आरो सोनानि गाब जायोब्लाबो बेखार ला; गुदुं घिआव बेफोरा खोमसि जानो थाखोयो.",
-   "back": "Fry the cashews on medium-low flame and take them out as soon as golden; in hot ghee they keep on becoming dark."
+   "t": "खाजुखौ माजारि-गुरै अराव साव आरो सोनानि गाब जायोब्लाबो बेखार ला; गुदुं घिआव बेफोरा बांसिन खोमसि जायो.",
+   "back": "Fry the cashews on a medium-soft fire and take them out as soon as they become gold in colour; in hot ghee they get darker still."
   },
   "seg.975560a8a158": {
    "src": "Upma firms up as it stands, so take it off the heat when it is a little softer than you want.",
@@ -5318,8 +5318,8 @@
   },
   "seg.429b54b4ab3a": {
    "src": "Keep the water at a boil, turn the heat to low and pour in the rava in a thin stream with one hand while you stir with the other.",
-   "t": "दैखौ फुदुंनो थादनो हो, अरखौ गुरै खालाम आरो मोनसे आखायजों रवाखौ पातला सारि बादि फोनां, गुबुन आखायजों लोरसोरनानै.",
-   "back": "Let the water boil, make the flame low and with one hand pour the rava like a thin line, stirring with the other hand."
+   "t": "दैखौ फुदुंनो हो, अरखौ गुरै खालाम आरो मोनसे आखायजों रवाखौ पातला सारि बादि दोन, गुबुन आखायजों लोरसोरनानै.",
+   "back": "Let the water boil, make the fire soft and with one hand put in the rava like a thin line, stirring with the other hand."
   },
   "seg.0c2874233201": {
    "src": "What is the right rava to water ratio for upma?",
@@ -5508,13 +5508,13 @@
   },
   "seg.63af904bba96": {
    "src": "Meanwhile, dry-roast the coriander seeds, cumin seeds, fennel seeds, cloves and cinnamon in a small pan on low heat until fragrant and a shade darker, about 2 minutes. Cool and grind to a coarse powder. This is the fry masala.",
-   "t": "बेनि गेजेराव, धनियानि बिजि, जिरा, मौरिनि बिजि, लोंग आरो दालचिनिखौ मोनसे फिसा सरायआव गुरै अराव मुसुं होनो आरो इसे खोमसि जानो सिम थाउ गैयै साव, मोटामुटि 2 मिनिट. गुसुनो हो आरो खरखरा गुन्दै खालाम. बेयो भाजानि मसला.",
-   "back": "Meanwhile, fry the coriander seed, cumin, fennel seed, cloves and cinnamon in a small pan on low flame without oil until they give smell and become a little dark, about 2 minutes. Let it cool and grind coarsely. This is the fry masala."
+   "t": "बेनि गेजेराव, धनियानि बिजि, जिरा, मौरिनि बिजि, लोंग आरो दालचिनिखौ मोनसे फिसा कराइआव गुरै अराव मुसुं होनो आरो इसे खोमसि जानो सिम थाउ गैयै साव, मोटामुटि 2 मिनिट. गुसुनो हो आरो खरखरा गुन्दै खालाम. बेयो भाजानि मसला.",
+   "back": "In the meantime, roast coriander seeds, cumin, mauri (fennel) seeds, cloves and cinnamon without oil in a small kadai on a soft fire until they give a smell and become slightly dark, about 2 minutes. Let them cool and make a coarse powder. This is the fry masala."
   },
   "seg.4406ac2e72fe": {
    "src": "Put the chicken in a heavy kadai with no water, cover and set it on medium heat.",
-   "t": "दाव बेदोरखौ दै गैयै मोनसे गोरोंथि कराइआव दोन, खुबुम आरो माजारि अराव दोन.",
-   "back": "Put the chicken meat in a heavy kadai without water, cover and put on medium flame."
+   "t": "दाव बेदोरखौ दै गैयै मोनसे गिलिर कराइआव दोन, खुबुम आरो माजारि अराव दोन.",
+   "back": "Put the chicken into a heavy kadai without water, cover it and put it on a medium fire."
   },
   "seg.93ccca0c5178": {
    "src": "Cook it covered in its own juices till no pink remains, about 12 minutes. Stir once or twice; the chicken releases water as it cooks.",
@@ -5543,8 +5543,8 @@
   },
   "seg.1fae224eb27a": {
    "src": "Add the chicken and fry masala. Fry on high till dry and dark, then toss in the cashews. Keep tossing for 6–8 minutes, until the masala clings to the pieces and the edges turn dark and crisp.",
-   "t": "दाव बेदोर आरो भाजानि मसला दोन. गोरान आरो खोमसि जानो सिम गोहो अराव साव, बेनि उनाव खाजु दोननानै गिदिं. 6–8 मिनिट गिदिंनो थाखो, मसलाआ दुकुराफोराव गोबाखांनो आरो सेरफोरा खोमसि आरो खरखरा जानो सिम.",
-   "back": "Add the chicken meat and the fry masala. Fry on strong flame until dry and dark, then add the cashews and toss. Keep tossing 6–8 minutes, until the masala sticks to the pieces and the edges become dark and crisp."
+   "t": "दाव बेदोर आरो भाजानि मसला दोन. गोरान आरो खोमसि जानो सिम गोहो अराव साव, बेनि उनाव खाजु दोननानै गिदिं. 6–8 मिनिट सारासे गिदिं, मसलाआ दुकुराफोराव गोबाखांनो आरो सेरफोरा खोमसि आरो खरखरा जानो सिम.",
+   "back": "Put in the chicken and the fry masala. Fry on a strong fire until dry and dark, then put in the cashews and turn. Turn for 6–8 minutes sarase [?: not known to me; all the time seems meant], until the masala sticks to the pieces and the edges become dark and crisp."
   },
   "seg.0b62f402945c": {
    "src": "Taste, add salt if needed, scatter the coriander leaves and serve hot.",
@@ -5593,8 +5593,8 @@
   },
   "seg.b7598301bd86": {
    "src": "Keep covered in the fridge for up to 2 days. Reheat in a hot pan with a few drops of oil until steaming hot all the way through; it crisps up again.",
-   "t": "खुबुमनानै फ्रिजआव 2 सान सिम लाखि. गुदुं सरायआव इसे थाउजों गेजेर सिम भाप ओंखारनो सिम फिन गुदुं खालाम; बेयो फिन खरखरा जायो.",
-   "back": "Cover and keep in the fridge up to 2 days. Heat again in a hot pan with a little oil until steam comes out through to the middle; it becomes crisp again."
+   "t": "खुबुमनानै फ्रिजआव 2 सान सिम लाखि. गुदुं कराइआव इसे थाउजों गेजेर सिम भाप ओंखारनो सिम फिन गुदुं खालाम; बेयो फिन खरखरा जायो.",
+   "back": "Keep it covered in the fridge for up to 2 days. Heat it again in a hot kadai with a little oil until steam comes out right to the middle; it gets crisp again."
   },
   "seg.551573b4b443": {
    "src": "What is the difference between chicken fry and chicken curry in Andhra?",
@@ -5783,13 +5783,13 @@
   },
   "seg.6e856356980b": {
    "src": "Stir in the turmeric powder and hing; switch off. Stir for 5–10 seconds only so the turmeric cooks in the hot oil without burning.",
-   "t": "हालदै गुन्दै आरो हिंग दोननानै लोरसोर; अरखौ थाद'. हालदैआ गुदुं थाउआव सावखांनो गैयै संजानो 5–10 सेकेन्डल' लोरसोर.",
-   "back": "Add turmeric powder and hing and stir; stop the flame. Stir only 5–10 seconds so the turmeric cooks in the hot oil without burning."
+   "t": "हालदै गुन्दै आरो हिंग दोननानै लोरसोर; अरखौ बन्द खालाम. हालदैआ गुदुं थाउआव सावखांनो गैयै संजानो 5–10 सेकेन्डल' लोरसोर.",
+   "back": "Stir in turmeric powder and hing; turn off the fire. Stir only 5–10 seconds so that the turmeric cooks in the hot oil without burning."
   },
   "seg.72d5d8f1b11e": {
    "src": "Pour over the rice, add the lemon juice and mix gently. Use a flat spatula, or your fingers once it is cool enough to touch, and lift the rice from below so every grain turns yellow without turning mushy.",
-   "t": "ओंखामनि सायाव फोनां, नेमुनि रस दोन आरो गुरैयै गलाय. मोनसे फारा सामुस बाहाय; ओंखामा गुसु जानानै आखायजों दांनो हायोब्लासो आसि बाहाय. ओंखामखौ सिंथारनिफ्राय सायाव ला, अब्ला मोनफ्रोम बिजिआ लेबेलेबे जायै गोमो जायो.",
-   "back": "Put on [?: 'phonang' = attach/stick on; not the usual word for 'pour'] over the cooked rice, add lemon juice and mix softly. Use one flat [?: 'phara' is unclear; 'flat' is a guess] spoon; only when the rice, having cooled, can be touched by hand, use the finger. Take the rice up from the bottom, then every grain becomes yellow without becoming mushy [?: 'lebelebe' = soft, sticky, limp]."
+   "t": "ओंखामनि सायाव दोन, नेमुनि रस दोन आरो गुरैयै गलाय. मोनसे फारा सामुस बाहाय; ओंखामा गुसु जानानै आखायजों दांनो हायोब्लासो आसि बाहाय. ओंखामखौ सिंथारनिफ्राय सायाव ला, अब्ला मोनफ्रोम बिजिआ लेबेलेबे जायै गोमो जायो.",
+   "back": "Put it over the rice, put in lemon juice and mix softly. Use a flat spoon; use the fingers only once the rice has cooled and can be touched with the hand. Lift the rice from the bottom up, then every grain becomes yellow without getting mushy."
   },
   "seg.1bfc2c04d40e": {
    "src": "Taste and add more salt or lemon juice if needed. The rice should taste clearly sour and salty, as the flavour softens on standing.",
@@ -5963,8 +5963,8 @@
   },
   "seg.510252086556": {
    "src": "Our hill turmeric powder (Konda Pasupu) gives the rice its deep yellow colour and an earthy turmeric smell, so half a teaspoon is enough for 4. Whole cashews (Jeedipappu) fried in the same oil add the crunch.",
-   "t": "जोंनि हाजोनि हालदै गुन्दै (कोंडा पसुपु) आ ओंखामखौ गोहो गोमो रं आरो हानि बादि हालदैनि मुसुं होयो, बेनिखायनो 4 मानसिनि थाखाय खावसे फिसा सामुसनो गोनां. बेनो थाउआव सावनाय आबुं खाजु (जीडिपप्पु) आ खरखरा होयो.",
-   "back": "Our mountain turmeric powder (konda pasupu) gives the rice a deep yellow colour and an earth-like turmeric smell, so for 4 people only half a teaspoon is needed. Whole cashews (jeedipappu) fried in that same oil give crunch."
+   "t": "जोंनि हाजोनि हालदै गुन्दै (कोंडा पसुपु) आ ओंखामखौ गोहो गोमो रं आरो हालदैनि मुसुं होयो, बेनिखायनो 4 मानसिनि थाखाय खावसे फिसा सामुसनो गोनां. बेनो थाउआव सावनाय आबुं खाजु (जीडिपप्पु) आ खरखरा होयो.",
+   "back": "Our hill turmeric powder (konda pasupu) gives the rice a strong yellow colour and the musung [?: not known to me; smell seems meant] of turmeric, so for 4 people only half a small spoon is needed. Whole cashews (jeedipappu) roasted (burnt) in the same oil give crunch."
   },
   "seg.38badedc8d11": {
    "src": "Total includes about 15 minutes for the cooked rice to cool.",
@@ -6053,8 +6053,8 @@
   },
   "seg.59fd9b87153d": {
    "src": "Switch off the heat straight away so the turmeric does not burn.",
-   "t": "हालदैआ सावखांयाखै होन्नानै गोख्रोंयै अरखौ थाद'.",
-   "back": "Stop the flame quickly so that the turmeric does not burn."
+   "t": "हालदैआ सावखांयाखै होन्नानै गोख्रोंयै अरखौ बन्द खालाम.",
+   "back": "Quickly turn off the fire so that the turmeric does not burn."
   },
   "seg.15dc85e42ca1": {
    "src": "Tip in the rice, cashews and salt and toss gently till evenly yellow. Use a flat spatula and lift and fold rather than pressing down, so the grains stay whole.",
@@ -6143,8 +6143,8 @@
   },
   "seg.2c9da3559a42": {
    "src": "The turmeric burnt in the hot oil, or too much went in. Add it on low heat, stir for only a few seconds and switch off before tipping in the rice.",
-   "t": "हालदैआ गुदुं थाउआव सावखांबाय, एबा जोबोद बांसिन हाबबाय. बेखौ गुरै अराव दोन, सेकेन्ड खायसेल' लोरसोर आरो ओंखाम दोननायनि सिगां अरखौ थाद'.",
-   "back": "The turmeric burnt in the hot oil, or too much went in. Add it on low flame, stir only a few seconds and stop the flame before adding the rice."
+   "t": "हालदैआ गुदुं थाउआव सावखांबाय, एबा जोबोद बांसिन हाबबाय. बेखौ गुरै अराव दोन, सेकेन्ड खायसेल' लोरसोर आरो ओंखाम दोननायनि सिगां अरखौ बन्द खालाम.",
+   "back": "The turmeric has burnt in the hot oil, or far too much has gone in. Put it in on a soft fire, stir only a few seconds and turn off the fire before putting in the rice."
   },
   "seg.36ca370ac0d9": {
    "src": "Can I make pasupu annam with leftover rice?",
@@ -6208,13 +6208,13 @@
   },
   "seg.cc1333072822": {
    "src": "Ragi java is a pourable porridge of ragi flour cooked in water, a daily drink in many Andhra and Rayalaseema homes. The salted version is made with buttermilk; this sweet one is loosened with milk and sweetened with jaggery, and it is drunk warm from a steel tumbler at breakfast or in the evening.",
-   "t": "रागी जावा आ दैआव संनाय रागीनि गुन्दैनि फोनांनो हानाय जाउ, आन्ध्र आरो रायलसीमानि गोबां न'आव सानफ्रोमबोनि लोंनाय. संख्रि गोनां रूपखौ घोलजों बानायो; बे गोदै रूपखौ गाइखेरजों पातला खालामनानै गुरजों गोदै खालामो, आरो फुंनि जानाय एबा बेलासि स्टिलनि टाम्बलारनिफ्राय गुदुंयै लोंयो.",
-   "back": "Ragi java is a pourable porridge of ragi flour cooked in water, the everyday drink in many homes of Andhra and Rayalaseema. The salty form is made with buttermilk; this sweet form is made thin with cow's milk and sweet with jaggery, and drunk hot from a steel tumbler at the morning meal or in the evening."
+   "t": "रागी जावा आ दैआव संनाय रागीनि गुन्दैनि पातला जाउ, आन्ध्र आरो रायलसीमानि गोबां न'आव सानफ्रोमबोनि लोंनाय. संख्रि गोनां रूपखौ घोलजों बानायो; बे गोदै रूपखौ गाइखेरजों पातला खालामनानै गुरजों गोदै खालामो, आरो फुंनि जानाय एबा बेलासि स्टिलनि टाम्बलारनिफ्राय गुदुंयै लोंयो.",
+   "back": "Ragi java is a thin porridge of ragi flour cooked in water, an everyday drink in many homes of Andhra and Rayalaseema. The salted form is made with buttermilk; this sweet form is thinned with milk and sweetened with jaggery, and is drunk hot from a steel tumbler at the morning meal or in the evening."
   },
   "seg.b29ec96bcd5c": {
    "src": "Our Thati Bellam palm jaggery suits the earthy taste of ragi and gives the java a toffee-brown colour. It takes about 15 minutes from start to finish. This recipe serves 2.",
-   "t": "जोंनि ताटि बेल्लम तालनि गुरआ रागीनि हानि बादि सोवादजों मोजां लोगो जायो आरो जावाखौ टफि बादि बादामि रं होयो. जागायनायनिफ्राय जोबनाय सिम मोटामुटि 15 मिनिट लायो. बे संनाय आदबआ 2 मानसिनि थाखाय.",
-   "back": "Our tati bellam palm jaggery goes well with ragi's earth-like taste and gives the java a toffee-like brown colour. From start to finish it takes about 15 minutes. This recipe is for 2 people."
+   "t": "जोंनि ताटि बेल्लम तालनि गुरआ रागीनि गावनि सोवादजों मोजां लोगो जायो आरो जावाखौ टफि बादि बादामि रं होयो. जागायनायनिफ्राय जोबनाय सिम मोटामुटि 15 मिनिट लायो. बे संनाय आदबआ 2 मानसिनि थाखाय.",
+   "back": "Our Thati Bellam palm jaggery goes well with ragi's own taste and gives the java a brown colour like toffee. From beginning to end it takes about 15 minutes. This recipe is for 2 people."
   },
   "seg.727b609b797f": {
    "src": "⟦1⟧Prep⟦/1⟧3 min",
@@ -6298,8 +6298,8 @@
   },
   "seg.fce6db4082ef": {
    "src": "Whisk the ragi flour into 1 cup water till smooth, with no lumps. Use a whisk or a fork and break up any lumps against the side of the bowl.",
-   "t": "रागीनि गुन्दैखौ 1 कप दैआव गुटि गैयै गुदुर जानो सिम लोरसोरनानै गलाय. हुइस्क एबा काँटा चामुस बाहाय आरो जायखिजाय गुटिखौ बाटिनि सेराव नेसेनानै बाय.",
-   "back": "Mix the ragi flour in 1 cup water by stirring until soft without lumps. Use a whisk or fork and break any lump by pressing at the side of the bowl."
+   "t": "रागीनि गुन्दैखौ 1 कप दैआव गुटि गैयै गुदुर जानो सिम लोरसोरनानै गलाय. लोरसोरग्रा एबा काँटा चामुस बाहाय आरो जायखिजाय गुटिखौ बाटिनि सेराव नेसेनानै बाय.",
+   "back": "Mix (dissolve) the ragi flour in 1 cup water, stirring until it is gudur [?: not known to me; perhaps smooth] without lumps. Use a stirrer or a fork, and press any lump against the side of the bowl and break it."
   },
   "seg.ac6b0e0e7003": {
    "src": "Pour the remaining 1 cup of water into a heavy-bottomed pan and set it on medium heat.",
@@ -6308,18 +6308,18 @@
   },
   "seg.ec55acf2b96a": {
    "src": "Boil the other cup of water, pour in the ragi and stir on low heat till thick and glossy, 6–8 minutes. Stir the mix once more before pouring, as the flour settles at the bottom of the bowl.",
-   "t": "गुबुन कप दैखौ फुदुं, रागी फोनां आरो गाढा आरो जोंजों जानो सिम गुरै अराव लोरसोर, 6–8 मिनिट. फोनांनायनि सिगां गासैखौ मोनसे मोन लोरसोर, मानोना गुन्दैआ बाटिनि सिंथाराव थिरो जायो.",
-   "back": "Boil the other cup of water, pour in the ragi and stir on low fire until thick and glossy, 6–8 minutes. Stir everything once before pouring, because the powder settles at the bottom of the bowl."
+   "t": "गुबुन कप दैखौ फुदुं, रागी दोन आरो गाढा आरो जोंजों जानो सिम गुरै अराव लोरसोर, 6–8 मिनिट. दोननायनि सिगां गासैखौ मोनसे मोन लोरसोर, मानोना गुन्दैआ बाटिनि सिंथाराव थिरो जायो.",
+   "back": "Boil the other cup of water, put in the ragi and stir on a soft fire until thick and shiny, 6–8 minutes. Before putting it in, stir it all once, because the flour settles at the bottom [?: sinthar, not known to me; bottom seems meant] of the bowl."
   },
   "seg.d0f8efa78d43": {
    "src": "Keep stirring all the time. The java is cooked when it turns from dull pinkish-brown to a darker, glossy brown and coats the back of the spoon.",
-   "t": "सारासे लोरसोरनो थाखो. सोवाद गैयि गोलाबि-बादामि रंनिफ्राय बांसिन खोमसि, जोंजों बादामि रं जायोब्ला आरो सामुसनि उनथिंआव बिगुर जायोब्ला जावाआ संजाबाय.",
-   "back": "Keep stirring all the time. The java is cooked when it turns from a dull pinkish-brown colour to darker, glossy brown colour and coats the back of the spoon."
+   "t": "सारासे लोरसोर. सोवाद गैयि गोलाबि-बादामि रंनिफ्राय बांसिन खोमसि, जोंजों बादामि रं जायोब्ला आरो सामुसनि उनथिंआव बिगुर जायोब्ला जावाआ संजाबाय.",
+   "back": "Stir sarase [?: not known to me; all the time seems meant]. When it has gone from a tasteless [?: literally 'without taste'; a dull colour seems meant] pink-brown to a darker, shiny brown and forms a skin on the back of the spoon, the java is cooked."
   },
   "seg.e7ef07a808c5": {
    "src": "Add the milk and simmer 2 minutes. Switch off and rest 2 minutes. Stir once or twice while it simmers so it does not catch.",
-   "t": "गाइखेर दोन आरो 2 मिनिट गुरै अराव फुदुं. अरखौ थाद' आरो 2 मिनिट थादनो हो. गुरै अराव फुदुंनाय समाव मोनसे एबा नै मोन लोरसोर, अब्ला बेयो सिंथाराव गोबाखांयाखै.",
-   "back": "Add the milk and boil on low flame 2 minutes. Stop the flame and let it rest 2 minutes. While boiling on low flame stir once or twice, so that it does not stick at the bottom."
+   "t": "गाइखेर दोन आरो 2 मिनिट गुरै अराव फुदुं. अरखौ बन्द खालाम आरो 2 मिनिट थादनो हो. गुरै अराव फुदुंनाय समाव मोनसे एबा नै मोन लोरसोर, अब्ला बेयो सिंथाराव गोबाखांयाखै.",
+   "back": "Put in the milk and boil 2 minutes on a soft fire. Turn off the fire and let it stand 2 minutes. While it is boiling softly stir once or twice, so that it does not stick to the sinthar [?: not known to me; bottom seems meant]."
   },
   "seg.8f86db3a6d08": {
    "src": "Grate the palm jaggery finely while the java rests, so it melts quickly.",
@@ -6333,8 +6333,8 @@
   },
   "seg.a8de8fe6382d": {
    "src": "Pour into tumblers or bowls. If it is too thick to drink, stir in a few spoons of warm milk.",
-   "t": "टाम्बलार एबा बाटियाव फोनां. लोंनो जोबोद गाढा जायोब्ला, सामुस खायसे गुदुं गाइखेर दोननानै लोरसोर.",
-   "back": "Pour into a tumbler or bowl. If too thick to drink, add a few spoons of hot milk and stir."
+   "t": "टाम्बलार एबा बाटियाव दोन. लोंनो जोबोद गाढा जायोब्ला, सामुस खायसे गुदुं गाइखेर दोननानै लोरसोर.",
+   "back": "Put it in a tumbler or bowl. If it gets too thick to drink, stir in a few spoons of hot milk."
   },
   "seg.c3916a972329": {
    "src": "Always mix the ragi flour in water first; flour added straight to boiling water forms lumps that do not break up.",
@@ -6378,8 +6378,8 @@
   },
   "seg.ca8628b7e082": {
    "src": "Whisk the ragi flour into room-temperature water first until smooth, then pour this into boiling water while stirring all the time.",
-   "t": "रागीनि गुन्दैखौ गिबियाव न'नि सिङाव गुदुंथिनि दैआव गुदुर जानो सिम लोरसोरनानै गलाय, बेनि उनाव सारासे लोरसोरनानै बेखौ फुदुंनाय दैआव फोनां.",
-   "back": "First mix the ragi flour in room-temperature water by stirring until soft, then pour it into boiling water stirring all the time."
+   "t": "रागीनि गुन्दैखौ गिबियाव न'नि सिङाव गुदुंथिनि दैआव गुदुर जानो सिम लोरसोरनानै गलाय, बेनि उनाव सारासे लोरसोरनानै बेखौ फुदुंनाय दैआव दोन.",
+   "back": "First mix the ragi flour in water of indoor warmth, stirring until gudur [?: not known to me for certain; smooth seems meant], after that put it into boiling water, stirring sarase [?: not known to me; all the time seems meant]."
   },
   "seg.8bd78affc52d": {
    "src": "How do I know ragi java is cooked?",
@@ -6538,8 +6538,8 @@
   },
   "seg.9e027c56020d": {
    "src": "Heat the oil in a heavy kadai on medium heat and add the mustard seeds. When they splutter, add the green chillies and curry leaves.",
-   "t": "मोनसे गोरोंथि कराइआव माजारि अराव थाउखौ गुदुं खालाम आरो बेसोर दोन. बेफोरा फुटियोब्ला, सोमखोर बानलु आरो करि बिलाइ दोन.",
-   "back": "Heat the oil on medium flame in a heavy kadai and add mustard. When it splutters, add green chilli and curry leaves."
+   "t": "मोनसे गिलिर कराइआव माजारि अराव थाउखौ गुदुं खालाम आरो बेसोर दोन. बेफोरा फुटियोब्ला, सोमखोर बानलु आरो करि बिलाइ दोन.",
+   "back": "In a heavy kadai heat the oil on a medium fire and put in mustard. When it pops, put in green [?: 'somkhor', I am not sure of this word] chilli and curry leaves."
   },
   "seg.5d608fabeb97": {
    "src": "Fry the onions in the oil till golden, then the ginger-garlic paste till it smells cooked. The onions take about 8–10 minutes; the paste about 1 minute, until the raw smell goes.",
@@ -6558,8 +6558,8 @@
   },
   "seg.ba25fbb9cf98": {
    "src": "Pour in the water and cook the masala on medium heat until the oil starts to separate at the edges, about 3–4 minutes.",
-   "t": "दै फोनां आरो सेरफोराव थाउआ गुबुन जानो जागायनो सिम मसलाखौ माजारि अराव सं, मोटामुटि 3–4 मिनिट.",
-   "back": "Pour water and cook the masala on medium flame until oil starts to separate at the edges, about 3–4 minutes."
+   "t": "दै दोन आरो सेरफोराव थाउआ गुबुन जानो जागायनो सिम मसलाखौ माजारि अराव सं, मोटामुटि 3–4 मिनिट.",
+   "back": "Put in water and cook the masala on a medium fire until the oil begins to become 'other' [?: gubun = other; separate seems meant] at the sides, about 3–4 minutes."
   },
   "seg.e60a6389cdf2": {
    "src": "Add the prawns and cook till they curl and turn pink, 5–6 minutes. Finish with garam masala. Stir often on medium-high heat so the masala dries and coats the prawns.",
@@ -6573,8 +6573,8 @@
   },
   "seg.32e58c09609e": {
    "src": "Taste for salt, scatter the coriander leaves and switch off. Do not keep cooking once the prawns are done, or they turn rubbery.",
-   "t": "संख्रिनि सोवाद नाय, धनिया बिलाइ सिखार आरो अरखौ थाद'. इचा नाआ संजानायनि उनाव संनो थाखोनो नङा, नङाब्ला बेफोरा राबार बादि जायो.",
-   "back": "Taste for salt, sprinkle coriander leaves and stop the flame. Do not keep cooking the prawns after they are cooked, otherwise they become like rubber."
+   "t": "संख्रिनि सोवाद नाय, धनिया बिलाइ सिखार आरो अरखौ बन्द खालाम. इचा नाआ संजानायनि उनाव बांसिन दा सं, नङाब्ला बेफोरा राबार बादि जायो.",
+   "back": "Look at the salt taste, scatter coriander leaves and turn off the fire. After the prawns are cooked do not cook them more, otherwise they become like rubber."
   },
   "seg.89a9cb293875": {
    "src": "Teja is very hot: 1½ tsp makes a fiery iguru the way coastal homes like it; use 1 tsp for medium heat, or ½ tsp for mild.",
@@ -6608,8 +6608,8 @@
   },
   "seg.fc55c7b1a788": {
    "src": "Gravy style: add ¾ cup water after the prawns for a thinner royyala kura to pour over rice.",
-   "t": "झोलनि आदब: ओंखामनि सायाव फोनांनो पातला रोय्याला कूरानि थाखाय इचा नानि उनाव ¾ कप दै दोन.",
-   "back": "Gravy style: for a thin royyala kura to pour on rice add ¾ cup water after the prawns."
+   "t": "झोलनि आदब: ओंखामनि सायाव दोननो पातला रोय्याला कूरानि थाखाय इचा नानि उनाव ¾ कप दै दोन.",
+   "back": "Gravy way: for a thin royyala kura to put over rice, put in ¾ cup water after the prawns."
   },
   "seg.8ccb6d545dd0": {
    "src": "Serve hot with steamed rice and a spoon of ghee, or with rasam or sambar rice. It also goes well with chapati.",
@@ -6713,8 +6713,8 @@
   },
   "seg.965a1e93fb08": {
    "src": "Sunnundalu are the urad dal laddus of Andhra: split urad dal roasted till nutty, ground fine with jaggery and pressed together with hot ghee. There is no cooking of syrup, so they come together in about half an hour. Andhra homes make a tin for Sankranti and Diwali, pack them for relatives travelling abroad, and keep them for an evening sweet with tea.",
-   "t": "सुन्नुंडलु आ आन्ध्रनि उरद दालनि लाडु: बायनाय उरद दालखौ बादाम बादि मुसुं होनो सिम सावनानै, गुरजों मिहि गुन्दै खालामनानै आरो गुदुं घिजों नेसेनानै गोरोबनाय. सिरा संनो नाङा, बेनिखायनो बेफोरा मोटामुटि खावसे घन्टायाव थियारि जायो. आन्ध्रनि न'फोरा संक्रान्ति आरो दिवालिनि थाखाय मोनसे टिन बानायो, गुबुन हादराव थांग्रा सुमफोरनि थाखाय पेक खालामो, आरो साहाजों बेलासिनि मिथाय महरै लाखियो.",
-   "back": "Sunnundalu are Andhra's urad dal laddus: split urad dal fried until it gives a nut-like smell, ground fine with jaggery and joined by pressing with hot ghee. No need to cook a syrup, so they are ready in about half an hour. Andhra homes make one tin for Sankranti and Diwali, pack them for relatives going to other places, and keep them as the evening sweet with tea."
+   "t": "सुन्नुंडलु आ आन्ध्रनि उरद दालनि लाडु: बायनाय उरद दालखौ मोजां सावनाय मुसुं होनो सिम सावनानै, गुरजों मिहि गुन्दै खालामनानै आरो गुदुं घिजों नेसेनानै गोरोबनाय. सिरा संनो नाङा, बेनिखायनो बेफोरा मोटामुटि खावसे घन्टायाव थियारि जायो. आन्ध्रनि न'फोरा संक्रान्ति आरो दिवालिनि थाखाय मोनसे टिन बानायो, गुबुन हादराव थांग्रा सुमफोरनि थाखाय पेक खालामो, आरो साहाजों बेलासिनि मिथाय महरै लाखियो.",
+   "back": "Sunnundalu is Andhra's urad dal laddu: broken [?: the word can also be read as bought] urad dal is roasted (burnt) until it gives a good roasted musung [?: not known to me; smell seems meant], made into fine powder with jaggery, and joined by pressing with hot ghee [?: does not say how to handle the hot ghee]. No syrup needs to be cooked, therefore these are ready in about half an hour. Andhra homes make one tin for Sankranti and Diwali, pack it for the 'sum' [?: not known to me; relatives seem meant] who go to other countries, and keep it as an evening sweet with tea."
   },
   "seg.e564344550cd": {
    "src": "Our Thati Bellam palm jaggery gives sunnundalu a deep brown colour and a rich, slightly smoky sweetness that suits the roasted dal. This recipe makes about 15 laddus.",
@@ -6758,8 +6758,8 @@
   },
   "seg.06c2723f717d": {
    "src": "1 cup grated palm jaggery ⟦1⟧about 180 g, lightly packed; pound or grate the pieces first⟦/1⟧",
-   "t": "1 कप रुखुनाय तालनि गुर ⟦1⟧मोटामुटि 180 g, गुरै नेनानै; गिबियाव दुकुराफोरखौ सेब एबा रुखु⟦/1⟧",
-   "back": "1 cup grated palm jaggery ⟦1⟧about 180 g, lightly pressed; first crush or grate the pieces⟦/1⟧"
+   "t": "1 कप रुखुनाय तालनि गुर ⟦1⟧मोटामुटि 180 g, गुरै नेसेनानै; गिबियाव दुकुराफोरखौ सेब एबा रुखु⟦/1⟧",
+   "back": "1 cup grated palm jaggery ⟦1⟧about 180 g, softly pressed; first crush or grate the pieces⟦/1⟧"
   },
   "seg.63db6484e82f": {
    "src": "To bind",
@@ -6778,13 +6778,13 @@
   },
   "seg.2f2807ce216b": {
    "src": "Put the dal in a heavy pan on a low flame.",
-   "t": "दालखौ मोनसे गोरोंथि सरायआव गुरै अराव दोन.",
-   "back": "Put the dal in a heavy pan on low flame."
+   "t": "दालखौ मोनसे गिलिर कराइआव गुरै अराव दोन.",
+   "back": "Put the dal in a heavy kadai on a soft fire."
   },
   "seg.65588a76c883": {
    "src": "Dry-roast the urad dal on a low flame till golden and nutty, about 10 minutes. Stir all the time so every grain colours evenly; it should smell toasty and snap when you bite a grain.",
-   "t": "उरद दालखौ गुरै अराव सोनानि गाब आरो बादाम बादि मुसुं होनो सिम थाउ गैयै साव, मोटामुटि 10 मिनिट. सारासे लोरसोर अब्ला मोनफ्रोम बिजिआ समानै रं लागोन; बेयो सावनाय मुसुं होनांगौ आरो मोनसे बिजि हामोब्ला खट जानांगौ.",
-   "back": "Fry the urad dal without oil on low flame until golden colour and it gives a nut-like smell, about 10 minutes. Stir all the time so each grain takes colour evenly; it should give a fried smell and one grain should go 'khat' (snap) when bitten."
+   "t": "उरद दालखौ गुरै अराव सोनानि गाब आरो मोजां सावनाय मुसुं होनो सिम थाउ गैयै साव, मोटामुटि 10 मिनिट. सारासे लोरसोर अब्ला मोनफ्रोम बिजिआ समानै रं लागोन; बेयो सावनाय मुसुं होनांगौ आरो मोनसे बिजि हामोब्ला खट जानांगौ.",
+   "back": "Roast (burn) [?: 'saw' is first of all 'burn'] the urad dal without oil on a soft fire until it gives a gold colour and a good roasted musung [?: not known to me; smell seems meant], about 10 minutes. Sarase [?: not known to me; perhaps always] stir, then every seed will take the same colour; it should give a roasted musung [?: not known to me], and when one seed is 'hamwbla' [?: not known to me; perhaps bitten] it should go 'khat'."
   },
   "seg.9e8dc23d38fa": {
    "src": "Tip the dal onto a plate and spread it out. Cool it, then grind to a fine powder. Grind in short bursts so the mixer does not heat up, and sieve out any coarse bits to grind again.",
@@ -6803,8 +6803,8 @@
   },
   "seg.1cd01dc31b1a": {
    "src": "Melt the ghee in a small pan until it is hot but not smoking.",
-   "t": "फिसा सरायआव घिखौ गुदुं जानो सिम गलाय, नाथाय धुवां ओंखारनो नङा.",
-   "back": "In a small pan melt the ghee until hot, but it must not give smoke."
+   "t": "फिसा कराइआव घिखौ गुदुं जानो सिम गलाय, नाथाय धुवां ओंखारनो नङा.",
+   "back": "Melt the ghee in a small kadai until it is hot, but smoke is not to come out."
   },
   "seg.5d3bbb05e0d3": {
    "src": "Stir in the hot ghee with a spoon; when it is cool enough to touch, press into small balls. Start with most of the ghee and keep a little back. The mix should be warm, not hot, before your hands go in.",
@@ -6833,8 +6833,8 @@
   },
   "seg.33701abc66f0": {
    "src": "Shape the laddus while the mixture is still warm; it binds best with the heat of the ghee.",
-   "t": "गासैआ दासिमबो गुदुं थानाय समावनो लाडु बानाय; घिनि गुदुंजोंनो बेयो खोब मोजांङै फोनांजायो.",
-   "back": "Make the laddus while it is all still hot; with the heat of the ghee it binds very well."
+   "t": "गासैआ दासिमबो इसे गुदुं थानाय समावनो लाडु बानाय; घिनि गुदुंजोंनो बेयो खोब मोजांङै फोनांजायो.",
+   "back": "Make the laddus while it is all still a little warm; with the warmth of the ghee it sticks together best."
   },
   "seg.b6fb58b6b287": {
    "src": "Palm jaggery pieces vary in hardness, so grate or pound them small before they go into the mixer.",
@@ -6873,8 +6873,8 @@
   },
   "seg.03c64235659e": {
    "src": "The mixture needs more hot ghee, or it has cooled down. Warm a spoon or two of ghee, mix it in and shape the laddus while the mixture is still warm.",
-   "t": "गासैआव बांसिन गुदुं घि नांगौ, एबा बेयो गुसुबाय. सामुस मोनसे एबा नैनि घिखौ गुदुं खालाम, गलाय आरो गासैआ दासिमबो गुदुं थानाय समावनो लाडु बानाय.",
-   "back": "The mix needs more hot ghee, or it has cooled. Heat one or two spoons of ghee, mix, and make the laddus while it is all still hot."
+   "t": "गासैआव बांसिन गुदुं घि नांगौ, एबा बेयो गुसुबाय. सामुस मोनसे एबा नैनि घिखौ गुदुं खालाम, सामुसजों गलाय आरो गासैआ दासिमबो इसे गुदुं थानाय समावनो लाडु बानाय.",
+   "back": "The mixture needs more hot ghee, or it has cooled. Heat one or two spoons of ghee, mix it in with a spoon and make the laddus while it is all still a little warm."
   },
   "seg.c125d749f215": {
    "src": "Can I make sunnundalu with palm jaggery?",
@@ -7053,8 +7053,8 @@
   },
   "seg.d606b6ac13a2": {
    "src": "Switch off, stir in the tamarind so it softens in the heat, and let everything cool for about 5 minutes.",
-   "t": "अरखौ थाद', गुदुंआव गुदुर जानो तेंतेलि दोननानै लोरसोर, आरो गासैखौ मोटामुटि 5 मिनिट गुसुनो हो.",
-   "back": "Stop the flame, add the tamarind and stir so it becomes soft in the heat, and let it all cool about 5 minutes."
+   "t": "अरखौ बन्द खालाम, गुदुंआव गुदुर जानो तेंतेलि दोननानै लोरसोर, आरो गासैखौ मोटामुटि 5 मिनिट गुसुनो हो.",
+   "back": "Turn off the fire, stir in the tamarind so that it gets gudur [?: not known to me for certain; soft seems meant] in the heat, and let it all cool about 5 minutes."
   },
   "seg.c1820dcae462": {
    "src": "In the stone roti or a mixer jar, first grind the fried dals and methi to a coarse powder.",
@@ -7073,8 +7073,8 @@
   },
   "seg.27426b7ca3c6": {
    "src": "Spoon the pachadi into a bowl. Heat 1 tbsp oil in a small pan and add the mustard seeds; when they splutter, add the urad dal and fry until golden.",
-   "t": "पच्चडीखौ मोनसे बाटियाव दोन. फिसा सरायआव 1 गेदेर सामुस थाउखौ गुदुं खालाम आरो बेसोर दोन; फुटियोब्ला, उरद दाल दोन आरो सोनानि गाब जानो सिम साव.",
-   "back": "Put the pachadi in a bowl. In a small pan heat 1 tablespoon oil and add mustard; when it splutters, add urad dal and fry until golden colour."
+   "t": "पच्चडीखौ मोनसे बाटियाव दोन. फिसा कराइआव 1 गेदेर सामुस थाउखौ गुदुं खालाम आरो बेसोर दोन; फुटियोब्ला, उरद दाल दोन आरो सोनानि गाब जानो सिम साव.",
+   "back": "Put the pachadi in a bowl. In a small kadai heat 1 big spoon of oil and put in mustard; when it pops, put in urad dal and fry until gold in colour."
   },
   "seg.77131f9506c3": {
    "src": "Add the red chillies, asafoetida and curry leaves and stir for a few seconds.",
@@ -7083,8 +7083,8 @@
   },
   "seg.d4a4b9439500": {
    "src": "Temper with mustard, red chillies and curry leaves; pour over. Mix it in just before serving.",
-   "t": "बेसोर, गोजा बानलु आरो करि बिलाइजों फोरन हो; सायाव फोनां. जानो होनायनि सिगांसो गलाय.",
-   "back": "Temper with mustard, red chilli and curry leaves; pour on top. Mix only just before serving."
+   "t": "बेसोर, गोजा बानलु आरो करि बिलाइजों फोरन हो; सायाव दोन. जानो होनायनि सिगांसो गलाय.",
+   "back": "Temper with mustard, red chilli and curry leaves; put it on top. Mix only just before serving."
   },
   "seg.0f23e6b9231e": {
    "src": "Cook the tomatoes till the juice dries up so the pachadi keeps longer and does not taste raw.",
@@ -7348,23 +7348,23 @@
   },
   "seg.c1cb2443fbeb": {
    "src": "Simmer 5 minutes with a splash of water. Add up to ½ cup water for a pouring consistency, and the tamarind water if using, and keep the heat on low so it does not catch.",
-   "t": "इसे दैजों 5 मिनिट गुरै अराव फुदुं. फोनांनो हानाय पातलाथिनि थाखाय ½ कप सिम दै, आरो बाहायोब्ला तेंतेलिनि दै दोन, आरो सिंथाराव गोबाखांयाखै होन्नानै अरखौ गुरै दोन.",
-   "back": "Simmer 5 minutes on low fire with a little water. For a pourable thinness add water up to ½ cup, and tamarind water if using, and keep the fire low so it does not stick to the bottom."
+   "t": "इसे दैजों 5 मिनिट गुरै अराव फुदुं. पातला जानो थाखाय ½ कप सिम दै, आरो बाहायोब्ला तेंतेलिनि दै दोन, आरो सिंथाराव गोबाखांयाखै होन्नानै अरखौ गुरै दोन.",
+   "back": "Boil 5 minutes on a soft fire with a little water. To make it thin put in up to ½ cup water, and tamarind water if used, and keep the fire soft so that it does not stick to the sinthar [?: not known to me; bottom seems meant]."
   },
   "seg.b24472a45a67": {
    "src": "Taste for salt and sourness, then stir in the coriander leaves and switch off.",
-   "t": "संख्रि आरो खाखिनि सोवाद नाय, बेनि उनाव धनिया बिलाइ दोननानै लोरसोर आरो अरखौ थाद'.",
-   "back": "Taste for salt and sourness, then add coriander leaves, stir and stop the flame."
+   "t": "संख्रि आरो खाखिनि सोवाद नाय, बेनि उनाव धनिया बिलाइ दोननानै लोरसोर आरो अरखौ बन्द खालाम.",
+   "back": "Look at the taste of salt and khakhi [?: not known to me; sourness seems meant], after that stir in coriander leaves and turn off the fire."
   },
   "seg.6f90b7e4f66a": {
    "src": "Heat the ghee in a small pan on medium heat and add the mustard seeds; let them splutter.",
-   "t": "फिसा सरायआव माजारि अराव घिखौ गुदुं खालाम आरो बेसोर दोन; फुटिनो हो.",
-   "back": "In a small pan heat the ghee on medium flame and add mustard; let it splutter."
+   "t": "फिसा कराइआव माजारि अराव घिखौ गुदुं खालाम आरो बेसोर दोन; फुटिनो हो.",
+   "back": "Heat the ghee in a small kadai on a medium fire and put in mustard; let it pop."
   },
   "seg.0d1dd3c84a64": {
    "src": "Fry mustard, cumin, garlic and curry leaves in the ghee; pour over. Add the cumin, garlic and dry red chillies after the mustard and fry until the garlic turns golden, then add the curry leaves and hing, and pour the sizzling tempering over the dal.",
-   "t": "बेसोर, जिरा, सामब्राम गुफुर आरो करि बिलाइखौ घिआव साव; सायाव फोनां. बेसोरनि उनाव जिरा, सामब्राम गुफुर आरो गोरान गोजा बानलु दोन आरो सामब्राम गुफुरआ सोनानि गाब जानो सिम साव, बेनि उनाव करि बिलाइ आरो हिंग दोन, आरो छिं छिं जानाय फोरनखौ दालनि सायाव फोनां.",
-   "back": "Fry mustard, cumin, garlic and curry leaves in the ghee; pour on top. After the mustard add cumin, garlic and dry red chilli and fry until the garlic is golden colour, then add curry leaves and hing, and pour the sizzling tempering on top of the dal."
+   "t": "बेसोर, जिरा, सामब्राम गुफुर आरो करि बिलाइखौ घिआव साव; सायाव दोन. बेसोरनि उनाव जिरा, सामब्राम गुफुर आरो गोरान गोजा बानलु दोन आरो सामब्राम गुफुरआ सोनानि गाब जानो सिम साव, बेनि उनाव करि बिलाइ आरो हिंग दोन, आरो छिं छिं जानाय फोरनखौ दालनि सायाव दोन.",
+   "back": "Fry mustard, cumin, garlic and curry leaves in ghee; put it on top. After the mustard put in cumin, garlic and dry red chilli and fry until the garlic is gold in colour, after that put in curry leaves and hing, and put the tempering, while it goes 'chhing chhing', over the dal."
   },
   "seg.81a1668adc10": {
    "src": "Cover for 2 minutes so the tempering flavours the dal, then stir and serve hot.",
@@ -7593,8 +7593,8 @@
   },
   "seg.33bb0e9eea87": {
    "src": "Dry-roast the coriander and cumin seeds till fragrant; let them cool. Use a small pan on medium-low heat; this takes 1–2 minutes, and the coriander should turn a shade darker, not brown.",
-   "t": "धनिया आरो जिरानि बिजिखौ मुसुं होनो सिम थाउ गैयै साव; गुसुनो हो. माजारि-गुरै अराव मोनसे फिसा सराय बाहाय; बेयो 1–2 मिनिट लायो, आरो धनियाआ इसेल' खोमसि जानांगौ, बादामि नङा.",
-   "back": "Fry the coriander and cumin seeds without oil until they give smell; let cool. Use a small pan on medium-low flame; it takes 1–2 minutes, and the coriander should become only a little dark, not brown."
+   "t": "धनिया आरो जिरानि बिजिखौ मुसुं होनो सिम थाउ गैयै साव; गुसुनो हो. माजारि-गुरै अराव मोनसे फिसा कराइ बाहाय; बेयो 1–2 मिनिट लायो, आरो धनियाआ इसेल' खोमसि जानांगौ, बादामि नङा.",
+   "back": "Roast coriander and cumin seeds without oil until they give a smell; let them cool. Use a small kadai on a medium-soft fire; it takes 1–2 minutes, and the coriander should become only slightly dark, not brown."
   },
   "seg.a2f7a86fc993": {
    "src": "Warm the garlic in 1 tsp oil for 2 minutes. Keep the heat low and stir; the cloves should soften slightly at the edges without browning. Let it cool.",
@@ -7648,8 +7648,8 @@
   },
   "seg.bdc5e9728b98": {
    "src": "With dals: dry-roast 1 tbsp chana dal and 1 tbsp urad dal with the seeds for a nuttier, slightly milder podi.",
-   "t": "दालजों: बांसिन बादाम बादि, इसे गुरै पोडिनि थाखाय बिजिफोरजों 1 गेदेर सामुस बुट दाल आरो 1 गेदेर सामुस उरद दालखौ थाउ गैयै साव.",
-   "back": "With dal: for a more nut-like, a little milder podi, fry 1 tablespoon chana dal and 1 tablespoon urad dal without oil with the seeds."
+   "t": "दालजों: बांसिन सावनाय सोवाद गोनां, इसे गुरै पोडिनि थाखाय बिजिफोरजों 1 गेदेर सामुस बुट दाल आरो 1 गेदेर सामुस उरद दालखौ थाउ गैयै साव.",
+   "back": "With dal: for a podi with more roasted (burnt) taste and a little soft [?: 'gurwi' = soft; not clear that it means less chilli-hot], roast (burn) 1 big spoon of chana dal and 1 big spoon of urad dal without oil together with the seeds."
   },
   "seg.4d03eacf7428": {
    "src": "Raw garlic: skip warming the garlic for a sharper taste, and eat it within a week.",
@@ -7773,8 +7773,8 @@
   },
   "seg.6efbfa504170": {
    "src": "Keep leftovers covered in the fridge and eat within 2 days. Reheat gently in the pan without stirring, until steaming hot all the way through.",
-   "t": "बांसिनखौ खुबुमनानै फ्रिजआव लाखि आरो 2 साननि सिङाव जा. सरायआव लोरसोरनो नङा, गुरैयै गुदुं खालाम, गासैबो गेजेर सिम भाप ओंखारनो सिम.",
-   "back": "Cover the leftover, keep it in the fridge and eat within 2 days. Do not stir in the pan, heat gently, until steam comes out all the way to the centre."
+   "t": "बांसिनखौ खुबुमनानै फ्रिजआव लाखि आरो 2 साननि सिङाव जा. कराइआव लोरसोरनो नङा, गुरैयै गुदुं खालाम, गासैबो गेजेर सिम भाप ओंखारनो सिम.",
+   "back": "Cover the rest, keep it in the fridge and eat it within 2 days. In the kadai do not stir, heat it softly until steam comes out of all of it right to the middle."
   },
   "seg.379b410c6994": {
    "src": "Firm river or sea fish cut into thick steaks: rohu, catla (bochcha), murrel (korameenu) or seer fish. Bony small fish also work but need gentle handling.",
@@ -7783,8 +7783,8 @@
   },
   "seg.3af5b68fc2e1": {
    "src": "Keep leftovers covered in the fridge and eat within 2 days. Warm the pulusu in a pan with a splash of water until steaming hot all the way through.",
-   "t": "बांसिनखौ खुबुमनानै फ्रिजआव लाखि आरो 2 साननि सिङाव जा. पुलुसुखौ मोनसे सरायआव इसे दैजों गुदुं खालाम, गासैबो गेजेर सिम भाप ओंखारनो सिम.",
-   "back": "Cover the leftover, keep it in the fridge and eat within 2 days. Heat the pulusu in a pan with a little water, until steam comes out all the way to the centre."
+   "t": "बांसिनखौ खुबुमनानै फ्रिजआव लाखि आरो 2 साननि सिङाव जा. पुलुसुखौ मोनसे कराइआव इसे दैजों गुदुं खालाम, गासैबो गेजेर सिम भाप ओंखारनो सिम.",
+   "back": "Cover the rest, keep it in the fridge and eat it within 2 days. Heat the pulusu in a kadai with a little water until steam comes out of all of it right to the middle."
   },
   "seg.b4d28033bb05": {
    "src": "Mutton vepudu: pressure-cook 500 g boneless mutton with the marinade and ½ cup water for 5–6 whistles, until tender, then fry it the same way.",
@@ -7803,13 +7803,13 @@
   },
   "seg.bc9078e02646": {
    "src": "Either the lemon juice was cooked or the turmeric burnt in the oil. Add the turmeric last, switch off the stove right after and stir for only 5–10 seconds; add the lemon juice to the rice, off the heat.",
-   "t": "नेमुनि रसखौ संनाय जायो एबा हालदैआ थाउआव सावखांबाय. हालदैखौ जोबनायाव दोन, बेनि उनाव तोब्लानो अरखौ थाद' आरो 5–10 सेकेन्ड सिम लोरसोर; नेमुनि रसखौ अरनिफ्राय बेखार लानानै ओंखामआव दोन.",
-   "back": "The lemon juice was cooked or the turmeric burnt in the oil. Add the turmeric at the end, then immediately turn off the fire and stir only 5–10 seconds; taking it off the fire, add the lemon juice to the rice."
+   "t": "नेमुनि रसखौ संनाय जायो एबा हालदैआ थाउआव सावखांबाय. हालदैखौ जोबनायाव दोन, बेनि उनाव तोब्लानो अरखौ बन्द खालाम आरो 5–10 सेकेन्ड सिम लोरसोर; नेमुनि रसखौ अरनिफ्राय बेखार लानानै ओंखामआव दोन.",
+   "back": "The lemon juice was cooked, or the turmeric burnt in the oil. Put in the turmeric last, then turn off the fire at once and stir up to 5–10 seconds; put the lemon juice on the rice after taking it off the fire."
   },
   "seg.c288f67fcabb": {
    "src": "Pour the other cup of water into a heavy-bottomed pan; a thin pan lets the ragi catch.",
-   "t": "बांसिन कप मोनसे दैखौ गाहाय गोरोंथि सरायाव फोनां; पातला सरायाव रागीआ गाहायाव गोरलैयै गोजोम जायो.",
-   "back": "Add [फोनां unclear: or put / pour in?] one extra [बांसिन: or 'more'?] cup of water in a heavy-bottomed [or: thick-bottomed] pan [सराय: or vessel/pot]; in a thin pan the ragi easily sticks [गोजोम unclear: or catches / burns / goes lumpy?] at the bottom."
+   "t": "बांसिन कप मोनसे दैखौ गाहाय गिलिर हाण्डिआव दोन; पातला हाण्डिआव रागीआ गाहायाव गोरलैयै गोजोम जायो.",
+   "back": "Put one more cup of water into a pot that is heavy at the bottom; in a thin pot the ragi easily becomes gwjwm [?: not known to me; scorched seems meant] at the bottom."
   },
   "seg.e87c26125f87": {
    "src": "Can I use cane jaggery in ragi java?",
@@ -7818,13 +7818,13 @@
   },
   "seg.a9a06390a945": {
    "src": "Yes. Use the same amount of grated cane jaggery (cheruku bellam) and stir it in after switching off the stove, so the milk does not split. It gives a lighter colour and a milder, caramel-like sweetness.",
-   "t": "हागौ. समान बिबां रुखुनाय खुसेरनि गुर (चेरुकु बेल्लम) ला आरो अरखौ थादनायनि उनाव दोननानै लोरसोर, अब्ला गाइखेरआ बायाखै. बेयो अनसाय फिका रं आरो गुरैयै, कारामेल बादि गोदैथि होयो.",
-   "back": "Yes. Take the same amount of grated sugarcane jaggery and add it after turning off the fire and stir, so the milk does not split. It gives a slightly pale colour and a gentle, caramel-like sweetness."
+   "t": "हागौ. समान बिबां रुखुनाय खुसेरनि गुर (चेरुकु बेल्लम) ला आरो अरखौ बन्द खालामनायनि उनाव दोननानै लोरसोर, अब्ला गाइखेरआ बायाखै. बेयो अनसाय फिका रं आरो गुरैयै, कारामेल बादि गोदैथि होयो.",
+   "back": "It can be done. Take the same measure of grated cane jaggery (Cheruku Bellam) and stir it in after turning off the fire, then the milk does not break (split). It gives a slightly pale colour and a soft, caramel-like sweetness."
   },
   "seg.e7cb15cc47e2": {
    "src": "Keep leftovers covered in the fridge and eat within 1 day. Reheat in a pan only until steaming hot all the way through; longer reheating makes the prawns tough.",
-   "t": "बांसिनखौ खुबुमनानै फ्रिजआव लाखि आरो 1 साननि सिङाव जा. सरायआव गासैबो गेजेर सिम भाप ओंखारनो सिमल' गुदुं खालाम; गोलाव समाय गुदुं खालामोब्ला इचा नाफोरा गोरा जायो.",
-   "back": "Cover the leftover, keep it in the fridge and eat within 1 day. Heat in a pan only until steam comes out all the way to the centre; if heated a long time the prawns become hard."
+   "t": "बांसिनखौ खुबुमनानै फ्रिजआव लाखि आरो 1 साननि सिङाव जा. कराइआव गासैबो गेजेर सिम भाप ओंखारनो सिमल' गुदुं खालाम; गोलाव समाय गुदुं खालामोब्ला इचा नाफोरा गोरा जायो.",
+   "back": "Cover the rest, keep it in the fridge and eat it within 1 day. Heat it in a kadai only until steam comes out of all of it right to the middle; if heated for a long time the prawns become hard."
   },
   "seg.ea5408ec0853": {
    "src": "Can I make sunnundalu with cane jaggery?",
@@ -7998,8 +7998,8 @@
   },
   "seg.d2b892bf70af": {
    "src": "Melt the palm jaggery with 2 tbsp water on a low flame, then strain it. Wipe the pan and pour the syrup back in.",
-   "t": "तालनि गुरखौ 2 गेदेर सामुस दैजों गुरै अराव गलाय, बेनि उनाव छाक. सरायखौ साफा खालाम आरो रसखौ फिन बेयाव फोनां.",
-   "back": "Melt the palm jaggery with 2 big spoons of water on low fire, then strain. Clean the pan and pour the syrup back into it."
+   "t": "तालनि गुरखौ 2 गेदेर सामुस दैजों गुरै अराव गलाय, बेनि उनाव छाक. कराइखौ साफा खालाम आरो रसखौ फिन बेयाव दोन.",
+   "back": "Melt the palm jaggery with 2 big spoons of water on a soft fire, after that strain it. Clean the kadai and put the juice back into it."
   },
   "seg.d073ead78aef": {
    "src": "If you are using cashews, fry them in a little ghee till golden.",
@@ -8013,8 +8013,8 @@
   },
   "seg.d1abe3d7557d": {
    "src": "Take the pan off the heat as soon as the flakes are coated; longer cooking makes them chewy.",
-   "t": "पोहाफोरा रसजों गाननायजोंनो सरायखौ अरनिफ्राय बेखार ला; गोलाव समाव संब्ला बेफोरा रबर बादि गोरा जायो.",
-   "back": "As soon as the poha is coated with syrup, take the pan off the fire; if cooked for a long time they become hard like rubber."
+   "t": "पोहाफोरा रसजों गाननायजोंनो कराइखौ अरनिफ्राय बेखार ला; गोलाव समाव संब्ला बेफोरा रबर बादि गोरा जायो.",
+   "back": "As soon as the poha are 'dressed' [?: literally wear; coated seems meant] with the juice, take the kadai off the fire; if cooked for a long time they become hard like rubber."
   },
   "seg.c91ffab6359d": {
    "src": "Finish with the ghee and cashews. Serve warm or at room temperature.",
@@ -8028,18 +8028,18 @@
   },
   "seg.0f56d718ca89": {
    "src": "Do not soak the poha in a bowl of water; a quick rinse is enough, or it turns soft and sticky.",
-   "t": "पोहाखौ बाटि दैयाव गोलाव समाव लाखिनो नाङा; गोख्रोंयै सुनायनो जोबथा, नाथ'बा बेयो गुदुर आरो चिपचिपा जायो.",
-   "back": "The poha does not need to be kept in a bowl of water for a long time; a quick wash is enough, otherwise it becomes soft and sticky."
+   "t": "पोहाखौ बाटि दैयाव गोलाव समाव दा लाखि; गोख्रोंयै मोनसे मोन सुनायानो गोनां, नाथ'बा बेयो गुदुर आरो चिपचिपा जायो.",
+   "back": "Do not keep the poha in a bowl of water for a long time; only one quick wash is needed, otherwise it becomes gudur [?: not known to me for certain; soft seems meant] and sticky."
   },
   "seg.972f174730fe": {
    "src": "Keep the syrup warm, not bubbling, when the poha goes in, so the flakes coat evenly.",
-   "t": "पोहा दोननाय समाव रसखौ गुदुंनो लाखि, बुरबुरि जानो नाङा, अब्ला पोहाफोरा समानै रसजों गानो.",
-   "back": "When adding the poha keep the syrup warm, it does not need to bubble, then the poha gets coated evenly with syrup."
+   "t": "पोहा दोननाय समाव रसखौ गुदुंनो लाखि, बुरबुरि जानो दा हो, अब्ला पोहाफोरा समानै रसजों गानो.",
+   "back": "At the time of putting in the poha keep the juice just hot, do not let it bubble, then the poha will be evenly 'dressed' [?: literally wear, put on; coated seems meant] with the juice."
   },
   "seg.8496cfe4aa1d": {
    "src": "With milk: pour 2–3 tbsp warm milk over the finished poha for a softer sweet.",
-   "t": "गाइखेरजों: गोबां गुदुर मिथायनि थाखाय जोबनाय पोहायाव 2–3 गेदेर सामुस गुदुं गाइखेर फोनां.",
-   "back": "With milk: for a softer sweet, add 2–3 big spoons of warm milk to the finished poha."
+   "t": "गाइखेरजों: गोबां गुदुर मिथायनि थाखाय जोबनाय पोहायाव 2–3 गेदेर सामुस गुदुं गाइखेर दोन.",
+   "back": "With milk: for a softer [?: gudur, not known to me for certain] sweet put 2–3 big spoons hot milk into the finished poha."
   },
   "seg.bb5e4ee879e6": {
    "src": "With sesame: add 1 tbsp roasted sesame seeds along with the coconut.",
@@ -8083,8 +8083,8 @@
   },
   "seg.a6945e480c9a": {
    "src": "The poha was soaked or cooked too long. Rinse it for only a few seconds, and take the pan off the heat as soon as every flake is coated.",
-   "t": "पोहाखौ दैयाव गोलाव समाव लाखिबाय एबा गोलाव समाव संबाय. बेखौ सेकेन्ड खायसेसिम सु, आरो मोनफ्रोम पोहा रसजों गाननायजोंनो सरायखौ अरनिफ्राय बेखार ला.",
-   "back": "The poha was kept in water for a long time or cooked for a long time. Wash it only for a few seconds, and take the pan off the fire as soon as every poha is coated with syrup."
+   "t": "पोहाखौ दैयाव गोलाव समाव लाखिबाय एबा गोलाव समाव संबाय. बेखौ सेकेन्ड खायसेसिम सु, आरो मोनफ्रोम पोहा रसजों गाननायजोंनो कराइखौ अरनिफ्राय बेखार ला.",
+   "back": "The poha was kept in water for a long time or cooked for a long time. Wash it for just a few seconds, and as soon as every poha is 'dressed' [?: literally wears; coated seems meant] with the juice, take the kadai off the fire."
   },
   "seg.d4c0fab65bf7": {
    "src": "Why is it made on Krishnashtami?",
@@ -8153,8 +8153,8 @@
   },
   "seg.de7ddbad7bf0": {
    "src": "Kobbari undalu are the coconut laddus Andhra homes make for festivals, naivedyam and an everyday sweet. They need only coconut, jaggery, cardamom and a spoon of ghee. The jaggery is melted and strained, the coconut is cooked in it on a low flame until the mix holds together, and the laddus are rolled by hand while still warm.",
-   "t": "कोब्बरि उन्डलुआ आन्ध्रनि न'फोराव फोरबो, नैवेद्यम आरो सानफ्रोमनि मिथायनि थाखाय बानायनाय नारिकलनि लाडु. बेनि थाखाय नारिकल, गुर, एलाची आरो सामुस मोनसे घि नांगौसो. गुरखौ गलायनानै छाकनाय जायो, नारिकलखौ बेयाव गुरै अराव गासैआ फोनांजानो सिम संनाय जायो, आरो लाडुफोरखौ गुदुं थानाय समावनो आखायजों बानायनाय जायो.",
-   "back": "Kobbari undalu is a coconut laddu made in Andhra homes for festivals, naivedyam and everyday sweet. For it only coconut, jaggery, cardamom and one spoon of ghee are needed. The jaggery is melted and strained, the coconut is cooked in it on low fire until the mixture binds, and the laddus are made by hand while still hot."
+   "t": "कोब्बरि उन्डलुआ आन्ध्रनि न'फोराव फोरबो, नैवेद्यम आरो सानफ्रोमनि मिथायनि थाखाय बानायनाय नारिकलनि लाडु. बेनि थाखाय नारिकल, गुर, एलाची आरो सामुस मोनसे घि नांगौसो. गुरखौ गलायनानै छाकनाय जायो, नारिकलखौ बेयाव गुरै अराव गासैआ फोनांजानो सिम संनाय जायो, आरो लाडुफोरखौ इसे गुदुं थानाय समावनो आखायजों बानायनाय जायो.",
+   "back": "Kobbari undalu are coconut laddus made in Andhra homes for festivals, naivedyam and as an everyday sweet. Only coconut, jaggery, cardamom and one spoon of ghee are needed. The jaggery is melted and strained, the coconut is cooked in it on a soft fire until it all sticks together, and the laddus are made by hand while it is a little warm."
   },
   "seg.089fb020d00e": {
    "src": "Our Cheruku Bellam gives them a light golden colour and a mellow caramel taste. This recipe makes about 14 laddus.",
@@ -8223,8 +8223,8 @@
   },
   "seg.3eb20f2a7136": {
    "src": "Return it to the pan, add the coconut and cook on medium-low, stirring, until the mix leaves the sides of the pan and holds together, 12–15 minutes. Keep stirring so it does not catch at the bottom.",
-   "t": "बेखौ फिन सरायाव दोन, नारिकल दोन आरो गेजेर-गुरै अराव लोरसोरनानै सं, गासैआ सरायनि सेरफोरनिफ्राय आलादा जानो आरो फोनांजानो सिम, 12–15 मिनिट. गाहायाव गोजोम जायाखै थाखाय लोरसोरनो थाद'.",
-   "back": "Put it back in the pan, add the coconut and cook, mixing, on medium-low fire, until the mixture separates from the sides of the pan and binds, 12–15 minutes. Keep mixing so it does not stick/scorch at the bottom."
+   "t": "बेखौ फिन कराइआव दोन, नारिकल दोन आरो गेजेर-गुरै अराव लोरसोरनानै सं, गासैआ कराइनि सेरफोरनिफ्राय आलादा जानो आरो फोनांजानो सिम, 12–15 मिनिट. गाहायाव गोजोम जायाखै थाखाय सारासे लोरसोर.",
+   "back": "Put it back in the kadai, put in the coconut and cook on a medium-soft fire, stirring, until it all comes away from the sides of the kadai and sticks together, 12–15 minutes. Stir sarase [?: not known to me; all the time seems meant] so that it does not become gwjwm [?: not known to me; scorched seems meant] at the bottom."
   },
   "seg.e1985b8e5f9c": {
    "src": "If you are using cashews, fry them in a little ghee till golden while the mix cooks.",
@@ -8233,13 +8233,13 @@
   },
   "seg.1dc27e2d9b3e": {
    "src": "Stir in the cardamom, ghee and cashews. Take the pan off the heat.",
-   "t": "एलाची, घि आरो खाजु दोननानै लोरसोर. सरायखौ अरनिफ्राय बेखार ला.",
-   "back": "Add cardamom, ghee and cashew and mix. Take the pan off the fire."
+   "t": "एलाची, घि आरो खाजु दोननानै लोरसोर. कराइखौ अरनिफ्राय बेखार ला.",
+   "back": "Put in cardamom, ghee and cashews and stir. Take the kadai off the fire."
   },
   "seg.d4ee96780aba": {
    "src": "Let it cool till you can handle it, grease your palms with ghee and roll it into small balls. Press each one firmly so it holds together.",
-   "t": "आखायजों धोरनो हायनो सिम गुसुनो हो, आखायाव घि दोन आरो फिसा फिसा लाडु बानाय. मोनफ्रोमखौ गोरोबै नेन, अब्ला बेयो फोनांजानानै थायो.",
-   "back": "Let it cool until it can be held with the hand, put ghee on the hands and make small laddus. Press each one firmly, then it stays bound."
+   "t": "आखायजों धोरनो हायनो सिम गुसुनो हो, आखायाव घि दोन आरो फिसा फिसा लाडु बानाय. मोनफ्रोमखौ आखायाव गोख्रोंयै सिप, अब्ला बेयो फोनांजानानै थायो.",
+   "back": "Let it cool until it can be held with the hands, put ghee on the hands and make small laddus. Squeeze each one strongly in the hand, then it will stay stuck together."
   },
   "seg.3753ea8bc7d0": {
    "src": "Set the laddus on a greased plate and let them cool completely before you store them.",
@@ -8248,8 +8248,8 @@
   },
   "seg.fb3de84de9f6": {
    "src": "If the mix won't hold a shape, cook it 2 minutes more. If it sets too hard, sprinkle in a spoon of warm milk and press again.",
-   "t": "गासैआ महर लाखिनो हाया जायोब्ला, गुबुन 2 मिनिट सं. जोबोद गोरा जायोब्ला, सामुस मोनसे गुदुं गाइखेर सिथ आरो फिन नेन.",
-   "back": "If the mixture cannot keep its shape, cook another 2 minutes. If it becomes very hard, sprinkle one spoon of warm milk and press again."
+   "t": "गासैआ महर लाखिनो हाया जायोब्ला, गुबुन 2 मिनिट सं. जोबोद गोरा जायोब्ला, सामुस मोनसे गुदुं गाइखेर सिथ आरो फिन नेसेनानै लाडु बानाय.",
+   "back": "If it cannot keep its shape, cook another 2 minutes. If it gets too hard, sith [?: not known to me; sprinkle seems meant] one spoon of hot milk, press again and make laddus."
   },
   "seg.71475e1a7345": {
    "src": "Keep the flame at medium-low; on a high flame the jaggery darkens and the laddus turn hard.",
@@ -8258,8 +8258,8 @@
   },
   "seg.46a2e2b2d323": {
    "src": "Roll the laddus while the mix is still warm; once it cools completely it will not bind.",
-   "t": "गासैआ गुदुं थानाय समावनो लाडु बानाय; आबुं गुसुबाय जायोब्ला बेयो फोनांजाया.",
-   "back": "Make the laddus while the mixture is hot; if it has cooled completely it does not bind."
+   "t": "गासैआ इसे गुदुं थानाय समावनो लाडु बानाय; आबुं गुसुबाय जायोब्ला बेयो फोनांजाया.",
+   "back": "Make the laddus while it is all a little warm; if it has cooled completely it does not stick together."
   },
   "seg.b277c024adad": {
    "src": "Palm jaggery: use the same amount of grated palm jaggery for darker laddus with a slightly smoky sweetness.",
@@ -8268,13 +8268,13 @@
   },
   "seg.7b597df04222": {
    "src": "Dry coconut: use the same amount of grated dry coconut (kopra); the mix comes together faster, so watch it closely.",
-   "t": "गोरान नारिकल: समान बिबांनि रुखुनाय गोरान नारिकल (कोपरा) बाहाय; गासैआ गोख्रोंयै फोनांजायो, बेनिखायनो मोजां महरै नायनो थाद'.",
-   "back": "Dry coconut: use the same amount of grated dry coconut (kopra); the mixture binds quickly, so you need to watch well."
+   "t": "गोरान नारिकल: समान बिबांनि रुखुनाय गोरान नारिकल (कोपरा) बाहाय; गासैआ गोख्रोंयै फोनांजायो, बेनिखायनो मोजां महरै नाय.",
+   "back": "Dry coconut: use the same measure of grated dry coconut (kopra); it all sticks together quickly, so watch it well."
   },
   "seg.676bca051e10": {
    "src": "Kobbari burfi: spread the cooked mix on a greased plate, let it set a little and cut it into squares instead of rolling laddus.",
-   "t": "कोब्बरि बर्फि: लाडु बानायनायनि सोलायाव, संनाय गासैखौ घि दोननाय मोनसे थालियाव समानै फोनांनानै लाखि, इसे गोरा जानो हो आरो चारकना फिसा महरै दान.",
-   "back": "Kobbari burfi: instead of making laddus, spread all the cooked mixture evenly on a plate with ghee applied, let it become a little hard and cut into square pieces."
+   "t": "कोब्बरि बर्फि: लाडु बानायनायनि सोलायाव, संनाय गासैखौ घि दोननाय मोनसे थालियाव समानै फारा, इसे गोरा जानो हो आरो चारकना फिसा महरै दान.",
+   "back": "Kobbari barfi: instead of making laddus, spread all the cooked mixture evenly on a plate with ghee put on it, let it get a little hard and cut it into small squares."
   },
   "seg.80538d77ab41": {
    "src": "Serve as an everyday sweet, offer them as naivedyam, or add them to the festival sweet plate.",
@@ -8293,8 +8293,8 @@
   },
   "seg.1cf59b528a13": {
    "src": "The mix needs a little more cooking. Put it back on a low flame for 2 minutes, stirring, until it leaves the sides of the pan, then roll it while it is still warm.",
-   "t": "गासैखौ इसे गुबुन संनांगौ. बेखौ फिन गुरै अराव 2 मिनिट लोरसोरनानै सं, सरायनि सेरफोरनिफ्राय आलादा जानो सिम, बेनि उनाव गुदुं थानाय समावनो लाडु बानाय.",
-   "back": "The mixture needs to cook a little more. Cook it again mixing on low fire for 2 minutes, until it separates from the sides of the pan, then make laddus while it is hot."
+   "t": "गासैखौ इसे गुबुन संनांगौ. बेखौ फिन गुरै अराव 2 मिनिट लोरसोरनानै सं, कराइनि सेरफोरनिफ्राय आलादा जानो सिम, बेनि उनाव आखायजों दांनो हानाय गुसु जाब्लासो, इसे गुदुं थानाय समावनो लाडु बानाय.",
+   "back": "It all needs to be cooked a little more. Cook it again on a soft fire for 2 minutes, stirring, until it comes away from the sides of the kadai, and after that make the laddus only once it has cooled enough to be touched with the hands, while it is still a little warm."
   },
   "seg.9371fa8705cd": {
    "src": "Why did my laddus turn hard?",
@@ -8303,8 +8303,8 @@
   },
   "seg.ee988ba3472f": {
    "src": "The jaggery was cooked too long or on too high a flame. Sprinkle in a spoon of warm milk, mix and press again. Next time, take the pan off the heat as soon as the mix holds together.",
-   "t": "गुरखौ गोलाव समाव एबा जोबोद गेदेर अराव संबाय. सामुस मोनसे गुदुं गाइखेर सिथ, लोरसोरनानै फिन नेन. गुबुन समावआव, गासैआ फोनांजानायजोंनो सरायखौ अरनिफ्राय बेखार ला.",
-   "back": "The jaggery was cooked for a long time or on very high fire. Sprinkle one spoon of warm milk, mix and press again. Next time, take the pan off the fire as soon as the mixture binds."
+   "t": "गुरखौ गोलाव समाव एबा जोबोद गेदेर अराव संबाय. सामुस मोनसे गुदुं गाइखेर सिथ, गलाय आरो फिन नेसेनानै लाडु बानाय. गुबुन समावआव, गासैआ फोनांजानायजोंनो कराइखौ अरनिफ्राय बेखार ला.",
+   "back": "The jaggery was cooked for a long time or on a very big fire. Sith [?: not known to me; sprinkle seems meant] one spoon of hot milk, mix, press again and make laddus. Next time, as soon as it all sticks together, take the kadai off the fire."
   },
   "seg.d830316a6adb": {
    "src": "Can I make kobbari undalu with palm jaggery?",
@@ -8483,8 +8483,8 @@
   },
   "seg.379262f468f1": {
    "src": "Pour off most of the water and rub the sediment at the bottom between your fingers.",
-   "t": "गोबां दैखौ फोनांनानै गार आरो गाहायाव थुनलायनाय गुन्दैखौ नोंनि आखाय आसिफोरनि गेजेराव हुर.",
-   "back": "Pour off [lit. throw away after pouring] much of the water and rub the sunk powder between your fingers."
+   "t": "गोबां दैखौ गार आरो गाहायाव थुनलायनाय गुन्दैखौ नोंनि आखाय आसिफोरनि गेजेराव हुर.",
+   "back": "Throw away most of the water and rub the powder that has settled at the bottom between the fingers of your hand."
   },
   "seg.7455fbe1d38d": {
    "src": "What you see or feel",
@@ -8553,13 +8553,13 @@
   },
   "seg.e4f5d2924afa": {
    "src": "Possible adulteration. Stop using that batch and get it tested.",
-   "t": "गुबुन मुवा मिसायनाय जानो हागौ. बे बेचखौ बाहायनाय थाद' आरो बेखौ आनजाद खालाम.",
-   "back": "There may be mixing of other things [adulteration]. Stop using this batch and get it tested."
+   "t": "गुबुन मुवा मिसायनाय जानो हागौ. बे बेचखौ बांसिन दा बाहाय आरो जानाय मुवा आनजाद खालामग्रा लेबआव बेनि नमुना फाथाय.",
+   "back": "Another thing may be mixed in. Do not use this batch any more and send a sample of it to a lab that tests foods."
   },
   "seg.e5e493d4cb12": {
    "src": "⟦1⟧Why it works.⟦/1⟧ Colours that dissolve in water leave the powder and run down as streaks. Brick powder is heavy and settles to the bottom, while sawdust and bran float.",
-   "t": "⟦1⟧मानो बेयो मावो.⟦/1⟧ दैआव गलायग्रा गाबफोरा गुन्दैनिफ्राय ओंखारनानै सारि महरै गाहायाव बोहैयो. इटा गुन्दैआ गोरोंथि आरो गाहायाव थुनलायो, जेब्ला बोननि गुन्दै आरो भुसिआ बुखुयो.",
-   "back": "⟦1⟧Why this works.⟦/1⟧ Colours that dissolve in water come out of the powder and flow down as streaks. Brick powder is heavy and sinks to the bottom, while sawdust and husk float."
+   "t": "⟦1⟧मानो बेयो मावो.⟦/1⟧ दैआव गलायग्रा गाबफोरा गुन्दैनिफ्राय ओंखारनानै सारि महरै गाहायाव बोहैयो. इटा गुन्दैआ गिलिर आरो गाहायाव थुनलायो, जेब्ला बोननि गुन्दै आरो भुसिआ बुखुयो.",
+   "back": "⟦1⟧Why it works.⟦/1⟧ Colours that dissolve in water come out of the powder and flow down like lines. Brick powder is heavy and thunlai [?: not known to me; settles seems meant] at the bottom, while wood powder and bran bukhu [?: not known to me; float seems meant]."
   },
   "seg.551c97147aa3": {
    "src": "⟦1⟧What it misses.⟦/1⟧ Dyes that do not dissolve in water stay in the powder. Sudan I is one: it does not dissolve in water, and it is used to colour oils, fats and waxes. Chilli powder coloured with such dyes can pass this check. Only a lab test can rule them out.",
@@ -8618,8 +8618,8 @@
   },
   "seg.0db85a4ff58c": {
    "src": "Points to added starch. Stop using that batch and get it tested. On red powder a faint change is hard to judge, so if you are not sure, let a lab decide.",
-   "t": "दाजाबनाय स्टार्चखौ दिन्थियो. बे बेचखौ बाहायनाय थाद' आरो बेखौ आनजाद खालाम. गोजा गुन्दैआव इसेसे सोलायनायखौ बिजिरनो गोब्राब, बेनिखायनो नों थि नङाब्ला, लेबखौ थार खालामनो हो.",
-   "back": "Shows added starch. Stop using this batch and get it tested. On red powder a slight change is hard to judge, so if you are not certain, let the lab confirm [lit. make it true]."
+   "t": "दाजाबनाय स्टार्चखौ दिन्थियो. बे बेचखौ बांसिन दा बाहाय आरो जानाय मुवा आनजाद खालामग्रा लेबआव बेनि नमुना फाथाय. गोजा गुन्दैआव इसेसे सोलायनायखौ बिजिरनो गोब्राब, बेनिखायनो नों थि नङाब्ला, लेबखौ थार खालामनो हो.",
+   "back": "This shows added starch. Do not use this batch any more and send a sample of it to a lab that tests foods. A slight change in red powder is hard to check, so if you are not sure, let a lab confirm it."
   },
   "seg.ed4a959013d8": {
    "src": "⟦1⟧Why it works.⟦/1⟧ Iodine turns blue when it meets starch.",
@@ -8688,8 +8688,8 @@
   },
   "seg.3e87e1d30613": {
    "src": "Put a teaspoon of chilli powder in a glass of water and let it settle. Pour off most of the water and rub the sediment between your fingers: grit points to brick powder or sand, and a white residue that feels soapy and smooth points to soapstone.",
-   "t": "दै मोनसे गिलासआव फिसा सामुस मोनसे बानलु गुन्दै दोन आरो थुनलायनो हो. गोबां दैखौ फोनांनानै गार आरो थुनलायनाय गुन्दैखौ आखाय आसिफोरनि गेजेराव हुर: खरखरा मोनोब्ला इटा गुन्दै एबा बालिखौ दिन्थियो, आरो साबुन बादि आरो गुदुर मोननाय गुफुर मुवाआ सपस्टनखौ दिन्थियो.",
-   "back": "Put one small spoon of chilli powder in one glass of water and let it sink. Pour off much of the water and rub the sunk powder between your fingers: if it feels gritty it shows brick powder or sand, and a white substance that feels like soap and smooth [or: soft] shows soapstone."
+   "t": "दै मोनसे गिलासआव फिसा सामुस मोनसे बानलु गुन्दै दोन आरो थुनलायनो हो. गोबां दैखौ गार आरो थुनलायनाय गुन्दैखौ आखाय आसिफोरनि गेजेराव हुर: खरखरा मोनोब्ला इटा गुन्दै एबा बालिखौ दिन्थियो, आरो साबुन बादि आरो गुदुर मोननाय गुफुर मुवाआ सपस्टनखौ दिन्थियो.",
+   "back": "Put one small spoon of chilli powder into a glass of water and let it settle. Throw away most of the water and rub the settled powder between the fingers: if it feels gritty it shows brick powder or sand, and a white thing that feels like soap and gudur [?: not known to me for certain; smooth seems meant] shows soapstone."
   },
   "seg.f609f5773557": {
    "src": "Can the water test detect Sudan dye in chilli powder?",
@@ -8723,8 +8723,8 @@
   },
   "seg.54f85d34859f": {
    "src": "Stop using that batch and keep the pack. Contact the seller with the batch number, or send a sample to a NABL-accredited food testing lab for a sure answer.",
-   "t": "बे बेचखौ बाहायनाय थाद' आरो पेकखौ लाखि. बेच नम्बरजों फानग्राजों सोमोन्दो दाथाय, एबा थि फिन मोननो NABLआ मान्यता होनाय जानाय मुवा आनजाद खालामग्रा लेबआव नमुना फाथाय.",
-   "back": "Stop using this batch and keep the pack. Contact the seller with the batch number, or to get a definite answer send a sample to a food testing lab accredited by NABL."
+   "t": "बे बेचखौ बांसिन दा बाहाय आरो पेकखौ लाखि. बेच नम्बरजों फानग्राजों सोमोन्दो दाथाय, एबा थि फिन मोननो NABLआ मान्यता होनाय जानाय मुवा आनजाद खालामग्रा लेबआव नमुना फाथाय.",
+   "back": "Do not use this batch any more and keep the pack. Contact the seller with the batch number, or to get a sure answer send a sample to a food testing lab recognised by NABL."
   },
   "seg.ff09628b25c1": {
    "src": "Our chilli powder",
@@ -8933,8 +8933,8 @@
   },
   "seg.675a9ec4355c": {
    "src": "Dig it when the leaves dry and turn light brown to yellowish. A well-managed crop is ready seven to nine months after planting, usually between January and March.",
-   "t": "बिलाइफोरा गोरान जानानै गुरै बादामि निफ्राय गोमो गोमो जायोब्ला बेखार. मोजां जतन लानाय फसलआ गायनायनि उनाव स्नि निफ्राय गु दाननि सिङाव थियारि जायो, सरासनस्रायै जानुवारि आरो मार्चनि गेजेराव.",
-   "back": "Dig out when the leaves become dry and turn from light brown to yellowish. A well-cared crop becomes ready within seven to nine months after planting, usually between January and March."
+   "t": "बिलाइफोरा गोरान जानानै गुरै बादामि निफ्राय गोमो गोमो जायोब्ला बेखार. मोजां जतन लानाय फसलआ गायनायनि उनाव 7 निफ्राय 9 दाननि सिङाव थियारि जायो, सरासनस्रायै जानुवारि आरो मार्चनि गेजेराव.",
+   "back": "When the leaves have dried and turn from light brown to yellowish [?: the order seems turned round; one expects yellow first, then brown], pull it up. With good care the crop is ready within 7 to 9 months after planting, normally between January and March."
   },
   "seg.763940881dcd": {
    "src": "Separate the fingers from the bulbs and boil them within 3 or 4 days of digging, in water until soft: 45 to 60 minutes for fingers and 90 minutes for bulbs. Boiling takes away the raw smell, cuts the drying time and gives an even colour.",
@@ -11022,13 +11022,13 @@
   },
   "seg.601bba24f120": {
    "src": "in open pans.",
-   "t": "गुवार सरायाव.",
-   "back": "In a wide pan."
+   "t": "गुवार कराइआव.",
+   "back": "In a wide kadai."
   },
   "seg.6777a51b0b4d": {
    "src": "Cheruku bellam from the cane belts of Chittoor and Anakapalli. The cane juice is boiled down in open pans until it sets dark.",
-   "t": "चित्तुर आरो अनकापल्लिनि खुसेर ओनसोलनिफ्राय चेरुकु बेल्लम. खुसेरनि रसखौ गुवार सरायाव खोमसि जानानै गोरा जानो सिम फुदुंनाय जायो.",
-   "back": "Cheruku Bellam from the sugarcane area of Chittoor and Anakapalli. The sugarcane juice is boiled in a wide pan until it becomes dark and becomes hard."
+   "t": "चित्तुर आरो अनकापल्लिनि खुसेर ओनसोलनिफ्राय चेरुकु बेल्लम. खुसेरनि रसखौ गुवार कराइआव खोमसि जानानै गोरा जानो सिम फुदुंनाय जायो.",
+   "back": "Cheruku Bellam from the sugarcane area of Chittoor and Anakapalli. The cane juice is boiled in a wide kadai until it becomes dark and hard."
   },
   "seg.ec57327b888d": {
    "src": "⟦#1⟧ · Cheruku Bellam · 540 g",
