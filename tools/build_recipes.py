@@ -984,7 +984,7 @@ def cook_links():
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, follow" />
   <title>{e(name)} · 1acrefarms</title>
-  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />
+{bp.ICON_LINKS}
   <script>(function () {{ var to = {json.dumps(to)}, q = location.search.slice(1); location.replace(to + (q ? (to.indexOf("?") > 0 ? "&" : "?") + q : "")); }})();</script>
   <noscript><meta http-equiv="refresh" content="0; url={href}" /></noscript>
 </head>

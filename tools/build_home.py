@@ -356,7 +356,7 @@ def render():
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
   <link rel="stylesheet" href="/home.css?v={ver('home.css')}" />
-  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />
+{bp.ICON_LINKS}
   <script src="/home.js?v={ver('home.js')}" defer></script>
 {i18n_head}
 </head>

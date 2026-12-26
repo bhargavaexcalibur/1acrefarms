@@ -1565,11 +1565,19 @@ def footer(live):
 # (build_i18n.head; the language recipe/guide pages copy the English head). Never on a noindex page (checkout, /o, 404).
 ROBOTS_META = '  <meta name="robots" content="max-image-preview:large" />'
 
+# The small picture on the browser tab and on a phone's home screen. Safari shows no SVG icon, so real .ico and .png files
+# (25-12-2026): cream tile, green logo; the 16 px one has the plant alone, the ring would blur.
+ICON_LINKS = """  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />"""
+OLD_ICON_LINK = '  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />'
+
 HEAD_ASSETS = """  <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,600&family=Noto+Sans+Telugu:wght@500;600&family=Noto+Sans+Devanagari:wght@500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
-  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />"""
+""" + ICON_LINKS
 
 
 # Pack page "In short" answer + Questions, with FAQPage JSON-LD (AI search audit 11-12-2026; Bhargava: "appear in AI or
@@ -1945,6 +1953,8 @@ def body_hash(text):
     text = re.sub(r'<header class="(?:header|hdr)".*?</header>|<footer\b.*?</footer>', "", text, flags=re.S)
     text = text.replace('<script src="/phone.js" defer></script>', "")
     text = re.sub(r"(\.(?:css|js))\?v=[0-9a-f]+", r"\1", text)
+    # a new tab icon is not a new page either (language home pages carry both lines)
+    text = text.replace(ICON_LINKS + "\n", "") if OLD_ICON_LINK in text else text.replace(ICON_LINKS, OLD_ICON_LINK)
     return hashlib.sha1(text.encode("utf-8")).hexdigest()[:16]
 
 
