@@ -499,6 +499,13 @@ RECIPES = [
     ),
 ]
 RECIPES += [json.loads(f.read_text(encoding="utf-8")) for f in sorted(MORE.glob("*.json"))]
+# Long steps ("step_paras": true, first on the Sankranti sweets, 26-12-2026): in the JSON a step has a line break after its first
+# sentence (the card line) and between its paragraphs. r["steps"] is the plain text, for the structured data and every check;
+# the paragraphs are in r["_paras"] (step_html).
+for _r in RECIPES:
+    if _r.get("step_paras"):
+        _r["_paras"] = [s.split("\n") for s in _r["steps"]]
+        _r["steps"] = [" ".join(p) for p in _r["_paras"]]
 
 PACK_BY_SLUG = {p["slug"]: p for p in bp.PACKS}
 
@@ -613,11 +620,28 @@ def og_image_meta(url, alt=None):
             f'  <meta property="og:image:alt" content="{e(alt)}" />')
 
 
+def dish_tags(r):
+    """A CC BY-SA photo ("dish_credit") is shown whole and unchanged: only the 4:3 file, no 16:9 and no 1:1 (Sankranti
+    sweets, 26-12-2026). Its og:image and video poster are the 16:9 recipe card (wide_image)."""
+    return ("4x3",) if r.get("dish_credit") else DISH_TAGS
+
+
+def wide_image(r, d):
+    """The 16:9 picture for og:image and the video poster: the dish photo, or the recipe card when the photo stays whole."""
+    if not r.get("dish_credit"):
+        return f"{d['base']}-16x9.jpg"
+    card = f"/assets/recipes/{r['slug']}-16x9.jpg"
+    if not (ROOT / card[1:]).exists():
+        sys.exit(f"{r['slug']}: {card} is missing (the photo is not cropped, so the 16:9 recipe card stands in)")
+    return card
+
+
 def dish(r):
     """The recipe's finished-dish photo set, or None while it has only the text card:
     {"base": "/assets/recipes/<slug>-dish", "w": hero width, "h": hero height}."""
     d = ROOT / "assets" / "recipes"
-    files = [d / f"{r['slug']}-dish-{t}.jpg" for t in DISH_TAGS + ("hero",)] + [d / f"{r['slug']}-dish-hero.webp"]
+    tags = dish_tags(r)
+    files = [d / f"{r['slug']}-dish-{t}.jpg" for t in tags + ("hero",)] + [d / f"{r['slug']}-dish-hero.webp"]
     have = [f for f in files if f.exists()]
     if not have:
         return None
@@ -809,7 +833,7 @@ def recipe_images(r):
     16:9, 4:3 and 1:1 (tools/make_recipe_wide_cards.py), then the 4:5 card."""
     d = dish(r)
     if d:
-        return [f"{SITE}{d['base']}-{t}.jpg" for t in DISH_TAGS]
+        return [f"{SITE}{d['base']}-{t}.jpg" for t in dish_tags(r)]
     return [f"{SITE}/assets/recipes/{r['slug']}-{t}.jpg" for t in ("16x9", "4x3", "1x1")
             if (ROOT / "assets" / "recipes" / f"{r['slug']}-{t}.jpg").exists()] + [f"{SITE}/assets/recipes/{r['slug']}.png"]
 
@@ -839,7 +863,7 @@ def recipe_ld(r, url):
         "recipeInstructions": [{"@type": "HowToStep", "position": i, "text": s, "url": f"{url}#step-{i}"}
                                for i, s in enumerate(r["steps"], 1)],
         **({"video": bp.video_ld(f"recipe-{r['slug']}", r["name"], r["desc"] if r.get("ld_desc") else r["intro"][0],
-                                 thumb=f"{SITE}{d['base']}-16x9.jpg" if d else None)}
+                                 thumb=f"{SITE}{wide_image(r, d)}" if d else None)}
            if f"recipe-{r['slug']}" in bp.VIDEOS else {}),
     }
 
@@ -929,10 +953,10 @@ def made_top(r):
     if not needs:
         return ""
 
-    def row(p, cls, button):
+    def row(p, cls, button, tag=""):
         return f"""            <p class="gd-line {cls}">
               <a class="gd-img" href="/{p['slug']}/"><img src="/assets/packs/{p['pack']}" alt="{p['name']} {p['g']} g pack" width="800" height="1122" decoding="async" /></a>
-              <a class="po-name" href="/{p['slug']}/">{p['name']}</a>
+              <a class="po-name" href="/{p['slug']}/">{p['name']}</a>{tag}
               <span class="gd-g"><span>{p['g']} g</span> {bp.short_price(p)}</span>
               {button}
             </p>"""
@@ -947,7 +971,8 @@ def made_top(r):
         rows.append(f"""            <p class="rmt-all">
               <a class="btn btn-primary rmt-buy" href="{cook_href(needs)}" rel="nofollow"><span class="rmt-word">Buy now</span> {bp.short_total(needs)}</a>
             </p>""")
-    rows += [row(p, "rmt-opt rmt-add", add(p)) for p in optional]
+    # "Optional" beside the name: a guest with a nut allergy must see that the dish is made without this pack too
+    rows += [row(p, "rmt-opt rmt-add", add(p), '\n              <span class="rmt-tag">Optional</span>') for p in optional]
     return f"""
           <div class="gd-top rcp-made-top">
             <p class="eyebrow">Made with</p>
@@ -1025,7 +1050,8 @@ def related(r, n=6):
 def tile(r):
     p = PACK_BY_SLUG[r["packs"][0]]
     label, shown, _ = r["yields"]
-    when = f"{label} {shown}" if label == "Serves" or shown.lower().startswith("about") else f"{r['times'][2]} minutes"
+    # "Makes 20" with hours of soaking: the number, not "385 minutes"
+    when = f"{label} {shown}" if label == "Serves" or shown.lower().startswith("about") or r.get("hours") else f"{r['times'][2]} minutes"
     png = f"/assets/recipes/{r['slug']}.png"
     img = f'<img src="{png}" alt="{e(r["name"])} recipe card" width="{r["_w"]}" height="{r["_h"]}" loading="lazy" />'
     return f"""        <a class="rcp-tile" href="/recipes/{r['slug']}/">
@@ -1045,7 +1071,25 @@ def ingredients_html(r):
             f"            <li>{e(text)}" + (f' <span class="rcp-note">{e(note)}</span>' if note else "") + "</li>"
             for text, note in group)
         out.append(f'          <ul class="rcp-ing">\n{lis}\n          </ul>')
+    if r.get("tools"):  # what must stand ready before a hot syrup: not an ingredient, so not in the structured data
+        out.append(f'          <h3 class="rcp-group">{e(r["tools"][0])}</h3>\n          <ul class="rcp-ing">\n' +
+                   "\n".join(f"            <li>{e(x)}</li>" for x in r["tools"][1]) + "\n          </ul>")
     return "\n".join(out)
+
+
+def clock(r, m):
+    """Minutes as on every page; a recipe with "hours": true (soaking overnight) shows 930 as "15 h 30 min"."""
+    if not r.get("hours") or m < 60:
+        return f"{m} min"
+    return f"{m // 60} h" + (f" {m % 60} min" if m % 60 else "")
+
+
+def step_html(r, i):
+    """One step: plain text, or its first sentence in bold on a line of its own with the details below it."""
+    if "_paras" not in r:
+        return e(r["steps"][i - 1])
+    lead, *rest = r["_paras"][i - 1]
+    return f'<p class="rcp-lead">{e(lead)}</p>' + "".join(f"<p>{e(p)}</p>" for p in rest)
 
 
 def bullets(lines):
@@ -1054,7 +1098,7 @@ def bullets(lines):
 
 def video(r):
     d = dish(r)
-    tag = bp.video_html(f"recipe-{r['slug']}", "rcp-video", poster=f"{d['base']}-16x9.jpg" if d else None) + \
+    tag = bp.video_html(f"recipe-{r['slug']}", "rcp-video", poster=wide_image(r, d) if d else None) + \
         bp.more_shorts_html(f"/recipes/{r['slug']}/")  # our brand Shorts for this dish (English page only)
     return f"\n      {tag}\n" if tag else ""
 
@@ -1127,15 +1171,28 @@ def card_figure(r, img, cls="rcp-card", lazy=""):
         </figure>"""
 
 
+def dish_note(r):
+    """The line under the dish photo: "Representative photo", or the page's own sentence ("dish_note", a translated piece)
+    when the photo shows something the recipe has not. A photo with a licence that asks for it carries its credit; names and
+    licence stay as they are in every language (translate="no")."""
+    if not r.get("dish_note"):
+        return DISH_NOTE_HTML
+    c = r.get("dish_credit")
+    credit = (f'<div class="rcp-dish-credit" translate="no" dir="ltr" lang="en">Photo: {e(c["by"])}, <a href="{c["page"]}">{c["site"]}</a>, '
+              f'<a href="{c["licence_url"]}">{c["licence"]}</a>, {c["note"]}</div>') if c else ""
+    return f'<figcaption class="rcp-dish-own"><div>{e(r["dish_note"])}</div>{credit}</figcaption>'
+
+
 def hero_figure(r, img):
     """The finished-dish photo when the recipe has one (alt = the recipe's name, already a translated piece), else the card."""
     d = dish(r)
     if not d:
         return card_figure(r, img)
     b, w, h = d["base"], d["w"], d["h"]
-    return f"""        <figure class="rcp-dish">
+    whole = " rcp-dish-whole" if r.get("dish_credit") else ""
+    return f"""        <figure class="rcp-dish{whole}">
           <picture><source type="image/webp" srcset="{b}-hero.webp" width="{w}" height="{h}" /><img src="{b}-hero.jpg" alt="{e(r['name'])}" width="{w}" height="{h}" decoding="async" /></picture>
-          {DISH_NOTE_HTML}
+          {dish_note(r)}
         </figure>"""
 
 
@@ -1152,12 +1209,24 @@ def care_block(r):
     if not r.get("care"):
         return ""
     return f"""          <section class="rcp-section">
-            <h2>Care with hot oil</h2>
+            <h2>{e(r.get("care_title", "Care with hot oil"))}</h2>
             <ul class="rcp-bullets">
 {bullets(r['care'])}
             </ul>
           </section>
 
+"""
+
+
+def allergens_block(r):
+    """Optional "allergens" line: what the dish contains, from its own ingredient list. Never a "free from" line."""
+    if not r.get("allergens"):
+        return ""
+    return f"""
+          <section class="rcp-section">
+            <h2>Allergy check: contains</h2>
+            <p>{e(r['allergens'])}</p>
+          </section>
 """
 
 
@@ -1171,18 +1240,18 @@ def recipe_page(r, live):
     ]}, ensure_ascii=False, indent=2)
     prep, cook, total = r["times"]
     facts = "\n".join(f"          <li><span>{k}</span>{v}</li>" for k, v in (
-        ("Prep", f"{prep} min"), ("Cook", f"{cook} min"), ("Total", f"{total} min"), r["yields"][:2]))
+        ("Prep", clock(r, prep)), ("Cook", clock(r, cook)), ("Total", clock(r, total)), r["yields"][:2]))
     note = f'\n        <p class="rcp-time-note">{e(r["time_note"])}</p>' if r["time_note"] else ""
     intro = "\n".join(f"          <p>{e(p)}</p>" for p in r["intro"])
-    steps = "\n".join(f'            <li id="step-{i}">{e(s)}</li>' for i, s in enumerate(r["steps"], 1))
+    steps = "\n".join(f'            <li id="step-{i}">{step_html(r, i)}</li>' for i in range(1, len(r["steps"]) + 1))
     faq = "\n".join(f"""          <div class="rcp-qa">
             <h3>{e(q)}</h3>
             <p>{e(a)}</p>
           </div>""" for q, a in r["faq"])
     more = "\n".join(tile(q) for q in related(r))
     d = dish(r)
-    og_image = f"{SITE}{d['base']}-16x9.jpg" if d else f"{SITE}{img}"
-    og_alt = r["name"] if d else card_alt(r)  # the same words as that photo's alt on the page (translated pieces already)
+    og_image = f"{SITE}{wide_image(r, d)}" if d else f"{SITE}{img}"
+    og_alt = r["name"] if d and not r.get("dish_credit") else card_alt(r)  # the same words as that photo's alt on the page (translated pieces already)
     # og_name (optional): the og:title's name when it should say more than the H1, e.g. the festival (Sankranti,
     # 22-12-2026). The language pages take their <title> from the translated og:title (i18n_pages.own_title), the H1 stays.
     return head(r["title"], r["desc"], url, "article", f"{r.get('og_name') or r['name']} ({r['gloss']}) · 1acrefarms",
@@ -1198,7 +1267,7 @@ def recipe_page(r, live):
         <div class="rcp-hero-text">
           <p class="eyebrow">{e(r['eyebrow'])}</p>
           <h1>{e(r['name'])} <span class="pdp-local">({e(r['gloss'])})</span></h1>
-          <p class="pdp-names"><span lang="te">{r['te']}</span> · <span lang="hi">{r['hi']}</span> · <span lang="sa">{r['sa']}</span> · {e(r['te_tr'])} · {e(r['hi_tr'])}</p>{reel_block(r)}{made_top(r)}
+          <p class="pdp-names"><span lang="te">{r['te']}</span> · <span lang="hi">{r['hi']}</span> · <span lang="sa">{r['sa']}</span> · {" · ".join(e(x) for x in dict.fromkeys((r['te_tr'], r['hi_tr'])))}</p>{reel_block(r)}{made_top(r)}
           <div class="rcp-intro">
 {intro}
           </div>
@@ -1255,10 +1324,10 @@ def recipe_page(r, live):
             </div>
             <div>
               <h2>Storage</h2>
-              <p>{e(r['storage'])}</p>
+              {"".join(f"<p>{e(p)}</p>" for p in r['storage'].split(chr(10)))}
             </div>
           </section>
-
+{allergens_block(r)}
           <section class="rcp-section rcp-faq">
             <h2>Questions</h2>
 {faq}

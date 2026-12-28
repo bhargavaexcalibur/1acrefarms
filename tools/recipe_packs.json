@@ -14,6 +14,7 @@
  "kobbari-undalu": {"needs": ["CBEL"], "optional": ["CASH"]},
  "kodi-vepudu": {"needs": ["TEJA", "TURM", "CASH"], "optional": []},
  "nimmakaya-pulihora": {"needs": ["TURM"], "optional": []},
+ "nuvvula-undalu": {"needs": ["CBEL"], "optional": ["CASH"]},
  "palm-jaggery-coffee": {"needs": ["TBEL"], "optional": []},
  "paramannam": {"needs": ["CBEL", "CASH"], "optional": [], "later_optional": ["raisins"]},
  "pasupu-annam": {"needs": ["KPAS", "CASH"], "optional": []},
