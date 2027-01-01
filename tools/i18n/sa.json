@@ -9112,9 +9112,9 @@
    "back": "We use these details for delivering your purchase order, sending its GST invoice, and helping you. To know with whom they are shared, see our {link}."
   },
   "co.deliveryNote": {
-   "src": "We ship the next working day after payment (Saturday and Sunday orders ship on Monday; not on public holidays). Usual delivery time after dispatch: 2–4 days in Andhra Pradesh and Telangana, 4–7 days in the rest of India, and up to 10 days in the North-East, J&K, Ladakh and the islands.",
-   "t": "मूल्यदानात् परस्मिन् कार्यदिने वयं प्रेषयामः (शनिवासरे रविवासरे च कृताः क्रयादेशाः सोमवासरे प्रेष्यन्ते; सार्वजनिकावकाशदिनेषु न)। प्रेषणानन्तरं सामान्यवितरणकालः: आन्ध्रप्रदेशे तेलङ्गानाराज्ये च 2–4 दिनानि, भारतस्य अवशिष्टभागेषु 4–7 दिनानि, पूर्वोत्तरे, जम्मू-कश्मीरे, लद्दाखे, द्वीपेषु च 10 दिनानि यावत्।",
-   "back": "We dispatch on the next working day after payment (orders placed on Saturday and Sunday are dispatched on Monday; not on public holidays). Usual delivery time after dispatch: in Andhra Pradesh and Telangana state 2–4 days, in the remaining parts of India 4–7 days, and in the North-East, Jammu-Kashmir, Ladakh and the islands up to 10 days."
+   "src": "We ship the next working day after payment (Saturday and Sunday orders ship on Monday; not on public holidays). Usual delivery time after dispatch: 2–4 days in Andhra Pradesh and Telangana, 4–7 days in the rest of India, and up to 10 days in the North-East, Himachal Pradesh, Uttarakhand, J&K, Ladakh and the islands.",
+   "t": "मूल्यदानात् परस्मिन् कार्यदिने वयं प्रेषयामः (शनिवासरे रविवासरे च कृताः क्रयादेशाः सोमवासरे प्रेष्यन्ते; सार्वजनिकावकाशदिनेषु न)। प्रेषणानन्तरं सामान्यवितरणकालः: आन्ध्रप्रदेशे तेलङ्गानाराज्ये च 2–4 दिनानि, भारतस्य अवशिष्टभागेषु 4–7 दिनानि, पूर्वोत्तरे, हिमाचलप्रदेशे, उत्तराखण्डे, जम्मू-कश्मीरे, लद्दाखे, द्वीपेषु च 10 दिनानि यावत्।",
+   "back": "We dispatch on the next working day after payment (orders placed on Saturday and Sunday are dispatched on Monday; not on public holidays). Usual delivery time after dispatch: in Andhra Pradesh and Telangana state 2–4 days, in the remaining parts of India 4–7 days, and in the North-East, Himachal Pradesh, Uttarakhand, Jammu-Kashmir, Ladakh and the islands up to 10 days."
   },
   "co.returnsNote": {
    "src": "Cancel free of charge before dispatch. Damaged, wrong, faulty or not-as-described pack: a free replacement or a full refund, as you prefer; you never pay return shipping. Delivered later than the usual delivery time for your area (unless delayed by events beyond anyone's control, such as floods or strikes): you can refuse it or ask for a full refund. Refunds go to the original payment method within 5–7 working days of approval.",
@@ -10666,10 +10666,10 @@
    "t": "मम समीपं कियत् शीघ्रं प्राप्स्यति?",
    "back": "How quickly will it arrive near me?"
   },
-  "seg.7b1a1a73218a": {
-   "src": "We pack and ship from Narasaraopet on the next working day after you pay (Saturday and Sunday orders ship on Monday). After dispatch it usually takes 2–4 days in Andhra Pradesh and Telangana, 4–7 days in the rest of India, and up to 10 days for the North-East, J&K, Ladakh and the islands. You get the courier name and a tracking link on WhatsApp or by email.",
-   "t": "भवतः मूल्यदानात् परस्मिन् कार्यदिने वयं नरसरावपेटतः पुटीकृत्य प्रेषयामः (शनिवासरे रविवासरे च कृताः क्रयादेशाः सोमवासरे प्रेष्यन्ते)। प्रेषणानन्तरं सामान्यतः आन्ध्रप्रदेशे तेलङ्गानाराज्ये च 2–4 दिनानि, भारतस्य अवशिष्टभागेषु 4–7 दिनानि, पूर्वोत्तरे, जम्मू-कश्मीरे, लद्दाखे, द्वीपेषु च 10 दिनानि यावत् कालः भवति। सन्देशवाहकस्य नाम अनुसरणसम्पर्कतन्तुः च भवता WhatsApp अथवा ईमेल द्वारा प्राप्यते।",
-   "back": "On the next working day after your payment, we packet and send it from Narasaraopet (purchase-orders made on Saturday and Sunday are sent on Monday). After sending, generally the time is 2–4 days in Andhra Pradesh and Telangana state, 4–7 days in the remaining parts of India, and up to 10 days in the Northeast, Jammu-Kashmir, Ladakh and the islands. The message-carrier's name and the following-connection-thread (tracking link) are received by you via WhatsApp or email."
+  "seg.460dfaa4ac5d": {
+   "src": "We pack and ship from Narasaraopet on the next working day after you pay (Saturday and Sunday orders ship on Monday). After dispatch it usually takes 2–4 days in Andhra Pradesh and Telangana, 4–7 days in the rest of India, and up to 10 days for the North-East, Himachal Pradesh, Uttarakhand, J&K, Ladakh and the islands. You get the courier name and a tracking link on WhatsApp or by email.",
+   "t": "भवतः मूल्यदानात् परस्मिन् कार्यदिने वयं नरसरावपेटतः पुटीकृत्य प्रेषयामः (शनिवासरे रविवासरे च कृताः क्रयादेशाः सोमवासरे प्रेष्यन्ते)। प्रेषणानन्तरं सामान्यतः आन्ध्रप्रदेशे तेलङ्गानाराज्ये च 2–4 दिनानि, भारतस्य अवशिष्टभागेषु 4–7 दिनानि, पूर्वोत्तरे, हिमाचलप्रदेशे, उत्तराखण्डे, जम्मू-कश्मीरे, लद्दाखे, द्वीपेषु च 10 दिनानि यावत् कालः भवति। सन्देशवाहकस्य नाम अनुसरणसम्पर्कतन्तुः च भवता WhatsApp अथवा ईमेल द्वारा प्राप्यते।",
+   "back": "On the next working day after your payment, we packet and send it from Narasaraopet (purchase-orders made on Saturday and Sunday are sent on Monday). After sending, generally the time is 2–4 days in Andhra Pradesh and Telangana state, 4–7 days in the remaining parts of India, and up to 10 days in the Northeast, Himachal Pradesh, Uttarakhand, Jammu-Kashmir, Ladakh and the islands. The message-carrier's name and the following-connection-thread (tracking link) are received by you via WhatsApp or email."
   },
   "seg.2773dfb35fcb": {
    "src": "Is delivery free?",

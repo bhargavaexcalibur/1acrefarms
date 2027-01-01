@@ -276,7 +276,7 @@ def vid(clips, poster, alt, cls="vid", extra="", loop=True, lazy=True, eager_her
 
 
 FAQ = [
-    ("How fast will it reach me?", "We pack and ship from Narasaraopet on the next working day after you pay (Saturday and Sunday orders ship on Monday). After dispatch it usually takes 2–4 days in Andhra Pradesh and Telangana, 4–7 days in the rest of India, and up to 10 days for the North-East, J&amp;K, Ladakh and the islands. You get the courier name and a tracking link on WhatsApp or by email."),
+    ("How fast will it reach me?", "We pack and ship from Narasaraopet on the next working day after you pay (Saturday and Sunday orders ship on Monday). After dispatch it usually takes 2–4 days in Andhra Pradesh and Telangana, 4–7 days in the rest of India, and up to 10 days for the North-East, Himachal Pradesh, Uttarakhand, J&amp;K, Ladakh and the islands. You get the courier name and a tracking link on WhatsApp or by email."),
     ("Is delivery free?", "Yes, on every order, anywhere in India. You never pay more than the MRP printed on the pack, which includes GST. There are no delivery, packing or payment charges."),
     ("How do I pay? Is cash on delivery available?", "Online, on our checkout page, through Razorpay: UPI, debit or credit card, net banking or wallet. Orders here are prepaid, so there is no cash on delivery on our website for now. Our packs are also on Amazon.in, Flipkart, Meesho and JioMart, where that marketplace&rsquo;s own payment options apply."),
     ("What if a pack arrives damaged?", "Send us a photo or video on WhatsApp or by email, ideally within 48 hours of delivery. We send a free replacement or give a full refund, as you prefer."),

@@ -893,7 +893,7 @@ def pack_videos_ld(p):
 # the build if policies.html stops carrying them.
 # shippingDetails: free (₹0), anywhere in India, handling 1 day (we ship the next working day after payment), transit
 #   2-10 days. policies.html gives 2-4 days for Andhra Pradesh and Telangana, 4-7 for the rest of India and up to 10 for
-#   the North-East, J&K, Ladakh and the islands. Merchant Center splits these by postal-code zone; Google reads
+#   the North-East, Himachal Pradesh, Uttarakhand, J&K, Ladakh and the islands. Merchant Center splits these by postal-code zone; Google reads
 #   postal-code / region destinations in this markup for a few countries only, so one India-wide node has to cover the
 #   slowest zone: 2-10, never a promise shorter than policies.html.
 SHIP_TRANSIT = (2, 10)
