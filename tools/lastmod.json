@@ -4,6 +4,7 @@
   "ariselu": "2027-01-01",
   "bellam-atukulu": "2026-11-06",
   "bellam-pongali": "2026-11-01",
+  "chakralu": "2027-01-01",
   "chepala-pulusu": "2026-11-01",
   "chimmili": "2026-10-21",
   "gongura-mamsam": "2026-11-01",
@@ -14,6 +15,7 @@
   "kaju-upma": "2026-11-01",
   "kobbari-undalu": "2026-11-06",
   "kodi-vepudu": "2026-11-01",
+  "munakkaya-pappu": "2027-01-01",
   "nimmakaya-pulihora": "2026-11-01",
   "nuvvula-undalu": "2026-12-28",
   "palm-jaggery-coffee": "2026-10-21",
@@ -30,12 +32,12 @@
  },
  "urls": {
   "https://1acrefarms.co.in/": {
-   "date": "2026-12-24",
-   "hash": "d94df4a86f5d6c09"
+   "date": "2027-01-01",
+   "hash": "a8f991d55935174e"
   },
   "https://1acrefarms.co.in/as/": {
-   "date": "2026-12-24",
-   "hash": "31a3d90804e58024"
+   "date": "2027-01-01",
+   "hash": "767410abd847757d"
   },
   "https://1acrefarms.co.in/as/cane-jaggery/": {
    "date": "2027-01-01",
@@ -71,11 +73,11 @@
   },
   "https://1acrefarms.co.in/as/learn/sannam-vs-teja-chilli/": {
    "date": "2027-01-01",
-   "hash": "6ec51c70e28ac6b5"
+   "hash": "21da5156585cefbb"
   },
   "https://1acrefarms.co.in/as/learn/telugu-food-words-in-indian-languages/": {
    "date": "2027-01-01",
-   "hash": "f8f530dba89657ba"
+   "hash": "ddded7ec9a804c8a"
   },
   "https://1acrefarms.co.in/as/learn/turmeric-adulteration-test/": {
    "date": "2027-01-01",
@@ -87,11 +89,11 @@
   },
   "https://1acrefarms.co.in/as/recipes/": {
    "date": "2027-01-01",
-   "hash": "b3b2c6bf69eb6137"
+   "hash": "a292c931ed8b5120"
   },
   "https://1acrefarms.co.in/as/recipes/andhra-kodi-kura/": {
    "date": "2027-01-01",
-   "hash": "3bb845cdc75d9b2b"
+   "hash": "76f911c89d11174a"
   },
   "https://1acrefarms.co.in/as/recipes/ariselu/": {
    "date": "2027-01-01",
@@ -105,37 +107,41 @@
    "date": "2027-01-01",
    "hash": "4ff9ce1523422c0b"
   },
+  "https://1acrefarms.co.in/as/recipes/chakralu/": {
+   "date": "2027-01-01",
+   "hash": "59131fa2b5e1683e"
+  },
   "https://1acrefarms.co.in/as/recipes/chepala-pulusu/": {
    "date": "2027-01-01",
-   "hash": "cd70a1ede1fccad9"
+   "hash": "07eff7c238667a19"
   },
   "https://1acrefarms.co.in/as/recipes/chimmili/": {
    "date": "2027-01-01",
-   "hash": "11029b4c5546b531"
+   "hash": "1f00e0d8148a051c"
   },
   "https://1acrefarms.co.in/as/recipes/gongura-mamsam/": {
    "date": "2027-01-01",
-   "hash": "e3c9eb3880d2a61f"
+   "hash": "95513ed8a645f03a"
   },
   "https://1acrefarms.co.in/as/recipes/gongura-pachadi/": {
    "date": "2027-01-01",
-   "hash": "ffdc2ed0a4373f23"
+   "hash": "c307ac4c9f3ea996"
   },
   "https://1acrefarms.co.in/as/recipes/guddu-pulusu/": {
    "date": "2027-01-01",
-   "hash": "a266501d963a294f"
+   "hash": "04533ca0daf05a8d"
   },
   "https://1acrefarms.co.in/as/recipes/gutti-vankaya-kura/": {
    "date": "2027-01-01",
-   "hash": "c7cabc124d792c4d"
+   "hash": "7a319914ba6cf76a"
   },
   "https://1acrefarms.co.in/as/recipes/jeedipappu-pakodi/": {
    "date": "2027-01-01",
-   "hash": "d00c65070f260807"
+   "hash": "6f4ac443327ebf03"
   },
   "https://1acrefarms.co.in/as/recipes/kaju-upma/": {
    "date": "2027-01-01",
-   "hash": "a855e1941fb90922"
+   "hash": "4ce3c71c4a02bdf7"
   },
   "https://1acrefarms.co.in/as/recipes/kobbari-undalu/": {
    "date": "2027-01-01",
@@ -145,9 +151,13 @@
    "date": "2027-01-01",
    "hash": "679db5186806e203"
   },
+  "https://1acrefarms.co.in/as/recipes/munakkaya-pappu/": {
+   "date": "2027-01-01",
+   "hash": "470fbf802c845cd4"
+  },
   "https://1acrefarms.co.in/as/recipes/nimmakaya-pulihora/": {
    "date": "2027-01-01",
-   "hash": "9ed86aba3053a79b"
+   "hash": "a23fd4eca427511e"
   },
   "https://1acrefarms.co.in/as/recipes/nuvvula-undalu/": {
    "date": "2027-01-01",
@@ -167,7 +177,7 @@
   },
   "https://1acrefarms.co.in/as/recipes/pasupu-paalu/": {
    "date": "2027-01-01",
-   "hash": "4c328e081ed3579a"
+   "hash": "a9983e4fa8ef9e67"
   },
   "https://1acrefarms.co.in/as/recipes/poornam-boorelu/": {
    "date": "2027-01-01",
@@ -179,19 +189,19 @@
   },
   "https://1acrefarms.co.in/as/recipes/royyala-iguru/": {
    "date": "2027-01-01",
-   "hash": "ebcc9f3a396a5e6f"
+   "hash": "ef747e47c3c064af"
   },
   "https://1acrefarms.co.in/as/recipes/sunnundalu/": {
    "date": "2027-01-01",
-   "hash": "f97fb1f1164ee0da"
+   "hash": "13139835deb4d72d"
   },
   "https://1acrefarms.co.in/as/recipes/tomato-pachadi/": {
    "date": "2027-01-01",
-   "hash": "0890a92c2fb67797"
+   "hash": "1ab45187713f83c7"
   },
   "https://1acrefarms.co.in/as/recipes/tomato-pappu/": {
    "date": "2027-01-01",
-   "hash": "4007b5e775aa1a10"
+   "hash": "21389a40a2d7c942"
   },
   "https://1acrefarms.co.in/as/recipes/vellulli-kaaram/": {
    "date": "2027-01-01",
@@ -210,8 +220,8 @@
    "hash": "f7d0cddbebc24d13"
   },
   "https://1acrefarms.co.in/bn/": {
-   "date": "2026-12-24",
-   "hash": "47500c44595c1def"
+   "date": "2027-01-01",
+   "hash": "1de7c6f57430ef27"
   },
   "https://1acrefarms.co.in/bn/cane-jaggery/": {
    "date": "2027-01-01",
@@ -247,11 +257,11 @@
   },
   "https://1acrefarms.co.in/bn/learn/sannam-vs-teja-chilli/": {
    "date": "2027-01-01",
-   "hash": "41ab59358c097641"
+   "hash": "c980bb9949fc0939"
   },
   "https://1acrefarms.co.in/bn/learn/telugu-food-words-in-indian-languages/": {
    "date": "2027-01-01",
-   "hash": "8cf508d1e1c10bb6"
+   "hash": "7f606b6e6817d6a4"
   },
   "https://1acrefarms.co.in/bn/learn/turmeric-adulteration-test/": {
    "date": "2027-01-01",
@@ -263,11 +273,11 @@
   },
   "https://1acrefarms.co.in/bn/recipes/": {
    "date": "2027-01-01",
-   "hash": "03771beccb81c805"
+   "hash": "e226950ee84cf34a"
   },
   "https://1acrefarms.co.in/bn/recipes/andhra-kodi-kura/": {
    "date": "2027-01-01",
-   "hash": "ea4c40b452e68eff"
+   "hash": "c4e094cb7d93273d"
   },
   "https://1acrefarms.co.in/bn/recipes/ariselu/": {
    "date": "2027-01-01",
@@ -281,37 +291,41 @@
    "date": "2027-01-01",
    "hash": "7fe79c9e40bac06f"
   },
+  "https://1acrefarms.co.in/bn/recipes/chakralu/": {
+   "date": "2027-01-01",
+   "hash": "97113dd30f71fe68"
+  },
   "https://1acrefarms.co.in/bn/recipes/chepala-pulusu/": {
    "date": "2027-01-01",
-   "hash": "7808ddb85bb330eb"
+   "hash": "0f09f6f289a6e820"
   },
   "https://1acrefarms.co.in/bn/recipes/chimmili/": {
    "date": "2027-01-01",
-   "hash": "f935835b53e8bc8b"
+   "hash": "8f13d8eecc3f6fd1"
   },
   "https://1acrefarms.co.in/bn/recipes/gongura-mamsam/": {
    "date": "2027-01-01",
-   "hash": "a776ef9430e2812f"
+   "hash": "f9e63d876a9ea0e8"
   },
   "https://1acrefarms.co.in/bn/recipes/gongura-pachadi/": {
    "date": "2027-01-01",
-   "hash": "0474759d8ae6354c"
+   "hash": "beb523c6c863231c"
   },
   "https://1acrefarms.co.in/bn/recipes/guddu-pulusu/": {
    "date": "2027-01-01",
-   "hash": "b21580c492304620"
+   "hash": "6139f2c2e8c7bafc"
   },
   "https://1acrefarms.co.in/bn/recipes/gutti-vankaya-kura/": {
    "date": "2027-01-01",
-   "hash": "e738d93a61b3c9f0"
+   "hash": "93937e8868f5ae63"
   },
   "https://1acrefarms.co.in/bn/recipes/jeedipappu-pakodi/": {
    "date": "2027-01-01",
-   "hash": "cbc3521c15128f52"
+   "hash": "66597f1db92b6f77"
   },
   "https://1acrefarms.co.in/bn/recipes/kaju-upma/": {
    "date": "2027-01-01",
-   "hash": "bae77e9bfb8d45e1"
+   "hash": "ea88d183bb17d23f"
   },
   "https://1acrefarms.co.in/bn/recipes/kobbari-undalu/": {
    "date": "2027-01-01",
@@ -321,9 +335,13 @@
    "date": "2027-01-01",
    "hash": "8278d344c529740e"
   },
+  "https://1acrefarms.co.in/bn/recipes/munakkaya-pappu/": {
+   "date": "2027-01-01",
+   "hash": "d14d9ff717f88123"
+  },
   "https://1acrefarms.co.in/bn/recipes/nimmakaya-pulihora/": {
    "date": "2027-01-01",
-   "hash": "a60830657627d3ae"
+   "hash": "11cf698ac51759ac"
   },
   "https://1acrefarms.co.in/bn/recipes/nuvvula-undalu/": {
    "date": "2027-01-01",
@@ -343,7 +361,7 @@
   },
   "https://1acrefarms.co.in/bn/recipes/pasupu-paalu/": {
    "date": "2027-01-01",
-   "hash": "638e20713b2040ba"
+   "hash": "990712d6876e8ca6"
   },
   "https://1acrefarms.co.in/bn/recipes/poornam-boorelu/": {
    "date": "2027-01-01",
@@ -355,19 +373,19 @@
   },
   "https://1acrefarms.co.in/bn/recipes/royyala-iguru/": {
    "date": "2027-01-01",
-   "hash": "f73bc170dce77940"
+   "hash": "910166356092fbdb"
   },
   "https://1acrefarms.co.in/bn/recipes/sunnundalu/": {
    "date": "2027-01-01",
-   "hash": "32159ce28d76dea3"
+   "hash": "d3631815d7034602"
   },
   "https://1acrefarms.co.in/bn/recipes/tomato-pachadi/": {
    "date": "2027-01-01",
-   "hash": "612807f08abd5d8c"
+   "hash": "df4cccf19425ce6a"
   },
   "https://1acrefarms.co.in/bn/recipes/tomato-pappu/": {
    "date": "2027-01-01",
-   "hash": "ca55e124d5e3fdfe"
+   "hash": "d974a4cbc2f3e266"
   },
   "https://1acrefarms.co.in/bn/recipes/vellulli-kaaram/": {
    "date": "2027-01-01",
@@ -423,11 +441,11 @@
   },
   "https://1acrefarms.co.in/brx/learn/sannam-vs-teja-chilli/": {
    "date": "2027-01-01",
-   "hash": "162bc74c979119e5"
+   "hash": "5edc80fb52a32388"
   },
   "https://1acrefarms.co.in/brx/learn/telugu-food-words-in-indian-languages/": {
    "date": "2027-01-01",
-   "hash": "029ada25873067c6"
+   "hash": "0fab4a124fcd972b"
   },
   "https://1acrefarms.co.in/brx/learn/turmeric-adulteration-test/": {
    "date": "2027-01-01",
@@ -439,11 +457,11 @@
   },
   "https://1acrefarms.co.in/brx/recipes/": {
    "date": "2027-01-01",
-   "hash": "34bafd0df4e535e3"
+   "hash": "2f31f8110ad2d28c"
   },
   "https://1acrefarms.co.in/brx/recipes/andhra-kodi-kura/": {
    "date": "2027-01-01",
-   "hash": "1f064adc4105a7ba"
+   "hash": "b3b5719115a5ffb5"
   },
   "https://1acrefarms.co.in/brx/recipes/ariselu/": {
    "date": "2027-01-01",
@@ -457,37 +475,41 @@
    "date": "2027-01-01",
    "hash": "65cd5576c15f12fe"
   },
+  "https://1acrefarms.co.in/brx/recipes/chakralu/": {
+   "date": "2027-01-01",
+   "hash": "aa922349c1d41e7d"
+  },
   "https://1acrefarms.co.in/brx/recipes/chepala-pulusu/": {
    "date": "2027-01-01",
-   "hash": "af786a89adb152c8"
+   "hash": "9087b12ab78dd97b"
   },
   "https://1acrefarms.co.in/brx/recipes/chimmili/": {
    "date": "2027-01-01",
-   "hash": "c82ed2eaf67168dc"
+   "hash": "74eae4fff51d8400"
   },
   "https://1acrefarms.co.in/brx/recipes/gongura-mamsam/": {
    "date": "2027-01-01",
-   "hash": "92183a2ca623f3cc"
+   "hash": "f6f890f5b842abde"
   },
   "https://1acrefarms.co.in/brx/recipes/gongura-pachadi/": {
    "date": "2027-01-01",
-   "hash": "3de5afeeb957e91b"
+   "hash": "33b19e1fc0475a11"
   },
   "https://1acrefarms.co.in/brx/recipes/guddu-pulusu/": {
    "date": "2027-01-01",
-   "hash": "ab2946a2d50357cf"
+   "hash": "3c3616c46bb47d4e"
   },
   "https://1acrefarms.co.in/brx/recipes/gutti-vankaya-kura/": {
    "date": "2027-01-01",
-   "hash": "094d2fc6c21c67d4"
+   "hash": "a5a76ec965fd3fe5"
   },
   "https://1acrefarms.co.in/brx/recipes/jeedipappu-pakodi/": {
    "date": "2027-01-01",
-   "hash": "c1ed2db5dbfd9320"
+   "hash": "06e25e0b4dc37ebe"
   },
   "https://1acrefarms.co.in/brx/recipes/kaju-upma/": {
    "date": "2027-01-01",
-   "hash": "7ff19d80a7a08d4c"
+   "hash": "699a87de75822b9c"
   },
   "https://1acrefarms.co.in/brx/recipes/kobbari-undalu/": {
    "date": "2027-01-01",
@@ -497,9 +519,13 @@
    "date": "2027-01-01",
    "hash": "ec9f931b87ce869c"
   },
+  "https://1acrefarms.co.in/brx/recipes/munakkaya-pappu/": {
+   "date": "2027-01-01",
+   "hash": "6beed90feba2e9ad"
+  },
   "https://1acrefarms.co.in/brx/recipes/nimmakaya-pulihora/": {
    "date": "2027-01-01",
-   "hash": "be7d8c327af35313"
+   "hash": "7be2273191f0baad"
   },
   "https://1acrefarms.co.in/brx/recipes/nuvvula-undalu/": {
    "date": "2027-01-01",
@@ -519,7 +545,7 @@
   },
   "https://1acrefarms.co.in/brx/recipes/pasupu-paalu/": {
    "date": "2027-01-01",
-   "hash": "1f4a067fe1ca0523"
+   "hash": "62c1c7eb2162cc5b"
   },
   "https://1acrefarms.co.in/brx/recipes/poornam-boorelu/": {
    "date": "2027-01-01",
@@ -531,19 +557,19 @@
   },
   "https://1acrefarms.co.in/brx/recipes/royyala-iguru/": {
    "date": "2027-01-01",
-   "hash": "2c98c55f1a325445"
+   "hash": "5dc01a4ab965185e"
   },
   "https://1acrefarms.co.in/brx/recipes/sunnundalu/": {
    "date": "2027-01-01",
-   "hash": "9ff575acf94dbe37"
+   "hash": "1211e7bda682d473"
   },
   "https://1acrefarms.co.in/brx/recipes/tomato-pachadi/": {
    "date": "2027-01-01",
-   "hash": "6c574e6dfcd70f98"
+   "hash": "736665c40bf0a0e5"
   },
   "https://1acrefarms.co.in/brx/recipes/tomato-pappu/": {
    "date": "2027-01-01",
-   "hash": "db7bb144c1900abe"
+   "hash": "897883231a6d0821"
   },
   "https://1acrefarms.co.in/brx/recipes/vellulli-kaaram/": {
    "date": "2027-01-01",
@@ -567,15 +593,15 @@
   },
   "https://1acrefarms.co.in/cashew-kernels/": {
    "date": "2027-01-01",
-   "hash": "5ea1a092afd33636"
+   "hash": "c91ddeb8f731cd27"
   },
   "https://1acrefarms.co.in/checkout/": {
    "date": "2026-11-11",
    "hash": "d78a8d1b990dfeae"
   },
   "https://1acrefarms.co.in/doi/": {
-   "date": "2026-12-26",
-   "hash": "46ba952068d89d7c"
+   "date": "2027-01-01",
+   "hash": "e61561548eefdc63"
   },
   "https://1acrefarms.co.in/doi/cane-jaggery/": {
    "date": "2027-01-01",
@@ -611,11 +637,11 @@
   },
   "https://1acrefarms.co.in/doi/learn/sannam-vs-teja-chilli/": {
    "date": "2027-01-01",
-   "hash": "33dc76aee8cacb3b"
+   "hash": "cf57dd9a72f40e59"
   },
   "https://1acrefarms.co.in/doi/learn/telugu-food-words-in-indian-languages/": {
    "date": "2027-01-01",
-   "hash": "6c8a37a923c11dca"
+   "hash": "fef1e1d0d5c65fc1"
   },
   "https://1acrefarms.co.in/doi/learn/turmeric-adulteration-test/": {
    "date": "2027-01-01",
@@ -627,11 +653,11 @@
   },
   "https://1acrefarms.co.in/doi/recipes/": {
    "date": "2027-01-01",
-   "hash": "25a2a67fec8f3cdd"
+   "hash": "b86cf6a1ac5706a2"
   },
   "https://1acrefarms.co.in/doi/recipes/andhra-kodi-kura/": {
    "date": "2027-01-01",
-   "hash": "ab145e862f87b3bf"
+   "hash": "7f84d0f0f39eaef8"
   },
   "https://1acrefarms.co.in/doi/recipes/ariselu/": {
    "date": "2027-01-01",
@@ -645,37 +671,41 @@
    "date": "2027-01-01",
    "hash": "3777b8e23b538330"
   },
+  "https://1acrefarms.co.in/doi/recipes/chakralu/": {
+   "date": "2027-01-01",
+   "hash": "007d7c0f7e36e898"
+  },
   "https://1acrefarms.co.in/doi/recipes/chepala-pulusu/": {
    "date": "2027-01-01",
-   "hash": "e81e6a6362286346"
+   "hash": "be91bc9249867a83"
   },
   "https://1acrefarms.co.in/doi/recipes/chimmili/": {
    "date": "2027-01-01",
-   "hash": "482a60512939d343"
+   "hash": "f3f4c2d7f2727a0b"
   },
   "https://1acrefarms.co.in/doi/recipes/gongura-mamsam/": {
    "date": "2027-01-01",
-   "hash": "05986b5fd20009ba"
+   "hash": "1500651b2da758fc"
   },
   "https://1acrefarms.co.in/doi/recipes/gongura-pachadi/": {
    "date": "2027-01-01",
-   "hash": "a065d953cf69330b"
+   "hash": "c98c2d980d2dac5c"
   },
   "https://1acrefarms.co.in/doi/recipes/guddu-pulusu/": {
    "date": "2027-01-01",
-   "hash": "636fbf3c8198016c"
+   "hash": "5ec6bc2e7e49a4b1"
   },
   "https://1acrefarms.co.in/doi/recipes/gutti-vankaya-kura/": {
    "date": "2027-01-01",
-   "hash": "a2d72ca109788e9d"
+   "hash": "16f414304e351086"
   },
   "https://1acrefarms.co.in/doi/recipes/jeedipappu-pakodi/": {
    "date": "2027-01-01",
-   "hash": "d54a9c804c19fb43"
+   "hash": "552ac0b8eb14a84d"
   },
   "https://1acrefarms.co.in/doi/recipes/kaju-upma/": {
    "date": "2027-01-01",
-   "hash": "6be1345403f7ebd9"
+   "hash": "c2b5c2d8ebff0dd6"
   },
   "https://1acrefarms.co.in/doi/recipes/kobbari-undalu/": {
    "date": "2027-01-01",
@@ -685,9 +715,13 @@
    "date": "2027-01-01",
    "hash": "cb79802adb84b3b3"
   },
+  "https://1acrefarms.co.in/doi/recipes/munakkaya-pappu/": {
+   "date": "2027-01-01",
+   "hash": "1329dd56b457ec5b"
+  },
   "https://1acrefarms.co.in/doi/recipes/nimmakaya-pulihora/": {
    "date": "2027-01-01",
-   "hash": "c30b451350c90f56"
+   "hash": "cfa1bfbbf6c4ef45"
   },
   "https://1acrefarms.co.in/doi/recipes/nuvvula-undalu/": {
    "date": "2027-01-01",
@@ -707,7 +741,7 @@
   },
   "https://1acrefarms.co.in/doi/recipes/pasupu-paalu/": {
    "date": "2027-01-01",
-   "hash": "f6cc1892259d5c37"
+   "hash": "ff55da58eee5382c"
   },
   "https://1acrefarms.co.in/doi/recipes/poornam-boorelu/": {
    "date": "2027-01-01",
@@ -719,19 +753,19 @@
   },
   "https://1acrefarms.co.in/doi/recipes/royyala-iguru/": {
    "date": "2027-01-01",
-   "hash": "27e4b132ace80625"
+   "hash": "f50ebc3785232e08"
   },
   "https://1acrefarms.co.in/doi/recipes/sunnundalu/": {
    "date": "2027-01-01",
-   "hash": "66652c09a8b22afa"
+   "hash": "a3a91f8501ced259"
   },
   "https://1acrefarms.co.in/doi/recipes/tomato-pachadi/": {
    "date": "2027-01-01",
-   "hash": "82273144369b350d"
+   "hash": "3dea7d998b085a38"
   },
   "https://1acrefarms.co.in/doi/recipes/tomato-pappu/": {
    "date": "2027-01-01",
-   "hash": "26af620524c8782c"
+   "hash": "b2ea7ff8af535621"
   },
   "https://1acrefarms.co.in/doi/recipes/vellulli-kaaram/": {
    "date": "2027-01-01",
@@ -750,8 +784,8 @@
    "hash": "9b1221177d186740"
   },
   "https://1acrefarms.co.in/gu/": {
-   "date": "2026-12-24",
-   "hash": "067fd8456e5be928"
+   "date": "2027-01-01",
+   "hash": "83ee88f6fbae5375"
   },
   "https://1acrefarms.co.in/gu/cane-jaggery/": {
    "date": "2027-01-01",
@@ -787,11 +821,11 @@
   },
   "https://1acrefarms.co.in/gu/learn/sannam-vs-teja-chilli/": {
    "date": "2027-01-01",
-   "hash": "a1fa0478825bec29"
+   "hash": "dea0d64463e325f8"
   },
   "https://1acrefarms.co.in/gu/learn/telugu-food-words-in-indian-languages/": {
    "date": "2027-01-01",
-   "hash": "5e2857ac81a3fc89"
+   "hash": "912a155bdc227a03"
   },
   "https://1acrefarms.co.in/gu/learn/turmeric-adulteration-test/": {
    "date": "2027-01-01",
@@ -803,11 +837,11 @@
   },
   "https://1acrefarms.co.in/gu/recipes/": {
    "date": "2027-01-01",
-   "hash": "8ebe402c8e7bbd0b"
+   "hash": "159b3d149dfaf6aa"
   },
   "https://1acrefarms.co.in/gu/recipes/andhra-kodi-kura/": {
    "date": "2027-01-01",
-   "hash": "a8e4e959c99f3a52"
+   "hash": "c9b8b6c8b656e446"
   },
   "https://1acrefarms.co.in/gu/recipes/ariselu/": {
    "date": "2027-01-01",
@@ -821,37 +855,41 @@
    "date": "2027-01-01",
    "hash": "5d0b23fc70bb0143"
   },
+  "https://1acrefarms.co.in/gu/recipes/chakralu/": {
+   "date": "2027-01-01",
+   "hash": "1f8fb2f43d9905cf"
+  },
   "https://1acrefarms.co.in/gu/recipes/chepala-pulusu/": {
    "date": "2027-01-01",
-   "hash": "4d79be8a910cad78"
+   "hash": "3f6e4e072477e26d"
   },
   "https://1acrefarms.co.in/gu/recipes/chimmili/": {
    "date": "2027-01-01",
-   "hash": "ff17d02ced605887"
+   "hash": "95b7b56cbd2e6256"
   },
   "https://1acrefarms.co.in/gu/recipes/gongura-mamsam/": {
    "date": "2027-01-01",
-   "hash": "b3167f8adac35017"
+   "hash": "06bc5bddacd0e2cf"
   },
   "https://1acrefarms.co.in/gu/recipes/gongura-pachadi/": {
    "date": "2027-01-01",
-   "hash": "6aaf7753c55babfe"
+   "hash": "f6852a4b820d644b"
   },
   "https://1acrefarms.co.in/gu/recipes/guddu-pulusu/": {
    "date": "2027-01-01",
-   "hash": "5e508785825f7b78"
+   "hash": "5d1650e199f5953c"
   },
   "https://1acrefarms.co.in/gu/recipes/gutti-vankaya-kura/": {
    "date": "2027-01-01",
-   "hash": "1027bc9468b8d516"
+   "hash": "099a75750cd36287"
   },
   "https://1acrefarms.co.in/gu/recipes/jeedipappu-pakodi/": {
    "date": "2027-01-01",
-   "hash": "1702a078712e71b5"
+   "hash": "9cc18f77c29e2115"
   },
   "https://1acrefarms.co.in/gu/recipes/kaju-upma/": {
    "date": "2027-01-01",
-   "hash": "c936ef88d50dae94"
+   "hash": "df347c6825b0f0b2"
   },
   "https://1acrefarms.co.in/gu/recipes/kobbari-undalu/": {
    "date": "2027-01-01",
@@ -861,9 +899,13 @@
    "date": "2027-01-01",
    "hash": "3418052140285c48"
   },
+  "https://1acrefarms.co.in/gu/recipes/munakkaya-pappu/": {
+   "date": "2027-01-01",
+   "hash": "327125ef6427f94f"
+  },
   "https://1acrefarms.co.in/gu/recipes/nimmakaya-pulihora/": {
    "date": "2027-01-01",
-   "hash": "b0ee7a0340e4d6a3"
+   "hash": "515eef32fda1fad8"
   },
   "https://1acrefarms.co.in/gu/recipes/nuvvula-undalu/": {
    "date": "2027-01-01",
@@ -883,7 +925,7 @@
   },
   "https://1acrefarms.co.in/gu/recipes/pasupu-paalu/": {
    "date": "2027-01-01",
-   "hash": "60bea30eef5bc90e"
+   "hash": "b8184375167e0010"
   },
   "https://1acrefarms.co.in/gu/recipes/poornam-boorelu/": {
    "date": "2027-01-01",
@@ -895,23 +937,23 @@
   },
   "https://1acrefarms.co.in/gu/recipes/royyala-iguru/": {
    "date": "2027-01-01",
-   "hash": "dbcc054355510114"
+   "hash": "ef50b648a9927a8c"
   },
   "https://1acrefarms.co.in/gu/recipes/sunnundalu/": {
    "date": "2027-01-01",
-   "hash": "c93122c1f05c33ba"
+   "hash": "75be05b9b06fc034"
   },
   "https://1acrefarms.co.in/gu/recipes/tomato-pachadi/": {
    "date": "2027-01-01",
-   "hash": "65909fcd627794b6"
+   "hash": "3446d029229a3927"
   },
   "https://1acrefarms.co.in/gu/recipes/tomato-pappu/": {
    "date": "2027-01-01",
-   "hash": "632129b0e639cf64"
+   "hash": "7b517caaacbb74f1"
   },
   "https://1acrefarms.co.in/gu/recipes/vellulli-kaaram/": {
    "date": "2027-01-01",
-   "hash": "7b8dce56b0971cf1"
+   "hash": "e2aa9dd042002158"
   },
   "https://1acrefarms.co.in/gu/sannam-chilli-powder/": {
    "date": "2027-01-01",
@@ -926,8 +968,8 @@
    "hash": "44df94dbce6ef8eb"
   },
   "https://1acrefarms.co.in/hi/": {
-   "date": "2026-12-24",
-   "hash": "3ab7386b2fdd2960"
+   "date": "2027-01-01",
+   "hash": "5971aade6c84bf24"
   },
   "https://1acrefarms.co.in/hi/cane-jaggery/": {
    "date": "2027-01-01",
@@ -963,11 +1005,11 @@
   },
   "https://1acrefarms.co.in/hi/learn/sannam-vs-teja-chilli/": {
    "date": "2027-01-01",
-   "hash": "73adcb074995907d"
+   "hash": "301c5f42dc7788b2"
   },
   "https://1acrefarms.co.in/hi/learn/telugu-food-words-in-indian-languages/": {
    "date": "2027-01-01",
-   "hash": "7aab800e834659a2"
+   "hash": "3fa6f03f7078d166"
   },
   "https://1acrefarms.co.in/hi/learn/turmeric-adulteration-test/": {
    "date": "2027-01-01",
@@ -979,11 +1021,11 @@
   },
   "https://1acrefarms.co.in/hi/recipes/": {
    "date": "2027-01-01",
-   "hash": "9501c7b773e31f21"
+   "hash": "7c46f643664b923f"
   },
   "https://1acrefarms.co.in/hi/recipes/andhra-kodi-kura/": {
    "date": "2027-01-01",
-   "hash": "08b3e5a59dcf80e3"
+   "hash": "5af6ced2f0327eda"
   },
   "https://1acrefarms.co.in/hi/recipes/ariselu/": {
    "date": "2027-01-01",
@@ -997,37 +1039,41 @@
    "date": "2027-01-01",
    "hash": "6766765294eca1ca"
   },
+  "https://1acrefarms.co.in/hi/recipes/chakralu/": {
+   "date": "2027-01-01",
+   "hash": "d2d54a7b403c6337"
+  },
   "https://1acrefarms.co.in/hi/recipes/chepala-pulusu/": {
    "date": "2027-01-01",
-   "hash": "228719e7511f5c5d"
+   "hash": "8b77c848e507f1e5"
   },
   "https://1acrefarms.co.in/hi/recipes/chimmili/": {
    "date": "2027-01-01",
-   "hash": "fb0e8bed56e11403"
+   "hash": "74ce28e7059597b3"
   },
   "https://1acrefarms.co.in/hi/recipes/gongura-mamsam/": {
    "date": "2027-01-01",
-   "hash": "88fb26359d3e2bd1"
+   "hash": "17f2d8386302b6ec"
   },
   "https://1acrefarms.co.in/hi/recipes/gongura-pachadi/": {
    "date": "2027-01-01",
-   "hash": "73a9848a83f647ca"
+   "hash": "07404c31d47f2026"
   },
   "https://1acrefarms.co.in/hi/recipes/guddu-pulusu/": {
    "date": "2027-01-01",
-   "hash": "8dd62988d84787ac"
+   "hash": "dbb09e296cbaf915"
   },
   "https://1acrefarms.co.in/hi/recipes/gutti-vankaya-kura/": {
    "date": "2027-01-01",
-   "hash": "22be92de2500d6f3"
+   "hash": "3cbd338c3f30636a"
   },
   "https://1acrefarms.co.in/hi/recipes/jeedipappu-pakodi/": {
    "date": "2027-01-01",
-   "hash": "3cd18a1d8d2fb7a6"
+   "hash": "9caf72864f1bee0a"
   },
   "https://1acrefarms.co.in/hi/recipes/kaju-upma/": {
    "date": "2027-01-01",
-   "hash": "9562370356b3283c"
+   "hash": "6a8911a880e8c6b6"
   },
   "https://1acrefarms.co.in/hi/recipes/kobbari-undalu/": {
    "date": "2027-01-01",
@@ -1037,9 +1083,13 @@
    "date": "2027-01-01",
    "hash": "19823ca3c1503e2d"
   },
+  "https://1acrefarms.co.in/hi/recipes/munakkaya-pappu/": {
+   "date": "2027-01-01",
+   "hash": "c3df06368974384b"
+  },
   "https://1acrefarms.co.in/hi/recipes/nimmakaya-pulihora/": {
    "date": "2027-01-01",
-   "hash": "bd20f7394113a504"
+   "hash": "de9cdfb1bc6a8732"
   },
   "https://1acrefarms.co.in/hi/recipes/nuvvula-undalu/": {
    "date": "2027-01-01",
@@ -1059,7 +1109,7 @@
   },
   "https://1acrefarms.co.in/hi/recipes/pasupu-paalu/": {
    "date": "2027-01-01",
-   "hash": "be3391d9a8c47f55"
+   "hash": "994bf14e411d89bd"
   },
   "https://1acrefarms.co.in/hi/recipes/poornam-boorelu/": {
    "date": "2027-01-01",
@@ -1071,19 +1121,19 @@
   },
   "https://1acrefarms.co.in/hi/recipes/royyala-iguru/": {
    "date": "2027-01-01",
-   "hash": "273219aaf9bc14d3"
+   "hash": "8181014c8eec4ea9"
   },
   "https://1acrefarms.co.in/hi/recipes/sunnundalu/": {
    "date": "2027-01-01",
-   "hash": "69e86540bc138f89"
+   "hash": "b52d4f035f40f91d"
   },
   "https://1acrefarms.co.in/hi/recipes/tomato-pachadi/": {
    "date": "2027-01-01",
-   "hash": "a4fb6e4f35f4e151"
+   "hash": "5917934c9b786f4b"
   },
   "https://1acrefarms.co.in/hi/recipes/tomato-pappu/": {
    "date": "2027-01-01",
-   "hash": "1ef5d19b3757ca30"
+   "hash": "49f51977b7d45f40"
   },
   "https://1acrefarms.co.in/hi/recipes/vellulli-kaaram/": {
    "date": "2027-01-01",
@@ -1106,8 +1156,8 @@
    "hash": "555b35933760cd3d"
   },
   "https://1acrefarms.co.in/kn/": {
-   "date": "2026-12-28",
-   "hash": "6f750c66d73c58ba"
+   "date": "2027-01-01",
+   "hash": "7da3031ff909985c"
   },
   "https://1acrefarms.co.in/kn/cane-jaggery/": {
    "date": "2027-01-01",
@@ -1143,11 +1193,11 @@
   },
   "https://1acrefarms.co.in/kn/learn/sannam-vs-teja-chilli/": {
    "date": "2027-01-01",
-   "hash": "76c087b96b070be5"
+   "hash": "e9cee5abfa6dc2c4"
   },
   "https://1acrefarms.co.in/kn/learn/telugu-food-words-in-indian-languages/": {
    "date": "2027-01-01",
-   "hash": "bd9592d6508fabc9"
+   "hash": "51a12602c66084f7"
   },
   "https://1acrefarms.co.in/kn/learn/turmeric-adulteration-test/": {
    "date": "2027-01-01",
@@ -1159,11 +1209,11 @@
   },
   "https://1acrefarms.co.in/kn/recipes/": {
    "date": "2027-01-01",
-   "hash": "e5ce3e56fe51abbf"
+   "hash": "4fbd12c4daddb879"
   },
   "https://1acrefarms.co.in/kn/recipes/andhra-kodi-kura/": {
    "date": "2027-01-01",
-   "hash": "08b1c3583a988157"
+   "hash": "884f106c333d2212"
   },
   "https://1acrefarms.co.in/kn/recipes/ariselu/": {
    "date": "2027-01-01",
@@ -1177,37 +1227,41 @@
    "date": "2027-01-01",
    "hash": "08d9df834bcdf795"
   },
+  "https://1acrefarms.co.in/kn/recipes/chakralu/": {
+   "date": "2027-01-01",
+   "hash": "681e3f835ebccb7f"
+  },
   "https://1acrefarms.co.in/kn/recipes/chepala-pulusu/": {
    "date": "2027-01-01",
-   "hash": "61d962f22337cc68"
+   "hash": "e1af5f2872d3c2af"
   },
   "https://1acrefarms.co.in/kn/recipes/chimmili/": {
    "date": "2027-01-01",
-   "hash": "5e0459bbea6b8d51"
+   "hash": "dbcc859f91596264"
   },
   "https://1acrefarms.co.in/kn/recipes/gongura-mamsam/": {
    "date": "2027-01-01",
-   "hash": "faafbe25411b6d5a"
+   "hash": "b9c477e740a239ff"
   },
   "https://1acrefarms.co.in/kn/recipes/gongura-pachadi/": {
    "date": "2027-01-01",
-   "hash": "3e7d37c0267898e5"
+   "hash": "3284f8f9aabf60d5"
   },
   "https://1acrefarms.co.in/kn/recipes/guddu-pulusu/": {
    "date": "2027-01-01",
-   "hash": "d1b29008056f3c45"
+   "hash": "a3ce7e0afbf0595d"
   },
   "https://1acrefarms.co.in/kn/recipes/gutti-vankaya-kura/": {
    "date": "2027-01-01",
-   "hash": "0ba97000025d4248"
+   "hash": "3f7e26bf490535e4"
   },
   "https://1acrefarms.co.in/kn/recipes/jeedipappu-pakodi/": {
    "date": "2027-01-01",
-   "hash": "eb7cc6e11a346c5f"
+   "hash": "f63416ae5f11f62b"
   },
   "https://1acrefarms.co.in/kn/recipes/kaju-upma/": {
    "date": "2027-01-01",
-   "hash": "333ada79a57e50b6"
+   "hash": "da74fe65478eb10f"
   },
   "https://1acrefarms.co.in/kn/recipes/kobbari-undalu/": {
    "date": "2027-01-01",
@@ -1217,9 +1271,13 @@
    "date": "2027-01-01",
    "hash": "f6da82d2396f78a9"
   },
+  "https://1acrefarms.co.in/kn/recipes/munakkaya-pappu/": {
+   "date": "2027-01-01",
+   "hash": "15748165e4ce0a46"
+  },
   "https://1acrefarms.co.in/kn/recipes/nimmakaya-pulihora/": {
    "date": "2027-01-01",
-   "hash": "e6710d6dc746454d"
+   "hash": "95446b295b8a5770"
   },
   "https://1acrefarms.co.in/kn/recipes/nuvvula-undalu/": {
    "date": "2027-01-01",
@@ -1239,7 +1297,7 @@
   },
   "https://1acrefarms.co.in/kn/recipes/pasupu-paalu/": {
    "date": "2027-01-01",
-   "hash": "64676cbe67c233e6"
+   "hash": "0fe2bae6d020ca13"
   },
   "https://1acrefarms.co.in/kn/recipes/poornam-boorelu/": {
    "date": "2027-01-01",
@@ -1251,19 +1309,19 @@
   },
   "https://1acrefarms.co.in/kn/recipes/royyala-iguru/": {
    "date": "2027-01-01",
-   "hash": "1f04105078d1fa31"
+   "hash": "122a78120bd7aca6"
   },
   "https://1acrefarms.co.in/kn/recipes/sunnundalu/": {
    "date": "2027-01-01",
-   "hash": "a865ae3d8eace03a"
+   "hash": "e969309afe48aad1"
   },
   "https://1acrefarms.co.in/kn/recipes/tomato-pachadi/": {
    "date": "2027-01-01",
-   "hash": "0221f73c3a9927cb"
+   "hash": "f56b6e9ff18ca59c"
   },
   "https://1acrefarms.co.in/kn/recipes/tomato-pappu/": {
    "date": "2027-01-01",
-   "hash": "9e4d8f3bf43b07a8"
+   "hash": "403a3a5f6ae7c6c7"
   },
   "https://1acrefarms.co.in/kn/recipes/vellulli-kaaram/": {
    "date": "2027-01-01",
@@ -1282,8 +1340,8 @@
    "hash": "62f5d5c12686d3d0"
   },
   "https://1acrefarms.co.in/kok/": {
-   "date": "2026-12-26",
-   "hash": "06d34f9db54a2116"
+   "date": "2027-01-01",
+   "hash": "7cfd0638c1e04f29"
   },
   "https://1acrefarms.co.in/kok/cane-jaggery/": {
    "date": "2027-01-01",
@@ -1319,11 +1377,11 @@
   },
   "https://1acrefarms.co.in/kok/learn/sannam-vs-teja-chilli/": {
    "date": "2027-01-01",
-   "hash": "eb61ac7dfb65be86"
+   "hash": "dec73233d031e6b3"
   },
   "https://1acrefarms.co.in/kok/learn/telugu-food-words-in-indian-languages/": {
    "date": "2027-01-01",
-   "hash": "21343b91bfdfb188"
+   "hash": "55de437e2f232855"
   },
   "https://1acrefarms.co.in/kok/learn/turmeric-adulteration-test/": {
    "date": "2027-01-01",
@@ -1335,11 +1393,11 @@
   },
   "https://1acrefarms.co.in/kok/recipes/": {
    "date": "2027-01-01",
-   "hash": "919a8b0631fdfeed"
+   "hash": "326991a315e46551"
   },
   "https://1acrefarms.co.in/kok/recipes/andhra-kodi-kura/": {
    "date": "2027-01-01",
-   "hash": "fd9390131900daf0"
+   "hash": "c837fce7feef2481"
   },
   "https://1acrefarms.co.in/kok/recipes/ariselu/": {
    "date": "2027-01-01",
@@ -1353,37 +1411,41 @@
    "date": "2027-01-01",
    "hash": "ade7a894661c58e9"
   },
+  "https://1acrefarms.co.in/kok/recipes/chakralu/": {
+   "date": "2027-01-01",
+   "hash": "443d5b4d238ab0fa"
+  },
   "https://1acrefarms.co.in/kok/recipes/chepala-pulusu/": {
    "date": "2027-01-01",
-   "hash": "0101b73f7d4ae218"
+   "hash": "b53a39240aa31a8a"
   },
   "https://1acrefarms.co.in/kok/recipes/chimmili/": {
    "date": "2027-01-01",
-   "hash": "1ff81f44dd93f58d"
+   "hash": "30ad2cf3b352f87a"
   },
   "https://1acrefarms.co.in/kok/recipes/gongura-mamsam/": {
    "date": "2027-01-01",
-   "hash": "b5b1fde5b3ed3e1c"
+   "hash": "d865cbb6990e15ae"
   },
   "https://1acrefarms.co.in/kok/recipes/gongura-pachadi/": {
    "date": "2027-01-01",
-   "hash": "78634f14dc643ccf"
+   "hash": "6a5abf1d7b32c7ed"
   },
   "https://1acrefarms.co.in/kok/recipes/guddu-pulusu/": {
    "date": "2027-01-01",
-   "hash": "9e0f59543cea5aa0"
+   "hash": "6939f218dc7b8e3f"
   },
   "https://1acrefarms.co.in/kok/recipes/gutti-vankaya-kura/": {
    "date": "2027-01-01",
-   "hash": "8da40df0071e6b7c"
+   "hash": "4d435d5bd45881ca"
   },
   "https://1acrefarms.co.in/kok/recipes/jeedipappu-pakodi/": {
    "date": "2027-01-01",
-   "hash": "4cdb578b3168837f"
+   "hash": "7e13996f443afa07"
   },
   "https://1acrefarms.co.in/kok/recipes/kaju-upma/": {
    "date": "2027-01-01",
-   "hash": "2ee6b534ce3968bf"
+   "hash": "aea5aa170aadf932"
   },
   "https://1acrefarms.co.in/kok/recipes/kobbari-undalu/": {
    "date": "2027-01-01",
@@ -1393,9 +1455,13 @@
    "date": "2027-01-01",
    "hash": "4a95f39d903a87b8"
   },
+  "https://1acrefarms.co.in/kok/recipes/munakkaya-pappu/": {
+   "date": "2027-01-01",
+   "hash": "29e4bfb67165893e"
+  },
   "https://1acrefarms.co.in/kok/recipes/nimmakaya-pulihora/": {
    "date": "2027-01-01",
-   "hash": "4ed6b56dae5e66a2"
+   "hash": "d4f26b9b9e08e3d0"
   },
   "https://1acrefarms.co.in/kok/recipes/nuvvula-undalu/": {
    "date": "2027-01-01",
@@ -1415,7 +1481,7 @@
   },
   "https://1acrefarms.co.in/kok/recipes/pasupu-paalu/": {
    "date": "2027-01-01",
-   "hash": "c8a8abd5e43e3bf1"
+   "hash": "0f69d0e29b83da11"
   },
   "https://1acrefarms.co.in/kok/recipes/poornam-boorelu/": {
    "date": "2027-01-01",
@@ -1427,23 +1493,23 @@
   },
   "https://1acrefarms.co.in/kok/recipes/royyala-iguru/": {
    "date": "2027-01-01",
-   "hash": "6a826f70a9f526f9"
+   "hash": "d47e1b90672dc7fc"
   },
   "https://1acrefarms.co.in/kok/recipes/sunnundalu/": {
    "date": "2027-01-01",
-   "hash": "5c660ee0a5c75dda"
+   "hash": "da028723eb115124"
   },
   "https://1acrefarms.co.in/kok/recipes/tomato-pachadi/": {
    "date": "2027-01-01",
-   "hash": "2b88896fa43927da"
+   "hash": "39a48115d706f437"
   },
   "https://1acrefarms.co.in/kok/recipes/tomato-pappu/": {
    "date": "2027-01-01",
-   "hash": "1e2a477470d9f981"
+   "hash": "d136805882c566f5"
   },
   "https://1acrefarms.co.in/kok/recipes/vellulli-kaaram/": {
    "date": "2027-01-01",
-   "hash": "8f30b8e7e462a0e0"
+   "hash": "c0bc0e081f9c3620"
   },
   "https://1acrefarms.co.in/kok/sannam-chilli-powder/": {
    "date": "2027-01-01",
@@ -1458,8 +1524,8 @@
    "hash": "fba52343b810ff88"
   },
   "https://1acrefarms.co.in/ks/": {
-   "date": "2026-12-28",
-   "hash": "e06fb510eb0211cf"
+   "date": "2027-01-01",
+   "hash": "2700c27b0af70c2b"
   },
   "https://1acrefarms.co.in/ks/cane-jaggery/": {
    "date": "2027-01-01",
@@ -1495,11 +1561,11 @@
   },
   "https://1acrefarms.co.in/ks/learn/sannam-vs-teja-chilli/": {
    "date": "2027-01-01",
-   "hash": "b363dbd49fea1a70"
+   "hash": "37bfd084637b581e"
   },
   "https://1acrefarms.co.in/ks/learn/telugu-food-words-in-indian-languages/": {
    "date": "2027-01-01",
-   "hash": "02c758d5f0c0b7b4"
+   "hash": "5a866ce8af774400"
   },
   "https://1acrefarms.co.in/ks/learn/turmeric-adulteration-test/": {
    "date": "2027-01-01",
@@ -1511,11 +1577,11 @@
   },
   "https://1acrefarms.co.in/ks/recipes/": {
    "date": "2027-01-01",
-   "hash": "fa07b6ed7ffe3c94"
+   "hash": "04ad5fa97eeb3f5c"
   },
   "https://1acrefarms.co.in/ks/recipes/andhra-kodi-kura/": {
    "date": "2027-01-01",
-   "hash": "100823ed05c2ed57"
+   "hash": "3b7b0c53ab8be513"
   },
   "https://1acrefarms.co.in/ks/recipes/ariselu/": {
    "date": "2027-01-01",
@@ -1529,37 +1595,41 @@
    "date": "2027-01-01",
    "hash": "663c0fb877c3bf5e"
   },
+  "https://1acrefarms.co.in/ks/recipes/chakralu/": {
+   "date": "2027-01-01",
+   "hash": "829756df26c2b08c"
+  },
   "https://1acrefarms.co.in/ks/recipes/chepala-pulusu/": {
    "date": "2027-01-01",
-   "hash": "0ff97fd0e7d6bf8b"
+   "hash": "e4be4ef661fadf93"
   },
   "https://1acrefarms.co.in/ks/recipes/chimmili/": {
    "date": "2027-01-01",
-   "hash": "1ec147524bd39a12"
+   "hash": "d2ba542bca2def10"
   },
   "https://1acrefarms.co.in/ks/recipes/gongura-mamsam/": {
    "date": "2027-01-01",
-   "hash": "171aab0a21c679f8"
+   "hash": "95b27133ce432ddc"
   },
   "https://1acrefarms.co.in/ks/recipes/gongura-pachadi/": {
    "date": "2027-01-01",
-   "hash": "7e557301e33194cc"
+   "hash": "553aeee84f2ef800"
   },
   "https://1acrefarms.co.in/ks/recipes/guddu-pulusu/": {
    "date": "2027-01-01",
-   "hash": "686018fa7be15f98"
+   "hash": "1d278483b90efc59"
   },
   "https://1acrefarms.co.in/ks/recipes/gutti-vankaya-kura/": {
    "date": "2027-01-01",
-   "hash": "18f10895a62e7706"
+   "hash": "4bbcff49111b66aa"
   },
   "https://1acrefarms.co.in/ks/recipes/jeedipappu-pakodi/": {
    "date": "2027-01-01",
-   "hash": "83ef72b7971e4aef"
+   "hash": "89594d19ea9ab048"
   },
   "https://1acrefarms.co.in/ks/recipes/kaju-upma/": {
    "date": "2027-01-01",
-   "hash": "683e5e3592c5423f"
+   "hash": "13be8dcd7d2e1051"
   },
   "https://1acrefarms.co.in/ks/recipes/kobbari-undalu/": {
    "date": "2027-01-01",
@@ -1569,9 +1639,13 @@
    "date": "2027-01-01",
    "hash": "18e50e3ed3c711d0"
   },
+  "https://1acrefarms.co.in/ks/recipes/munakkaya-pappu/": {
+   "date": "2027-01-01",
+   "hash": "e6668be4fce48287"
+  },
   "https://1acrefarms.co.in/ks/recipes/nimmakaya-pulihora/": {
    "date": "2027-01-01",
-   "hash": "542c800566c26ff8"
+   "hash": "a800d7321d1b6e33"
   },
   "https://1acrefarms.co.in/ks/recipes/nuvvula-undalu/": {
    "date": "2027-01-01",
@@ -1591,7 +1665,7 @@
   },
   "https://1acrefarms.co.in/ks/recipes/pasupu-paalu/": {
    "date": "2027-01-01",
-   "hash": "bcdca362529beb24"
+   "hash": "2f47efb354ff860f"
   },
   "https://1acrefarms.co.in/ks/recipes/poornam-boorelu/": {
    "date": "2027-01-01",
@@ -1603,19 +1677,19 @@
   },
   "https://1acrefarms.co.in/ks/recipes/royyala-iguru/": {
    "date": "2027-01-01",
-   "hash": "1782defa11cbed1d"
+   "hash": "998f64a1f01dc3c2"
   },
   "https://1acrefarms.co.in/ks/recipes/sunnundalu/": {
    "date": "2027-01-01",
-   "hash": "24c51ab68ac4c523"
+   "hash": "8dc4358ff26cd268"
   },
   "https://1acrefarms.co.in/ks/recipes/tomato-pachadi/": {
    "date": "2027-01-01",
-   "hash": "4ad385f9c14e4be8"
+   "hash": "7e53bb9a2530ea95"
   },
   "https://1acrefarms.co.in/ks/recipes/tomato-pappu/": {
    "date": "2027-01-01",
-   "hash": "88a73b2f78a94250"
+   "hash": "c7bb8d55a9292590"
   },
   "https://1acrefarms.co.in/ks/recipes/vellulli-kaaram/": {
    "date": "2027-01-01",
@@ -1655,19 +1729,19 @@
   },
   "https://1acrefarms.co.in/learn/sannam-vs-teja-chilli/": {
    "date": "2027-01-01",
-   "hash": "c2fd16a01b0a68da"
+   "hash": "e110c35f9f31ef87"
   },
   "https://1acrefarms.co.in/learn/telugu-food-words-in-indian-languages/": {
    "date": "2027-01-01",
-   "hash": "d6f009bab3c3b0f9"
+   "hash": "84ac2aea4c9cb38c"
   },
   "https://1acrefarms.co.in/learn/turmeric-adulteration-test/": {
    "date": "2027-01-01",
    "hash": "0a5ef8acc521b26d"
   },
   "https://1acrefarms.co.in/mai/": {
-   "date": "2026-12-24",
-   "hash": "eff2de4aa76d7681"
+   "date": "2027-01-01",
+   "hash": "8f0aeff908131564"
   },
   "https://1acrefarms.co.in/mai/cane-jaggery/": {
    "date": "2027-01-01",
@@ -1703,11 +1777,11 @@
   },
   "https://1acrefarms.co.in/mai/learn/sannam-vs-teja-chilli/": {
    "date": "2027-01-01",
-   "hash": "174a9f91d147a4f1"
+   "hash": "6b87b7eec473ea4f"
   },
   "https://1acrefarms.co.in/mai/learn/telugu-food-words-in-indian-languages/": {
    "date": "2027-01-01",
-   "hash": "84aa1ee1e9117ed3"
+   "hash": "6773fd34efc8cf27"
   },
   "https://1acrefarms.co.in/mai/learn/turmeric-adulteration-test/": {
    "date": "2027-01-01",
@@ -1719,11 +1793,11 @@
   },
   "https://1acrefarms.co.in/mai/recipes/": {
    "date": "2027-01-01",
-   "hash": "68a1030f275d5945"
+   "hash": "8d5b014bea74dd0c"
   },
   "https://1acrefarms.co.in/mai/recipes/andhra-kodi-kura/": {
    "date": "2027-01-01",
-   "hash": "5de2bdbc5cfa33f3"
+   "hash": "203ebb2a8517060c"
   },
   "https://1acrefarms.co.in/mai/recipes/ariselu/": {
    "date": "2027-01-01",
@@ -1737,37 +1811,41 @@
    "date": "2027-01-01",
    "hash": "49ae1feb8dcd1de5"
   },
+  "https://1acrefarms.co.in/mai/recipes/chakralu/": {
+   "date": "2027-01-01",
+   "hash": "5738e12150307dc4"
+  },
   "https://1acrefarms.co.in/mai/recipes/chepala-pulusu/": {
    "date": "2027-01-01",
-   "hash": "89e4eda857439ee6"
+   "hash": "aa54e17cdc1b9e7d"
   },
   "https://1acrefarms.co.in/mai/recipes/chimmili/": {
    "date": "2027-01-01",
-   "hash": "59b906c6fae5317d"
+   "hash": "0253835964ff8be0"
   },
   "https://1acrefarms.co.in/mai/recipes/gongura-mamsam/": {
    "date": "2027-01-01",
-   "hash": "f80a57c31b4dadd2"
+   "hash": "49041cc8b1801542"
   },
   "https://1acrefarms.co.in/mai/recipes/gongura-pachadi/": {
    "date": "2027-01-01",
-   "hash": "2e6628ca93c82243"
+   "hash": "e78e64d23095da17"
   },
   "https://1acrefarms.co.in/mai/recipes/guddu-pulusu/": {
    "date": "2027-01-01",
-   "hash": "fb01c22741c4bc68"
+   "hash": "3501a650bb90b648"
   },
   "https://1acrefarms.co.in/mai/recipes/gutti-vankaya-kura/": {
    "date": "2027-01-01",
-   "hash": "d6f4bb2c6dd6c568"
+   "hash": "a9eb483955b7b99f"
   },
   "https://1acrefarms.co.in/mai/recipes/jeedipappu-pakodi/": {
    "date": "2027-01-01",
-   "hash": "1304a53b0a5efc2f"
+   "hash": "1da1ab788f9b1995"
   },
   "https://1acrefarms.co.in/mai/recipes/kaju-upma/": {
    "date": "2027-01-01",
-   "hash": "4b2e303340aa2dbb"
+   "hash": "184470c17468c8bd"
   },
   "https://1acrefarms.co.in/mai/recipes/kobbari-undalu/": {
    "date": "2027-01-01",
@@ -1777,9 +1855,13 @@
    "date": "2027-01-01",
    "hash": "a29b7f9878cdf061"
   },
+  "https://1acrefarms.co.in/mai/recipes/munakkaya-pappu/": {
+   "date": "2027-01-01",
+   "hash": "41d26dbae4117bfb"
+  },
   "https://1acrefarms.co.in/mai/recipes/nimmakaya-pulihora/": {
    "date": "2027-01-01",
-   "hash": "46d3dab6a8a118a6"
+   "hash": "040bfd6c2745a53b"
   },
   "https://1acrefarms.co.in/mai/recipes/nuvvula-undalu/": {
    "date": "2027-01-01",
@@ -1799,7 +1881,7 @@
   },
   "https://1acrefarms.co.in/mai/recipes/pasupu-paalu/": {
    "date": "2027-01-01",
-   "hash": "e47a2d65dcbf0602"
+   "hash": "893d925b06f21d7d"
   },
   "https://1acrefarms.co.in/mai/recipes/poornam-boorelu/": {
    "date": "2027-01-01",
@@ -1811,19 +1893,19 @@
   },
   "https://1acrefarms.co.in/mai/recipes/royyala-iguru/": {
    "date": "2027-01-01",
-   "hash": "31b0a6d41a81188e"
+   "hash": "14ac9676f2d5bb87"
   },
   "https://1acrefarms.co.in/mai/recipes/sunnundalu/": {
    "date": "2027-01-01",
-   "hash": "7f88bd04e1e04ffb"
+   "hash": "463d841334827e32"
   },
   "https://1acrefarms.co.in/mai/recipes/tomato-pachadi/": {
    "date": "2027-01-01",
-   "hash": "2de504c3f0b4e436"
+   "hash": "371763abe11e6172"
   },
   "https://1acrefarms.co.in/mai/recipes/tomato-pappu/": {
    "date": "2027-01-01",
-   "hash": "feba7c1157fccd16"
+   "hash": "77e7fd7c52435954"
   },
   "https://1acrefarms.co.in/mai/recipes/vellulli-kaaram/": {
    "date": "2027-01-01",
@@ -1842,8 +1924,8 @@
    "hash": "9102285a9cb228a1"
   },
   "https://1acrefarms.co.in/ml/": {
-   "date": "2026-12-28",
-   "hash": "27ee7a7522be1f10"
+   "date": "2027-01-01",
+   "hash": "18baf3279eec2963"
   },
   "https://1acrefarms.co.in/ml/cane-jaggery/": {
    "date": "2027-01-01",
@@ -1879,11 +1961,11 @@
   },
   "https://1acrefarms.co.in/ml/learn/sannam-vs-teja-chilli/": {
    "date": "2027-01-01",
-   "hash": "64dc33acaf3dc703"
+   "hash": "0bf069dd3e603054"
   },
   "https://1acrefarms.co.in/ml/learn/telugu-food-words-in-indian-languages/": {
    "date": "2027-01-01",
-   "hash": "377f777fabaed267"
+   "hash": "b50f4ed5b67ac108"
   },
   "https://1acrefarms.co.in/ml/learn/turmeric-adulteration-test/": {
    "date": "2027-01-01",
@@ -1895,11 +1977,11 @@
   },
   "https://1acrefarms.co.in/ml/recipes/": {
    "date": "2027-01-01",
-   "hash": "f25288db83b2bbde"
+   "hash": "242abdcc7dcc7875"
   },
   "https://1acrefarms.co.in/ml/recipes/andhra-kodi-kura/": {
    "date": "2027-01-01",
-   "hash": "6683c811f34e6abb"
+   "hash": "f81d410863c65db1"
   },
   "https://1acrefarms.co.in/ml/recipes/ariselu/": {
    "date": "2027-01-01",
@@ -1913,37 +1995,41 @@
    "date": "2027-01-01",
    "hash": "3663571c99da9c7a"
   },
+  "https://1acrefarms.co.in/ml/recipes/chakralu/": {
+   "date": "2027-01-01",
+   "hash": "46b063882fa126c7"
+  },
   "https://1acrefarms.co.in/ml/recipes/chepala-pulusu/": {
    "date": "2027-01-01",
-   "hash": "4dc255363d274de2"
+   "hash": "5bedfaf8b2a06739"
   },
   "https://1acrefarms.co.in/ml/recipes/chimmili/": {
    "date": "2027-01-01",
-   "hash": "1470f8d55fdc981b"
+   "hash": "4e6ead2d0ba8f849"
   },
   "https://1acrefarms.co.in/ml/recipes/gongura-mamsam/": {
    "date": "2027-01-01",
-   "hash": "e9228519c323ab27"
+   "hash": "aef6a538d4719917"
   },
   "https://1acrefarms.co.in/ml/recipes/gongura-pachadi/": {
    "date": "2027-01-01",
-   "hash": "8e8783b2fcdc2316"
+   "hash": "dda6d6d6b45faaaf"
   },
   "https://1acrefarms.co.in/ml/recipes/guddu-pulusu/": {
    "date": "2027-01-01",
-   "hash": "aa08083577e0a264"
+   "hash": "e6a2f3643517c182"
   },
   "https://1acrefarms.co.in/ml/recipes/gutti-vankaya-kura/": {
    "date": "2027-01-01",
-   "hash": "4fc386d1dfbdacef"
+   "hash": "78a93ca99d4672ca"
   },
   "https://1acrefarms.co.in/ml/recipes/jeedipappu-pakodi/": {
    "date": "2027-01-01",
-   "hash": "528320c5d585a9eb"
+   "hash": "a22febf37972da11"
   },
   "https://1acrefarms.co.in/ml/recipes/kaju-upma/": {
    "date": "2027-01-01",
-   "hash": "cfaa9d2f2ef02338"
+   "hash": "03626bb7b8c42548"
   },
   "https://1acrefarms.co.in/ml/recipes/kobbari-undalu/": {
    "date": "2027-01-01",
@@ -1953,13 +2039,17 @@
    "date": "2027-01-01",
    "hash": "4c964f61817f5457"
   },
+  "https://1acrefarms.co.in/ml/recipes/munakkaya-pappu/": {
+   "date": "2027-01-01",
+   "hash": "de16d925d853d5bb"
+  },
   "https://1acrefarms.co.in/ml/recipes/nimmakaya-pulihora/": {
    "date": "2027-01-01",
-   "hash": "8e1eec4de9070084"
+   "hash": "736453ba4ae83028"
   },
   "https://1acrefarms.co.in/ml/recipes/nuvvula-undalu/": {
    "date": "2027-01-01",
-   "hash": "ccfcf97090f40290"
+   "hash": "7ce234f1b2ff4fff"
   },
   "https://1acrefarms.co.in/ml/recipes/palm-jaggery-coffee/": {
    "date": "2027-01-01",
@@ -1975,7 +2065,7 @@
   },
   "https://1acrefarms.co.in/ml/recipes/pasupu-paalu/": {
    "date": "2027-01-01",
-   "hash": "08e2f7cc08f1bf8d"
+   "hash": "11405e9478a25c73"
   },
   "https://1acrefarms.co.in/ml/recipes/poornam-boorelu/": {
    "date": "2027-01-01",
@@ -1987,19 +2077,19 @@
   },
   "https://1acrefarms.co.in/ml/recipes/royyala-iguru/": {
    "date": "2027-01-01",
-   "hash": "122120c0bf979ce7"
+   "hash": "ee7b0fcf2ea68c95"
   },
   "https://1acrefarms.co.in/ml/recipes/sunnundalu/": {
    "date": "2027-01-01",
-   "hash": "35b0b520bc178813"
+   "hash": "fff76bb374ae8d15"
   },
   "https://1acrefarms.co.in/ml/recipes/tomato-pachadi/": {
    "date": "2027-01-01",
-   "hash": "48b8f36234acaf5e"
+   "hash": "049cb8db8afe5737"
   },
   "https://1acrefarms.co.in/ml/recipes/tomato-pappu/": {
    "date": "2027-01-01",
-   "hash": "6e593b36f91a81be"
+   "hash": "f027e9e5af04c8d1"
   },
   "https://1acrefarms.co.in/ml/recipes/vellulli-kaaram/": {
    "date": "2027-01-01",
@@ -2018,8 +2108,8 @@
    "hash": "afd251ef38e9f84c"
   },
   "https://1acrefarms.co.in/mni/": {
-   "date": "2026-12-26",
-   "hash": "a7e55cb2e594f157"
+   "date": "2027-01-01",
+   "hash": "fb5f4f9025e99c6b"
   },
   "https://1acrefarms.co.in/mni/cane-jaggery/": {
    "date": "2027-01-01",
@@ -2055,11 +2145,11 @@
   },
   "https://1acrefarms.co.in/mni/learn/sannam-vs-teja-chilli/": {
    "date": "2027-01-01",
-   "hash": "c70a91bca7f1647d"
+   "hash": "29d027f36def4ac8"
   },
   "https://1acrefarms.co.in/mni/learn/telugu-food-words-in-indian-languages/": {
    "date": "2027-01-01",
-   "hash": "5163ec0d226f4b5d"
+   "hash": "001d6ea21a676b8c"
   },
   "https://1acrefarms.co.in/mni/learn/turmeric-adulteration-test/": {
    "date": "2027-01-01",
@@ -2071,11 +2161,11 @@
   },
   "https://1acrefarms.co.in/mni/recipes/": {
    "date": "2027-01-01",
-   "hash": "97dd2e77507ec22e"
+   "hash": "f41d11fe3367197d"
   },
   "https://1acrefarms.co.in/mni/recipes/andhra-kodi-kura/": {
    "date": "2027-01-01",
-   "hash": "0e0cabf9242067dd"
+   "hash": "af98ce4eeb8a488a"
   },
   "https://1acrefarms.co.in/mni/recipes/ariselu/": {
    "date": "2027-01-01",
@@ -2089,37 +2179,41 @@
    "date": "2027-01-01",
    "hash": "68bf7a09d18fe179"
   },
+  "https://1acrefarms.co.in/mni/recipes/chakralu/": {
+   "date": "2027-01-01",
+   "hash": "9e26a554b0439aac"
+  },
   "https://1acrefarms.co.in/mni/recipes/chepala-pulusu/": {
    "date": "2027-01-01",
-   "hash": "f6f597368f034b80"
+   "hash": "6e0f9fecf159fbf8"
   },
   "https://1acrefarms.co.in/mni/recipes/chimmili/": {
    "date": "2027-01-01",
-   "hash": "cd5e38d4fd2c667e"
+   "hash": "30433fe17d1e35e4"
   },
   "https://1acrefarms.co.in/mni/recipes/gongura-mamsam/": {
    "date": "2027-01-01",
-   "hash": "3efb627049923b30"
+   "hash": "a26498dcc2d6001e"
   },
   "https://1acrefarms.co.in/mni/recipes/gongura-pachadi/": {
    "date": "2027-01-01",
-   "hash": "fd3dd5876969aae6"
+   "hash": "ff0dbefc7f4128f2"
   },
   "https://1acrefarms.co.in/mni/recipes/guddu-pulusu/": {
    "date": "2027-01-01",
-   "hash": "393c5808e4fba90d"
+   "hash": "cc7075a9a6324e12"
   },
   "https://1acrefarms.co.in/mni/recipes/gutti-vankaya-kura/": {
    "date": "2027-01-01",
-   "hash": "21d19e56c71d61be"
+   "hash": "891400279784a1e0"
   },
   "https://1acrefarms.co.in/mni/recipes/jeedipappu-pakodi/": {
    "date": "2027-01-01",
-   "hash": "b27d0b70f4918de6"
+   "hash": "5552b1b45c8cef94"
   },
   "https://1acrefarms.co.in/mni/recipes/kaju-upma/": {
    "date": "2027-01-01",
-   "hash": "1673e7f59e839d7e"
+   "hash": "129107e682548afe"
   },
   "https://1acrefarms.co.in/mni/recipes/kobbari-undalu/": {
    "date": "2027-01-01",
@@ -2129,9 +2223,13 @@
    "date": "2027-01-01",
    "hash": "4ca37b9a6d1daa92"
   },
+  "https://1acrefarms.co.in/mni/recipes/munakkaya-pappu/": {
+   "date": "2027-01-01",
+   "hash": "3449bb01c6da949f"
+  },
   "https://1acrefarms.co.in/mni/recipes/nimmakaya-pulihora/": {
    "date": "2027-01-01",
-   "hash": "88f0c8b105776528"
+   "hash": "e4e4f8d7f09194b7"
   },
   "https://1acrefarms.co.in/mni/recipes/nuvvula-undalu/": {
    "date": "2027-01-01",
@@ -2151,7 +2249,7 @@
   },
   "https://1acrefarms.co.in/mni/recipes/pasupu-paalu/": {
    "date": "2027-01-01",
-   "hash": "a496c242a1a2294b"
+   "hash": "1951588273a75897"
   },
   "https://1acrefarms.co.in/mni/recipes/poornam-boorelu/": {
    "date": "2027-01-01",
@@ -2163,19 +2261,19 @@
   },
   "https://1acrefarms.co.in/mni/recipes/royyala-iguru/": {
    "date": "2027-01-01",
-   "hash": "470f9fb8fa9f86ac"
+   "hash": "131a1674bf60f37e"
   },
   "https://1acrefarms.co.in/mni/recipes/sunnundalu/": {
    "date": "2027-01-01",
-   "hash": "cb965c0fff1e479f"
+   "hash": "3881c14b227fe084"
   },
   "https://1acrefarms.co.in/mni/recipes/tomato-pachadi/": {
    "date": "2027-01-01",
-   "hash": "7e6bc38b1519caab"
+   "hash": "f4b94ebe0bec45c8"
   },
   "https://1acrefarms.co.in/mni/recipes/tomato-pappu/": {
    "date": "2027-01-01",
-   "hash": "267651fe238f4347"
+   "hash": "4ba2fe072cd43b14"
   },
   "https://1acrefarms.co.in/mni/recipes/vellulli-kaaram/": {
    "date": "2027-01-01",
@@ -2194,8 +2292,8 @@
    "hash": "196b7d090404b200"
   },
   "https://1acrefarms.co.in/mr/": {
-   "date": "2026-12-24",
-   "hash": "cd51a71891e598ab"
+   "date": "2027-01-01",
+   "hash": "73f34d97c8ffcb4e"
   },
   "https://1acrefarms.co.in/mr/cane-jaggery/": {
    "date": "2027-01-01",
@@ -2231,11 +2329,11 @@
   },
   "https://1acrefarms.co.in/mr/learn/sannam-vs-teja-chilli/": {
    "date": "2027-01-01",
-   "hash": "86bc05c799d91a5a"
+   "hash": "7e84d65ff6f76187"
   },
   "https://1acrefarms.co.in/mr/learn/telugu-food-words-in-indian-languages/": {
    "date": "2027-01-01",
-   "hash": "f853fecaaf53b1c6"
+   "hash": "28219052f7ca3795"
   },
   "https://1acrefarms.co.in/mr/learn/turmeric-adulteration-test/": {
    "date": "2027-01-01",
@@ -2247,11 +2345,11 @@
   },
   "https://1acrefarms.co.in/mr/recipes/": {
    "date": "2027-01-01",
-   "hash": "84bd04b7046e9986"
+   "hash": "1bbda1882acea63d"
   },
   "https://1acrefarms.co.in/mr/recipes/andhra-kodi-kura/": {
    "date": "2027-01-01",
-   "hash": "9817020e6ab39d3d"
+   "hash": "281f8b4cc5ca744a"
   },
   "https://1acrefarms.co.in/mr/recipes/ariselu/": {
    "date": "2027-01-01",
@@ -2265,37 +2363,41 @@
    "date": "2027-01-01",
    "hash": "f3eb7e77399faa84"
   },
+  "https://1acrefarms.co.in/mr/recipes/chakralu/": {
+   "date": "2027-01-01",
+   "hash": "2234f1bc6e5868ac"
+  },
   "https://1acrefarms.co.in/mr/recipes/chepala-pulusu/": {
    "date": "2027-01-01",
-   "hash": "a9151c166db715f1"
+   "hash": "8308ec59acaf01d6"
   },
   "https://1acrefarms.co.in/mr/recipes/chimmili/": {
    "date": "2027-01-01",
-   "hash": "3887ba4460686870"
+   "hash": "1738cb16845e863a"
   },
   "https://1acrefarms.co.in/mr/recipes/gongura-mamsam/": {
    "date": "2027-01-01",
-   "hash": "b940884da526aef3"
+   "hash": "0a62c4ebfdb5410f"
   },
   "https://1acrefarms.co.in/mr/recipes/gongura-pachadi/": {
    "date": "2027-01-01",
-   "hash": "5759dcab23c45ca0"
+   "hash": "e5537ba318a81824"
   },
   "https://1acrefarms.co.in/mr/recipes/guddu-pulusu/": {
    "date": "2027-01-01",
-   "hash": "35bdecd34a7e4377"
+   "hash": "fc13e13edf12ed89"
   },
   "https://1acrefarms.co.in/mr/recipes/gutti-vankaya-kura/": {
    "date": "2027-01-01",
-   "hash": "80c8138e0c6cc5a0"
+   "hash": "a2353505b19b5522"
   },
   "https://1acrefarms.co.in/mr/recipes/jeedipappu-pakodi/": {
    "date": "2027-01-01",
-   "hash": "f9d127965bf23f95"
+   "hash": "52298cdbde17258b"
   },
   "https://1acrefarms.co.in/mr/recipes/kaju-upma/": {
    "date": "2027-01-01",
-   "hash": "521f13f6b049bf51"
+   "hash": "13bf86f553156abf"
   },
   "https://1acrefarms.co.in/mr/recipes/kobbari-undalu/": {
    "date": "2027-01-01",
@@ -2305,9 +2407,13 @@
    "date": "2027-01-01",
    "hash": "e2f0a7ddf5189e21"
   },
+  "https://1acrefarms.co.in/mr/recipes/munakkaya-pappu/": {
+   "date": "2027-01-01",
+   "hash": "45a7919b343f6a43"
+  },
   "https://1acrefarms.co.in/mr/recipes/nimmakaya-pulihora/": {
    "date": "2027-01-01",
-   "hash": "15d2f48f5b7becb8"
+   "hash": "0bb6df0f6dc9c92e"
   },
   "https://1acrefarms.co.in/mr/recipes/nuvvula-undalu/": {
    "date": "2027-01-01",
@@ -2327,7 +2433,7 @@
   },
   "https://1acrefarms.co.in/mr/recipes/pasupu-paalu/": {
    "date": "2027-01-01",
-   "hash": "38215f39c7799c66"
+   "hash": "1acfb5ed816a05ad"
   },
   "https://1acrefarms.co.in/mr/recipes/poornam-boorelu/": {
    "date": "2027-01-01",
@@ -2339,19 +2445,19 @@
   },
   "https://1acrefarms.co.in/mr/recipes/royyala-iguru/": {
    "date": "2027-01-01",
-   "hash": "3832b48297573d35"
+   "hash": "7e8011afb95952cf"
   },
   "https://1acrefarms.co.in/mr/recipes/sunnundalu/": {
    "date": "2027-01-01",
-   "hash": "2c4ff8496ff0d0f3"
+   "hash": "2b090c38a33dff1d"
   },
   "https://1acrefarms.co.in/mr/recipes/tomato-pachadi/": {
    "date": "2027-01-01",
-   "hash": "b906270f6f3da73b"
+   "hash": "7840eb7ed81c5e4e"
   },
   "https://1acrefarms.co.in/mr/recipes/tomato-pappu/": {
    "date": "2027-01-01",
-   "hash": "c4f2195f42d7d8d1"
+   "hash": "36e0d6ecc0d35351"
   },
   "https://1acrefarms.co.in/mr/recipes/vellulli-kaaram/": {
    "date": "2027-01-01",
@@ -2370,8 +2476,8 @@
    "hash": "0b23008bdc5fdccf"
   },
   "https://1acrefarms.co.in/ne/": {
-   "date": "2026-12-26",
-   "hash": "3d1ab3e1308c806b"
+   "date": "2027-01-01",
+   "hash": "effd6f7c7f8f9534"
   },
   "https://1acrefarms.co.in/ne/cane-jaggery/": {
    "date": "2027-01-01",
@@ -2407,11 +2513,11 @@
   },
   "https://1acrefarms.co.in/ne/learn/sannam-vs-teja-chilli/": {
    "date": "2027-01-01",
-   "hash": "706cc6d9f3d8b1ef"
+   "hash": "9e59b06da3818f55"
   },
   "https://1acrefarms.co.in/ne/learn/telugu-food-words-in-indian-languages/": {
    "date": "2027-01-01",
-   "hash": "989476aac7abf50b"
+   "hash": "8819b5a03d7ee82d"
   },
   "https://1acrefarms.co.in/ne/learn/turmeric-adulteration-test/": {
    "date": "2027-01-01",
@@ -2423,11 +2529,11 @@
   },
   "https://1acrefarms.co.in/ne/recipes/": {
    "date": "2027-01-01",
-   "hash": "e42fa9f584f46c61"
+   "hash": "a37e9cb7527fa15d"
   },
   "https://1acrefarms.co.in/ne/recipes/andhra-kodi-kura/": {
    "date": "2027-01-01",
-   "hash": "cc431b9d8079513d"
+   "hash": "47ae9586d7a084df"
   },
   "https://1acrefarms.co.in/ne/recipes/ariselu/": {
    "date": "2027-01-01",
@@ -2441,37 +2547,41 @@
    "date": "2027-01-01",
    "hash": "85a2b304e098a47a"
   },
+  "https://1acrefarms.co.in/ne/recipes/chakralu/": {
+   "date": "2027-01-01",
+   "hash": "28bc5048fe1d3e83"
+  },
   "https://1acrefarms.co.in/ne/recipes/chepala-pulusu/": {
    "date": "2027-01-01",
-   "hash": "3522abf22d671f33"
+   "hash": "cae440cdbbdca23f"
   },
   "https://1acrefarms.co.in/ne/recipes/chimmili/": {
    "date": "2027-01-01",
-   "hash": "5d4b0c1944b7f162"
+   "hash": "d7e4dd5abab36e07"
   },
   "https://1acrefarms.co.in/ne/recipes/gongura-mamsam/": {
    "date": "2027-01-01",
-   "hash": "b56de406c5f73901"
+   "hash": "4f0a6b0c7d013df1"
   },
   "https://1acrefarms.co.in/ne/recipes/gongura-pachadi/": {
    "date": "2027-01-01",
-   "hash": "bcb4e2bd543da79d"
+   "hash": "a85c77fc014df2e6"
   },
   "https://1acrefarms.co.in/ne/recipes/guddu-pulusu/": {
    "date": "2027-01-01",
-   "hash": "a462bf6d2e9e4621"
+   "hash": "932050d60fb353a9"
   },
   "https://1acrefarms.co.in/ne/recipes/gutti-vankaya-kura/": {
    "date": "2027-01-01",
-   "hash": "c113435732acf22d"
+   "hash": "8ce805064c9f9dee"
   },
   "https://1acrefarms.co.in/ne/recipes/jeedipappu-pakodi/": {
    "date": "2027-01-01",
-   "hash": "0e5fc2b979fe3047"
+   "hash": "92834a18904f1892"
   },
   "https://1acrefarms.co.in/ne/recipes/kaju-upma/": {
    "date": "2027-01-01",
-   "hash": "15287bb266b1b980"
+   "hash": "6a58346bdee19438"
   },
   "https://1acrefarms.co.in/ne/recipes/kobbari-undalu/": {
    "date": "2027-01-01",
@@ -2481,9 +2591,13 @@
    "date": "2027-01-01",
    "hash": "26ea43de7612e88b"
   },
+  "https://1acrefarms.co.in/ne/recipes/munakkaya-pappu/": {
+   "date": "2027-01-01",
+   "hash": "a38c8797a0b74f9e"
+  },
   "https://1acrefarms.co.in/ne/recipes/nimmakaya-pulihora/": {
    "date": "2027-01-01",
-   "hash": "e4250aa8a4b6b92c"
+   "hash": "1bea62968626d103"
   },
   "https://1acrefarms.co.in/ne/recipes/nuvvula-undalu/": {
    "date": "2027-01-01",
@@ -2503,7 +2617,7 @@
   },
   "https://1acrefarms.co.in/ne/recipes/pasupu-paalu/": {
    "date": "2027-01-01",
-   "hash": "3050b925a4cef95c"
+   "hash": "03d06277a7947a83"
   },
   "https://1acrefarms.co.in/ne/recipes/poornam-boorelu/": {
    "date": "2027-01-01",
@@ -2515,19 +2629,19 @@
   },
   "https://1acrefarms.co.in/ne/recipes/royyala-iguru/": {
    "date": "2027-01-01",
-   "hash": "35a5494b487dcf9c"
+   "hash": "c880ad2c203989e5"
   },
   "https://1acrefarms.co.in/ne/recipes/sunnundalu/": {
    "date": "2027-01-01",
-   "hash": "df9658080b4b9e32"
+   "hash": "4310d5748912e902"
   },
   "https://1acrefarms.co.in/ne/recipes/tomato-pachadi/": {
    "date": "2027-01-01",
-   "hash": "8101893be259aea5"
+   "hash": "77781dffdf02ab1a"
   },
   "https://1acrefarms.co.in/ne/recipes/tomato-pappu/": {
    "date": "2027-01-01",
-   "hash": "cbed07fdf8938c62"
+   "hash": "31c9d0cd91178bed"
   },
   "https://1acrefarms.co.in/ne/recipes/vellulli-kaaram/": {
    "date": "2027-01-01",
@@ -2546,8 +2660,8 @@
    "hash": "1f64e5699df7c17c"
   },
   "https://1acrefarms.co.in/or/": {
-   "date": "2026-12-24",
-   "hash": "7c153c2f830ff09f"
+   "date": "2027-01-01",
+   "hash": "d70655b1efa455ce"
   },
   "https://1acrefarms.co.in/or/cane-jaggery/": {
    "date": "2027-01-01",
@@ -2583,11 +2697,11 @@
   },
   "https://1acrefarms.co.in/or/learn/sannam-vs-teja-chilli/": {
    "date": "2027-01-01",
-   "hash": "94e2e3033bfb61e8"
+   "hash": "1b18aa592b25f97b"
   },
   "https://1acrefarms.co.in/or/learn/telugu-food-words-in-indian-languages/": {
    "date": "2027-01-01",
-   "hash": "4e89b170e508d750"
+   "hash": "72a18866a1835e5d"
   },
   "https://1acrefarms.co.in/or/learn/turmeric-adulteration-test/": {
    "date": "2027-01-01",
@@ -2599,11 +2713,11 @@
   },
   "https://1acrefarms.co.in/or/recipes/": {
    "date": "2027-01-01",
-   "hash": "e929b1d57567d20d"
+   "hash": "5a41fd3e7aa3a45c"
   },
   "https://1acrefarms.co.in/or/recipes/andhra-kodi-kura/": {
    "date": "2027-01-01",
-   "hash": "2e08e54dbe244c69"
+   "hash": "c05181b94052b553"
   },
   "https://1acrefarms.co.in/or/recipes/ariselu/": {
    "date": "2027-01-01",
@@ -2617,37 +2731,41 @@
    "date": "2027-01-01",
    "hash": "a131d9a7cdf25659"
   },
+  "https://1acrefarms.co.in/or/recipes/chakralu/": {
+   "date": "2027-01-01",
+   "hash": "f872b285e5548db2"
+  },
   "https://1acrefarms.co.in/or/recipes/chepala-pulusu/": {
    "date": "2027-01-01",
-   "hash": "a28a0dceaec9ab0d"
+   "hash": "f291593af45f3b2d"
   },
   "https://1acrefarms.co.in/or/recipes/chimmili/": {
    "date": "2027-01-01",
-   "hash": "7d691356f76ed2dc"
+   "hash": "5bfb6aa575f23d9c"
   },
   "https://1acrefarms.co.in/or/recipes/gongura-mamsam/": {
    "date": "2027-01-01",
-   "hash": "9b49c63252ad5769"
+   "hash": "43c45d5cf96b9bba"
   },
   "https://1acrefarms.co.in/or/recipes/gongura-pachadi/": {
    "date": "2027-01-01",
-   "hash": "6784ed798a8fda9a"
+   "hash": "cca7cbf25c60413f"
   },
   "https://1acrefarms.co.in/or/recipes/guddu-pulusu/": {
    "date": "2027-01-01",
-   "hash": "ecc44b5b03c48f16"
+   "hash": "eba2dd98e29421fd"
   },
   "https://1acrefarms.co.in/or/recipes/gutti-vankaya-kura/": {
    "date": "2027-01-01",
-   "hash": "c42bde7a0641feac"
+   "hash": "c549fd0b783d6b59"
   },
   "https://1acrefarms.co.in/or/recipes/jeedipappu-pakodi/": {
    "date": "2027-01-01",
-   "hash": "fa9ee0c8c1fbf06b"
+   "hash": "5455672601197a2a"
   },
   "https://1acrefarms.co.in/or/recipes/kaju-upma/": {
    "date": "2027-01-01",
-   "hash": "65e170be64aa6ff2"
+   "hash": "e13721685e100873"
   },
   "https://1acrefarms.co.in/or/recipes/kobbari-undalu/": {
    "date": "2027-01-01",
@@ -2657,9 +2775,13 @@
    "date": "2027-01-01",
    "hash": "c8ee3350bd40942f"
   },
+  "https://1acrefarms.co.in/or/recipes/munakkaya-pappu/": {
+   "date": "2027-01-01",
+   "hash": "ad2cfbf3c26ae050"
+  },
   "https://1acrefarms.co.in/or/recipes/nimmakaya-pulihora/": {
    "date": "2027-01-01",
-   "hash": "fe3251752a5cefb3"
+   "hash": "c9825342e7f150a7"
   },
   "https://1acrefarms.co.in/or/recipes/nuvvula-undalu/": {
    "date": "2027-01-01",
@@ -2679,7 +2801,7 @@
   },
   "https://1acrefarms.co.in/or/recipes/pasupu-paalu/": {
    "date": "2027-01-01",
-   "hash": "cedbd364162857ac"
+   "hash": "d4a531ea51bb2418"
   },
   "https://1acrefarms.co.in/or/recipes/poornam-boorelu/": {
    "date": "2027-01-01",
@@ -2691,19 +2813,19 @@
   },
   "https://1acrefarms.co.in/or/recipes/royyala-iguru/": {
    "date": "2027-01-01",
-   "hash": "078ec34b135194c9"
+   "hash": "d81cd2be340a3e77"
   },
   "https://1acrefarms.co.in/or/recipes/sunnundalu/": {
    "date": "2027-01-01",
-   "hash": "806142825c703d5b"
+   "hash": "0ba544a59ecd97a7"
   },
   "https://1acrefarms.co.in/or/recipes/tomato-pachadi/": {
    "date": "2027-01-01",
-   "hash": "97fafdbe0cf93f7c"
+   "hash": "c6dba7dbd45dc069"
   },
   "https://1acrefarms.co.in/or/recipes/tomato-pappu/": {
    "date": "2027-01-01",
-   "hash": "c2b337e3ab4a8e40"
+   "hash": "fa24d8843b00291b"
   },
   "https://1acrefarms.co.in/or/recipes/vellulli-kaaram/": {
    "date": "2027-01-01",
@@ -2722,8 +2844,8 @@
    "hash": "545af399db19f54c"
   },
   "https://1acrefarms.co.in/pa/": {
-   "date": "2026-12-24",
-   "hash": "6c74a561e427fe09"
+   "date": "2027-01-01",
+   "hash": "c922aaf2f0a2e4d7"
   },
   "https://1acrefarms.co.in/pa/cane-jaggery/": {
    "date": "2027-01-01",
@@ -2759,11 +2881,11 @@
   },
   "https://1acrefarms.co.in/pa/learn/sannam-vs-teja-chilli/": {
    "date": "2027-01-01",
-   "hash": "5b303e8ad013189a"
+   "hash": "e7a199527b04a8ac"
   },
   "https://1acrefarms.co.in/pa/learn/telugu-food-words-in-indian-languages/": {
    "date": "2027-01-01",
-   "hash": "1f7a1a6c9c123094"
+   "hash": "a03124b4c8c2971a"
   },
   "https://1acrefarms.co.in/pa/learn/turmeric-adulteration-test/": {
    "date": "2027-01-01",
@@ -2775,11 +2897,11 @@
   },
   "https://1acrefarms.co.in/pa/recipes/": {
    "date": "2027-01-01",
-   "hash": "a847380d87923c83"
+   "hash": "c61baaa7a1e20ad8"
   },
   "https://1acrefarms.co.in/pa/recipes/andhra-kodi-kura/": {
    "date": "2027-01-01",
-   "hash": "ea3ec76a4004a842"
+   "hash": "40271a492c8c43af"
   },
   "https://1acrefarms.co.in/pa/recipes/ariselu/": {
    "date": "2027-01-01",
@@ -2793,37 +2915,41 @@
    "date": "2027-01-01",
    "hash": "9dfa9564434b136e"
   },
+  "https://1acrefarms.co.in/pa/recipes/chakralu/": {
+   "date": "2027-01-01",
+   "hash": "197550cefa7c88f1"
+  },
   "https://1acrefarms.co.in/pa/recipes/chepala-pulusu/": {
    "date": "2027-01-01",
-   "hash": "730a0343d37e6ac8"
+   "hash": "0e65286f13e13ecc"
   },
   "https://1acrefarms.co.in/pa/recipes/chimmili/": {
    "date": "2027-01-01",
-   "hash": "71ec79446bac1ee7"
+   "hash": "b8b712e1835f0cbb"
   },
   "https://1acrefarms.co.in/pa/recipes/gongura-mamsam/": {
    "date": "2027-01-01",
-   "hash": "cde6e2e92384583c"
+   "hash": "961ebe3b8b1b3bd1"
   },
   "https://1acrefarms.co.in/pa/recipes/gongura-pachadi/": {
    "date": "2027-01-01",
-   "hash": "954a49b5c5fcdef4"
+   "hash": "36507c109e502bf7"
   },
   "https://1acrefarms.co.in/pa/recipes/guddu-pulusu/": {
    "date": "2027-01-01",
-   "hash": "affab36d5229815a"
+   "hash": "65a184859464ca6e"
   },
   "https://1acrefarms.co.in/pa/recipes/gutti-vankaya-kura/": {
    "date": "2027-01-01",
-   "hash": "5df7f770386b77e8"
+   "hash": "c31ccc6d8df8371c"
   },
   "https://1acrefarms.co.in/pa/recipes/jeedipappu-pakodi/": {
    "date": "2027-01-01",
-   "hash": "d0572e0a34937bd7"
+   "hash": "0220de5edd6b8860"
   },
   "https://1acrefarms.co.in/pa/recipes/kaju-upma/": {
    "date": "2027-01-01",
-   "hash": "7262f778b0f84ee1"
+   "hash": "2cf3a2264be1a602"
   },
   "https://1acrefarms.co.in/pa/recipes/kobbari-undalu/": {
    "date": "2027-01-01",
@@ -2833,9 +2959,13 @@
    "date": "2027-01-01",
    "hash": "ab2bc83cdcd1b5c5"
   },
+  "https://1acrefarms.co.in/pa/recipes/munakkaya-pappu/": {
+   "date": "2027-01-01",
+   "hash": "43b8304bbb4db27e"
+  },
   "https://1acrefarms.co.in/pa/recipes/nimmakaya-pulihora/": {
    "date": "2027-01-01",
-   "hash": "ec7e3ae5ab53ea6b"
+   "hash": "526e8af835bd04bf"
   },
   "https://1acrefarms.co.in/pa/recipes/nuvvula-undalu/": {
    "date": "2027-01-01",
@@ -2855,7 +2985,7 @@
   },
   "https://1acrefarms.co.in/pa/recipes/pasupu-paalu/": {
    "date": "2027-01-01",
-   "hash": "4711908d7a710e56"
+   "hash": "99f70825af6fe53a"
   },
   "https://1acrefarms.co.in/pa/recipes/poornam-boorelu/": {
    "date": "2027-01-01",
@@ -2867,19 +2997,19 @@
   },
   "https://1acrefarms.co.in/pa/recipes/royyala-iguru/": {
    "date": "2027-01-01",
-   "hash": "a3f5637b8eb93bf2"
+   "hash": "beff1dfed6be2873"
   },
   "https://1acrefarms.co.in/pa/recipes/sunnundalu/": {
    "date": "2027-01-01",
-   "hash": "0f6eff731f80fea2"
+   "hash": "6ed7dd6f85dbb9df"
   },
   "https://1acrefarms.co.in/pa/recipes/tomato-pachadi/": {
    "date": "2027-01-01",
-   "hash": "2e12c26f0d170f15"
+   "hash": "5540b05f9aac4658"
   },
   "https://1acrefarms.co.in/pa/recipes/tomato-pappu/": {
    "date": "2027-01-01",
-   "hash": "6cecd03c9f36158e"
+   "hash": "5482837cf31bfe98"
   },
   "https://1acrefarms.co.in/pa/recipes/vellulli-kaaram/": {
    "date": "2027-01-01",
@@ -2907,11 +3037,11 @@
   },
   "https://1acrefarms.co.in/recipes/": {
    "date": "2027-01-01",
-   "hash": "c2b635794fe76999"
+   "hash": "8f927e3ceffb7672"
   },
   "https://1acrefarms.co.in/recipes/andhra-kodi-kura/": {
    "date": "2027-01-01",
-   "hash": "78a4dd9e68a59f86"
+   "hash": "88dba8ab64efb0c8"
   },
   "https://1acrefarms.co.in/recipes/ariselu/": {
    "date": "2027-01-01",
@@ -2925,37 +3055,41 @@
    "date": "2027-01-01",
    "hash": "9a51ab489fadf483"
   },
+  "https://1acrefarms.co.in/recipes/chakralu/": {
+   "date": "2027-01-01",
+   "hash": "e2aad4b553321b6a"
+  },
   "https://1acrefarms.co.in/recipes/chepala-pulusu/": {
    "date": "2027-01-01",
-   "hash": "1f6e42594a3baa17"
+   "hash": "942a873e9b9467ca"
   },
   "https://1acrefarms.co.in/recipes/chimmili/": {
    "date": "2027-01-01",
-   "hash": "332bbd6d686cc04e"
+   "hash": "e05ad08f1775e966"
   },
   "https://1acrefarms.co.in/recipes/gongura-mamsam/": {
    "date": "2027-01-01",
-   "hash": "d31490feff3da06e"
+   "hash": "6f0b82340bf0f3d1"
   },
   "https://1acrefarms.co.in/recipes/gongura-pachadi/": {
    "date": "2027-01-01",
-   "hash": "718c04a516e81d1e"
+   "hash": "cd8c4a3d9d123b3a"
   },
   "https://1acrefarms.co.in/recipes/guddu-pulusu/": {
    "date": "2027-01-01",
-   "hash": "4937bd20048f4f7b"
+   "hash": "ccd88324672a5d5c"
   },
   "https://1acrefarms.co.in/recipes/gutti-vankaya-kura/": {
    "date": "2027-01-01",
-   "hash": "448e72cd4bceb862"
+   "hash": "f1c345bba2d1889f"
   },
   "https://1acrefarms.co.in/recipes/jeedipappu-pakodi/": {
    "date": "2027-01-01",
-   "hash": "d599fc51f3151df1"
+   "hash": "1145c2dfc4005f2e"
   },
   "https://1acrefarms.co.in/recipes/kaju-upma/": {
    "date": "2027-01-01",
-   "hash": "5825a883df6c225a"
+   "hash": "d6bb8cf3ddc59518"
   },
   "https://1acrefarms.co.in/recipes/kobbari-undalu/": {
    "date": "2027-01-01",
@@ -2965,9 +3099,13 @@
    "date": "2027-01-01",
    "hash": "02a9f0acec12b30a"
   },
+  "https://1acrefarms.co.in/recipes/munakkaya-pappu/": {
+   "date": "2027-01-01",
+   "hash": "ee8e912019c1e6d7"
+  },
   "https://1acrefarms.co.in/recipes/nimmakaya-pulihora/": {
    "date": "2027-01-01",
-   "hash": "7409e7f02ab23167"
+   "hash": "bd0b00337e1ebb95"
   },
   "https://1acrefarms.co.in/recipes/nuvvula-undalu/": {
    "date": "2027-01-01",
@@ -2987,7 +3125,7 @@
   },
   "https://1acrefarms.co.in/recipes/pasupu-paalu/": {
    "date": "2027-01-01",
-   "hash": "dd212ef3908facae"
+   "hash": "0619dc17fe83494c"
   },
   "https://1acrefarms.co.in/recipes/poornam-boorelu/": {
    "date": "2027-01-01",
@@ -2999,27 +3137,27 @@
   },
   "https://1acrefarms.co.in/recipes/royyala-iguru/": {
    "date": "2027-01-01",
-   "hash": "2b7f024602c634ab"
+   "hash": "3a9cf55b3bd4ffac"
   },
   "https://1acrefarms.co.in/recipes/sunnundalu/": {
    "date": "2027-01-01",
-   "hash": "d42cf8f5f56cb8ed"
+   "hash": "cb6258b3dbea5863"
   },
   "https://1acrefarms.co.in/recipes/tomato-pachadi/": {
    "date": "2027-01-01",
-   "hash": "18cadf815a826fd0"
+   "hash": "1bf7aceee8f5198f"
   },
   "https://1acrefarms.co.in/recipes/tomato-pappu/": {
    "date": "2027-01-01",
-   "hash": "b01a13a8664ed277"
+   "hash": "1995d14b4a297836"
   },
   "https://1acrefarms.co.in/recipes/vellulli-kaaram/": {
    "date": "2027-01-01",
    "hash": "4c2c279a070e67e8"
   },
   "https://1acrefarms.co.in/sa/": {
-   "date": "2026-12-26",
-   "hash": "0a5dcb0c8eb8f9b9"
+   "date": "2027-01-01",
+   "hash": "95f0e78e87273ab8"
   },
   "https://1acrefarms.co.in/sa/cane-jaggery/": {
    "date": "2027-01-01",
@@ -3055,11 +3193,11 @@
   },
   "https://1acrefarms.co.in/sa/learn/sannam-vs-teja-chilli/": {
    "date": "2027-01-01",
-   "hash": "8d2d1bd22f841e80"
+   "hash": "9923a0c4c83350b2"
   },
   "https://1acrefarms.co.in/sa/learn/telugu-food-words-in-indian-languages/": {
    "date": "2027-01-01",
-   "hash": "8702efc3d951d3b2"
+   "hash": "316f621a68fe2df1"
   },
   "https://1acrefarms.co.in/sa/learn/turmeric-adulteration-test/": {
    "date": "2027-01-01",
@@ -3071,11 +3209,11 @@
   },
   "https://1acrefarms.co.in/sa/recipes/": {
    "date": "2027-01-01",
-   "hash": "1d6d456ece46af2b"
+   "hash": "27459e02de5a2aa1"
   },
   "https://1acrefarms.co.in/sa/recipes/andhra-kodi-kura/": {
    "date": "2027-01-01",
-   "hash": "3f8cf67a62027891"
+   "hash": "ca2894530cc94da8"
   },
   "https://1acrefarms.co.in/sa/recipes/ariselu/": {
    "date": "2027-01-01",
@@ -3089,37 +3227,41 @@
    "date": "2027-01-01",
    "hash": "6c443d8dbe5f1483"
   },
+  "https://1acrefarms.co.in/sa/recipes/chakralu/": {
+   "date": "2027-01-01",
+   "hash": "d65dec7fd3e3d8fe"
+  },
   "https://1acrefarms.co.in/sa/recipes/chepala-pulusu/": {
    "date": "2027-01-01",
-   "hash": "6f7a0425a028d27f"
+   "hash": "d1342f0ee5340c31"
   },
   "https://1acrefarms.co.in/sa/recipes/chimmili/": {
    "date": "2027-01-01",
-   "hash": "99e91a1ca69cb03d"
+   "hash": "5aae20f8a461b657"
   },
   "https://1acrefarms.co.in/sa/recipes/gongura-mamsam/": {
    "date": "2027-01-01",
-   "hash": "39e1c9472facef23"
+   "hash": "1eca53aaebdcfd06"
   },
   "https://1acrefarms.co.in/sa/recipes/gongura-pachadi/": {
    "date": "2027-01-01",
-   "hash": "ee7f0156331d9388"
+   "hash": "f7d92eae368fffff"
   },
   "https://1acrefarms.co.in/sa/recipes/guddu-pulusu/": {
    "date": "2027-01-01",
-   "hash": "1ebb33a6226671d2"
+   "hash": "2d1b4bedc9ab42ee"
   },
   "https://1acrefarms.co.in/sa/recipes/gutti-vankaya-kura/": {
    "date": "2027-01-01",
-   "hash": "f39b4b583039b6b8"
+   "hash": "457ea2225d81673b"
   },
   "https://1acrefarms.co.in/sa/recipes/jeedipappu-pakodi/": {
    "date": "2027-01-01",
-   "hash": "a2d771c092a419c0"
+   "hash": "9509ad71ef4ea835"
   },
   "https://1acrefarms.co.in/sa/recipes/kaju-upma/": {
    "date": "2027-01-01",
-   "hash": "d2e6238c8398186f"
+   "hash": "c54243f2bae340d4"
   },
   "https://1acrefarms.co.in/sa/recipes/kobbari-undalu/": {
    "date": "2027-01-01",
@@ -3129,9 +3271,13 @@
    "date": "2027-01-01",
    "hash": "2992d19154c7b3ee"
   },
+  "https://1acrefarms.co.in/sa/recipes/munakkaya-pappu/": {
+   "date": "2027-01-01",
+   "hash": "ab3dc4cd6ac49ced"
+  },
   "https://1acrefarms.co.in/sa/recipes/nimmakaya-pulihora/": {
    "date": "2027-01-01",
-   "hash": "b80afa7014894e2c"
+   "hash": "cb69c39c7d2169e5"
   },
   "https://1acrefarms.co.in/sa/recipes/nuvvula-undalu/": {
    "date": "2027-01-01",
@@ -3151,7 +3297,7 @@
   },
   "https://1acrefarms.co.in/sa/recipes/pasupu-paalu/": {
    "date": "2027-01-01",
-   "hash": "8cf6bae842be18d8"
+   "hash": "c12d9c915813710b"
   },
   "https://1acrefarms.co.in/sa/recipes/poornam-boorelu/": {
    "date": "2027-01-01",
@@ -3163,19 +3309,19 @@
   },
   "https://1acrefarms.co.in/sa/recipes/royyala-iguru/": {
    "date": "2027-01-01",
-   "hash": "3a6f0d6dcb65109f"
+   "hash": "f8b7aeb5d4b5bb2c"
   },
   "https://1acrefarms.co.in/sa/recipes/sunnundalu/": {
    "date": "2027-01-01",
-   "hash": "6494ffb1515b1bbc"
+   "hash": "9dbbb9540d8d5ad3"
   },
   "https://1acrefarms.co.in/sa/recipes/tomato-pachadi/": {
    "date": "2027-01-01",
-   "hash": "1e034ee277937219"
+   "hash": "15e76c1b810378f0"
   },
   "https://1acrefarms.co.in/sa/recipes/tomato-pappu/": {
    "date": "2027-01-01",
-   "hash": "fde3fa78a0603732"
+   "hash": "8a8ca93240f71530"
   },
   "https://1acrefarms.co.in/sa/recipes/vellulli-kaaram/": {
    "date": "2027-01-01",
@@ -3195,11 +3341,11 @@
   },
   "https://1acrefarms.co.in/sannam-chilli-powder/": {
    "date": "2027-01-01",
-   "hash": "b6a86f76182f8879"
+   "hash": "8d3992cb329730a2"
   },
   "https://1acrefarms.co.in/sat/": {
-   "date": "2026-12-26",
-   "hash": "86b4a41e80951ec7"
+   "date": "2027-01-01",
+   "hash": "f05bc5972ad01ca7"
   },
   "https://1acrefarms.co.in/sat/cane-jaggery/": {
    "date": "2027-01-01",
@@ -3235,11 +3381,11 @@
   },
   "https://1acrefarms.co.in/sat/learn/sannam-vs-teja-chilli/": {
    "date": "2027-01-01",
-   "hash": "e1e9bc20c0f0b59a"
+   "hash": "f5cf5349dbafdd71"
   },
   "https://1acrefarms.co.in/sat/learn/telugu-food-words-in-indian-languages/": {
    "date": "2027-01-01",
-   "hash": "cf21e9dd4ecc683b"
+   "hash": "1509ae1d220e41ec"
   },
   "https://1acrefarms.co.in/sat/learn/turmeric-adulteration-test/": {
    "date": "2027-01-01",
@@ -3251,11 +3397,11 @@
   },
   "https://1acrefarms.co.in/sat/recipes/": {
    "date": "2027-01-01",
-   "hash": "95748477455c97b8"
+   "hash": "1572b39b75f68227"
   },
   "https://1acrefarms.co.in/sat/recipes/andhra-kodi-kura/": {
    "date": "2027-01-01",
-   "hash": "ac19c65cc285afff"
+   "hash": "cabd65232e2d8284"
   },
   "https://1acrefarms.co.in/sat/recipes/ariselu/": {
    "date": "2027-01-01",
@@ -3269,37 +3415,41 @@
    "date": "2027-01-01",
    "hash": "6b4ec22ae2418527"
   },
+  "https://1acrefarms.co.in/sat/recipes/chakralu/": {
+   "date": "2027-01-01",
+   "hash": "031b1f5f099c9c77"
+  },
   "https://1acrefarms.co.in/sat/recipes/chepala-pulusu/": {
    "date": "2027-01-01",
-   "hash": "965fa840e69abd38"
+   "hash": "e9d8629da09cbc97"
   },
   "https://1acrefarms.co.in/sat/recipes/chimmili/": {
    "date": "2027-01-01",
-   "hash": "6abcd1b81e9e3334"
+   "hash": "3ffd8414811369a2"
   },
   "https://1acrefarms.co.in/sat/recipes/gongura-mamsam/": {
    "date": "2027-01-01",
-   "hash": "7d836dcc9fbd5e0f"
+   "hash": "150b1dafe56f680f"
   },
   "https://1acrefarms.co.in/sat/recipes/gongura-pachadi/": {
    "date": "2027-01-01",
-   "hash": "208e9e7761a2f5ce"
+   "hash": "9d29977baf3de50e"
   },
   "https://1acrefarms.co.in/sat/recipes/guddu-pulusu/": {
    "date": "2027-01-01",
-   "hash": "b4a548639a75ae07"
+   "hash": "2411d5012e02d1fc"
   },
   "https://1acrefarms.co.in/sat/recipes/gutti-vankaya-kura/": {
    "date": "2027-01-01",
-   "hash": "545c94621151c2ed"
+   "hash": "8a8b856b17646f52"
   },
   "https://1acrefarms.co.in/sat/recipes/jeedipappu-pakodi/": {
    "date": "2027-01-01",
-   "hash": "ed57b76bf1475479"
+   "hash": "cf33fe1c11d92b2b"
   },
   "https://1acrefarms.co.in/sat/recipes/kaju-upma/": {
    "date": "2027-01-01",
-   "hash": "95614b58124caff0"
+   "hash": "fef256b352c37a32"
   },
   "https://1acrefarms.co.in/sat/recipes/kobbari-undalu/": {
    "date": "2027-01-01",
@@ -3309,9 +3459,13 @@
    "date": "2027-01-01",
    "hash": "970fabb2c51cbd0a"
   },
+  "https://1acrefarms.co.in/sat/recipes/munakkaya-pappu/": {
+   "date": "2027-01-01",
+   "hash": "c08de2956ab097a8"
+  },
   "https://1acrefarms.co.in/sat/recipes/nimmakaya-pulihora/": {
    "date": "2027-01-01",
-   "hash": "df20620b0b96d08c"
+   "hash": "ff6a9635d73be957"
   },
   "https://1acrefarms.co.in/sat/recipes/nuvvula-undalu/": {
    "date": "2027-01-01",
@@ -3331,7 +3485,7 @@
   },
   "https://1acrefarms.co.in/sat/recipes/pasupu-paalu/": {
    "date": "2027-01-01",
-   "hash": "27e5e33d5509e732"
+   "hash": "3e8b0e3686b53389"
   },
   "https://1acrefarms.co.in/sat/recipes/poornam-boorelu/": {
    "date": "2027-01-01",
@@ -3343,19 +3497,19 @@
   },
   "https://1acrefarms.co.in/sat/recipes/royyala-iguru/": {
    "date": "2027-01-01",
-   "hash": "4fc5435111ee18f7"
+   "hash": "4b95089437221599"
   },
   "https://1acrefarms.co.in/sat/recipes/sunnundalu/": {
    "date": "2027-01-01",
-   "hash": "7f34533ac901f659"
+   "hash": "5381452992c779a4"
   },
   "https://1acrefarms.co.in/sat/recipes/tomato-pachadi/": {
    "date": "2027-01-01",
-   "hash": "41e0d15ddf943f11"
+   "hash": "a3d374f72774d93e"
   },
   "https://1acrefarms.co.in/sat/recipes/tomato-pappu/": {
    "date": "2027-01-01",
-   "hash": "51e6e955c97ae32d"
+   "hash": "79205869438d6899"
   },
   "https://1acrefarms.co.in/sat/recipes/vellulli-kaaram/": {
    "date": "2027-01-01",
@@ -3374,8 +3528,8 @@
    "hash": "704363e90c547116"
   },
   "https://1acrefarms.co.in/sd/": {
-   "date": "2026-12-28",
-   "hash": "7a3894fa05b80d62"
+   "date": "2027-01-01",
+   "hash": "8bf1739ad8136689"
   },
   "https://1acrefarms.co.in/sd/cane-jaggery/": {
    "date": "2027-01-01",
@@ -3411,11 +3565,11 @@
   },
   "https://1acrefarms.co.in/sd/learn/sannam-vs-teja-chilli/": {
    "date": "2027-01-01",
-   "hash": "09875ebff484b8e9"
+   "hash": "9a2884b2c4458a86"
   },
   "https://1acrefarms.co.in/sd/learn/telugu-food-words-in-indian-languages/": {
    "date": "2027-01-01",
-   "hash": "e2e9ab3bff376ea1"
+   "hash": "03fa7feba1d26d1e"
   },
   "https://1acrefarms.co.in/sd/learn/turmeric-adulteration-test/": {
    "date": "2027-01-01",
@@ -3427,11 +3581,11 @@
   },
   "https://1acrefarms.co.in/sd/recipes/": {
    "date": "2027-01-01",
-   "hash": "d369818107029152"
+   "hash": "d643533d3d153ce6"
   },
   "https://1acrefarms.co.in/sd/recipes/andhra-kodi-kura/": {
    "date": "2027-01-01",
-   "hash": "9136b7e60959a01f"
+   "hash": "30424b4954d7e865"
   },
   "https://1acrefarms.co.in/sd/recipes/ariselu/": {
    "date": "2027-01-01",
@@ -3445,37 +3599,41 @@
    "date": "2027-01-01",
    "hash": "1a6f7a1137c8d533"
   },
+  "https://1acrefarms.co.in/sd/recipes/chakralu/": {
+   "date": "2027-01-01",
+   "hash": "cd6d260bb7743f35"
+  },
   "https://1acrefarms.co.in/sd/recipes/chepala-pulusu/": {
    "date": "2027-01-01",
-   "hash": "42c649d7a4263bdf"
+   "hash": "afdf8717fe143bbd"
   },
   "https://1acrefarms.co.in/sd/recipes/chimmili/": {
    "date": "2027-01-01",
-   "hash": "cf8fa3514a07ff7c"
+   "hash": "300acdb4c6db1690"
   },
   "https://1acrefarms.co.in/sd/recipes/gongura-mamsam/": {
    "date": "2027-01-01",
-   "hash": "bbd7b11c315f934b"
+   "hash": "fbc291062a920f28"
   },
   "https://1acrefarms.co.in/sd/recipes/gongura-pachadi/": {
    "date": "2027-01-01",
-   "hash": "74303768e2908d7b"
+   "hash": "dbffce70cd90198f"
   },
   "https://1acrefarms.co.in/sd/recipes/guddu-pulusu/": {
    "date": "2027-01-01",
-   "hash": "d8e283a5b8ec4f1e"
+   "hash": "03a04ea3e9f6dc30"
   },
   "https://1acrefarms.co.in/sd/recipes/gutti-vankaya-kura/": {
    "date": "2027-01-01",
-   "hash": "69192d35adbf1775"
+   "hash": "de4df93d91fdf14e"
   },
   "https://1acrefarms.co.in/sd/recipes/jeedipappu-pakodi/": {
    "date": "2027-01-01",
-   "hash": "813f47436105a9e0"
+   "hash": "f15032e3e480dd74"
   },
   "https://1acrefarms.co.in/sd/recipes/kaju-upma/": {
    "date": "2027-01-01",
-   "hash": "5aca4542abbd9a2a"
+   "hash": "ec0f6fe4aac92006"
   },
   "https://1acrefarms.co.in/sd/recipes/kobbari-undalu/": {
    "date": "2027-01-01",
@@ -3485,9 +3643,13 @@
    "date": "2027-01-01",
    "hash": "b49f5958b715c849"
   },
+  "https://1acrefarms.co.in/sd/recipes/munakkaya-pappu/": {
+   "date": "2027-01-01",
+   "hash": "000ba55d8a2ee4e3"
+  },
   "https://1acrefarms.co.in/sd/recipes/nimmakaya-pulihora/": {
    "date": "2027-01-01",
-   "hash": "915a9025cfd801b8"
+   "hash": "100607352b9354e2"
   },
   "https://1acrefarms.co.in/sd/recipes/nuvvula-undalu/": {
    "date": "2027-01-01",
@@ -3507,7 +3669,7 @@
   },
   "https://1acrefarms.co.in/sd/recipes/pasupu-paalu/": {
    "date": "2027-01-01",
-   "hash": "126afed3ee7a019e"
+   "hash": "e9e1591ab03e17ff"
   },
   "https://1acrefarms.co.in/sd/recipes/poornam-boorelu/": {
    "date": "2027-01-01",
@@ -3519,23 +3681,23 @@
   },
   "https://1acrefarms.co.in/sd/recipes/royyala-iguru/": {
    "date": "2027-01-01",
-   "hash": "8ca5580631ef67d8"
+   "hash": "497b21e7ff6fce96"
   },
   "https://1acrefarms.co.in/sd/recipes/sunnundalu/": {
    "date": "2027-01-01",
-   "hash": "ab11b7528a027361"
+   "hash": "66eec1172da43ae4"
   },
   "https://1acrefarms.co.in/sd/recipes/tomato-pachadi/": {
    "date": "2027-01-01",
-   "hash": "11a495e636d84e52"
+   "hash": "df9046e14c71d41f"
   },
   "https://1acrefarms.co.in/sd/recipes/tomato-pappu/": {
    "date": "2027-01-01",
-   "hash": "8bcd1b7c0c827c6f"
+   "hash": "c3816efae8863093"
   },
   "https://1acrefarms.co.in/sd/recipes/vellulli-kaaram/": {
    "date": "2027-01-01",
-   "hash": "e04c17bd6829c3c3"
+   "hash": "508c9af1d5632409"
   },
   "https://1acrefarms.co.in/sd/sannam-chilli-powder/": {
    "date": "2027-01-01",
@@ -3550,8 +3712,8 @@
    "hash": "7e7406f63744f705"
   },
   "https://1acrefarms.co.in/ta/": {
-   "date": "2026-12-28",
-   "hash": "4f18e511ed8587f6"
+   "date": "2027-01-01",
+   "hash": "ce744b718f6aa512"
   },
   "https://1acrefarms.co.in/ta/cane-jaggery/": {
    "date": "2027-01-01",
@@ -3587,11 +3749,11 @@
   },
   "https://1acrefarms.co.in/ta/learn/sannam-vs-teja-chilli/": {
    "date": "2027-01-01",
-   "hash": "e9110a6ddc542a5c"
+   "hash": "cec48194d5148b3c"
   },
   "https://1acrefarms.co.in/ta/learn/telugu-food-words-in-indian-languages/": {
    "date": "2027-01-01",
-   "hash": "fbf76654d4356102"
+   "hash": "5f192e7e0b5f4528"
   },
   "https://1acrefarms.co.in/ta/learn/turmeric-adulteration-test/": {
    "date": "2027-01-01",
@@ -3603,11 +3765,11 @@
   },
   "https://1acrefarms.co.in/ta/recipes/": {
    "date": "2027-01-01",
-   "hash": "77ebf8d287b4ed2d"
+   "hash": "9c991fb432f5aea4"
   },
   "https://1acrefarms.co.in/ta/recipes/andhra-kodi-kura/": {
    "date": "2027-01-01",
-   "hash": "0550d52dd4f0d7cc"
+   "hash": "e98f5ba567a136bc"
   },
   "https://1acrefarms.co.in/ta/recipes/ariselu/": {
    "date": "2027-01-01",
@@ -3621,37 +3783,41 @@
    "date": "2027-01-01",
    "hash": "19a55367e7425369"
   },
+  "https://1acrefarms.co.in/ta/recipes/chakralu/": {
+   "date": "2027-01-01",
+   "hash": "9ca7822207b50903"
+  },
   "https://1acrefarms.co.in/ta/recipes/chepala-pulusu/": {
    "date": "2027-01-01",
-   "hash": "cd9767512901f5d8"
+   "hash": "f5c93207c7bb74a9"
   },
   "https://1acrefarms.co.in/ta/recipes/chimmili/": {
    "date": "2027-01-01",
-   "hash": "49ff66337ae2365e"
+   "hash": "533aa94569e404ea"
   },
   "https://1acrefarms.co.in/ta/recipes/gongura-mamsam/": {
    "date": "2027-01-01",
-   "hash": "8c8607885b4dd629"
+   "hash": "8eb3a27b4ab05977"
   },
   "https://1acrefarms.co.in/ta/recipes/gongura-pachadi/": {
    "date": "2027-01-01",
-   "hash": "337544a995de2786"
+   "hash": "45d2d9d276c98df6"
   },
   "https://1acrefarms.co.in/ta/recipes/guddu-pulusu/": {
    "date": "2027-01-01",
-   "hash": "ec6f6a214a42bfb6"
+   "hash": "62416a0fd4053bc5"
   },
   "https://1acrefarms.co.in/ta/recipes/gutti-vankaya-kura/": {
    "date": "2027-01-01",
-   "hash": "588ad388864cff59"
+   "hash": "bf24789d680fe6a1"
   },
   "https://1acrefarms.co.in/ta/recipes/jeedipappu-pakodi/": {
    "date": "2027-01-01",
-   "hash": "64e222abbad29bd4"
+   "hash": "bb387431cfcd6b0e"
   },
   "https://1acrefarms.co.in/ta/recipes/kaju-upma/": {
    "date": "2027-01-01",
-   "hash": "21e099c7b6ffbb11"
+   "hash": "8d855b2a4e09231a"
   },
   "https://1acrefarms.co.in/ta/recipes/kobbari-undalu/": {
    "date": "2027-01-01",
@@ -3661,13 +3827,17 @@
    "date": "2027-01-01",
    "hash": "954c9c74688ff4c0"
   },
+  "https://1acrefarms.co.in/ta/recipes/munakkaya-pappu/": {
+   "date": "2027-01-01",
+   "hash": "97c23351d1959a21"
+  },
   "https://1acrefarms.co.in/ta/recipes/nimmakaya-pulihora/": {
    "date": "2027-01-01",
-   "hash": "c59ec11baea843b9"
+   "hash": "d498c4e87c366203"
   },
   "https://1acrefarms.co.in/ta/recipes/nuvvula-undalu/": {
    "date": "2027-01-01",
-   "hash": "c8809d8463557fdc"
+   "hash": "f21ec3061ce5759b"
   },
   "https://1acrefarms.co.in/ta/recipes/palm-jaggery-coffee/": {
    "date": "2027-01-01",
@@ -3683,7 +3853,7 @@
   },
   "https://1acrefarms.co.in/ta/recipes/pasupu-paalu/": {
    "date": "2027-01-01",
-   "hash": "2d4a5e15ef3118e8"
+   "hash": "4ffeaa90ee5508eb"
   },
   "https://1acrefarms.co.in/ta/recipes/poornam-boorelu/": {
    "date": "2027-01-01",
@@ -3695,19 +3865,19 @@
   },
   "https://1acrefarms.co.in/ta/recipes/royyala-iguru/": {
    "date": "2027-01-01",
-   "hash": "af74c3715862e2e6"
+   "hash": "bafd432629143209"
   },
   "https://1acrefarms.co.in/ta/recipes/sunnundalu/": {
    "date": "2027-01-01",
-   "hash": "27c58fef4bd4f4a1"
+   "hash": "5ff761040764cbd1"
   },
   "https://1acrefarms.co.in/ta/recipes/tomato-pachadi/": {
    "date": "2027-01-01",
-   "hash": "16aab7604874e3e9"
+   "hash": "880fafcc6f6bdacb"
   },
   "https://1acrefarms.co.in/ta/recipes/tomato-pappu/": {
    "date": "2027-01-01",
-   "hash": "55101afe7ad0971d"
+   "hash": "b284acd3c68aeb3e"
   },
   "https://1acrefarms.co.in/ta/recipes/vellulli-kaaram/": {
    "date": "2027-01-01",
@@ -3726,8 +3896,8 @@
    "hash": "304f3cca8c756eab"
   },
   "https://1acrefarms.co.in/te/": {
-   "date": "2026-12-26",
-   "hash": "26b7a736213c2cd6"
+   "date": "2027-01-01",
+   "hash": "035c29c4ec071d51"
   },
   "https://1acrefarms.co.in/te/cane-jaggery/": {
    "date": "2027-01-01",
@@ -3763,11 +3933,11 @@
   },
   "https://1acrefarms.co.in/te/learn/sannam-vs-teja-chilli/": {
    "date": "2027-01-01",
-   "hash": "9c2cd1808d9d9b4a"
+   "hash": "e908356b4486d3a1"
   },
   "https://1acrefarms.co.in/te/learn/telugu-food-words-in-indian-languages/": {
    "date": "2027-01-01",
-   "hash": "f33ab982de2dffb0"
+   "hash": "e4f30fc33d1d53fc"
   },
   "https://1acrefarms.co.in/te/learn/turmeric-adulteration-test/": {
    "date": "2027-01-01",
@@ -3779,11 +3949,11 @@
   },
   "https://1acrefarms.co.in/te/recipes/": {
    "date": "2027-01-01",
-   "hash": "c49130eda9670de8"
+   "hash": "24b43160d8256865"
   },
   "https://1acrefarms.co.in/te/recipes/andhra-kodi-kura/": {
    "date": "2027-01-01",
-   "hash": "cfe5d8652bb73656"
+   "hash": "29910511dcbf9276"
   },
   "https://1acrefarms.co.in/te/recipes/ariselu/": {
    "date": "2027-01-01",
@@ -3797,37 +3967,41 @@
    "date": "2027-01-01",
    "hash": "446e0507ae26eeba"
   },
+  "https://1acrefarms.co.in/te/recipes/chakralu/": {
+   "date": "2027-01-01",
+   "hash": "40d23eef5e233316"
+  },
   "https://1acrefarms.co.in/te/recipes/chepala-pulusu/": {
    "date": "2027-01-01",
-   "hash": "342db5554f6b9d55"
+   "hash": "ae6ab8b588f98b9f"
   },
   "https://1acrefarms.co.in/te/recipes/chimmili/": {
    "date": "2027-01-01",
-   "hash": "45fdf40649bbe00d"
+   "hash": "bfd1d30852fd1a28"
   },
   "https://1acrefarms.co.in/te/recipes/gongura-mamsam/": {
    "date": "2027-01-01",
-   "hash": "d3133f4856af6abe"
+   "hash": "5780c5c683ffdda4"
   },
   "https://1acrefarms.co.in/te/recipes/gongura-pachadi/": {
    "date": "2027-01-01",
-   "hash": "742923c0183996f4"
+   "hash": "3506dd1b6c8d7160"
   },
   "https://1acrefarms.co.in/te/recipes/guddu-pulusu/": {
    "date": "2027-01-01",
-   "hash": "7bc90d3b650fb10b"
+   "hash": "dbe9b3c89027caea"
   },
   "https://1acrefarms.co.in/te/recipes/gutti-vankaya-kura/": {
    "date": "2027-01-01",
-   "hash": "eadb8e5bfc91c911"
+   "hash": "e7720743f05ef0c4"
   },
   "https://1acrefarms.co.in/te/recipes/jeedipappu-pakodi/": {
    "date": "2027-01-01",
-   "hash": "83ae7d72c88dcf26"
+   "hash": "acf35e1d722ce770"
   },
   "https://1acrefarms.co.in/te/recipes/kaju-upma/": {
    "date": "2027-01-01",
-   "hash": "64268ec0f274e6ac"
+   "hash": "b42b99b56d64694b"
   },
   "https://1acrefarms.co.in/te/recipes/kobbari-undalu/": {
    "date": "2027-01-01",
@@ -3837,9 +4011,13 @@
    "date": "2027-01-01",
    "hash": "0ce2b635ea8e7e9c"
   },
+  "https://1acrefarms.co.in/te/recipes/munakkaya-pappu/": {
+   "date": "2027-01-01",
+   "hash": "88ac674f93ce8b09"
+  },
   "https://1acrefarms.co.in/te/recipes/nimmakaya-pulihora/": {
    "date": "2027-01-01",
-   "hash": "67babece2c857b75"
+   "hash": "10820868318d9e13"
   },
   "https://1acrefarms.co.in/te/recipes/nuvvula-undalu/": {
    "date": "2027-01-01",
@@ -3859,7 +4037,7 @@
   },
   "https://1acrefarms.co.in/te/recipes/pasupu-paalu/": {
    "date": "2027-01-01",
-   "hash": "92a6d1cc4aca8ff7"
+   "hash": "a3edbe885b464174"
   },
   "https://1acrefarms.co.in/te/recipes/poornam-boorelu/": {
    "date": "2027-01-01",
@@ -3871,19 +4049,19 @@
   },
   "https://1acrefarms.co.in/te/recipes/royyala-iguru/": {
    "date": "2027-01-01",
-   "hash": "1091cc1be8ca0541"
+   "hash": "df058e24d27f55e6"
   },
   "https://1acrefarms.co.in/te/recipes/sunnundalu/": {
    "date": "2027-01-01",
-   "hash": "59336485b0260871"
+   "hash": "7bceb39380d42785"
   },
   "https://1acrefarms.co.in/te/recipes/tomato-pachadi/": {
    "date": "2027-01-01",
-   "hash": "bb04951edda3a586"
+   "hash": "8d6e6166cc5d34a5"
   },
   "https://1acrefarms.co.in/te/recipes/tomato-pappu/": {
    "date": "2027-01-01",
-   "hash": "429de96b8dea5440"
+   "hash": "43ed72b76f5bbea2"
   },
   "https://1acrefarms.co.in/te/recipes/vellulli-kaaram/": {
    "date": "2027-01-01",
@@ -3907,11 +4085,11 @@
   },
   "https://1acrefarms.co.in/turmeric-powder/": {
    "date": "2027-01-01",
-   "hash": "4ae751af64976da7"
+   "hash": "d13746389b0de2d9"
   },
   "https://1acrefarms.co.in/ur/": {
-   "date": "2026-12-28",
-   "hash": "26910efea6a1a834"
+   "date": "2027-01-01",
+   "hash": "d559d87585916246"
   },
   "https://1acrefarms.co.in/ur/cane-jaggery/": {
    "date": "2027-01-01",
@@ -3947,11 +4125,11 @@
   },
   "https://1acrefarms.co.in/ur/learn/sannam-vs-teja-chilli/": {
    "date": "2027-01-01",
-   "hash": "1d5587608ad988b6"
+   "hash": "e6846392fbe901f5"
   },
   "https://1acrefarms.co.in/ur/learn/telugu-food-words-in-indian-languages/": {
    "date": "2027-01-01",
-   "hash": "bde79747c0dd8efc"
+   "hash": "88675b099d64f1ce"
   },
   "https://1acrefarms.co.in/ur/learn/turmeric-adulteration-test/": {
    "date": "2027-01-01",
@@ -3963,11 +4141,11 @@
   },
   "https://1acrefarms.co.in/ur/recipes/": {
    "date": "2027-01-01",
-   "hash": "90f84ae353c1a62a"
+   "hash": "1f5707537b595037"
   },
   "https://1acrefarms.co.in/ur/recipes/andhra-kodi-kura/": {
    "date": "2027-01-01",
-   "hash": "91ba963eaa22a8b0"
+   "hash": "713633cd77ee5ffa"
   },
   "https://1acrefarms.co.in/ur/recipes/ariselu/": {
    "date": "2027-01-01",
@@ -3981,37 +4159,41 @@
    "date": "2027-01-01",
    "hash": "6c049e4bd5971271"
   },
+  "https://1acrefarms.co.in/ur/recipes/chakralu/": {
+   "date": "2027-01-01",
+   "hash": "c7ff819430b52827"
+  },
   "https://1acrefarms.co.in/ur/recipes/chepala-pulusu/": {
    "date": "2027-01-01",
-   "hash": "20e4d4d40ede0868"
+   "hash": "be26d945e82aa1e4"
   },
   "https://1acrefarms.co.in/ur/recipes/chimmili/": {
    "date": "2027-01-01",
-   "hash": "3f8fdc34039381a9"
+   "hash": "fd3b7c2c6757c014"
   },
   "https://1acrefarms.co.in/ur/recipes/gongura-mamsam/": {
    "date": "2027-01-01",
-   "hash": "94b102bff3a3b678"
+   "hash": "8f99ffc4831f35b8"
   },
   "https://1acrefarms.co.in/ur/recipes/gongura-pachadi/": {
    "date": "2027-01-01",
-   "hash": "6b77e91647316a00"
+   "hash": "519f68e8eedd482a"
   },
   "https://1acrefarms.co.in/ur/recipes/guddu-pulusu/": {
    "date": "2027-01-01",
-   "hash": "a54e3669d6c76aef"
+   "hash": "149c3fbb7822ca6d"
   },
   "https://1acrefarms.co.in/ur/recipes/gutti-vankaya-kura/": {
    "date": "2027-01-01",
-   "hash": "120c0283e86648ef"
+   "hash": "d09b7d257ace95e2"
   },
   "https://1acrefarms.co.in/ur/recipes/jeedipappu-pakodi/": {
    "date": "2027-01-01",
-   "hash": "f34b3f8f6b75b790"
+   "hash": "8ecf72f4d7a9ef1c"
   },
   "https://1acrefarms.co.in/ur/recipes/kaju-upma/": {
    "date": "2027-01-01",
-   "hash": "454f72b78c815138"
+   "hash": "5ecba50eb1a654c3"
   },
   "https://1acrefarms.co.in/ur/recipes/kobbari-undalu/": {
    "date": "2027-01-01",
@@ -4021,9 +4203,13 @@
    "date": "2027-01-01",
    "hash": "23de6de9c0420311"
   },
+  "https://1acrefarms.co.in/ur/recipes/munakkaya-pappu/": {
+   "date": "2027-01-01",
+   "hash": "3f7425d96ffdc339"
+  },
   "https://1acrefarms.co.in/ur/recipes/nimmakaya-pulihora/": {
    "date": "2027-01-01",
-   "hash": "2160f698951c31df"
+   "hash": "81dd91f5846a55e8"
   },
   "https://1acrefarms.co.in/ur/recipes/nuvvula-undalu/": {
    "date": "2027-01-01",
@@ -4043,7 +4229,7 @@
   },
   "https://1acrefarms.co.in/ur/recipes/pasupu-paalu/": {
    "date": "2027-01-01",
-   "hash": "2d7955752bfe8f29"
+   "hash": "c622b5d5f5dfdb79"
   },
   "https://1acrefarms.co.in/ur/recipes/poornam-boorelu/": {
    "date": "2027-01-01",
@@ -4055,19 +4241,19 @@
   },
   "https://1acrefarms.co.in/ur/recipes/royyala-iguru/": {
    "date": "2027-01-01",
-   "hash": "c43a8eb3395edf98"
+   "hash": "3409b19179e6b0a3"
   },
   "https://1acrefarms.co.in/ur/recipes/sunnundalu/": {
    "date": "2027-01-01",
-   "hash": "45939fbbff37207e"
+   "hash": "0738ee97028ff5cc"
   },
   "https://1acrefarms.co.in/ur/recipes/tomato-pachadi/": {
    "date": "2027-01-01",
-   "hash": "48482dbd638f4b81"
+   "hash": "ad93b9be32c13b40"
   },
   "https://1acrefarms.co.in/ur/recipes/tomato-pappu/": {
    "date": "2027-01-01",
-   "hash": "17a406d0bb97c4ee"
+   "hash": "851e8ac5513fa2ee"
   },
   "https://1acrefarms.co.in/ur/recipes/vellulli-kaaram/": {
    "date": "2027-01-01",
