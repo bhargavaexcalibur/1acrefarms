@@ -336,7 +336,7 @@ RECIPES = [
         te_more="నువ్వులు గోరువెచ్చగా ఉన్నప్పుడే బెల్లంతో కలిపి, త్వరగా ఉండలు చుట్టండి.",
         hi_more="तिल हल्के गरम रहते ही गुड़ के साथ पीसें और जल्दी से लड्डू बाँध लें।",
         times=(15, 10, 30),
-        time_note="Total includes 5 minutes for the roasted sesame to cool.",
+        time_note="Total includes 5 minutes for the roasted sesame to cool. Allow 15 minutes more for the balls to cool before storing.",
         yields=("Makes", "About 12", "About 12 balls"),
         groups=[
             (None, [
@@ -1408,9 +1408,10 @@ def links_by_pack():
 
 def page_images(r):
     """The image sitemap's photos of a recipe page (site paths): the finished dish in 16:9, 4:3 and 1:1 (Google's recipe
-    shapes) when it has one, then the recipe card as WebP. build_pages.sitemap() leaves out any file that is not there."""
+    shapes) when it has one, a CC BY-SA photo only whole (dish_tags), then the recipe card as WebP. build_pages.sitemap()
+    leaves out any file that is not there."""
     d = dish(r)
-    return ([f"{d['base']}-{t}.jpg" for t in DISH_TAGS] if d else []) + [f"/assets/recipes/{r['slug']}.webp"]
+    return ([f"{d['base']}-{t}.jpg" for t in dish_tags(r)] if d else []) + [f"/assets/recipes/{r['slug']}.webp"]
 
 
 def sitemap_rows():

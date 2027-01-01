@@ -625,6 +625,15 @@ svg.veg-mark { display: inline-block; vertical-align: middle; margin: -2px 4px 0
 .gd-dl { border-top: 1px solid var(--hairline); max-width: 40em; }
 .gd-dl dt { font-weight: 600; padding-top: 12px; }
 .gd-dl dd { color: var(--ink-soft); font-size: 0.95rem; padding-bottom: 12px; border-bottom: 1px solid var(--hairline); }
+.gd-section .gd-amt-head { font-size: 1rem; line-height: 1.4; margin: 20px 0 10px; letter-spacing: 0; }
+.gd-section .gd-amt-head:lang(ur), .gd-section .gd-amt-head:lang(ks) { line-height: 2; }
+.gd-amts { list-style: none; margin: 0 0 14px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 10px; max-width: 44em; }
+.gd-amts li { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 11px 14px; font-size: 0.9rem; color: var(--ink-soft); }
+.gd-amts p + p { margin-top: 2px; }
+.gd-amt-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 3px; }
+.gd-amt-dish { font-size: 1rem; font-weight: 600; }
+.gd-amt-dish a { display: inline-block; padding: 4px 0; }
+.gd-section .gd-amts .gd-amt-n { margin: 0; font-size: 1rem; font-weight: 600; color: var(--ink); text-align: end; flex-shrink: 0; max-width: 58%; }
 .gd-results { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 6px 0 20px; max-width: 40em; }
 .gd-result { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--green); border-radius: var(--radius); padding: 12px 14px; font-size: 0.92rem; color: var(--ink-soft); }
 .gd-result-warn { border-left-color: var(--orange); }

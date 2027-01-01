@@ -77,6 +77,41 @@ WATER_GLASS_SVG = """<svg class="gd-glasses" viewBox="0 0 340 236" role="img" ar
 GW_LANGS = (("hi", "Hindi"), ("ta", "Tamil"), ("kn", "Kannada"), ("ml", "Malayalam"), ("mr", "Marathi"))
 
 
+# 01-01-2027: amounts from our own recipe pages (Recipe data, read by Narada, compared again by ViswaKarma).
+# If one of those pages changes its chilli powder, servings or milder/hotter line, change it here too.
+CHILLI_AMOUNTS = [
+    ("With Sannam chilli powder", [
+        ("gutti-vankaya-kura", "Gutti vankaya kura", "2 tsp", "12 small brinjals, 4 servings", "Milder: 1½ tsp. Hotter: up to 1 tbsp"),
+        ("tomato-pappu", "Tomato pappu", "1 tsp", "¾ cup toor dal and 3 tomatoes, 4 servings", "Hotter: up to 2 tsp"),
+        ("tomato-pachadi", "Tomato pachadi", "2 tsp", "5 medium tomatoes, 4 servings", "Hotter: up to 1 tbsp"),
+        ("guddu-pulusu", "Kodi guddu pulusu", "2 tsp", "6 eggs, 4 servings", "Milder: 1½ tsp"),
+        ("chepala-pulusu", "Chepala pulusu", "2 tbsp", "500 g fish pieces, 4 servings", "Milder: 1½ tbsp"),
+        ("jeedipappu-pakodi", "Jeedipappu pakodi", "1 tsp", "1 cup cashews and ½ cup besan, 4 servings", "Hotter: 1½ tsp"),
+    ]),
+    ("With Teja chilli powder (our pack is marked extra hot)", [
+        ("andhra-kodi-kura", "Andhra kodi kura", "2 tsp", "750 g chicken, 4 servings", "Medium: 1 tsp"),
+        ("gongura-mamsam", "Gongura mamsam", "2 tsp", "750 g mutton and 4 cups gongura leaves, 4 servings", "Medium: 1 tsp"),
+        ("kodi-vepudu", "Kodi vepudu", "2 tsp", "500 g boneless chicken, 4 servings", "Medium: 1 tsp"),
+        ("royyala-iguru", "Royyala iguru", "1½ tsp", "500 g cleaned prawns, 4 servings", "Medium: 1 tsp. Mild: ½ tsp"),
+        ("gongura-pachadi", "Gongura pachadi", "2 tsp", "4 cups gongura leaves, 6 servings", "Milder: 1 tsp"),
+        ("vellulli-kaaram", "Vellulli kaaram", "¼ cup", "25 garlic cloves, makes about ¾ cup", "Medium: 2 tbsp Teja and 2 tbsp Sannam"),
+    ]),
+]
+
+
+def chilli_amounts():
+    """One small block per dish instead of a four-column table: fits 360 px in every language."""
+    out = ["            <p>These are the amounts in our own recipes. Green chillies and dried red chillies, where a recipe uses them, come on top.</p>"]
+    for head, rows in CHILLI_AMOUNTS:
+        out.append(f'            <h3 class="gd-amt-head">{head}</h3>\n            <ul class="gd-amts">')
+        for slug, name, amount, base, change in rows:
+            out.append(f'              <li><div class="gd-amt-top"><p class="gd-amt-dish"><a href="/recipes/{slug}/">{name}</a></p>'
+                       f'<p class="gd-amt-n">{amount}</p></div><p>{base}</p><p>{change}</p></li>')
+        out.append("            </ul>")
+    out.append('            <p class="gd-note">tsp is a 5 ml teaspoon, tbsp is a 15 ml tablespoon. Each dish name opens its recipe.</p>')
+    return "\n".join(out)
+
+
 def gw(code, native, latin=None):
     """A name in its own script, then its common Latin spelling."""
     tr = f' <span class="gw-tr" lang="{code}-Latn">{latin}</span>' if latin else ""
@@ -877,6 +912,7 @@ GUIDES = [
         title="Sannam vs Teja Chilli Powder (S4 vs S17) · సన్నం కారం, తేజ కారం | 1acrefarms",
         desc="Sannam (S4) vs Teja (S17) chilli powder: what each is, heat and colour, the Guntur chilli yard, which to use, and storage.",
         published="2026-11-14",
+        modified="2027-01-01",  # chilli powder amounts for 12 dishes
         tile_line="What S4 and S17 mean, how heat and colour are measured, and which to use where. "
                   "With a Telugu section.",
         intro=[
@@ -901,7 +937,7 @@ GUIDES = [
         hi_line="तेलुगु में सन्नम का अर्थ है पतला; व्यापार में यह मिर्च S4 टाइप के नाम से बिकती है। तेजा "
                 "(S17) एक हाइब्रिड किस्म है। दोनों गुंटूर के आसपास उगती हैं और गुंटूर मिर्ची यार्ड में बिकती "
                 "हैं। रोज़ की करी, पुलुसु, दाल और टमाटर की चटनी के लिए सन्नम मिर्च पाउडर; कोडी वेपुडु "
-                "(चिकन फ्राई) और गोंगूरा चटनी जैसे ज़्यादा तीखे व्यंजनों के लिए तेजा मिर्च पाउडर। हमारे "
+                "(चिकन फ्राई) और गोंगुरा चटनी जैसे ज़्यादा तीखे व्यंजनों के लिए तेजा मिर्च पाउडर। हमारे "
                 "तेजा पैक पर एक्स्ट्रा हॉट लिखा है, इसलिए कम मात्रा से शुरू करें। दोनों को हवाबंद डिब्बे "
                 "में, नमी और रोशनी से दूर रखें।",
         figure=dict(
@@ -954,6 +990,7 @@ GUIDES = [
               <li>Snacks: Sannam, as in <a href="/recipes/jeedipappu-pakodi/">jeedipappu pakodi</a>.</li>
               <li>Pickles: either. Both packs list pickles among their uses.</li>
             </ul>"""),
+            ("amounts", "How much chilli powder for each dish", chilli_amounts()),
             ("swap", "Swapping and mixing", """            <p>To use Teja where a recipe asks for Sannam, start with less, taste, and add more. Our Teja pack is marked extra hot. Going the other way, add Sannam a little at a time until the heat suits you.</p>
             <p>To turn up the heat in a dish made with Sannam, mix in a little Teja.</p>
             <p>Add either powder to hot oil on a low flame, so it does not burn.</p>"""),
@@ -1195,7 +1232,7 @@ GUIDES = [
                 "మరాఠీలో అంబాడీ, కన్నడలో పుండి అంటారు. ఈ పేజీలో 20 తెలుగు వంటింటి పదాలు, ఆరు భాషల్లో వాటి పేర్లతో ఉన్నాయి.",
         hi_line="पसुपु यानी हल्दी; इसे कन्नड़ में अरिशिन, तमिल और मलयालम में मंजल और मराठी में हळद कहते हैं। "
                 "ताटि बेल्लम यानी ताड़ का गुड़, जिसे तमिल में करुप्पट्टी और कन्नड़ में ताळे बेल्ल कहते हैं। "
-                "गोंगूरा को हिंदी में पटवा और मराठी में अंबाडी कहते हैं। अटुकुलु यानी पोहा, और वेल्लुल्लि यानी लहसुन।",
+                "गोंगुरा को हिंदी में पटवा और मराठी में अंबाडी कहते हैं। अटुकुलु यानी पोहा, और वेल्लुल्लि यानी लहसुन।",
         figure=dict(
             packs=["turmeric-powder", "palm-jaggery"],
             label="Two of the words",

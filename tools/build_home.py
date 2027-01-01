@@ -200,7 +200,7 @@ RECIPES = [
     ("bellam-pongali", "Sankranti sweet", "Bellam Pongali", "బెల్లం పొంగలి", ["CBEL", "CASH"], "45 min"),
     ("pasupu-annam", "Lunch-box rice", "Pasupu Annam", "పసుపు అన్నం", ["KPAS", "CASH"], "50 min"),
     ("gongura-pachadi", "Andhra chutney", "Gongura Pachadi", "గోంగూర పచ్చడి", ["TEJA"], "45 min"),
-    ("tomato-pappu", "Everyday dal", "Tomato Pappu", "టమాటో పప్పు", ["TURM", "SANN"], "40 min"),
+    ("tomato-pappu", "Everyday dal", "Tomato Pappu", "టమాటా పప్పు", ["TURM", "SANN"], "45 min"),
     ("sunnundalu", "Andhra sweet", "Sunnundalu", "సున్నుండలు", ["TBEL"], "40 min"),
     ("jeedipappu-pakodi", "Tea-time snack", "Jeedipappu Pakodi", "జీడిపప్పు పకోడీ", ["CASH", "SANN"], "35 min"),
 ]

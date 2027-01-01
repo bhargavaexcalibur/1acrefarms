@@ -709,7 +709,7 @@ PACKS = [
          te_line="గోదావరి డెల్టా నుంచి తాటి బెల్లం, తాటి నీరాతో చేసినది. నరసరావుపేటలో ప్యాక్ చేసినది.",
          hi_line="गोदावरी डेल्टा से ताड़ का गुड़, ताड़ के रस से बना। नरसरावपेट में पैक।",
          uses=["Make palm jaggery coffee or tea.", "Sweeten payasam, paramannam and sunnundalu.", JAGGERY_TIP]),
-    dict(code="CASH", seo_en="Jeedipappu (Cashew Nuts, Kaju) 540 g", slug="cashew-kernels", section="nuts", crumb="Nuts",
+    dict(code="CASH", seo_en="Jeedipappu (Cashew Nuts, Kaju) Price · 540 g", slug="cashew-kernels", section="nuts", crumb="Nuts",
          live_from=dt.date(2026, 10, 31),
          name="Cashew Kernels", local="Jeedipappu", te="జీడిపప్పు", hi="काजू", sa="काजूतकम्", hi_tr="Kaju",
          note="Whole kernels · plain · unsalted", origin="Chirala · Bapatla · Vizag coast",
@@ -717,7 +717,7 @@ PACKS = [
          allergen="Contains cashew (tree nut).", g=540, mrp=891, category="Nuts > Cashew",
          title="Cashew Kernels (Jeedipappu) 540 g, whole and unsalted | 1acrefarms",
          desc="Jeedipappu (kaju): whole, plain, unsalted cashew kernels from the Chirala, Bapatla and Vizag "
-              "coast, 540 g. MRP ₹891 incl. of all taxes.",
+              "coast, 540 g.",
          lede="Jeedipappu: whole, plain, unsalted cashew kernels from the Chirala, Bapatla and Vizag coast, "
               "packed in Narasaraopet.",
          te_line="చీరాల, బాపట్ల, విశాఖ తీరం నుంచి జీడిపప్పు. పూర్తి పప్పులు, ఉప్పు లేకుండా.",
