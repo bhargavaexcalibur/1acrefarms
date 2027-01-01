@@ -12,6 +12,7 @@
  "guddu-pulusu": {"needs": ["SANN", "TURM"], "optional": ["CBEL"], "later_needs": ["tamarind"]},
  "gutti-vankaya-kura": {"needs": ["SANN", "TURM"], "optional": [], "later_needs": ["tamarind"]},
  "jeedipappu-pakodi": {"needs": ["CASH", "SANN"], "optional": []},
+ "kajjikayalu": {"needs": ["CBEL", "CASH"], "optional": []},
  "kaju-upma": {"needs": ["CASH"], "optional": []},
  "kobbari-undalu": {"needs": ["CBEL"], "optional": ["CASH"]},
  "kodi-vepudu": {"needs": ["TEJA", "TURM", "CASH"], "optional": []},
