@@ -67,14 +67,16 @@ PHOTOS = {
                     {"16x9": (0.5, 0.5), "4x3": (0.45, 0.5), "1x1": (0.45, 0.5)}),
     "ragi-java": ("A_a34aecc5-b043-4070-b179-7a2e8f8fdff8.jpg",  # ragi dish with ragi flour and grains around (portrait)
                  {"16x9": (0.5, 0.55), "4x3": (0.5, 0.5), "1x1": (0.5, 0.5)}),
-    "royyala-iguru": ("B_8cac53f1-bf4a-436b-9f76-0e62bb869b5a.jpg",  # prawns in red masala, white bowl
-                     {"16x9": (0.5, 0.45), "4x3": (0.42, 0.45), "1x1": (0.4, 0.45)}),
+    # 01-01-2027: two better photos (Narada). The sources are Narada's 16:9 boxes, cut from the originals at full size;
+    # do not cut wider: in the prawn original some rice at the lower left is smeared. One thread over the rim removed.
+    "royyala-iguru": ("E_774b0b17_narada-crop_thread-removed.jpg",  # prawns in red-brown masala with curry leaves, on rice
+                     {"16x9": (0.5, 0.5), "4x3": (0.46, 0.5), "1x1": (0.44, 0.5)}),
     "sunnundalu": ("A_3e2fa6a3-6853-4307-b164-3f8194bcf21a.jpg",  # golden laddus on a silver tray
                   {"16x9": (0.5, 0.5), "4x3": (0.53, 0.52), "1x1": (0.55, 0.55)}),
     "tomato-pachadi": ("A_c7efd7a1-1725-4901-aca7-a5aa454a386c.jpg",  # tomato chutney with curry leaves and mustard
                       {"16x9": (0.5, 0.5), "4x3": (0.5, 0.5), "1x1": (0.5, 0.5)}),
-    "tomato-pappu": ("A_925274d7-f408-48aa-aef9-83ba6bd6ff4c.jpg",  # dal with red-chilli tempering, red bowl
-                    {"16x9": (0.5, 0.48), "4x3": (0.5, 0.48), "1x1": (0.5, 0.48)}),
+    "tomato-pappu": ("E_af99de22_narada-crop.jpg",  # yellow dal with tomato pieces, steel kadai, from above
+                    {"16x9": (0.5, 0.5), "4x3": (0.5, 0.5), "1x1": (0.5, 0.5)}),
     "vellulli-kaaram": ("A_12befcd7-6303-46f9-afed-57fcd759bd7d.jpg",  # red garlic-chilli podi in a clay pot with garlic
                        {"16x9": (0.5, 0.45), "4x3": (0.5, 0.45), "1x1": (0.5, 0.45)}),
 }
@@ -92,8 +94,8 @@ def crop(im, aspect_w, aspect_h, fx, fy):
 
 
 def save(im, path, fmt):
-    """Encode without any metadata; step the quality down (not below 70) until it is under LIMIT."""
-    for q in range(QUALITY, 69, -2):
+    """Encode without any metadata; step the quality down (not below 64) until it is under LIMIT."""
+    for q in range(QUALITY, 63, -2):
         buf = io.BytesIO()
         if fmt == "JPEG":
             im.save(buf, "JPEG", quality=q, optimize=True, progressive=True, subsampling="4:2:0")
