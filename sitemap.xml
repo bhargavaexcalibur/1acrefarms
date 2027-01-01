@@ -230,7 +230,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -272,7 +272,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/recipes/chimmili/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -322,6 +322,24 @@
     </image:image>
     <image:image>
       <image:loc>https://1acrefarms.co.in/assets/recipes/andhra-kodi-kura.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://1acrefarms.co.in/recipes/ariselu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/ariselu-dish-16x9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/ariselu-dish-4x3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/ariselu-dish-1x1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/ariselu.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -547,6 +565,18 @@
     </image:image>
     <image:image>
       <image:loc>https://1acrefarms.co.in/assets/recipes/pasupu-annam.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://1acrefarms.co.in/recipes/poornam-boorelu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/poornam-boorelu-dish-4x3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://1acrefarms.co.in/assets/recipes/poornam-boorelu.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -802,6 +832,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://1acrefarms.co.in/as/recipes/ariselu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://1acrefarms.co.in/as/recipes/bellam-atukulu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -821,7 +857,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/as/recipes/chimmili/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -851,7 +887,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/as/recipes/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -911,6 +947,12 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/as/recipes/pasupu-paalu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://1acrefarms.co.in/as/recipes/poornam-boorelu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1054,6 +1096,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://1acrefarms.co.in/bn/recipes/ariselu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://1acrefarms.co.in/bn/recipes/bellam-atukulu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -1073,7 +1121,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/bn/recipes/chimmili/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1103,7 +1151,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/bn/recipes/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1163,6 +1211,12 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/bn/recipes/pasupu-paalu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://1acrefarms.co.in/bn/recipes/poornam-boorelu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1306,6 +1360,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://1acrefarms.co.in/brx/recipes/ariselu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://1acrefarms.co.in/brx/recipes/bellam-atukulu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -1325,7 +1385,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/brx/recipes/chimmili/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1355,7 +1415,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/brx/recipes/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1415,6 +1475,12 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/brx/recipes/pasupu-paalu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://1acrefarms.co.in/brx/recipes/poornam-boorelu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1558,6 +1624,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://1acrefarms.co.in/doi/recipes/ariselu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://1acrefarms.co.in/doi/recipes/bellam-atukulu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -1577,7 +1649,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/doi/recipes/chimmili/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1607,7 +1679,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/doi/recipes/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1667,6 +1739,12 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/doi/recipes/pasupu-paalu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://1acrefarms.co.in/doi/recipes/poornam-boorelu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1810,6 +1888,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://1acrefarms.co.in/gu/recipes/ariselu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://1acrefarms.co.in/gu/recipes/bellam-atukulu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -1829,7 +1913,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/gu/recipes/chimmili/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1859,7 +1943,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/gu/recipes/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1919,6 +2003,12 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/gu/recipes/pasupu-paalu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://1acrefarms.co.in/gu/recipes/poornam-boorelu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -2062,6 +2152,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://1acrefarms.co.in/hi/recipes/ariselu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://1acrefarms.co.in/hi/recipes/bellam-atukulu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -2081,7 +2177,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/hi/recipes/chimmili/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2111,7 +2207,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/hi/recipes/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2171,6 +2267,12 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/hi/recipes/pasupu-paalu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://1acrefarms.co.in/hi/recipes/poornam-boorelu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -2314,6 +2416,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://1acrefarms.co.in/kn/recipes/ariselu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://1acrefarms.co.in/kn/recipes/bellam-atukulu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -2333,7 +2441,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/kn/recipes/chimmili/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2363,7 +2471,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/kn/recipes/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2423,6 +2531,12 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/kn/recipes/pasupu-paalu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://1acrefarms.co.in/kn/recipes/poornam-boorelu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -2566,6 +2680,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://1acrefarms.co.in/ks/recipes/ariselu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://1acrefarms.co.in/ks/recipes/bellam-atukulu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -2585,7 +2705,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/ks/recipes/chimmili/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2615,7 +2735,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/ks/recipes/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2675,6 +2795,12 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/ks/recipes/pasupu-paalu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://1acrefarms.co.in/ks/recipes/poornam-boorelu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -2818,6 +2944,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://1acrefarms.co.in/kok/recipes/ariselu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://1acrefarms.co.in/kok/recipes/bellam-atukulu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -2837,7 +2969,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/kok/recipes/chimmili/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2867,7 +2999,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/kok/recipes/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2927,6 +3059,12 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/kok/recipes/pasupu-paalu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://1acrefarms.co.in/kok/recipes/poornam-boorelu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -3070,6 +3208,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://1acrefarms.co.in/mai/recipes/ariselu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://1acrefarms.co.in/mai/recipes/bellam-atukulu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -3089,7 +3233,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/mai/recipes/chimmili/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3119,7 +3263,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/mai/recipes/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3179,6 +3323,12 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/mai/recipes/pasupu-paalu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://1acrefarms.co.in/mai/recipes/poornam-boorelu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -3322,6 +3472,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://1acrefarms.co.in/ml/recipes/ariselu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://1acrefarms.co.in/ml/recipes/bellam-atukulu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -3341,7 +3497,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/ml/recipes/chimmili/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3371,7 +3527,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/ml/recipes/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3431,6 +3587,12 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/ml/recipes/pasupu-paalu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://1acrefarms.co.in/ml/recipes/poornam-boorelu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -3574,6 +3736,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://1acrefarms.co.in/mni/recipes/ariselu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://1acrefarms.co.in/mni/recipes/bellam-atukulu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -3593,7 +3761,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/mni/recipes/chimmili/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3623,7 +3791,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/mni/recipes/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3683,6 +3851,12 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/mni/recipes/pasupu-paalu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://1acrefarms.co.in/mni/recipes/poornam-boorelu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -3826,6 +4000,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://1acrefarms.co.in/mr/recipes/ariselu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://1acrefarms.co.in/mr/recipes/bellam-atukulu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -3845,7 +4025,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/mr/recipes/chimmili/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3875,7 +4055,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/mr/recipes/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3935,6 +4115,12 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/mr/recipes/pasupu-paalu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://1acrefarms.co.in/mr/recipes/poornam-boorelu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -4078,6 +4264,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://1acrefarms.co.in/ne/recipes/ariselu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://1acrefarms.co.in/ne/recipes/bellam-atukulu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -4097,7 +4289,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/ne/recipes/chimmili/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4127,7 +4319,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/ne/recipes/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4187,6 +4379,12 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/ne/recipes/pasupu-paalu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://1acrefarms.co.in/ne/recipes/poornam-boorelu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -4330,6 +4528,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://1acrefarms.co.in/or/recipes/ariselu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://1acrefarms.co.in/or/recipes/bellam-atukulu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -4349,7 +4553,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/or/recipes/chimmili/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4379,7 +4583,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/or/recipes/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4439,6 +4643,12 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/or/recipes/pasupu-paalu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://1acrefarms.co.in/or/recipes/poornam-boorelu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -4582,6 +4792,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://1acrefarms.co.in/pa/recipes/ariselu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://1acrefarms.co.in/pa/recipes/bellam-atukulu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -4601,7 +4817,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/pa/recipes/chimmili/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4631,7 +4847,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/pa/recipes/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4691,6 +4907,12 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/pa/recipes/pasupu-paalu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://1acrefarms.co.in/pa/recipes/poornam-boorelu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -4834,6 +5056,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://1acrefarms.co.in/sa/recipes/ariselu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://1acrefarms.co.in/sa/recipes/bellam-atukulu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -4853,7 +5081,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/sa/recipes/chimmili/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4883,7 +5111,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/sa/recipes/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4943,6 +5171,12 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/sa/recipes/pasupu-paalu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://1acrefarms.co.in/sa/recipes/poornam-boorelu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -5086,6 +5320,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://1acrefarms.co.in/sat/recipes/ariselu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://1acrefarms.co.in/sat/recipes/bellam-atukulu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -5105,7 +5345,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/sat/recipes/chimmili/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5135,7 +5375,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/sat/recipes/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5195,6 +5435,12 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/sat/recipes/pasupu-paalu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://1acrefarms.co.in/sat/recipes/poornam-boorelu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -5338,6 +5584,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://1acrefarms.co.in/sd/recipes/ariselu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://1acrefarms.co.in/sd/recipes/bellam-atukulu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -5357,7 +5609,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/sd/recipes/chimmili/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5387,7 +5639,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/sd/recipes/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5447,6 +5699,12 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/sd/recipes/pasupu-paalu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://1acrefarms.co.in/sd/recipes/poornam-boorelu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -5590,6 +5848,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://1acrefarms.co.in/ta/recipes/ariselu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://1acrefarms.co.in/ta/recipes/bellam-atukulu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -5609,7 +5873,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/ta/recipes/chimmili/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5639,7 +5903,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/ta/recipes/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5699,6 +5963,12 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/ta/recipes/pasupu-paalu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://1acrefarms.co.in/ta/recipes/poornam-boorelu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -5842,6 +6112,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://1acrefarms.co.in/te/recipes/ariselu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://1acrefarms.co.in/te/recipes/bellam-atukulu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -5861,7 +6137,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/te/recipes/chimmili/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5891,7 +6167,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/te/recipes/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5951,6 +6227,12 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/te/recipes/pasupu-paalu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://1acrefarms.co.in/te/recipes/poornam-boorelu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -6094,6 +6376,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://1acrefarms.co.in/ur/recipes/ariselu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://1acrefarms.co.in/ur/recipes/bellam-atukulu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -6113,7 +6401,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/ur/recipes/chimmili/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6143,7 +6431,7 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/ur/recipes/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6203,6 +6491,12 @@
   </url>
   <url>
     <loc>https://1acrefarms.co.in/ur/recipes/pasupu-paalu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://1acrefarms.co.in/ur/recipes/poornam-boorelu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
