@@ -1,6 +1,7 @@
 {
  "_readme": "THE ONE LIST of packs per recipe, for the box near the top of each recipe page and its short cart link /cook/<recipe>/ (24-12-2026, Bhargava: 'for each recipe have users buy multiple items'; amounts checked against each page by Narada). needs = in the button that takes them all to the checkout; optional = its own Add to cart row; later = packs not on sale yet (a word of the pack's address, e.g. tamarind): they join by themselves on the first build after the pack goes on sale.",
  "andhra-kodi-kura": {"needs": ["TEJA", "TURM"], "optional": []},
+ "ariselu": {"needs": ["CBEL"], "optional": []},
  "bellam-atukulu": {"needs": ["TBEL"], "optional": ["CASH"]},
  "bellam-pongali": {"needs": ["CBEL", "CASH"], "optional": [], "later_needs": ["raisins"]},
  "chepala-pulusu": {"needs": ["SANN", "TURM"], "optional": [], "later_needs": ["tamarind"]},
@@ -19,6 +20,7 @@
  "paramannam": {"needs": ["CBEL", "CASH"], "optional": [], "later_optional": ["raisins"]},
  "pasupu-annam": {"needs": ["KPAS", "CASH"], "optional": []},
  "pasupu-paalu": {"needs": ["TURM", "TBEL"], "optional": []},
+ "poornam-boorelu": {"needs": ["CBEL"], "optional": []},
  "ragi-java": {"needs": ["TBEL"], "optional": []},
  "royyala-iguru": {"needs": ["KPAS", "TEJA"], "optional": []},
  "sunnundalu": {"needs": ["TBEL"], "optional": []},
