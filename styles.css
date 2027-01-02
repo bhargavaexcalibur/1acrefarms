@@ -636,6 +636,7 @@ svg.veg-mark { display: inline-block; vertical-align: middle; margin: -2px 4px 0
 .gd-near a { color: var(--green); text-decoration: underline; text-underline-offset: 2px; display: inline-block; padding: 6px 0; }
 .gd-first { margin: 2px 0 10px; font-weight: 600; }
 .gd-page .rcp-quick + .gd-top { margin: 20px 0 8px; max-width: 560px; }
+.gd-pay { display: inline-flex; align-items: center; gap: 8px; }
 .gd-last { max-width: 560px; margin: 8px 0 48px; padding-top: 28px; border-top: 1px solid var(--line); }
 .gd-section p, .gd-dl dd { max-width: 38em; }
 .gd-section > p + p, .gd-results + p { margin-top: 12px; }

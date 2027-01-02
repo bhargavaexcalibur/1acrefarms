@@ -1421,8 +1421,20 @@ def packs_top(g):
 
 
 def offer_js(g):
-    """Switches the dated prices in packs_top; after <main>, because i18n_pages cannot read a script inside it."""
+    """Switches the dated prices in packs_top and our_packs; after <main>, because i18n_pages cannot read a script inside it."""
     return bp.OFFER_JS if any(bp.offer_states(PACK_BY_SLUG[x]) for x in g["packs"]) else ""
+
+
+def today(p):
+    """The dated website price right after "Buy now" in the end block (02-01-2027): digits only, switched by OFFER_JS. It
+    stands beside our own button, not beside the MRP, because Amazon may ask another price. Empty outside an offer, and
+    for a pack whose price is its MRP: then the MRP line says it."""
+    days = [(o, price) for o, price, _ in bp.offer_states(p) if price != p["mrp"]]
+    if not days:
+        return ""
+    spans = "".join(f'<span data-offer="{o["id"]}"{bp.when(o["start"], o["end"])}{"" if bp.running(o) else " hidden"}><b>₹{price}</b></span>'
+                    for o, price in days)
+    return f' <span class="s-price price-states" translate="no" dir="ltr">{spans}</span>'
 
 
 def our_packs(g):
@@ -1430,12 +1442,13 @@ def our_packs(g):
     cards = []
     for slug in g["packs"]:
         p = PACK_BY_SLUG[slug]
+        pay = f'<span class="gd-pay">{buy_now(p)}{today(p)}</span>' if today(p) else buy_now(p)
         cards.append(f"""          <div class="rcp-pack">
             <a href="/{p['slug']}/"><img src="/assets/packs/{p['pack']}" alt="{p['name']} {p['g']} g pack" width="800" height="1122" loading="lazy" /></a>
             <div>
               <a class="po-name" href="/{p['slug']}/">{p['name']}</a>
               <span class="po-te"><span lang="te">{p['te']}</span> · <span lang="sa">{p['sa']}</span> · {p['local']}</span>{br.po_price(p)}
-              <span class="rcp-pack-links">{buy_now(p)}{amazon(p)}<a href="/{p['slug']}/">See the pack</a></span>
+              <span class="rcp-pack-links">{pay}{amazon(p)}<a href="/{p['slug']}/">See the pack</a></span>
             </div>
           </div>""")
     note = f"""\n          <p class="rcp-also">{g['packs_note'].format(wa=wa)}</p>""" if g["packs_note"] else ""
@@ -1544,7 +1557,7 @@ def guide_page(g, live):
         </div>
 {aside}
     </article>
-  </main>{"" if last else offer_js(g)}
+  </main>{offer_js(g)}
 
 {bp.footer(live)}
 </body>
