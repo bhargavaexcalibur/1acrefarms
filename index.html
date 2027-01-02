@@ -117,7 +117,7 @@
   <link rel="preload" as="image" href="/assets/home/p-hero-land.webp" media="(min-width: 760px)" fetchpriority="high" />
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
-  <link rel="stylesheet" href="/home.css?v=3a034bba" />
+  <link rel="stylesheet" href="/home.css?v=689eefe9" />
   <link rel="icon" href="/favicon.ico" sizes="48x48" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
@@ -206,6 +206,21 @@
     </section>
 
     <section class="shelf" id="spices" aria-labelledby="shelf-h">
+      <div class="sk-wrap price-states">
+        <div class="sk" data-offer="sankranti-2027" data-from="2027-01-01T00:00:00+05:30" data-to="2027-01-18T00:00:00+05:30">
+          <a class="sk-pics" href="/sankranti/" tabindex="-1" aria-hidden="true"><img src="/assets/home/sk-ariselu.webp" alt="" width="480" height="360" decoding="async" /><img src="/assets/home/sk-sunnundalu.webp" alt="" width="480" height="360" decoding="async" /><img src="/assets/home/sk-andhra-kodi-kura.webp" alt="" width="480" height="360" decoding="async" /></a>
+          <div class="sk-in">
+            <p class="sk-rep">Representative photo</p>
+            <p class="sk-k">Sankranti prices on this website</p>
+            <h2 class="sk-h"><a href="/sankranti/"><span>Ariselu</span> <span aria-hidden="true">&middot;</span> <span>Bellam Pongali</span> <span aria-hidden="true">&middot;</span> <span>Sunnundalu</span> <span aria-hidden="true">&middot;</span> <span>Andhra Kodi Kura</span></a></h2>
+            <p class="sk-tip" data-when data-from="2027-01-01T00:00:00+05:30" data-to="2027-01-07T00:00:00+05:30">Order by Wed 6 Jan for delivery before Bhogi (14 Jan)</p>
+            <div class="sk-row">
+              <span class="sk-pouches" aria-hidden="true"><img src="/assets/home/pouch-CBEL.webp" alt="" width="195" height="300" decoding="async" /><img src="/assets/home/pouch-CASH.webp" alt="" width="195" height="300" decoding="async" /><img src="/assets/home/pouch-TBEL.webp" alt="" width="195" height="300" decoding="async" /><img src="/assets/home/pouch-TEJA.webp" alt="" width="195" height="300" decoding="async" /><img src="/assets/home/pouch-TURM.webp" alt="" width="195" height="300" decoding="async" /></span>
+              <a class="sk-buy" href="/checkout/?buy=CBEL,CASH,TBEL,TEJA,TURM" rel="nofollow"><span>Buy now</span> <span class="s-price price-states" translate="no" dir="ltr"><span data-offer="sankranti-2027" data-from="2027-01-01T00:00:00+05:30" data-to="2027-01-18T00:00:00+05:30"><b>₹2,097</b></span><span class="mrp-only" hidden><b>₹2,511</b></span></span></a>
+            </div>
+          </div>
+        </div>
+      </div>
       <div class="shelf-head">
         <h2 id="shelf-h">All 7 packs <span aria-hidden="true">&middot;</span> <span class="fd">Free delivery</span></h2>
         <p class="shelf-note" aria-hidden="true"><span class="sn-g">540 g each &middot; </span>swipe <span class="arr">&rarr;</span></p>
@@ -748,7 +763,7 @@
         </div>
       </div>
     </section>
-  </main>
+  </main><script>(function(){var f=function(){var n=Date.now(),m=location.search.match(/[?&]offerpreview=([\w-]+)/),d=document;if(m){var a=d.querySelector('[data-offer="'+m[1]+'"]');if(a)n=Date.parse(a.getAttribute('data-from'));}var on=function(e){return n>=Date.parse(e.getAttribute('data-from'))&&n<Date.parse(e.getAttribute('data-to'));};d.querySelectorAll('.price-states').forEach(function(g){var any=false;g.querySelectorAll('[data-offer]').forEach(function(e){var v=on(e);e.hidden=!v;any=any||v;});g.querySelectorAll('.mrp-only').forEach(function(e){e.hidden=any;});g.querySelectorAll('[data-when]').forEach(function(e){e.hidden=!on(e);});});};f();document.addEventListener('DOMContentLoaded',f);})();</script>
 
   <footer class="footer">
     <div class="container footer-inner">

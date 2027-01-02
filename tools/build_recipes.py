@@ -947,6 +947,22 @@ def cook_href(packs, lang=None):
     return bp.checkout_href(lang, buy=",".join(p["code"] for p in packs))
 
 
+FESTIVAL = ("CBEL", "CASH", "TBEL", "TEJA", "TURM")  # the packs of /sankranti/ (tools/build_sankranti.py), one of each
+FESTIVAL_DISHES = ("ariselu", "bellam-pongali", "sunnundalu", "andhra-kodi-kura",
+                   "kajjikayalu", "nuvvula-undalu", "poornam-boorelu", "chakralu", "chimmili")
+
+
+def festival_line(r):
+    """On the Sankranti dishes: the order-by date, until it has passed (OFFER_JS hides it by date). A piece every language
+    file has. build_sankranti adds the way to /sankranti/ after it on the English and Telugu pages."""
+    o = next((x for x in bp.OFFER_DOCS if x["id"] == "sankranti-2027"), None)
+    until = bp.OFFER_SHOW["sankranti-2027"]["tip_until"]
+    if r["slug"] not in FESTIVAL_DISHES or not o or bp.BUILD_NOW >= bp.dt.datetime.fromisoformat(until):
+        return ""
+    return f"""
+            <p class="rmt-fest price-states"><span data-when{bp.when(o["start"], until)}{"" if bp.running(o) else " hidden"}>{e(bp.SANKRANTI_ORDER_BY)}</span></p>"""
+
+
 def made_top(r):
     """Near the recipe's name: EVERY pack the dish needs, one row each, and one button that takes them all to the checkout
     (24-12-2026, Bhargava: "for each recipe have users buy multiple items"). One pack: its row carries Buy now. Several: each
@@ -980,7 +996,7 @@ def made_top(r):
     return f"""
           <div class="gd-top rcp-made-top">
             <p class="eyebrow">Made with</p>
-            <p class="gd-free">Free delivery</p>
+            <p class="gd-free">Free delivery</p>{festival_line(r)}
 {chr(10).join(rows)}
           </div>"""
 
@@ -1002,6 +1018,9 @@ def cook_links():
         needs, _ = cook_packs(r)
         to = f"{bp.CHECKOUT_PATH}?buy={','.join(p['code'] for p in needs)}&cook={r['slug']}" if needs else f"/recipes/{r['slug']}/"
         pages[r["slug"]] = (to, r["name"])
+    festival = [PACK_BY_CODE[c] for c in FESTIVAL if bp.direct(PACK_BY_CODE[c]) and bp.shows_price(PACK_BY_CODE[c])]
+    pages["sankranti"] = (f"{bp.CHECKOUT_PATH}?buy={','.join(p['code'] for p in festival)}&cook=sankranti" if festival
+                          else "/sankranti/", "Sankranti cooking")  # every pack of /sankranti/ (02-01-2027)
     pages[""] = ("/recipes/", "Recipes")
     for slug, (to, name) in pages.items():
         f = out / slug / "index.html"

@@ -566,6 +566,10 @@ svg.veg-mark { display: inline-block; vertical-align: middle; margin: -2px 4px 0
 /* recipe pages: every pack the dish needs near its name, and one button that takes them all (tools/build_recipes.made_top);
    the box itself is .gd-top, shared with the guides */
 .rcp-made-top { margin: 12px 0 16px; padding-top: 12px; padding-bottom: 12px; }
+.rcp-made-top .rmt-fest { flex: 0 0 100%; margin: 0; line-height: 1.4; font-size: .95rem; }
+.rcp-made-top .rmt-fest span { display: block; padding: 2px 0; font-weight: 600; color: var(--green); }
+.rcp-made-top .rmt-fest a { display: flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.rcp-made-top .rmt-fest [hidden] { display: none; }
 .rcp-made-top .rmt-all { flex: 0 0 100%; margin: 4px 0 0; }
 .rcp-made-top .rmt-all .rmt-buy { display: flex; justify-content: center; align-items: baseline; gap: 10px; min-height: 48px; padding: 12px 20px; }
 .rcp-made-top .rmt-all .s-price b { color: inherit; }

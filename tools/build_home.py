@@ -340,7 +340,9 @@ def ver(name):
 
 
 def render():
+    import build_sankranti  # the festival block above the shelf, gone by itself when the Sankranti prices end (02-01-2027)
     check_offer()
+    festival = build_sankranti.home_block()
     shelf = "\n".join(shelf_card(i, c) for i, c in enumerate(ORDER))
     chapters = "\n".join(chapter(c) for c in CHAPTERS)
     recipes = "\n".join(recipe(r) for r in RECIPES)
@@ -402,7 +404,7 @@ def render():
       </div>
     </section>
 
-    <section class="shelf" id="spices" aria-labelledby="shelf-h">
+    <section class="shelf" id="spices" aria-labelledby="shelf-h">{festival}
       <div class="shelf-head">
         <h2 id="shelf-h">All 7 packs <span aria-hidden="true">&middot;</span> <span class="fd">Free delivery</span></h2>
         <p class="shelf-note" aria-hidden="true"><span class="sn-g">540 g each &middot; </span>swipe <span class="arr">&rarr;</span></p>
@@ -508,7 +510,7 @@ def render():
         </div>
       </div>
     </section>
-  </main>
+  </main>{bp.OFFER_JS if festival else ""}
 
 {footer}
 

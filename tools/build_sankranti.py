@@ -1,0 +1,412 @@
+"""/sankranti/ and /sankranti/te/: the Sankranti dishes, the packs they use, and one button that fills the cart.
+
+02-01-2027, asked for by Shiva for the Bhogi order date (Wed 6 January 2027). Until now a recipe page filled its own cart,
+but nobody could buy for the whole festival at once. Runs at the END of tools/build_pages.py: head, header, menu and
+footer are taken from the finished recipe list of the same language (recipes/index.html, te/recipes/index.html), so this
+page never drifts from the site. The Telugu page is not under /te/ on purpose: the language builder owns those folders
+and stops the build when it finds a page there that is not its own. Prices, offer dates and totals come from build_pages (checkout-worker/src/catalogue.json).
+
+How far a pack goes, from our own recipe pages: ariselu 360 g cane jaggery + bellam pongali about 150 g = about 510 g, one
+540 g pack; sunnundalu 1 cup palm jaggery; kodi kura 2 tsp Teja chilli powder and half a tsp turmeric powder.
+
+Not written here on purpose: nothing says we cooked a dish, no health words, no "% off" (build_pages explains the price rule).
+"""
+import json
+import re
+import sys
+
+import build_pages as bp
+import build_recipes as br
+
+e = br.e
+SITE, ROOT = bp.SITE, bp.ROOT
+CODES = ("CBEL", "CASH", "TBEL", "TEJA", "TURM")          # the whole festival: one of each pack
+DISHES = ("ariselu", "bellam-pongali", "sunnundalu", "andhra-kodi-kura")
+HOME_HELD = ("brx",)   # the Bodo home page still has the short layout (since 12-2026), so no block there
+MORE = ("kajjikayalu", "nuvvula-undalu", "poornam-boorelu", "chakralu")
+OFFER = "sankranti-2027"
+TIP_UNTIL = bp.OFFER_SHOW[OFFER]["tip_until"]
+PATH = {"en": "/sankranti/", "te": "/sankranti/te/"}
+PHOTO = "/assets/home/sk-{}.webp"                          # 480 x 360, cut from the recipe's own dish photo
+
+T = {
+    "en": {
+        "title": "Sankranti Cooking: Ariselu, Pongali, Sunnundalu | 1acrefarms",
+        "og": "Sankranti cooking: our packs in one cart · 1acrefarms",
+        "desc": ("Ariselu, bellam pongali, sunnundalu and a Kanuma chicken curry: the 5 packs they use and one button that "
+                 "fills the cart. Order by Wed 6 January for Bhogi."),
+        "crumb": "Sankranti cooking",
+        "link": "All the Sankranti packs in one cart",
+        "when": "Bhogi 14 · Sankranti 15 · Kanuma 16 Jan",
+        "h1": "Sankranti cooking: our packs in one cart",
+        "lede": "Ariselu, bellam pongali, sunnundalu and a chicken curry for Kanuma: one button puts the five packs they use in your cart.",
+        "fill": "Fill my cart",
+        "note": "One 540\u00a0g pack of each. You can change or remove any pack in the cart.",
+        "in_cart": "What goes in the cart",
+        "dishes": "Or buy for one dish",
+        "uses": "Packs",
+        "recipe": "Recipe",
+        "photo": "Representative photos",
+        "more": "More for the Sankranti plate",
+        "faq_h": "Questions",
+        "faq": [
+            ["When should I order for Bhogi?",
+             "By Wednesday 6 January, for delivery before Bhogi on Thursday 14 January. Delivery can take up to 10 days in the "
+             "North-East, Himachal Pradesh, Uttarakhand, J&K, Ladakh and the islands, so a parcel there may arrive after Bhogi."],
+            ["How far does one pack go?",
+             "Going by our recipes, the ariselu take 360 g of cane jaggery and the pongali about 150 g, so one 540 g pack covers "
+             "both. The sunnundalu take 1 cup of palm jaggery and the pongali 15 cashews, so one pack of each is enough. The "
+             "curry takes 2 teaspoons of Teja chilli powder and half a teaspoon of turmeric powder, so those two packs last "
+             "long after the festival."],
+            ["What else do I need at home?",
+             "Rice, moong dal, urad dal, ghee, oil, sesame, cardamom, and chicken for the curry. Each recipe page has the full list."],
+            ["Is delivery free?",
+             "Yes, on every order, anywhere in India. You never pay more than the MRP printed on the pack."],
+        ],
+    },
+    "te": {
+        "title": "సంక్రాంతి వంటలు: అరిసెలు, పొంగలి, సున్నుండలు | 1acrefarms",
+        "og": "సంక్రాంతి వంటలకు మా ప్యాక్‌లన్నీ ఒకే కార్ట్‌లో · 1acrefarms",
+        "desc": ("అరిసెలు, బెల్లం పొంగలి, సున్నుండలు, కనుమ రోజు కోడి కూర: వీటికి వాడే 5 ప్యాక్‌లనూ ఒక్క బటన్‌తో కార్ట్‌లో వేసుకోండి. "
+                 "భోగికి ముందే అందాలంటే జనవరి 6, బుధవారం లోపు ఆర్డర్ చేయండి."),
+        "crumb": "సంక్రాంతి వంటలు",
+        "link": "సంక్రాంతి ప్యాక్‌లన్నీ ఒకే కార్ట్‌లో",
+        "when": "భోగి 14 · సంక్రాంతి 15 · కనుమ 16 జనవరి",
+        "h1": "సంక్రాంతి వంటలకు మా ప్యాక్‌లన్నీ ఒకే కార్ట్‌లో",
+        "lede": "అరిసెలు, బెల్లం పొంగలి, సున్నుండలు, కనుమ రోజు కోడి కూర: ఈ నాలుగు వంటల్లో వాడే ఐదు ప్యాక్‌లూ ఒక్క బటన్‌తో మీ కార్ట్‌లోకి.",
+        "fill": "5 ప్యాక్‌లూ కార్ట్‌లో వేయండి",
+        "note": "ఒక్కో రకానికి ఒక 540\u00a0g ప్యాక్ చొప్పున. కార్ట్‌లో ఎన్ని కావాలో మార్చుకోవచ్చు, వద్దనుకున్నవి తీసేయవచ్చు.",
+        "in_cart": "కార్ట్‌లో చేరే ప్యాక్‌లు",
+        "dishes": "లేదా ఒక్కో వంటకు విడిగా కొనండి",
+        "uses": "వాడే ప్యాక్‌లు",
+        "recipe": "తయారీ విధానం",
+        "photo": "ప్రతీకాత్మక చిత్రాలు",
+        "more": "సంక్రాంతికి మరికొన్ని పిండివంటలు",
+        "faq_h": "ప్రశ్నలు",
+        "faq": [
+            ["భోగికి అందాలంటే ఎప్పటిలోపు ఆర్డర్ చేయాలి?",
+             "భోగి జనవరి 14, గురువారం. అంతకు ముందే అందాలంటే జనవరి 6, బుధవారం లోపు ఆర్డర్ చేయండి. ఈశాన్య రాష్ట్రాలు, హిమాచల్ ప్రదేశ్, "
+             "ఉత్తరాఖండ్, జమ్మూ కశ్మీర్, లడఖ్, ద్వీపాలకు డెలివరీకి 10 రోజుల వరకు పట్టవచ్చు, కాబట్టి అక్కడికి భోగి తర్వాత చేరవచ్చు."],
+            ["ఒక్కో ప్యాక్ ఎంతవరకు సరిపోతుంది?",
+             "మా వంటకాల్లోని కొలతల ప్రకారం అరిసెలకు 360 g, పొంగలికి సుమారు 150 g చెరుకు బెల్లం కావాలి, కాబట్టి ఒక 540 g ప్యాక్ రెండింటికీ "
+             "సరిపోతుంది. సున్నుండలకు 1 కప్పు తాటి బెల్లం, పొంగలికి 15 జీడిపప్పులు కావాలి; వాటికి ఒక్కో ప్యాక్ చాలు. కోడి కూరకు 2 టీస్పూన్ల తేజ కారం, అర టీస్పూన్ పసుపు చాలు, కాబట్టి ఆ రెండు ప్యాక్‌లు పండగ తర్వాత "
+             "కూడా చాలా రోజులు వస్తాయి."],
+            ["ఇంట్లో ఇంకా ఏమేం ఉండాలి?",
+             "బియ్యం, పెసరపప్పు, మినప్పప్పు, నెయ్యి, నూనె, నువ్వులు, యాలకులు, కూరకు చికెన్. పూర్తి జాబితా ప్రతి వంటకం పేజీలో ఉంది."],
+            ["డెలివరీ ఉచితమేనా?",
+             "అవును, భారతదేశంలో ఎక్కడికైనా, ప్రతి ఆర్డర్‌కూ ఉచితం. ప్యాక్ మీద ముద్రించిన MRP కంటే మీరు ఎప్పుడూ ఎక్కువ చెల్లించక్కర్లేదు."],
+        ],
+    },
+}
+
+
+def packs():
+    """The festival's packs that are on sale here today, in cart order."""
+    return [p for p in (br.PACK_BY_CODE[c] for c in CODES) if bp.direct(p) and bp.shows_price(p)]
+
+
+def offer():
+    return next((o for o in bp.OFFER_DOCS if o["id"] == OFFER), None)
+
+
+def tip(text, tag="p", cls="sk-tip"):
+    """The order-by line, gone by itself after 6 January (OFFER_JS reads data-when inside .price-states)."""
+    o = offer()
+    if not o or bp.BUILD_NOW >= bp.dt.datetime.fromisoformat(TIP_UNTIL):
+        return ""
+    return f'<{tag} class="{cls}" data-when{bp.when(o["start"], TIP_UNTIL)}{"" if bp.running(o) else " hidden"}>{text}</{tag}>'
+
+
+def buy(lang, ps):
+    return bp.checkout_href(lang, buy=",".join(p["code"] for p in ps))
+
+
+# ---------------------------------------------------------------- the home page's block (called by build_home)
+def home_block():
+    """Above the shelf: the four dishes, the five pouches, today's total and one button. Made only of pieces every language
+    file already has, so it is right in all 22 languages. Shown while the Sankranti prices run, then gone by itself."""
+    o, ps = offer(), packs()
+    if not o or len(ps) != len(CODES) or not bp.CHECKOUT_LIVE or bp.BUILD_NOW >= bp._win(o)[1]:
+        return ""
+    names = ' <span aria-hidden="true">&middot;</span> '.join(f"<span>{e(r['name'])}</span>" for r in map(recipe, DISHES))
+    pics = "".join(f'<img src="{PHOTO.format(s)}" alt="" width="480" height="360" decoding="async" />'
+                   for s in DISHES if has_photo(s))
+    pouches = "".join(f'<img src="/assets/home/pouch-{p["code"]}.webp" alt="" width="195" height="300" decoding="async" />' for p in ps)
+    return f"""
+      <div class="sk-wrap price-states">
+        <div class="sk" data-offer="{OFFER}"{bp.when(o["start"], o["end"])}{"" if bp.running(o) else " hidden"}>
+          <a class="sk-pics" href="/sankranti/" tabindex="-1" aria-hidden="true">{pics}</a>
+          <div class="sk-in">
+            <p class="sk-rep">Representative photo</p>
+            <p class="sk-k">{e(bp.SANKRANTI_BAR)}</p>
+            <h2 class="sk-h"><a href="/sankranti/">{names}</a></h2>
+            {tip(e(bp.SANKRANTI_ORDER_BY))}
+            <div class="sk-row">
+              <span class="sk-pouches" aria-hidden="true">{pouches}</span>
+              <a class="sk-buy" href="{buy(None, ps)}" rel="nofollow"><span>Buy now</span> {bp.short_total(ps)}</a>
+            </div>
+          </div>
+        </div>
+      </div>"""
+
+
+def recipe(slug):
+    return next(r for r in br.RECIPES if r["slug"] == slug)
+
+
+def has_photo(slug):
+    return (ROOT / PHOTO.format(slug).lstrip("/")).exists()
+
+
+# ---------------------------------------------------------------- the page
+def words(lang):
+    if lang == "en":
+        return {}
+    s = json.loads((ROOT / "tools" / "i18n" / f"{lang}.json").read_text(encoding="utf-8"))["strings"]
+    return {k: v["t"] for k, v in s.items()}
+
+
+def main_html(lang, shell):
+    t, w, pre, ps = T[lang], words(lang), "" if lang == "en" else f"/{lang}", packs()
+    say = {v["src"]: v["t"] for v in json.loads((ROOT / "tools" / "i18n" / f"{lang}.json").read_text(encoding="utf-8"))["strings"].values()
+           if v.get("src")} if lang != "en" else {}
+    tr = lambda s: say.get(s, s)
+    name_of = (lambda p: p["name"]) if lang == "en" else (lambda p: p["te"])
+
+    tiles = {m[1]: m[0] for m in re.finditer(r'        <a class="rcp-tile" href="(?:/\w+)?/recipes/([a-z-]+)/">.*?</a>', shell, re.S)}
+    missing = [s for s in DISHES + MORE if s not in tiles]
+    if missing:
+        sys.exit(f"build_sankranti: no tile for {missing} in the {lang} recipe list")
+    dish_name = {s: re.search(r'<span class="rt-name">(.*?)</span>', x)[1] for s, x in tiles.items()}
+
+    def names(slug):
+        r = recipe(slug)
+        sa = f'<span lang="sa">{r["sa"]}</span>'
+        return sa if lang == "te" else f'<span lang="te">{r["te"]}</span> · {sa}'
+
+    pouches = "".join(f'<img src="/assets/home/pouch-{p["code"]}.webp" alt="" width="195" height="300" decoding="async" />' for p in ps)
+    rows = "\n".join(f"""          <li class="sk-pack">
+            <a href="{pre}/{p['slug']}/"><img src="/assets/home/pouch-{p['code']}.webp" alt="{e(name_of(p))} 540 g" width="195" height="300" loading="lazy" decoding="async" /></a>
+            <div><a class="po-name" href="{pre}/{p['slug']}/">{name_of(p)}</a>
+              {bp.offer_card_price(p, f'<span class="po-price">MRP <b>₹{p["mrp"]}</b> · {p["g"]}&nbsp;g</span>', w)}</div>
+          </li>""" for p in ps)
+
+    cards = []
+    for slug in DISHES:
+        r = recipe(slug)
+        needs, _ = br.cook_packs(r)
+        pic = (f'<img src="{PHOTO.format(slug)}" alt="{dish_name[slug]}" width="480" height="360" loading="lazy" decoding="async" />'
+               if has_photo(slug) else
+               '<span class="sk-pair">' + "".join(f'<img src="/assets/home/pouch-{p["code"]}.webp" alt="" width="195" height="300" loading="lazy" decoding="async" />' for p in needs) + "</span>")
+        uses = " + ".join(name_of(p) for p in needs)
+        cards.append(f"""          <li class="sk-dish">
+            <a class="sk-pic" href="{pre}/recipes/{slug}/" tabindex="-1" aria-hidden="true">{pic}</a>
+            <div class="sk-txt">
+              <h3><a href="{pre}/recipes/{slug}/">{dish_name[slug]}</a></h3>
+              <p class="sk-names">{names(slug)}</p>
+              <p class="sk-uses"><span>{t['uses']}:</span> {uses}</p>
+              <p class="sk-acts"><a class="btn btn-primary" href="{buy(lang, needs)}" rel="nofollow"><span>{tr('Buy now')}</span> {bp.short_total(needs)}</a>
+                <a class="sk-rec" href="{pre}/recipes/{slug}/">{t['recipe']}</a></p>
+            </div>
+          </li>""")
+    faq = "\n".join(f"""          <div class="rcp-qa">
+            <h3>{e(q)}</h3>
+            <p>{e(a)}</p>
+          </div>""" for q, a in t["faq"])
+    order_by = tr(bp.SANKRANTI_ORDER_BY)
+    home = tr("Home")
+    return f"""<main class="container sk-page">
+    <nav class="crumbs" aria-label="{re.search(r'class="crumbs" aria-label="([^"]*)"', shell)[1]}"><a href="{pre}/">{home}</a> <span aria-hidden="true">›</span> <span aria-current="page">{t['crumb']}</span></nav>
+
+    <section class="sk-top">
+      <p class="eyebrow">{t['when']}</p>
+      <h1>{t['h1']}</h1>
+      <p class="pdp-lede">{t['lede']}</p>
+      <div class="sk-box price-states">
+        {tip(order_by)}
+        <div class="sk-pouches" aria-hidden="true">{pouches}</div>
+        <a class="btn btn-primary sk-fill" href="{buy(lang, ps)}" rel="nofollow"><span>{t['fill']}</span> {bp.short_total(ps)}</a>
+        <p class="sk-note"><b>{tr('Free delivery')}</b> · {t['note']}</p>
+      </div>
+    </section>
+
+    <section class="sk-sec">
+      <h2>{t['dishes']}</h2>
+      <ul class="sk-list" role="list">
+{chr(10).join(cards)}
+      </ul>
+      <p class="sk-photo">{t['photo']}</p>
+    </section>
+
+    <section class="sk-sec">
+      <h2>{t['in_cart']}</h2>
+      <ul class="sk-packs" role="list">
+{rows}
+      </ul>
+    </section>
+
+    <section class="sk-sec">
+      <h2>{t['more']}</h2>
+      <div class="rcp-grid">
+{chr(10).join(tiles[s] for s in MORE)}
+      </div>
+    </section>
+
+    <section class="sk-sec rcp-faq">
+      <h2>{t['faq_h']}</h2>
+{faq}
+    </section>
+  """
+
+
+CSS = """  <style>
+    .sk-page .sk-top { max-width: 640px; padding-top: 8px; }
+    .sk-page h1 { font-size: clamp(1.75rem, 7.4vw, 2.6rem); line-height: 1.15; margin: 0 0 10px; }
+    .sk-page h1:lang(te) { line-height: 1.35; font-size: clamp(1.55rem, 6.6vw, 2.3rem); }
+    .sk-page .eyebrow { margin-bottom: 8px; letter-spacing: .06em; }
+    .sk-page .eyebrow:lang(te) { letter-spacing: 0; }
+    .sk-page .pdp-lede { margin: 0 0 14px; }
+    .sk-box { padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--radius-lg); background: #fff; }
+    .sk-tip { margin: 0 0 10px; font-weight: 600; color: var(--green); line-height: 1.4; }
+    .sk-box .sk-pouches { display: flex; justify-content: space-between; gap: 6px; max-width: 340px; margin: 0 auto 12px; }
+    .sk-box .sk-pouches img { width: 17%; height: auto; }
+    .sk-fill { display: flex; justify-content: center; align-items: baseline; gap: 10px; min-height: 52px; padding: 14px 20px; font-size: 1.06rem; }
+    .sk-fill:lang(te) { padding: 14px 10px; font-size: 1rem; gap: 8px; white-space: nowrap; }
+    .sk-page .btn .s-price b { color: inherit; }
+    .sk-note { margin: 10px 0 0; font-size: .95rem; line-height: 1.5; color: var(--ink-soft); }
+    .sk-note b { color: var(--green); }
+    .sk-sec { margin-top: 34px; }
+    .sk-sec > h2 { font-size: 1.35rem; line-height: 1.3; margin: 0 0 14px; }
+    .sk-list, .sk-packs { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+    .sk-dish { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 14px; align-items: start; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+    .sk-pic { display: block; line-height: 0; }
+    .sk-pic > img { width: 112px; height: 112px; object-fit: cover; border-radius: 10px; }
+    .sk-pair { display: flex; align-items: center; justify-content: center; gap: 6px; width: 112px; height: 112px; border-radius: 10px; background: #efe9da; }
+    .sk-pair img { width: 44px; height: auto; }
+    .sk-txt h3 { margin: 0; font-size: 1.1rem; line-height: 1.3; }
+    .sk-txt p { margin: 3px 0 0; line-height: 1.45; }
+    .sk-names { color: var(--gold); font-size: .9rem; }
+    .sk-names [lang="te"] { font-family: "Noto Sans Telugu", sans-serif; }
+    .sk-uses { font-size: .95rem; color: var(--ink-soft); }
+    .sk-txt .sk-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 10px; }
+    .sk-acts .btn { min-height: 44px; padding: 10px 13px; display: inline-flex; align-items: baseline; gap: 7px; font-size: .95rem; white-space: nowrap; }
+    .sk-rec { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+    .sk-photo { margin: 10px 0 0; font-size: .85rem; color: var(--ink-soft); }
+    .sk-pack { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 14px; align-items: center; }
+    .sk-pack img { width: 44px; height: auto; }
+    .sk-pack .po-name { font-weight: 600; color: var(--ink); }
+    .sk-pack [hidden], .sk-box [hidden] { display: none !important; }
+    .sk-pack .po-price, .sk-pack .po-prior { display: block; font-size: .92rem; line-height: 1.5; color: var(--ink-soft); }
+    @media (min-width: 760px) {
+      .sk-list { grid-template-columns: 1fr 1fr; gap: 20px 32px; }
+      .sk-packs { grid-template-columns: repeat(3, 1fr); gap: 20px 28px; }
+    }
+  </style>
+"""
+
+
+def page(lang):
+    shell_file = ROOT / ("" if lang == "en" else lang) / "recipes" / "index.html"
+    shell = shell_file.read_text(encoding="utf-8")
+    t, pre = T[lang], "" if lang == "en" else f"/{lang}"
+    url, old = SITE + PATH[lang], f"{SITE}{pre}/recipes/"
+    a, b = shell.index("<main"), shell.index("</main>")
+    head_end = shell.index("</head>")
+    head, mid, foot = shell[:head_end], shell[head_end:a], shell[b:]
+
+    def sub(pattern, new, s, n=1):
+        out, k = re.subn(pattern, lambda _: new, s, flags=re.S)
+        if k != n:
+            sys.exit(f"build_sankranti: {pattern[:50]!r} found {k} times in {shell_file.name}, expected {n}")
+        return out
+    img = f"{SITE}/assets/recipes/ariselu-dish-16x9.jpg"
+    home = re.search(r'class="crumbs"[^>]*><a href="[^"]*">(.*?)</a>', shell)[1]
+    ld = json.dumps({"@context": "https://schema.org", "@graph": [
+        {"@type": "CollectionPage", "@id": url + "#page", "name": t["crumb"], "url": url, "inLanguage": "en-IN" if lang == "en" else f"{lang}-IN",
+         "publisher": {"@id": f"{SITE}/#business"},
+         "mainEntity": {"@type": "ItemList", "itemListElement": [
+             {"@type": "ListItem", "position": i, "url": f"{SITE}{pre}/recipes/{s}/",
+              "name": recipe(s)["name"] if lang == "en" else recipe(s)["te"]} for i, s in enumerate(DISHES + MORE, 1)]}},
+        br.faq_ld(t, url),
+        br.crumbs_ld((home, f"{SITE}{pre}/"), (t["crumb"], url)),
+    ]}, ensure_ascii=False, indent=2)
+    head = sub(r"<title>.*?</title>", f"<title>{e(t['title'])}</title>", head)
+    head = sub(r'<meta name="description" content="[^"]*" />', f'<meta name="description" content="{e(t["desc"])}" />', head)
+    head = sub(r'<link rel="canonical" href="[^"]*" />', f'<link rel="canonical" href="{url}" />', head)
+    head = sub(r'<meta property="og:url" content="[^"]*" />', f'<meta property="og:url" content="{url}" />', head)
+    head = sub(r'<meta property="og:title" content="[^"]*" />', f'<meta property="og:title" content="{e(t["og"])}" />', head)
+    head = sub(r'<meta property="og:description" content="[^"]*" />', f'<meta property="og:description" content="{e(t["desc"])}" />', head)
+    head = sub(r'<meta property="og:image" content=.*?(?=  <meta property="og:locale")', br.og_image_meta(img, t["crumb"]).strip() + "\n", head)
+    head = sub(r'<script type="application/ld\+json">.*?</script>', f'<script type="application/ld+json">\n{ld}\n  </script>', head)
+    links = "\n".join(f'  <link rel="alternate" hreflang="{h}" href="{SITE}{PATH[p]}" />'
+                      for h, p in (("en-IN", "en"), ("x-default", "en"), ("te-IN", "te")))
+    head = sub(r'  <link rel="alternate" hreflang="en-IN".*hreflang="[^"]*" href="[^"]*" />', links, head)
+
+    def menu(m):
+        keep = []
+        for li in re.findall(r"<li>.*?</li>", m[2], re.S):
+            code = re.search(r'hreflang="([\w-]+)"', li)[1]
+            if code in T:
+                keep.append(re.sub(r'href="[^"]*"', f'href="{PATH[code]}"', li, count=1))
+        if len(keep) != len(T):
+            sys.exit("build_sankranti: the language menu has changed")
+        return m[1] + "".join(keep) + m[3]
+    mid, n = re.subn(r'(<details class="lang-menu">.*?<ul>)(.*?)(</ul></details>)', menu, mid, flags=re.S)
+    if n != 1:
+        sys.exit("build_sankranti: no language menu in the header")
+    html = head + CSS + mid + main_html(lang, shell) + foot.replace("</main>", "</main>" + bp.OFFER_JS, 1)
+    if f'"{old}"' in html:
+        sys.exit("build_sankranti: an address of the recipe list is left on the page")
+    if lang == "en":
+        br.check_copy("sankranti", html)
+    else:  # check_copy's rule on the description is for the English pages only
+        hit = br.CLAIMS.search(html)
+        if hit:
+            sys.exit(f"Claim word in {lang}/sankranti: {hit.group(0)!r}")
+    return html
+
+
+def build(live):
+    """After every other page is finished: the two pages, and the Telugu pages' links to the Telugu one."""
+    for lang in T:
+        f = ROOT / PATH[lang].strip("/") / "index.html"
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text(page(lang), encoding="utf-8")
+        print("wrote", f.relative_to(ROOT))
+    f = ROOT / "te" / "index.html"
+    f.write_text(f.read_text(encoding="utf-8").replace(f'href="{PATH["en"]}"', f'href="{PATH["te"]}"'), encoding="utf-8")
+    # a home text without a translation makes the language homes fall back, without a word, to an old short page
+    if home_block():
+        short = [x.name for x in ROOT.iterdir() if x.is_dir() and re.fullmatch(r"[a-z]{2,3}", x.name) and x.name not in HOME_HELD and (x / "index.html").exists()
+                 and (x / "recipes").is_dir() and 'class="sk-wrap' not in (x / "index.html").read_text(encoding="utf-8")]
+        if short:
+            sys.exit(f"build_sankranti: the home page of {short} has no Sankranti block: a text on the English home page is not translated")
+
+
+def recipe_links():
+    """The LAST step of the build: the link from the Sankranti recipes (English and Telugu) to every pack. It must come after
+    the sitemap: the language builder reads the English pages again there, and a page with a text it has no translation for
+    loses its 22 language addresses in sitemap.xml."""
+    rows = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
+    want = rows.count("/recipes/tomato-pappu/</loc>")
+    lost = [s for s in br.FESTIVAL_DISHES if rows.count(f"/recipes/{s}/</loc>") != want]
+    if lost:
+        sys.exit(f"build_sankranti: sitemap.xml has lost language pages of {lost}")
+    o = offer()
+    if not o or bp.BUILD_NOW >= bp._win(o)[1]:
+        return
+    for lang, t in T.items():  # the Sankranti recipes of both languages: the way to every pack, under "Made with"
+        pre = "" if lang == "en" else f"/{lang}"
+        line = (f'\n            <p class="rmt-fest price-states"><a href="{PATH[lang]}" data-when{bp.when(o["start"], o["end"])}'
+                f'{"" if bp.running(o) else " hidden"}>{t["link"]}</a></p>')
+        for slug in br.FESTIVAL_DISHES:
+            f = ROOT / pre.lstrip("/") / "recipes" / slug / "index.html"
+            s, n = re.subn(r'(<p class="gd-free">[^<]*</p>(?:\s*<p class="rmt-fest.*?</p>)?)', lambda m: m[1] + line,
+                           f.read_text(encoding="utf-8"), count=1, flags=re.S)
+            if n != 1:
+                sys.exit(f"build_sankranti: no pack box on {f.relative_to(ROOT)}")
+            f.write_text(s, encoding="utf-8")
+
+
+def sitemap_rows():
+    return [(SITE + x, "weekly", "0.8") for x in PATH.values()]

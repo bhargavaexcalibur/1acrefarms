@@ -208,6 +208,33 @@ ul, ol { list-style: none; }
   position: relative; z-index: 2; margin-top: calc(-1 * var(--overlap));
   background: var(--ivory); border-radius: 20px 20px 0 0; padding: 12px 0 18px;
 }
+/* Sankranti block (until 17 Jan 2027): four dishes, five packs, one button; sits on the sheet above the shelf */
+.sk { margin: 2px var(--gutter) 20px; border: 1px solid #dccfa8; border-radius: 16px; overflow: hidden; background: #fffaf0; color: var(--ink); }
+.sk[hidden], .sk [hidden] { display: none; }
+.sk-pics { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 2px; line-height: 0; }
+.sk-pics img { width: 100%; height: 92px; object-fit: cover; }
+.sk-in { position: relative; padding: 8px 14px 14px; }
+.sk-rep { font: 500 12px/1.4 var(--sans); color: var(--ink-soft); text-align: end; }
+.sk-k { margin-top: 2px; font: 600 13px/1.4 var(--sans); color: var(--gold-ink); }
+.sk .sk-h { margin: 3px 0 0; font: 400 21px/1.3 var(--serif); }
+html:not([lang="en"]) .sk .sk-h { font: 600 17px/1.5 var(--sans); }
+.sk .sk-h a { color: var(--ink); text-decoration: none; }
+.sk-h a > span { white-space: nowrap; }
+.sk-tip { margin-top: 5px; font: 600 14px/1.45 var(--sans); color: var(--green); }
+.sk-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; }
+.sk-pouches { display: flex; gap: 3px; flex: 0 0 auto; }
+.sk-pouches img { width: 26px; height: auto; }
+.sk-buy { display: inline-flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0 8px; flex: 1 1 0; min-width: 0; min-height: 50px; padding: 6px 12px; border-radius: 12px; background: var(--deep); color: var(--ivory); font: 600 15.5px/1.25 var(--sans); text-align: center; text-decoration: none; }
+.sk-buy:hover { background: var(--deep-2); }
+.sk .sk-buy b { font-weight: 700; color: inherit; }
+@media (min-width: 760px) {
+  .sk { display: grid; grid-template-columns: minmax(0, 46%) minmax(0, 1fr); margin: 0 var(--edge) 28px; }
+  .sk-pics img { height: 100%; min-height: 200px; }
+  .sk-in { padding: 16px 26px 22px; align-self: center; }
+  .sk .sk-h { font-size: 28px; }
+  .sk-pouches img { width: 38px; }
+  .sk-buy { flex: 0 1 260px; }
+}
 .shelf-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 0 var(--gutter); margin-bottom: 8px; }
 .shelf-head h2 { font: 700 12.5px/1.3 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--ink); white-space: nowrap; }
 .shelf-head h2:lang(ml), .shelf-head h2:lang(ta), .shelf-head h2:lang(sat) { letter-spacing: 0; }  /* long words: keeps the swipe note inside 360 px */
