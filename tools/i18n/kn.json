@@ -3156,10 +3156,10 @@
    "t": "ಬೆಲ್ಲದ ಪೊಂಗಲಿಯನ್ನು ಕುಕ್ಕರ್‌ನಲ್ಲಿ ಮಾಡಬಹುದೇ?",
    "back": "Can bellada pongali be made in a cooker?"
   },
-  "seg.269aace6e2a8": {
-   "src": "Yes. Cook the roasted dal and rice with 3 cups water for 4–5 whistles, let the pressure drop on its own, then add the melted jaggery and simmer in the open cooker.",
-   "t": "ಮಾಡಬಹುದು. ಹುರಿದ ಬೇಳೆ ಮತ್ತು ಅಕ್ಕಿಯನ್ನು 3 ಕಪ್ ನೀರಿನೊಂದಿಗೆ 4–5 ಸೀಟಿ ಬರುವವರೆಗೆ ಬೇಯಿಸಿ, ಒತ್ತಡ ತಾನಾಗಿ ಇಳಿಯಲು ಬಿಡಿ, ನಂತರ ಕರಗಿಸಿದ ಬೆಲ್ಲ ಹಾಕಿ ತೆರೆದ ಕುಕ್ಕರ್‌ನಲ್ಲೇ ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಕುದಿಸಿ.",
-   "back": "Yes. Cook the roasted dal and rice with 3 cups water until 4–5 whistles, let the pressure come down by itself, then add melted jaggery and simmer on low flame in the open cooker itself."
+  "seg.170c9ba0cee0": {
+   "src": "Yes, in a cooker of 4 litres or more, because moong dal froths; never fill it more than one-third. Cook the roasted dal and rice with 3 cups water for 4–5 whistles, switch off the heat, let the pressure drop on its own, then add the melted jaggery and simmer in the open cooker.",
+   "t": "ಮಾಡಬಹುದು, ಆದರೆ ಹೆಸರುಬೇಳೆಯಲ್ಲಿ ನೊರೆ ಬರುವುದರಿಂದ 4 ಲೀಟರ್ ಅಥವಾ ಅದಕ್ಕಿಂತ ದೊಡ್ಡ ಕುಕ್ಕರ್‌ನಲ್ಲೇ ಮಾಡಿ; ಕುಕ್ಕರ್ ಅನ್ನು ಎಂದಿಗೂ ಮೂರನೇ ಒಂದು ಭಾಗಕ್ಕಿಂತ ಹೆಚ್ಚು ತುಂಬಿಸಬೇಡಿ. ಹುರಿದ ಬೇಳೆ ಮತ್ತು ಅಕ್ಕಿಯನ್ನು 3 ಕಪ್ ನೀರಿನೊಂದಿಗೆ 4–5 ಸೀಟಿ ಬರುವವರೆಗೆ ಬೇಯಿಸಿ, ಒಲೆ ಆರಿಸಿ, ಒತ್ತಡ ತಾನಾಗಿ ಇಳಿಯಲು ಬಿಡಿ, ನಂತರ ಕರಗಿಸಿದ ಬೆಲ್ಲ ಹಾಕಿ ತೆರೆದ ಕುಕ್ಕರ್‌ನಲ್ಲೇ ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಕುದಿಸಿ.",
+   "back": "You can, but because foam comes in moong dal, make it only in a cooker of 4 litres or bigger than that; never fill the cooker more than one third. Cook the roasted dal and rice with 3 cups of water until 4–5 whistles come, put off the stove, let the pressure go down by itself, then add the melted jaggery and boil on a low flame in the open cooker itself."
   },
   "seg.cd439685b7b5": {
    "src": "Why did my pongali turn hard after cooling?",
@@ -6846,10 +6846,10 @@
    "t": "ತೊಗರಿಬೇಳೆಯನ್ನು 2–3 ಸಲ ನೀರು ಬದಲಿಸಿ ತೊಳೆದು ನೀರು ಬಸಿಯಿರಿ.",
    "back": "Wash the toor dal changing the water 2–3 times and drain."
   },
-  "seg.3f536116a096": {
-   "src": "Put the dal in a pressure cooker with the tomatoes, green chillies, onion and 2½ cups of water.",
-   "t": "ಬೇಳೆಯನ್ನು ಟೊಮೆಟೊ, ಹಸಿರು ಮೆಣಸಿನಕಾಯಿ, ಈರುಳ್ಳಿ ಮತ್ತು 2½ ಕಪ್ ನೀರಿನೊಂದಿಗೆ ಕುಕ್ಕರ್‌ಗೆ ಹಾಕಿ.",
-   "back": "Put the dal in the cooker with tomatoes, green chillies, onion and 2½ cups water."
+  "seg.f3c3771a97a2": {
+   "src": "Put the dal in a pressure cooker with the tomatoes, green chillies, onion and 2½ cups of water. Use a cooker of 4 litres or more: toor dal froths, so dal, tomatoes and water together must fill no more than one-third of it. For a 3-litre cooker, halve everything, water included. Stir in the turmeric powder, check that the steam vent is not blocked, then close the lid.",
+   "t": "ಬೇಳೆಯನ್ನು ಟೊಮೆಟೊ, ಹಸಿರು ಮೆಣಸಿನಕಾಯಿ, ಈರುಳ್ಳಿ ಮತ್ತು 2½ ಕಪ್ ನೀರಿನೊಂದಿಗೆ ಕುಕ್ಕರ್‌ಗೆ ಹಾಕಿ. 4 ಲೀಟರ್ ಅಥವಾ ಅದಕ್ಕಿಂತ ದೊಡ್ಡ ಕುಕ್ಕರ್ ಬಳಸಿ: ತೊಗರಿಬೇಳೆಯಲ್ಲಿ ನೊರೆ ಬರುತ್ತದೆ, ಆದ್ದರಿಂದ ಬೇಳೆ, ಟೊಮೆಟೊ ಮತ್ತು ನೀರು ಎಲ್ಲವೂ ಸೇರಿ ಕುಕ್ಕರ್‌ನ ಮೂರನೇ ಒಂದು ಭಾಗಕ್ಕಿಂತ ಹೆಚ್ಚು ತುಂಬಬಾರದು. 3 ಲೀಟರ್ ಕುಕ್ಕರ್ ಆದರೆ, ನೀರು ಸೇರಿದಂತೆ ಎಲ್ಲ ಪದಾರ್ಥಗಳನ್ನೂ ಅರ್ಧದಷ್ಟೇ ತೆಗೆದುಕೊಳ್ಳಿ. ಅರಿಶಿನ ಪುಡಿ ಹಾಕಿ ಕಲಕಿ, ಹಬೆ ಹೋಗುವ ರಂಧ್ರ ಕಟ್ಟಿಕೊಂಡಿಲ್ಲ ಎಂದು ನೋಡಿಕೊಂಡು, ನಂತರ ಮುಚ್ಚಳ ಹಾಕಿ.",
+   "back": "Put the dal into the cooker with tomato, green chilli, onion and 2½ cups of water. Use a cooker of 4 litres or bigger than that: foam comes in toor dal, so the dal, tomato and water all together must not fill more than one third of the cooker. If it is a 3 litre cooker, take only half of all the ingredients, including the water. Add turmeric powder and stir, see that the hole through which steam goes out is not blocked, then put the lid on."
   },
   "seg.da76f4c700ad": {
    "src": "Mash well; add the chilli powder and salt. Use a wooden masher (pappu gutti) or the back of a ladle and mash while the dal is still hot, until the tomatoes and dal turn into one smooth mix.",
@@ -6896,10 +6896,10 @@
    "t": "ಹಣ್ಣಾದ, ಹುಳಿಯಾದ ನಾಟಿ ಟೊಮೆಟೊ (ನಾಟು ಟೊಮೆಟೊ) ಅತ್ಯುತ್ತಮ ರುಚಿ ಕೊಡುತ್ತದೆ; ಕಡಿಮೆ ಹುಳಿಯ ಹೈಬ್ರಿಡ್ ಟೊಮೆಟೊ ಆದರೆ ಹುಣಸೆ ನೀರು ಸೇರಿಸಿ.",
    "back": "Ripe, sour country tomatoes (natu tomato) give the best taste; if they are less sour hybrid tomatoes, add tamarind water."
   },
-  "seg.37f3ad1bf7b9": {
-   "src": "Let the garlic turn golden in the tempering before the curry leaves go in; pale garlic tastes raw.",
-   "t": "ಕರಿಬೇವು ಹಾಕುವ ಮೊದಲು ಒಗ್ಗರಣೆಯಲ್ಲಿ ಬೆಳ್ಳುಳ್ಳಿ ಹೊಂಬಣ್ಣಕ್ಕೆ ಬರಲಿ; ಬಿಳಿಚಿಕೊಂಡ ಬೆಳ್ಳುಳ್ಳಿ ಹಸಿ ರುಚಿ ಕೊಡುತ್ತದೆ.",
-   "back": "Let the garlic turn golden in the tempering before adding curry leaves; pale garlic gives a raw taste."
+  "seg.b3f2790f88b4": {
+   "src": "Let the garlic turn golden, never brown, before the curry leaves go in; brown garlic tastes bitter.",
+   "t": "ಕರಿಬೇವು ಹಾಕುವ ಮೊದಲು ಬೆಳ್ಳುಳ್ಳಿ ಹೊಂಬಣ್ಣಕ್ಕೆ ಬರಲಿ, ಆದರೆ ಎಂದಿಗೂ ಕಂದು ಬಣ್ಣಕ್ಕೆ ತಿರುಗಬಾರದು; ಕಂದು ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿದ ಬೆಳ್ಳುಳ್ಳಿ ಕಹಿ ರುಚಿ ಕೊಡುತ್ತದೆ.",
+   "back": "Before adding the curry leaves, let the garlic come to a golden colour, but it must never turn brown; garlic that has turned brown gives a bitter taste."
   },
   "seg.dfd3706fe457": {
    "src": "Teja chilli powder: for a hotter pappu, use ½ tsp Teja chilli powder in place of the Sannam. Teja is very hot, so do not go over 1 tsp.",
@@ -6911,10 +6911,10 @@
    "t": "ಪಾಲಕೂರ ಟೊಮೆಟೊ ಪಪ್ಪು: ಮಸೆದ ಮೇಲೆ ತೊವ್ವೆಗೆ 2 ಕಪ್ ಹೆಚ್ಚಿದ ಪಾಲಕ್ ಸೊಪ್ಪು ಹಾಕಿ 5 ನಿಮಿಷ ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಕುದಿಸಿ.",
    "back": "Palakura tomato pappu: after mashing add 2 cups chopped spinach to the tovve and simmer on low flame 5 minutes."
   },
-  "seg.8d7a932afdbe": {
-   "src": "Pesarapappu: make it with yellow moong dal and cook for 2 whistles only.",
-   "t": "ಪೆಸರಪಪ್ಪು: ಹಳದಿ ಹೆಸರುಬೇಳೆಯಿಂದ ಮಾಡಿ, 2 ಸೀಟಿ ಮಾತ್ರ ಬೇಯಿಸಿ.",
-   "back": "Pesarapappu: make with yellow moong dal, and cook only 2 whistles."
+  "seg.e7394996ab59": {
+   "src": "Pesarapappu: make it with yellow moong dal and cook for 2 whistles only. Moong dal froths more than toor dal, so use a cooker of 5 litres or more.",
+   "t": "ಪೆಸರಪಪ್ಪು: ಹಳದಿ ಹೆಸರುಬೇಳೆಯಿಂದ ಮಾಡಿ, 2 ಸೀಟಿ ಮಾತ್ರ ಬೇಯಿಸಿ. ಹೆಸರುಬೇಳೆಯಲ್ಲಿ ತೊಗರಿಬೇಳೆಗಿಂತ ಹೆಚ್ಚು ನೊರೆ ಬರುತ್ತದೆ, ಆದ್ದರಿಂದ 5 ಲೀಟರ್ ಅಥವಾ ಅದಕ್ಕಿಂತ ದೊಡ್ಡ ಕುಕ್ಕರ್ ಬಳಸಿ.",
+   "back": "Pesarapappu: make it with yellow moong dal and cook for 2 whistles only. Moong dal gives more foam than toor dal, so use a cooker of 5 litres or bigger than that."
   },
   "seg.94f44314ecbb": {
    "src": "Serve hot with steamed rice, a spoon of ghee and an appadam or avakaya on the side. It also goes well with chapati.",
@@ -11661,10 +11661,10 @@
    "t": "6–8 ಗೋಡಂಬಿ, ಬೇಕಿದ್ದರೆ ⟦1⟧ಸಣ್ಣ ತುಂಡುಗಳಾಗಿ ಮುರಿದು, ತುಪ್ಪದಲ್ಲಿ ಚಿನ್ನದ ಬಣ್ಣಕ್ಕೆ ಹುರಿದದ್ದು; 5 ವರ್ಷದೊಳಗಿನ ಮಕ್ಕಳಿಗಾದರೆ, ನುಣ್ಣಗೆ ಪುಡಿ ಮಾಡಿ ಹಾಕಿ, ಅಥವಾ ಹಾಕಲೇಬೇಡಿ⟦/1⟧",
    "back": "6–8 cashews, if you want ⟦1⟧broken into small pieces and fried in ghee to a golden colour; for children under 5 years, powder them finely and add, or do not add them at all⟦/1⟧"
   },
-  "seg.88f47609379d": {
-   "src": "Add the 3 cups water. Pressure cook for 4–5 whistles on medium heat and let the pressure drop on its own before you open it. Without a pressure cooker, simmer covered in a pot for 25–30 minutes, adding a splash of hot water if it dries out.",
-   "t": "3 ಕಪ್ ನೀರು ಹಾಕಿ. ಮಧ್ಯಮ ಉರಿಯಲ್ಲಿ 4–5 ಸೀಟಿ ಬರುವವರೆಗೆ ಕುಕ್ಕರ್‌ನಲ್ಲಿ ಬೇಯಿಸಿ, ಒತ್ತಡ ತಾನಾಗಿ ಪೂರ್ತಿ ಇಳಿದ ಮೇಲೆಯೇ ಮುಚ್ಚಳ ತೆಗೆಯಿರಿ. ಕುಕ್ಕರ್ ಇಲ್ಲದಿದ್ದರೆ, ಪಾತ್ರೆಯಲ್ಲಿ ಮುಚ್ಚಿ 25–30 ನಿಮಿಷ ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಬೇಯಿಸಿ; ಒಣಗಿದರೆ ಸ್ವಲ್ಪ ಬಿಸಿ ನೀರು ಸೇರಿಸಿ.",
-   "back": "Add 3 cups of water. Cook in the cooker on a medium flame until 4–5 whistles come, and take off the lid only after the pressure has come down completely by itself. If there is no cooker, cook covered in a pot for 25–30 minutes on a low flame; if it dries, add a little hot water."
+  "seg.5520b4200b3b": {
+   "src": "Add the 3 cups water. Use a cooker of 4 litres or more: moong dal froths, so rice, dal and water together must fill no more than one-third of it. Check that the steam vent is not blocked, then close the lid. Pressure cook for 4–5 whistles on medium heat, switch off the heat and let the pressure drop on its own before you open it. Without a pressure cooker, or with one smaller than 4 litres, simmer covered in a pot for 25–30 minutes, adding a splash of hot water if it dries out.",
+   "t": "3 ಕಪ್ ನೀರು ಹಾಕಿ. 4 ಲೀಟರ್ ಅಥವಾ ಅದಕ್ಕಿಂತ ದೊಡ್ಡ ಕುಕ್ಕರ್ ಬಳಸಿ: ಹೆಸರುಬೇಳೆಯಲ್ಲಿ ನೊರೆ ಬರುತ್ತದೆ, ಆದ್ದರಿಂದ ಅಕ್ಕಿ, ಬೇಳೆ ಮತ್ತು ನೀರು ಎಲ್ಲವೂ ಸೇರಿ ಕುಕ್ಕರ್‌ನ ಮೂರನೇ ಒಂದು ಭಾಗಕ್ಕಿಂತ ಹೆಚ್ಚು ತುಂಬಬಾರದು. ಹಬೆ ಹೋಗುವ ರಂಧ್ರ ಕಟ್ಟಿಕೊಂಡಿಲ್ಲ ಎಂದು ನೋಡಿಕೊಂಡು, ನಂತರ ಮುಚ್ಚಳ ಹಾಕಿ. ಮಧ್ಯಮ ಉರಿಯಲ್ಲಿ 4–5 ಸೀಟಿ ಬರುವವರೆಗೆ ಕುಕ್ಕರ್‌ನಲ್ಲಿ ಬೇಯಿಸಿ, ಒಲೆ ಆರಿಸಿ, ಒತ್ತಡ ತಾನಾಗಿ ಪೂರ್ತಿ ಇಳಿದ ಮೇಲೆಯೇ ಮುಚ್ಚಳ ತೆಗೆಯಿರಿ. ಕುಕ್ಕರ್ ಇಲ್ಲದಿದ್ದರೆ, ಅಥವಾ ಇರುವ ಕುಕ್ಕರ್ 4 ಲೀಟರ್‌ಗಿಂತ ಚಿಕ್ಕದಾಗಿದ್ದರೆ, ಪಾತ್ರೆಯಲ್ಲಿ ಮುಚ್ಚಿ 25–30 ನಿಮಿಷ ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಬೇಯಿಸಿ; ಒಣಗಿದರೆ ಸ್ವಲ್ಪ ಬಿಸಿ ನೀರು ಸೇರಿಸಿ.",
+   "back": "Add 3 cups of water. Use a cooker of 4 litres or bigger than that: foam comes in moong dal, so the rice, dal and water all together must not fill more than one third of the cooker. See that the hole through which steam goes out is not blocked, then put the lid on. Cook in the cooker on a medium flame until 4–5 whistles come, put off the stove, and take off the lid only after the pressure has gone down fully by itself. If there is no cooker, or if the cooker you have is smaller than 4 litres, cook covered in a pot for 25–30 minutes on a low flame; if it dries out, add a little hot water."
   },
   "seg.f2050af661ff": {
    "src": "Pour the cashews, raisins and ghee over the pongali, sprinkle in the cardamom powder and the edible camphor, if using, and stir well.",
@@ -12146,10 +12146,10 @@
    "t": "ಈ ಒಗ್ಗರಣೆಯನ್ನು ಪಚ್ಚಡಿಯ ಮೇಲೆ ಸುರಿಯಿರಿ. ಬಡಿಸುವ ಸ್ವಲ್ಪ ಮೊದಲು ಬೆರೆಸಿ.",
    "back": "Pour this tempering over the pachadi. Mix it in shortly before serving."
   },
-  "seg.8a930f1e7dce": {
-   "src": "Pressure-cook the dal with the tomatoes, green chillies and turmeric powder for 4 whistles; let the pressure drop on its own. Stir the turmeric powder into the water before closing the lid, then cook on medium heat.",
-   "t": "ಬೇಳೆಯನ್ನು ಟೊಮೆಟೊ, ಹಸಿರು ಮೆಣಸಿನಕಾಯಿ ಮತ್ತು ಅರಿಶಿನ ಪುಡಿಯೊಂದಿಗೆ 4 ಸೀಟಿ ಬರುವವರೆಗೆ ಕುಕ್ಕರ್‌ನಲ್ಲಿ ಬೇಯಿಸಿ; ಒತ್ತಡ ತಾನಾಗಿ ಇಳಿಯಲು ಬಿಡಿ. ಮುಚ್ಚಳ ಹಾಕುವ ಮೊದಲು ಅರಿಶಿನ ಪುಡಿಯನ್ನು ನೀರಿನಲ್ಲಿ ಕಲಕಿ, ನಂತರ ಮಧ್ಯಮ ಉರಿಯಲ್ಲಿ ಬೇಯಿಸಿ.",
-   "back": "Cook the dal in the cooker with the tomatoes, green chillies and turmeric powder until 4 whistles come; let the pressure come down by itself. Before putting on the lid stir the turmeric powder into the water, then cook on a medium flame."
+  "seg.5ffad059283f": {
+   "src": "Set the heat to medium. Pressure-cook the dal with the tomatoes, green chillies and turmeric powder for 4 whistles; let the pressure drop on its own after you switch off the heat.",
+   "t": "ಬೇಳೆಯನ್ನು ಟೊಮೆಟೊ, ಹಸಿರು ಮೆಣಸಿನಕಾಯಿ ಮತ್ತು ಅರಿಶಿನ ಪುಡಿಯೊಂದಿಗೆ ಮಧ್ಯಮ ಉರಿಯಲ್ಲಿ 4 ಸೀಟಿ ಬರುವವರೆಗೆ ಕುಕ್ಕರ್‌ನಲ್ಲಿ ಬೇಯಿಸಿ. ನಾಲ್ಕನೇ ಸೀಟಿ ಬಂದ ಮೇಲೆ ಒಲೆ ಆರಿಸಿ, ಒತ್ತಡ ತಾನಾಗಿ ಇಳಿಯಲು ಬಿಡಿ.",
+   "back": "Cook the dal in the cooker with tomato, green chilli and turmeric powder on a medium flame until 4 whistles come. After the fourth whistle has come, put out the stove and let the pressure go down by itself."
   },
   "seg.2ed07be45daf": {
    "src": "If you use a stone mortar in place of the mixer, pound the seeds first, then the garlic with the salt, and work in the chilli powder last.",
@@ -13461,10 +13461,10 @@
    "t": "ಕಡಲೆಬೇಳೆಯನ್ನು 3 ಸೀಟಿ ಬರುವವರೆಗೆ ಬೇಯಿಸಿ; ಅದು ಮೆತ್ತಗಾಗಿರಬೇಕು, ಆದರೆ ಕಾಳು ಒಡೆಯದೆ ಇಡಿಯಾಗಿರಬೇಕು. ನಂತರ ನೀರನ್ನೆಲ್ಲಾ ಬಸಿಯಿರಿ.",
    "back": "Cook the chana dal until 3 whistles come; it should have become soft, but the grains should be whole without breaking. Then drain off all the water."
   },
-  "seg.063febbd737d": {
-   "src": "First drain the soaked chana dal and throw the soaking water away. Put the dal in the pressure cooker with 1½ cups of clean water and set the cooker on a medium flame.",
-   "t": "ಮೊದಲು ಕಡಲೆಬೇಳೆ ನೆನೆಸಿದ ನೀರನ್ನು ಬಸಿದು ಚೆಲ್ಲಿ. ಬೇಳೆಯನ್ನು ಕುಕ್ಕರ್‌ಗೆ ಹಾಕಿ, 1½ ಕಪ್ ಸ್ವಚ್ಛ ನೀರು ಹಾಕಿ, ಕುಕ್ಕರ್ ಅನ್ನು ಮಧ್ಯಮ ಉರಿಯಲ್ಲಿ ಇಡಿ.",
-   "back": "First drain off and throw away the water in which the chana dal was soaked. Put the dal in the cooker, pour in 1½ cups clean water, and put the cooker on a medium flame."
+  "seg.a29641e31bc3": {
+   "src": "First drain the soaked chana dal and throw the soaking water away. Put the dal in a pressure cooker with 1½ cups of clean water. Use a cooker of 3 litres or more: dal and water must fill no more than one-third of it. Check that the steam vent is not blocked, close the lid and set the cooker on a medium flame.",
+   "t": "ಮೊದಲು ಕಡಲೆಬೇಳೆ ನೆನೆಸಿದ ನೀರನ್ನು ಬಸಿದು ಚೆಲ್ಲಿ. ಬೇಳೆಯನ್ನು ಕುಕ್ಕರ್‌ಗೆ ಹಾಕಿ, 1½ ಕಪ್ ಸ್ವಚ್ಛ ನೀರು ಹಾಕಿ. 3 ಲೀಟರ್ ಅಥವಾ ಅದಕ್ಕಿಂತ ದೊಡ್ಡ ಕುಕ್ಕರ್ ಬಳಸಿ: ಬೇಳೆ ಮತ್ತು ನೀರು ಸೇರಿ ಕುಕ್ಕರ್‌ನ ಮೂರನೇ ಒಂದು ಭಾಗಕ್ಕಿಂತ ಹೆಚ್ಚು ತುಂಬಬಾರದು. ಹಬೆ ಹೋಗುವ ರಂಧ್ರ ಕಟ್ಟಿಕೊಂಡಿಲ್ಲ ಎಂದು ನೋಡಿಕೊಂಡು, ಮುಚ್ಚಳ ಹಾಕಿ, ಕುಕ್ಕರ್ ಅನ್ನು ಮಧ್ಯಮ ಉರಿಯಲ್ಲಿ ಇಡಿ.",
+   "back": "First drain off the water in which the chana dal was soaked and throw it away. Put the dal into the cooker and add 1½ cups of clean water. Use a cooker of 3 litres or bigger than that: the dal and water together must not fill more than one third of the cooker. See that the hole where the steam goes out is not blocked, put the lid on, and place the cooker on a medium flame."
   },
   "seg.832a189eac55": {
    "src": "Turn the flame off after the third whistle and let the pressure drop on its own, about 10 minutes; open the lid only then.",
@@ -13781,10 +13781,10 @@
    "t": "ಅಕ್ಕಿ ಮತ್ತು ಉದ್ದಿನಬೇಳೆಯನ್ನು ಒಂದು ಬಟ್ಟಲಿನಲ್ಲಿ 4 ಗಂಟೆ, ಕಡಲೆಬೇಳೆಯನ್ನು ಇನ್ನೊಂದು ಬಟ್ಟಲಿನಲ್ಲಿ 1 ಗಂಟೆ ನೆನೆಸಿ. ಮೊದಲು ಅವುಗಳನ್ನು ತೊಳೆಯಿರಿ. ಅಕ್ಕಿ ಮತ್ತು ಉದ್ದಿನಬೇಳೆಯನ್ನು ಒಟ್ಟಿಗೆ ಒಂದು ಬಟ್ಟಲಿಗೆ, ಕಡಲೆಬೇಳೆಯನ್ನು ಇನ್ನೊಂದಕ್ಕೆ ಹಾಕಿ, ಎರಡಕ್ಕೂ ಧಾರಾಳವಾಗಿ ನೀರು ಹಾಕಿ. ಅಕ್ಕಿ ನೆನೆಸಿದ 3 ಗಂಟೆಯ ನಂತರ ಕಡಲೆಬೇಳೆಯನ್ನು ನೀರಿಗೆ ಹಾಕಿ; ಆಗ ಎರಡೂ ಒಟ್ಟಿಗೆ ಸಿದ್ಧವಾಗುತ್ತವೆ. ಸುಮಾರು ಒಂದು ಗಂಟೆ ಉಳಿಸಬೇಕಿದ್ದರೆ, ಕಡಲೆಬೇಳೆಯನ್ನು ಇನ್ನೂ ಮೊದಲೇ ನೀರಿಗೆ ಹಾಕಿ: ಕೊನೆಯ ಸಲಹೆ ನೋಡಿ. ಕಬ್ಬಿನ ಬೆಲ್ಲವನ್ನು ಜಜ್ಜಿ ಅಥವಾ ತುರಿಯಿರಿ; ಯಾವ ತುಂಡೂ ಕಾಳುಮೆಣಸಿಗಿಂತ ದೊಡ್ಡದಾಗಿರಬಾರದು.",
    "back": "Soak the rice and urad dal in one bowl for 4 hours, and the chana dal in another bowl for 1 hour. First wash them. Put the rice and urad dal together into one bowl and the chana dal into the other, and pour plenty of water in both. Put the chana dal in water 3 hours after the rice was put to soak; then both will be ready together. If you want to save about one hour, put the chana dal in water even earlier: see the last tip. Crush or grate the cane jaggery; no piece should be bigger than a peppercorn."
   },
-  "seg.55cdc2a57735": {
-   "src": "Cook the chana dal for 3 whistles, until it is soft but still whole, then drain off all the water. First drain the soaked chana dal and throw the soaking water away. Put the dal in the pressure cooker with 1½ cups of clean water and set the cooker on a medium flame. Turn the flame off after the third whistle and let the pressure drop on its own, about 10 minutes; open the lid only then.",
-   "t": "ಕಡಲೆಬೇಳೆಯನ್ನು 3 ಸೀಟಿ ಬರುವವರೆಗೆ ಬೇಯಿಸಿ; ಅದು ಮೆತ್ತಗಾಗಿರಬೇಕು, ಆದರೆ ಕಾಳು ಒಡೆಯದೆ ಇಡಿಯಾಗಿರಬೇಕು. ನಂತರ ನೀರನ್ನೆಲ್ಲಾ ಬಸಿಯಿರಿ. ಮೊದಲು ಕಡಲೆಬೇಳೆ ನೆನೆಸಿದ ನೀರನ್ನು ಬಸಿದು ಚೆಲ್ಲಿ. ಬೇಳೆಯನ್ನು ಕುಕ್ಕರ್‌ಗೆ ಹಾಕಿ, 1½ ಕಪ್ ಸ್ವಚ್ಛ ನೀರು ಹಾಕಿ, ಕುಕ್ಕರ್ ಅನ್ನು ಮಧ್ಯಮ ಉರಿಯಲ್ಲಿ ಇಡಿ. ಮೂರನೇ ಸೀಟಿ ಬಂದ ಮೇಲೆ ಒಲೆ ಆರಿಸಿ, ಒತ್ತಡ ತಾನಾಗಿ ಇಳಿಯಲು ಬಿಡಿ, ಸುಮಾರು 10 ನಿಮಿಷ; ಪೂರ್ತಿ ಇಳಿದ ಮೇಲೆಯೇ ಮುಚ್ಚಳ ತೆಗೆಯಿರಿ.",
-   "back": "Cook the chana dal until 3 whistles come; it should have become soft, but the grains should be whole without breaking. Then drain off all the water. First drain off and throw away the water in which the chana dal was soaked. Put the dal in the cooker, pour in 1½ cups clean water, and put the cooker on a medium flame. After the third whistle comes, turn off the stove and let the pressure go down by itself, about 10 minutes; take off the lid only after it has gone down completely."
+  "seg.93bdde3ad1e6": {
+   "src": "Cook the chana dal for 3 whistles, until it is soft but still whole, then drain off all the water. First drain the soaked chana dal and throw the soaking water away. Put the dal in a pressure cooker with 1½ cups of clean water. Use a cooker of 3 litres or more: dal and water must fill no more than one-third of it. Check that the steam vent is not blocked, close the lid and set the cooker on a medium flame. Turn the flame off after the third whistle and let the pressure drop on its own, about 10 minutes; open the lid only then.",
+   "t": "ಕಡಲೆಬೇಳೆಯನ್ನು 3 ಸೀಟಿ ಬರುವವರೆಗೆ ಬೇಯಿಸಿ; ಅದು ಮೆತ್ತಗಾಗಿರಬೇಕು, ಆದರೆ ಕಾಳು ಒಡೆಯದೆ ಇಡಿಯಾಗಿರಬೇಕು. ನಂತರ ನೀರನ್ನೆಲ್ಲಾ ಬಸಿಯಿರಿ. ಮೊದಲು ಕಡಲೆಬೇಳೆ ನೆನೆಸಿದ ನೀರನ್ನು ಬಸಿದು ಚೆಲ್ಲಿ. ಬೇಳೆಯನ್ನು ಕುಕ್ಕರ್‌ಗೆ ಹಾಕಿ, 1½ ಕಪ್ ಸ್ವಚ್ಛ ನೀರು ಹಾಕಿ. 3 ಲೀಟರ್ ಅಥವಾ ಅದಕ್ಕಿಂತ ದೊಡ್ಡ ಕುಕ್ಕರ್ ಬಳಸಿ: ಬೇಳೆ ಮತ್ತು ನೀರು ಸೇರಿ ಕುಕ್ಕರ್‌ನ ಮೂರನೇ ಒಂದು ಭಾಗಕ್ಕಿಂತ ಹೆಚ್ಚು ತುಂಬಬಾರದು. ಹಬೆ ಹೋಗುವ ರಂಧ್ರ ಕಟ್ಟಿಕೊಂಡಿಲ್ಲ ಎಂದು ನೋಡಿಕೊಂಡು, ಮುಚ್ಚಳ ಹಾಕಿ, ಕುಕ್ಕರ್ ಅನ್ನು ಮಧ್ಯಮ ಉರಿಯಲ್ಲಿ ಇಡಿ. ಮೂರನೇ ಸೀಟಿ ಬಂದ ಮೇಲೆ ಒಲೆ ಆರಿಸಿ, ಒತ್ತಡ ತಾನಾಗಿ ಇಳಿಯಲು ಬಿಡಿ, ಸುಮಾರು 10 ನಿಮಿಷ; ಪೂರ್ತಿ ಇಳಿದ ಮೇಲೆಯೇ ಮುಚ್ಚಳ ತೆಗೆಯಿರಿ.",
+   "back": "Cook the chana dal until 3 whistles come; it should have become soft, but the grains should be whole without breaking. Then drain off all the water. First drain off the water in which the chana dal was soaked and throw it away. Put the dal into the cooker and add 1½ cups of clean water. Use a cooker of 3 litres or bigger than that: the dal and water together must not fill more than one third of the cooker. See that the hole where the steam goes out is not blocked, put the lid on, and place the cooker on a medium flame. After the third whistle comes, turn off the stove and let the pressure go down by itself, about 10 minutes; take off the lid only after it has gone down completely."
   },
   "seg.c5cda139d4ba": {
    "src": "Take out a few grains with a spoon and let them cool for a moment: a grain should keep its shape and mash completely between two fingers. If it is still hard, close the lid, cook for 1 more whistle, turn the flame off and let the pressure drop on its own again before you open it. Tip the dal into a colander over the sink, away from you, and leave it for 5 minutes, until no more water drips.",

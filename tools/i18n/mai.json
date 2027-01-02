@@ -3156,10 +3156,10 @@
    "t": "की बेल्लम पोंगली प्रेशर कुकरमे बना सकैत छी?",
    "back": "Can I make bellam pongali in a pressure cooker?"
   },
-  "seg.269aace6e2a8": {
-   "src": "Yes. Cook the roasted dal and rice with 3 cups water for 4–5 whistles, let the pressure drop on its own, then add the melted jaggery and simmer in the open cooker.",
-   "t": "हँ। भूजल दालि आ चाउरकेँ 3 कप पानिक संग 4–5 सीटी धरि पकाउ, प्रेशर अपने उतरय दिअ, फेर गलाओल गुड़ डालि कऽ खुजल कुकरमे धीमा आँच पर पकाउ।",
-   "back": "Yes. Cook the roasted dal and rice with 3 cups water for 4–5 whistles, let the pressure release by itself, then add melted jaggery and cook on low heat in the open cooker."
+  "seg.170c9ba0cee0": {
+   "src": "Yes, in a cooker of 4 litres or more, because moong dal froths; never fill it more than one-third. Cook the roasted dal and rice with 3 cups water for 4–5 whistles, switch off the heat, let the pressure drop on its own, then add the melted jaggery and simmer in the open cooker.",
+   "t": "हँ, 4 लीटर वा ओहि सँ पैघ कुकरमे, कारण मूँग दालिमे फेन उठैत अछि; कुकरकेँ कखनो एक-तिहाइ सँ बेसी नहि भरू। भूजल दालि आ चाउरकेँ 3 कप पानिक संग 4–5 सीटी धरि पकाउ, आँच बन्द करू, प्रेशर अपने आप उतरय दिअ, फेर गलाओल गुड़ डालि कऽ खुजल कुकरमे धीमा आँच पर पकाउ।",
+   "back": "Yes, in a cooker of 4 litres or bigger than that, because foam rises in moong dal; never fill the cooker more than one-third. Cook the roasted dal and the rice with 3 cups of water up to 4–5 whistles, turn off the flame, let the pressure come down by itself, then add the melted jaggery and cook in the open cooker on a low flame."
   },
   "seg.cd439685b7b5": {
    "src": "Why did my pongali turn hard after cooling?",
@@ -6846,10 +6846,10 @@
    "t": "अरहरिक दालि 2–3 बेर पानि बदलि कऽ धोउ आ पानि निथारि लिअ।",
    "back": "Wash the toor dal changing the water 2–3 times and drain the water."
   },
-  "seg.3f536116a096": {
-   "src": "Put the dal in a pressure cooker with the tomatoes, green chillies, onion and 2½ cups of water.",
-   "t": "दालिकेँ टमाटर, हरियर मरचाइ, पियाउज आ 2½ कप पानिक संग प्रेशर कुकरमे राखू।",
-   "back": "Put the dal in a pressure cooker with tomato, green chilli, onion and 2½ cups water."
+  "seg.f3c3771a97a2": {
+   "src": "Put the dal in a pressure cooker with the tomatoes, green chillies, onion and 2½ cups of water. Use a cooker of 4 litres or more: toor dal froths, so dal, tomatoes and water together must fill no more than one-third of it. For a 3-litre cooker, halve everything, water included. Stir in the turmeric powder, check that the steam vent is not blocked, then close the lid.",
+   "t": "दालिकेँ टमाटर, हरियर मरचाइ, पियाउज आ 2½ कप पानिक संग प्रेशर कुकरमे राखू। 4 लीटर वा ओहि सँ पैघ कुकर लिअ: अरहरिक दालिमे फेन उठैत अछि, तेँ दालि, टमाटर आ पानि सभ मिला कऽ कुकर एक-तिहाइ सँ बेसी नहि भरबाक चाही। 3 लीटरक कुकर हो, तँ पानि सहित सभ सामग्री आधा कऽ लिअ। हरदि बुकनी मिला दिअ, देखि लिअ जे भाप निकलबाक छेद बन्द नहि हो, फेर ढक्कन लगाउ।",
+   "back": "Put the dal in the pressure cooker with tomato, green chilli, onion and 2½ cups of water. Take a cooker of 4 litres or bigger than that: foam rises in arhar dal, so with dal, tomato and water all put together the cooker should not be filled more than one-third. If the cooker is a 3 litre one, halve all the ingredients, water included. Mix in the turmeric powder, see that the hole for the steam to come out is not blocked, then put on the lid."
   },
   "seg.da76f4c700ad": {
    "src": "Mash well; add the chilli powder and salt. Use a wooden masher (pappu gutti) or the back of a ladle and mash while the dal is still hot, until the tomatoes and dal turn into one smooth mix.",
@@ -6896,10 +6896,10 @@
    "t": "पाकल, खट्टा देसी टमाटर (नाटु टमाटर) सँ सभ सँ नीक स्वाद अबैत अछि; कम खट्टा हाइब्रिड टमाटरक संग इमलीक पानि डालू।",
    "back": "Ripe, sour country tomatoes (natu tomatoes) give the best flavour; with less sour hybrid tomatoes add tamarind water."
   },
-  "seg.37f3ad1bf7b9": {
-   "src": "Let the garlic turn golden in the tempering before the curry leaves go in; pale garlic tastes raw.",
-   "t": "करी पात डालबा सँ पहिने छौंकमे लहसुनकेँ सोनहुला होमय दिअ; हल्लुक रंगक लहसुन काँच लगैत अछि।",
-   "back": "Let the garlic turn golden in the tempering before adding curry leaves; light-coloured garlic tastes raw."
+  "seg.b3f2790f88b4": {
+   "src": "Let the garlic turn golden, never brown, before the curry leaves go in; brown garlic tastes bitter.",
+   "t": "करी पात डालबा सँ पहिने लहसुनकेँ सोनहुला होमय दिअ, भूरा कखनो नहि होमय दिअ; भूरा लहसुन तीत लगैत अछि।",
+   "back": "Before putting in the curry leaves let the garlic turn golden, never let it turn brown; brown garlic tastes bitter."
   },
   "seg.dfd3706fe457": {
    "src": "Teja chilli powder: for a hotter pappu, use ½ tsp Teja chilli powder in place of the Sannam. Teja is very hot, so do not go over 1 tsp.",
@@ -6911,10 +6911,10 @@
    "t": "पालकूरा टोमाटो पप्पु: मसललाक बाद दालिमे 2 कप काटल पालक डालू आ 5 मिनट धीमा आँच पर पकाउ।",
    "back": "Palakura tomato pappu: after mashing add 2 cups chopped spinach to the dal and cook 5 minutes on low heat."
   },
-  "seg.8d7a932afdbe": {
-   "src": "Pesarapappu: make it with yellow moong dal and cook for 2 whistles only.",
-   "t": "पेसरपप्पु: पीयर मूँग दालि सँ बनाउ आ मात्र 2 सीटी धरि पकाउ।",
-   "back": "Pesarapappu: make it with yellow moong dal and cook only up to 2 whistles."
+  "seg.e7394996ab59": {
+   "src": "Pesarapappu: make it with yellow moong dal and cook for 2 whistles only. Moong dal froths more than toor dal, so use a cooker of 5 litres or more.",
+   "t": "पेसरपप्पु: पीयर मूँग दालि सँ बनाउ आ मात्र 2 सीटी धरि पकाउ। मूँग दालिमे अरहरिक दालि सँ बेसी फेन उठैत अछि, तेँ 5 लीटर वा ओहि सँ पैघ कुकर लिअ।",
+   "back": "Pesarapappu: make it from yellow moong dal and cook it only up to 2 whistles. More froth rises in moong dal than in toor dal, so take a cooker of 5 litres or bigger than that."
   },
   "seg.94f44314ecbb": {
    "src": "Serve hot with steamed rice, a spoon of ghee and an appadam or avakaya on the side. It also goes well with chapati.",
@@ -11661,10 +11661,10 @@
    "t": "6–8 टा काजू, ऐच्छिक ⟦1⟧छोट-छोट टुकड़ामे तोड़ि कऽ घीमे सोनहुला भूजल; 5 बरख सँ कम उमेरक धिया-पुता लेल महीन कूटि लिअ वा एकदम नहि डालू⟦/1⟧",
    "back": "6–8 cashews, optional ⟦1⟧broken into small pieces and fried golden in ghee; for children under 5 years of age, crush them finely or do not add them at all⟦/1⟧"
   },
-  "seg.88f47609379d": {
-   "src": "Add the 3 cups water. Pressure cook for 4–5 whistles on medium heat and let the pressure drop on its own before you open it. Without a pressure cooker, simmer covered in a pot for 25–30 minutes, adding a splash of hot water if it dries out.",
-   "t": "3 कप पानि डालू। मध्यम आँच पर 4–5 सीटी धरि प्रेशर कुकरमे पकाउ, प्रेशर अपने पूरा उतरि जाय दिअ आ तकर बादे कुकर खोलू। प्रेशर कुकर नहि हो, तँ पतीलमे झाँपि कऽ 25–30 मिनट धीमा आँच पर पकाउ; सुखय लागय तँ कनेक गरम पानि डालि दिअ।",
-   "back": "Add 3 cups of water. Cook in the pressure cooker on a medium flame up to 4–5 whistles, let the pressure come down completely by itself and open the cooker only after that. If there is no pressure cooker, cook covered in a pot for 25–30 minutes on a low flame; if it starts to dry, add a little hot water."
+  "seg.5520b4200b3b": {
+   "src": "Add the 3 cups water. Use a cooker of 4 litres or more: moong dal froths, so rice, dal and water together must fill no more than one-third of it. Check that the steam vent is not blocked, then close the lid. Pressure cook for 4–5 whistles on medium heat, switch off the heat and let the pressure drop on its own before you open it. Without a pressure cooker, or with one smaller than 4 litres, simmer covered in a pot for 25–30 minutes, adding a splash of hot water if it dries out.",
+   "t": "3 कप पानि डालू। 4 लीटर वा ओहि सँ पैघ कुकर लिअ: मूँग दालिमे फेन उठैत अछि, तेँ चाउर, दालि आ पानि सभ मिला कऽ कुकर एक-तिहाइ सँ बेसी नहि भरबाक चाही। देखि लिअ जे भाप निकलबाक छेद बन्द नहि हो, फेर ढक्कन लगाउ। मध्यम आँच पर 4–5 सीटी धरि प्रेशर कुकरमे पकाउ, फेर आँच बन्द करू, प्रेशर अपने आप पूरा उतरि जाय दिअ आ तकर बादे कुकर खोलू। प्रेशर कुकर नहि हो, वा 4 लीटर सँ छोट हो, तँ पतीलमे झाँपि कऽ 25–30 मिनट धीमा आँच पर पकाउ; सुखय लागय तँ कनेक गरम पानि डालि दिअ।",
+   "back": "Pour in 3 cups of water. Take a cooker of 4 litres or bigger than that: foam rises in moong dal, so with rice, dal and water all put together the cooker should not be filled more than one-third. See that the hole for the steam to come out is not blocked, then put on the lid. Cook in the pressure cooker on medium flame up to 4–5 whistles, then turn off the flame, let the pressure come down fully by itself and only after that open the cooker. If there is no pressure cooker, or it is smaller than 4 litres, cook covered in a pot for 25–30 minutes on a low flame; if it starts to dry, add a little hot water."
   },
   "seg.f2050af661ff": {
    "src": "Pour the cashews, raisins and ghee over the pongali, sprinkle in the cardamom powder and the edible camphor, if using, and stir well.",
@@ -12146,10 +12146,10 @@
    "t": "ई छौंक पच्चडीक ऊपर ढारि दिअ। परसबा सँ ठीक पहिने मिलाउ।",
    "back": "Pour this tempering over the pachadi. Mix just before serving."
   },
-  "seg.8a930f1e7dce": {
-   "src": "Pressure-cook the dal with the tomatoes, green chillies and turmeric powder for 4 whistles; let the pressure drop on its own. Stir the turmeric powder into the water before closing the lid, then cook on medium heat.",
-   "t": "दालिकेँ टमाटर, हरियर मरचाइ आ हरदि बुकनीक संग प्रेशर कुकरमे 4 सीटी धरि पकाउ; प्रेशर अपने उतरय दिअ। झाँपन लगेबा सँ पहिने पानिमे हरदि बुकनी मिला दिअ, फेर मध्यम आँच पर पकाउ।",
-   "back": "Cook the dal with tomato, green chilli and turmeric powder in the pressure cooker up to 4 whistles; let the pressure come down by itself. Before putting on the lid, mix the turmeric powder into the water, then cook on medium heat."
+  "seg.5ffad059283f": {
+   "src": "Set the heat to medium. Pressure-cook the dal with the tomatoes, green chillies and turmeric powder for 4 whistles; let the pressure drop on its own after you switch off the heat.",
+   "t": "दालिकेँ टमाटर, हरियर मरचाइ आ हरदि बुकनीक संग मध्यम आँच पर प्रेशर कुकरमे 4 सीटी धरि पकाउ। चारिम सीटीक बाद आँच बन्द कऽ दिअ आ प्रेशर अपने आप उतरय दिअ।",
+   "back": "Cook the dal along with tomato, green chilli and turmeric powder on medium flame in the pressure cooker up to 4 whistles. After the fourth whistle turn off the flame and let the pressure come down on its own."
   },
   "seg.2ed07be45daf": {
    "src": "If you use a stone mortar in place of the mixer, pound the seeds first, then the garlic with the salt, and work in the chilli powder last.",
@@ -13461,10 +13461,10 @@
    "t": "चनाक दालिकेँ 3 सीटी धरि पकाउ, जा धरि ओ नरम भऽ जाय मुदा दाना समूचा रहय, फेर सभटा पानि निथारि दिअ।",
    "back": "Cook the chana dal up to 3 whistles, until it becomes soft but the grains stay whole, then drain off all the water."
   },
-  "seg.063febbd737d": {
-   "src": "First drain the soaked chana dal and throw the soaking water away. Put the dal in the pressure cooker with 1½ cups of clean water and set the cooker on a medium flame.",
-   "t": "पहिने भीजल चनाक दालिकेँ छानि लिअ आ भिजेबाक पानि फेकि दिअ। दालिकेँ 1½ कप साफ पानिक संग प्रेशर कुकरमे राखू आ कुकरकेँ मध्यम आँच पर चढ़ाउ।",
-   "back": "First strain the soaked chana dal and throw away the soaking water. Put the dal in the pressure cooker with 1½ cups clean water and set the cooker on medium heat."
+  "seg.a29641e31bc3": {
+   "src": "First drain the soaked chana dal and throw the soaking water away. Put the dal in a pressure cooker with 1½ cups of clean water. Use a cooker of 3 litres or more: dal and water must fill no more than one-third of it. Check that the steam vent is not blocked, close the lid and set the cooker on a medium flame.",
+   "t": "पहिने भीजल चनाक दालिकेँ छानि लिअ आ भिजेबाक पानि फेकि दिअ। दालिकेँ 1½ कप साफ पानिक संग प्रेशर कुकरमे राखू। 3 लीटर वा ओहि सँ पैघ कुकर लिअ: दालि आ पानि सँ कुकर एक-तिहाइ सँ बेसी नहि भरबाक चाही। देखि लिअ जे भाप निकलबाक छेद बन्द नहि हो, ढक्कन लगाउ आ कुकरकेँ मध्यम आँच पर चढ़ाउ।",
+   "back": "First strain the soaked chana dal and throw away the soaking water. Put the dal in the pressure cooker with 1½ cups of clean water. Take a cooker of 3 litres or larger than that: the cooker should not be filled more than one-third with dal and water. Check that the hole where the steam comes out is not blocked, put the lid on and set the cooker on a medium flame."
   },
   "seg.832a189eac55": {
    "src": "Turn the flame off after the third whistle and let the pressure drop on its own, about 10 minutes; open the lid only then.",
@@ -13781,10 +13781,10 @@
    "t": "दू टा कटोरामे, चाउर आ उड़िदक दालिकेँ 4 घंटा आ चनाक दालिकेँ 1 घंटा भिजाउ। पहिने एकरा सभकेँ धो लिअ। चाउर आ उड़िदक दालि एक संग एकटा कटोरामे राखू आ चनाक दालि दोसरमे, आ दुनूमे भरपूर पानि दिअ। चनाक दालिकेँ चाउरक 3 घंटा बाद पानिमे डालू, जाहि सँ दुनू एकहि समय पर तैयार होअय। करीब एक घंटा बचेबाक हो, तँ चनाक दालिकेँ एहि सँ पहिनहि पानिमे डालि दिअ: अन्तिम सुझाव देखू। कुसियारक गुड़केँ एतेक कूटू वा कद्दूकस करू जे कोनो ढेला मरीचक दाना सँ पैघ नहि रहय।",
    "back": "In two bowls, soak the rice and urad dal for 4 hours and the chana dal for 1 hour. First wash them. Keep the rice and urad dal together in one bowl and the chana dal in the other, and pour plenty of water in both. Put the chana dal in water 3 hours after the rice, so that both are ready at the same time. If you want to save about one hour, put the chana dal in water earlier than this: see the last tip. Pound or grate the cane jaggery so much that no lump stays bigger than a peppercorn."
   },
-  "seg.55cdc2a57735": {
-   "src": "Cook the chana dal for 3 whistles, until it is soft but still whole, then drain off all the water. First drain the soaked chana dal and throw the soaking water away. Put the dal in the pressure cooker with 1½ cups of clean water and set the cooker on a medium flame. Turn the flame off after the third whistle and let the pressure drop on its own, about 10 minutes; open the lid only then.",
-   "t": "चनाक दालिकेँ 3 सीटी धरि पकाउ, जा धरि ओ नरम भऽ जाय मुदा दाना समूचा रहय, फेर सभटा पानि निथारि दिअ। पहिने भीजल चनाक दालिकेँ छानि लिअ आ भिजेबाक पानि फेकि दिअ। दालिकेँ 1½ कप साफ पानिक संग प्रेशर कुकरमे राखू आ कुकरकेँ मध्यम आँच पर चढ़ाउ। तेसर सीटीक बाद आँच बन्द करू आ प्रेशर अपने पूरा उतरि जाय दिअ, करीब 10 मिनट; तकर बादे ढक्कन खोलू।",
-   "back": "Cook the chana dal up to 3 whistles, until it becomes soft but the grains stay whole, then drain off all the water. First strain the soaked chana dal and throw away the soaking water. Put the dal in the pressure cooker with 1½ cups clean water and set the cooker on medium heat. After the third whistle turn off the heat and let the pressure go down fully on its own, about 10 minutes; open the lid only after that."
+  "seg.93bdde3ad1e6": {
+   "src": "Cook the chana dal for 3 whistles, until it is soft but still whole, then drain off all the water. First drain the soaked chana dal and throw the soaking water away. Put the dal in a pressure cooker with 1½ cups of clean water. Use a cooker of 3 litres or more: dal and water must fill no more than one-third of it. Check that the steam vent is not blocked, close the lid and set the cooker on a medium flame. Turn the flame off after the third whistle and let the pressure drop on its own, about 10 minutes; open the lid only then.",
+   "t": "चनाक दालिकेँ 3 सीटी धरि पकाउ, जा धरि ओ नरम भऽ जाय मुदा दाना समूचा रहय, फेर सभटा पानि निथारि दिअ। पहिने भीजल चनाक दालिकेँ छानि लिअ आ भिजेबाक पानि फेकि दिअ। दालिकेँ 1½ कप साफ पानिक संग प्रेशर कुकरमे राखू। 3 लीटर वा ओहि सँ पैघ कुकर लिअ: दालि आ पानि सँ कुकर एक-तिहाइ सँ बेसी नहि भरबाक चाही। देखि लिअ जे भाप निकलबाक छेद बन्द नहि हो, ढक्कन लगाउ आ कुकरकेँ मध्यम आँच पर चढ़ाउ। तेसर सीटीक बाद आँच बन्द करू आ प्रेशर अपने पूरा उतरि जाय दिअ, करीब 10 मिनट; तकर बादे ढक्कन खोलू।",
+   "back": "Cook the chana dal up to 3 whistles, until it becomes soft but the grains stay whole, then drain off all the water. First strain the soaked chana dal and throw away the soaking water. Put the dal in the pressure cooker with 1½ cups of clean water. Take a cooker of 3 litres or larger than that: the cooker should not be filled more than one-third with dal and water. Check that the hole where the steam comes out is not blocked, put the lid on and set the cooker on a medium flame. After the third whistle turn off the heat and let the pressure go down fully on its own, about 10 minutes; open the lid only after that."
   },
   "seg.c5cda139d4ba": {
    "src": "Take out a few grains with a spoon and let them cool for a moment: a grain should keep its shape and mash completely between two fingers. If it is still hard, close the lid, cook for 1 more whistle, turn the flame off and let the pressure drop on its own again before you open it. Tip the dal into a colander over the sink, away from you, and leave it for 5 minutes, until no more water drips.",
