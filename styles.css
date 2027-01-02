@@ -1093,6 +1093,36 @@ html[lang="ur"] .rcp-hero h1, html[lang="ks"] .rcp-hero h1 { line-height: 1.8; }
 }
 @media print { .pdp-bar { display: none; } }
 
+/* /videos/ (02-01-2027): the video is the page. On a phone the title, the player and the order button fit the first screen. */
+.vw h1 { font-size: clamp(1.35rem, 3.2vw, 2.1rem); line-height: 1.2; margin: 6px 0 12px; }
+.vw h1 [lang="te"] { display: block; margin-top: 2px; font-size: .72em; font-weight: 600; color: #85591b; }
+.vw-player { position: relative; width: min(100%, 360px); width: min(100%, 360px, max(210px, calc((100svh - 300px) * .5625))); aspect-ratio: 9 / 16; margin: 0 auto; border-radius: 14px; overflow: hidden; background: #14180f; }
+.vw-player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.vw-go { margin: 14px 0 0; text-align: center; }
+.vw-go .btn { width: min(100%, 360px); min-height: 52px; display: inline-flex; align-items: center; justify-content: center; gap: .4em; }
+.vw-go .s-price b { color: inherit; }
+.vw-free { margin: 8px 0 0; text-align: center; font-size: .9375rem; color: var(--ink-soft); }
+.vw-packs { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 16px 0 0; }
+.vw-packs a { display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 8px 14px 8px 10px; border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--surface); }
+.vw-packs img { width: 40px; height: auto; border-radius: 3px; }
+.vw-packs b { display: block; line-height: 1.3; } .vw-packs small { font-size: .875rem; color: var(--ink-soft); }
+.vw-text { max-width: 36em; margin: 24px auto 0; }
+.vw-text p { font-size: 1.0625rem; line-height: 1.65; margin-bottom: 10px; }
+.vw-text p.eyebrow { font-size: .875rem; } .vw-text p.vw-small { font-size: .875rem; color: var(--ink-soft); }
+.vw-small a, .reel-t a { text-decoration: underline; text-underline-offset: 3px; }
+.vw-next { max-width: 36em; margin: 22px auto; }
+.vw-side > p:last-child { text-align: center; margin-bottom: 30px; }
+.vw-grid { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 22px 14px; margin: 12px 0 34px; }
+.vw-grid img { display: block; width: 100%; height: auto; border-radius: 12px; background: #14180f; }
+.vw-grid b { display: block; margin-top: 8px; line-height: 1.3; font-size: 1rem; } .vw-grid small { color: #85591b; font-size: .875rem; font-weight: 600; }
+.vw-grid a:hover b { color: var(--green); }
+@media (min-width: 861px) {
+  .vw { display: grid; grid-template-columns: minmax(300px, 400px) minmax(0, 1fr); gap: 0 48px; align-items: start; }
+  .vw h1 { grid-column: 2; margin-top: 18px; }
+  .vw-player { grid-column: 1; grid-row: 1 / span 2; width: 100%; margin: 12px 0 40px; }
+  .vw-side { grid-column: 2; } .vw-go, .vw-free, .vw-side > p:last-child { text-align: left; } .vw-packs { justify-content: flex-start; } .vw-text, .vw-next { margin-left: 0; }
+}
+
 /* CHECKOUT:START written by tools/build_pages.py while CHECKOUT_LIVE = True (removed when False): direct orders */
 .nav-cart { text-decoration: none; font-size: 0.82rem; font-weight: 500; flex: none; }
 .cart-count[hidden] { display: none; }

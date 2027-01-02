@@ -1478,6 +1478,8 @@ def also_on(p, label=None):
 
 YT_JSON = ROOT / "tools" / "youtube.json"
 YT = json.loads(YT_JSON.read_text(encoding="utf-8")).get("videos", {}) if YT_JSON.exists() else {}
+VIDEO_PAGES = json.loads((ROOT / "tools" / "videos.json").read_text(encoding="utf-8"))  # our own page per reel: tools/build_videos.py
+VIDEO_PAGE = {v["yt"]: f"/videos/{v['slug']}/" for s in VIDEO_PAGES["shelves"] for v in s["videos"]}  # {YouTube id: its page}
 
 
 def youtube_link(name):
@@ -1542,6 +1544,11 @@ PAGE_SHORTS = {
 YT_MORE = re.compile(r'\n<div class="yt-more" translate="no">.*?</div>', re.S)  # exactly what more_shorts_html() writes
 
 
+def video_title(vid, words):
+    """The reel's title, linked to its own page under /videos/ when it has one (English pages only)."""
+    return f'<a href="{VIDEO_PAGE[vid]}">{words}</a>' if vid in VIDEO_PAGE else words
+
+
 def more_shorts_html(path):
     """The "More on YouTube" thumbnail row for the English page at path ('/turmeric-powder/'), or ''."""
     items = []
@@ -1549,12 +1556,13 @@ def more_shorts_html(path):
         m = re.search(r"/shorts/([A-Za-z0-9_-]{11})$", YT.get(name, {}).get("short") or "")
         if m:
             vid = m.group(1)
-            items.append(f'<a href="https://youtube.com/shorts/{vid}" target="_blank" rel="noopener">'
+            to = f'href="{VIDEO_PAGE[vid]}"' if vid in VIDEO_PAGE else f'href="https://youtube.com/shorts/{vid}" target="_blank" rel="noopener"'
+            items.append(f'<a {to}>'
                          f'<img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt="{html.escape(title, quote=True)}" '
                          f'width="480" height="360" loading="lazy" /></a>')
     if not items:
         return ""
-    return '\n<div class="yt-more" translate="no"><p class="yt-more-h">More on YouTube</p>\n' + "\n".join(items) + "\n</div>"
+    return '\n<div class="yt-more" translate="no"><p class="yt-more-h">More videos</p>\n' + "\n".join(items) + "\n</div>"
 
 
 def footer(live):
@@ -2144,6 +2152,7 @@ def main():
     import build_checkout
     import build_home
     import build_history
+    import build_videos
     import build_sankranti
     import build_soon
     facts = pack_facts()
@@ -2200,6 +2209,7 @@ def main():
     build_recipes.build(live)
     build_guides.build(live)
     build_history.build(live)  # /history/ and its stories, English only (24-12-2026)
+    build_videos.build(live)  # /videos/: one page per reel, so Google can index the video, English only (02-01-2027)
     build_i18n.build(live)  # adds the language menu + hreflang to every page above
     build_sankranti.build(live)  # /sankranti/ and /sankranti/te/, from the finished recipe lists (02-01-2027)
     build_soon.build(live)  # the seven 270 g packs "coming soon": their pages, and the WhatsApp sentence on the language homes (02-01-2027)
@@ -2208,7 +2218,7 @@ def main():
     merchant_feed(live)  # /merchant-feed.xml for Google Merchant Center (free listings)
     llms_txt(live)  # /llms.txt: the plain-fact site map for AI assistants (same data, same claim filters)
     # sitemap last: each URL's lastmod comes from its finished page (see lastmod())
-    extra = build_recipes.sitemap_rows() + build_sankranti.sitemap_rows() + build_soon.sitemap_rows() + build_guides.sitemap_rows() + build_i18n.sitemap_rows(live)
+    extra = build_recipes.sitemap_rows() + build_sankranti.sitemap_rows() + build_soon.sitemap_rows() + build_guides.sitemap_rows() + build_videos.sitemap_rows() + build_i18n.sitemap_rows(live)
     (ROOT / "sitemap.xml").write_text(sitemap(live, extra), encoding="utf-8")
     save_lastmod()
     print("wrote sitemap.xml with", len(live) + 2 + len(extra), "urls")

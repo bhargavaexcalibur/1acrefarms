@@ -1162,7 +1162,7 @@ def reel_block(r):
     return f"""
 <div class="yt-more" translate="no"><h2 class="yt-more-h">Watch the reel</h2>
 {reel_link(r, x)}
-<p class="reel-t"><span class="reel-n">{int(x['secs'])} seconds</span>{e(x['title'])}</p>
+<p class="reel-t"><span class="reel-n">{int(x['secs'])} seconds</span>{bp.video_title(x['id'], e(x['title']))}</p>
 <script type="application/ld+json">{ld}</script>
 <script src="/reels.js" defer></script>
 </div>
@@ -1179,6 +1179,7 @@ def reel_row():
 <ul class="reels">
 {items}
 </ul>
+<p><a class="hs-see" href="/videos/">All our videos</a></p>
 <script src="/reels.js" defer></script>
 </div>
 """ if items else ""

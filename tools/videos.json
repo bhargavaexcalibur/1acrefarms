@@ -1,0 +1,618 @@
+{
+ "about": "Our public reels that are not on a history page: one page each at /videos/<slug>/ (tools/build_videos.py, 02-01-2027). Only videos Bhargava approved and that are public on YouTube. cover = assets/videos/<slug>.webp (540x960). more = the page with the full recipe or the pack.",
+ "shelves": [
+  {
+   "id": "cook",
+   "name": "Cook along",
+   "videos": [
+    {
+     "slug": "chepala-pulusu",
+     "yt": "z3cjHT3AYhY",
+     "title": "Chepala Pulusu Video: Andhra Fish Curry",
+     "te": "చేపల పులుసు",
+     "desc": "Andhra fish curry with tamarind, Sannam chilli powder and turmeric, in 26 seconds. Once the fish is in, swirl the pan.",
+     "text": [
+      "Stir it, and the fish breaks. Once the fish is in, let the spoon rest and swirl the pan."
+     ],
+     "packs": [
+      "SANN",
+      "TURM"
+     ],
+     "recipe": "chepala-pulusu",
+     "secs": 26,
+     "date": "2026-12-24T06:38:03-08:00"
+    },
+    {
+     "slug": "andhra-kodi-kura",
+     "yt": "gduqjbsSpGA",
+     "title": "Andhra Chicken Curry Video: Kodi Kura",
+     "te": "ఆంధ్రా కోడి కూర",
+     "desc": "Andhra chicken curry with Teja chilli powder and turmeric, in 27 seconds. Curd first, then a slow simmer.",
+     "text": [
+      "Who told everyone it’s chicken? The smell did: first the neighbour, then the cousins, then the whole street."
+     ],
+     "packs": [
+      "TEJA",
+      "TURM"
+     ],
+     "recipe": "andhra-kodi-kura",
+     "secs": 27,
+     "date": "2026-12-25T04:59:42-08:00"
+    },
+    {
+     "slug": "royyala-iguru",
+     "yt": "ARfmjNSjxRQ",
+     "title": "Royyala Iguru Video: Andhra Prawn Roast",
+     "te": "రొయ్యల ఇగురు",
+     "desc": "Andhra prawn roast with Teja chilli powder and hill turmeric, in 27 seconds. How to see when a prawn is done.",
+     "text": [
+      "“Done yet?” “Ask the prawn.” Grey means wait. No grey inside and a loose C means flame off."
+     ],
+     "packs": [
+      "TEJA",
+      "KPAS"
+     ],
+     "recipe": "royyala-iguru",
+     "secs": 27,
+     "date": "2026-12-24T19:09:59-08:00"
+    },
+    {
+     "slug": "gutti-vankaya-kura",
+     "yt": "4JUJHMJPH9E",
+     "title": "Gutti Vankaya Video: Stuffed Brinjal Curry",
+     "te": "గుత్తి వంకాయ కూర",
+     "desc": "Andhra stuffed brinjal curry with peanut, sesame, coconut and Sannam chilli powder, in 27 seconds.",
+     "text": [
+      "Amma packs a brinjal like she packs your bag. Only a little something, she says. Then it is full, and there is still room."
+     ],
+     "packs": [
+      "SANN",
+      "TURM"
+     ],
+     "recipe": "gutti-vankaya-kura",
+     "secs": 27,
+     "date": "2026-12-25T18:45:29-08:00"
+    },
+    {
+     "slug": "bellam-paramannam",
+     "yt": "uCum96F9otc",
+     "title": "Bellam Paramannam Video: Jaggery Kheer",
+     "te": "బెల్లం పరమాన్నం",
+     "desc": "Rice cooked in milk, cane jaggery stirred in off the heat, then ghee-fried cashews. Bellam paramannam in 18 seconds.",
+     "text": [
+      "Cook the rice in milk till creamy and rest it 5 minutes. Then stir in grated cane jaggery, and finish with ghee-fried cashews and cardamom."
+     ],
+     "packs": [
+      "CBEL",
+      "CASH"
+     ],
+     "recipe": "paramannam",
+     "secs": 18,
+     "date": "2026-12-08T19:50:04-08:00"
+    },
+    {
+     "slug": "nimmakaya-pulihora",
+     "yt": "IMIYzV4ZC3c",
+     "title": "Lemon Rice Video: Nimmakaya Pulihora",
+     "te": "నిమ్మకాయ పులిహోర",
+     "desc": "Peanuts, dals, curry leaves and turmeric in hot oil, then cooled rice and lemon. Andhra lemon rice in 19 seconds.",
+     "text": [
+      "Fry the peanuts, dals, mustard seeds, chillies and curry leaves, add turmeric and hing, then toss with cooled rice, salt and lemon juice."
+     ],
+     "packs": [
+      "TURM"
+     ],
+     "recipe": "nimmakaya-pulihora",
+     "secs": 19,
+     "date": "2026-12-08T19:51:06-08:00"
+    },
+    {
+     "slug": "pasupu-annam",
+     "yt": "-y2yYDO7E-E",
+     "title": "Turmeric Rice Video: Pasupu Annam",
+     "te": "పసుపు అన్నం",
+     "desc": "Ghee, mustard seeds, curry leaves, a quarter spoon of turmeric and warm rice. Pasupu annam in 17 seconds.",
+     "text": [
+      "Let the mustard seeds crackle in ghee, add curry leaves, then ¼ teaspoon of turmeric. Fold in warm rice and salt till every grain turns golden."
+     ],
+     "packs": [
+      "TURM"
+     ],
+     "recipe": "pasupu-annam",
+     "secs": 17,
+     "date": "2026-12-13T20:01:50-08:00"
+    },
+    {
+     "slug": "teja-tadka",
+     "yt": "cFRIv1oRT6o",
+     "title": "Dal Tadka Video: Popu with Teja Chilli",
+     "te": "తాలింపు",
+     "desc": "Mustard, cumin, curry leaves, then half a spoon of Teja chilli powder, straight over the dal. Popu in 17 seconds.",
+     "text": [
+      "Seeds first, then curry leaves. Switch off, stir in half a spoon of Teja chilli powder, and pour it straight over the dal."
+     ],
+     "packs": [
+      "TEJA"
+     ],
+     "recipe": "tomato-pappu",
+     "secs": 17,
+     "date": "2026-12-13T20:01:15-08:00"
+    },
+    {
+     "slug": "pasupu-paalu",
+     "yt": "Pr_pP1UhAXg",
+     "title": "Turmeric Milk Video: Pasupu Paalu",
+     "te": "పసుపు పాలు",
+     "desc": "Milk simmered with turmeric and a pinch of pepper, jaggery stirred in off the heat. Pasupu paalu in 16 seconds.",
+     "text": [
+      "Simmer milk with turmeric and a pinch of black pepper. Switch off, then stir in a spoon of jaggery."
+     ],
+     "packs": [
+      "TURM",
+      "TBEL"
+     ],
+     "recipe": "pasupu-paalu",
+     "secs": 16,
+     "date": "2026-12-08T19:48:50-08:00"
+    },
+    {
+     "slug": "bellam-tea",
+     "yt": "Vq96YBK2aEY",
+     "title": "Gud Wali Chai Video: Bellam Tea",
+     "te": "బెల్లం టీ",
+     "desc": "Tea simmered with ginger and cardamom, then cane jaggery stirred in off the heat. Gud wali chai in 17 seconds.",
+     "text": [
+      "Simmer the tea with ginger and cardamom and switch off. Let it cool for a minute, then stir in cane jaggery: adding it off the heat helps keep the milk from splitting."
+     ],
+     "packs": [
+      "CBEL"
+     ],
+     "secs": 17,
+     "date": "2026-12-13T20:02:28-08:00"
+    }
+   ]
+  },
+  {
+   "id": "stories",
+   "name": "Ammamma’s stories",
+   "videos": [
+    {
+     "slug": "bhogi-to-kanuma",
+     "yt": "RVRq2oF4a4M",
+     "title": "Bhogi to Kanuma at Ammamma’s House",
+     "te": "భోగి నుంచి కనుమ వరకు",
+     "desc": "A Sankranti story in 28 seconds: every morning a child wakes earlier, and Ammamma’s stove is already lit.",
+     "text": [
+      "Bhogi: I woke at four, and the stove was already lit. Next day I tried three, and the sweets were already made. Kanuma: I tried two, and lunch was already cooking."
+     ],
+     "packs": [
+      "CBEL",
+      "TEJA",
+      "TURM"
+     ],
+     "secs": 28,
+     "date": "2026-12-25T18:40:42-08:00"
+    },
+    {
+     "slug": "ammas-small-dabba",
+     "yt": "RxofbJRouww",
+     "title": "Amma’s Small Dabba and My Maths Book",
+     "te": "నా లెక్కల పుస్తకం",
+     "desc": "A lunch-box memory in 20 seconds: one small dabba of kaaram, always filled too full, and a maths book that smelled of it.",
+     "text": [
+      "Before school, Amma packed lunch and put one small dabba of kaaram next to it. She always filled that one too full. My maths book smelled of kaaram, and so did her hands."
+     ],
+     "packs": [
+      "TEJA"
+     ],
+     "secs": 20,
+     "date": "2026-12-26T04:30:20-08:00"
+    },
+    {
+     "slug": "dhanurmasam-mornings",
+     "yt": "PSURHko8s8Y",
+     "title": "Dhanurmasam Mornings: Pongali on the Fire",
+     "te": "ధనుర్మాసపు ఉదయాలు",
+     "desc": "Muggu at the door, a deepam before sunrise and bellam pongali on the fire. A Telugu food memory in 19 seconds.",
+     "text": [
+      "Muggu at the door, a deepam lit before sunrise, and bellam pongali on the fire. Some smells stay with you."
+     ],
+     "packs": [
+      "CBEL"
+     ],
+     "recipe": "bellam-pongali",
+     "secs": 19,
+     "date": "2026-12-13T19:56:28-08:00"
+    },
+    {
+     "slug": "payasam-sundays",
+     "yt": "YubEHgraud0",
+     "title": "Payasam Sundays at Ammamma’s",
+     "te": "ఆదివారాలు అమ్మమ్మ ఇంట్లో",
+     "desc": "Payasam on the wood fire, the smell of ghee, and who got to the cashews first. A Telugu food memory in 19 seconds.",
+     "text": [
+      "All of us found a reason to stand near the kitchen. The payasam was for everyone. The cashews went to whoever got there first."
+     ],
+     "packs": [
+      "CASH"
+     ],
+     "recipe": "paramannam",
+     "secs": 19,
+     "date": "2026-12-13T19:56:26-08:00"
+    },
+    {
+     "slug": "santha-day",
+     "yt": "uqQKuXgSdqY",
+     "title": "Santha Day in the Hills: Konda Pasupu",
+     "te": "కొండల్లో సంత రోజు",
+     "desc": "Ammamma’s cloth bag of konda pasupu from the hill market, drying on the terrace. A food memory in 16 seconds.",
+     "text": [
+      "Once a week ammamma went to the santha in the hills and came home with a cloth bag of konda pasupu. It dried on the terrace for days, and her fingers stayed yellow all week."
+     ],
+     "packs": [
+      "KPAS"
+     ],
+     "secs": 16,
+     "date": "2026-12-13T19:56:26-08:00"
+    },
+    {
+     "slug": "december-nights",
+     "yt": "_R8iVtO9k4Q",
+     "title": "December Nights and Pasupu Paalu",
+     "te": "డిసెంబర్ చలి రాత్రులు",
+     "desc": "Blankets out, the lamp still burning, and amma’s steel tumbler of turmeric milk. A food memory in 17 seconds.",
+     "text": [
+      "Amma at the stove with a pot of milk and a pinch of pasupu. Then a warm steel tumbler, held in both hands till it was cool enough to sip."
+     ],
+     "packs": [
+      "TURM"
+     ],
+     "recipe": "pasupu-paalu",
+     "secs": 17,
+     "date": "2026-12-13T19:56:26-08:00"
+    },
+    {
+     "slug": "evenings-at-thathas",
+     "yt": "XstG2k1iTXs",
+     "title": "Evenings at Thatha’s: Palm Jaggery Coffee",
+     "te": "తాతయ్య ఇంట్లో సాయంత్రాలు",
+     "desc": "The radio at five, and thati bellam stirred slowly into his coffee. A Telugu food memory in 16 seconds.",
+     "text": [
+      "Every evening at five, thatha turned the radio on and waited for his coffee. In went a little thati bellam, and nobody touched that cup but him."
+     ],
+     "packs": [
+      "TBEL"
+     ],
+     "recipe": "palm-jaggery-coffee",
+     "secs": 16,
+     "date": "2026-12-13T19:56:26-08:00"
+    },
+    {
+     "slug": "first-muddha",
+     "yt": "qPgeY7hX0iw",
+     "title": "Karam Annam: The First Muddha",
+     "te": "మొదటి ముద్ద",
+     "desc": "Hot rice, a spoon of karam and a little ghee, mixed by amma’s hand. A Telugu food memory in 19 seconds.",
+     "text": [
+      "Chillies drying in the sun all summer. Then a plate of hot rice, a spoon of karam and a little ghee, and the first muddha was always yours."
+     ],
+     "packs": [
+      "SANN"
+     ],
+     "secs": 19,
+     "date": "2026-12-13T19:56:26-08:00"
+    },
+    {
+     "slug": "sunday-idli-mornings",
+     "yt": "8dKBt_gXwmo",
+     "title": "Sunday Idli Mornings and Karam Podi",
+     "te": "ఆదివారం ఇడ్లీ ఉదయాలు",
+     "desc": "Idli steam, the thud of the rolu, and ammamma’s karam podi jar full again. A food memory in 17 seconds.",
+     "text": [
+      "On grinding day the rolu thudded away in the backyard and the whole house sneezed. By evening ammamma’s karam podi jar was full again."
+     ],
+     "packs": [
+      "SANN"
+     ],
+     "secs": 17,
+     "date": "2026-12-13T19:56:27-08:00"
+    },
+    {
+     "slug": "one-piece-of-thati-bellam",
+     "yt": "XYCGWjZNaXY",
+     "title": "One Piece of Thati Bellam After Lunch",
+     "te": "ఒక్క తాటి బెల్లం ముక్క",
+     "desc": "Ammamma’s tin after lunch, and one piece of palm jaggery each, never two. A food memory in 17 seconds.",
+     "text": [
+      "Lunch done, hands washed, and ammamma would open her tin. One piece of thati bellam each, never two, and we made it last as long as we could."
+     ],
+     "packs": [
+      "TBEL"
+     ],
+     "secs": 17,
+     "date": "2026-12-13T19:58:21-08:00"
+    },
+    {
+     "slug": "rainy-evenings",
+     "yt": "wr-fe23pzrM",
+     "title": "Rainy Evenings at the Corner Bajji Stall",
+     "te": "వర్షం కురిసే సాయంత్రాలు",
+     "desc": "The first rain, a paper plate of hot bajjis, and extra karam. A Telugu street food memory in 16 seconds.",
+     "text": [
+      "We always asked for extra karam, then sat there with watering eyes, still eating."
+     ],
+     "packs": [
+      "TEJA"
+     ],
+     "secs": 16,
+     "date": "2026-12-13T20:00:14-08:00"
+    }
+   ]
+  },
+  {
+   "id": "field",
+   "name": "From field to pack",
+   "videos": [
+    {
+     "slug": "jaggery-making-process",
+     "yt": "51bRBKuzs9k",
+     "title": "Jaggery Making Process: Inside a Cane Unit",
+     "te": "బెల్లం తయారీ విధానం",
+     "desc": "How jaggery is made: cane juice boils in open pans over a fire, is stirred with long ladles and sets in moulds. 30 seconds.",
+     "text": [
+      "Cane juice boils in open pans over a fire, is stirred with long ladles, and the thick jaggery sets in moulds.",
+      "Filmed on 5 October 2026 at the cane jaggery unit we buy from."
+     ],
+     "packs": [
+      "CBEL"
+     ],
+     "real": true,
+     "secs": 30,
+     "date": "2026-11-05T20:25:56-08:00"
+    },
+    {
+     "slug": "chilli-drying-yards",
+     "yt": "wsbfmjpvpCY",
+     "title": "Chilli Drying Yards from the Air",
+     "te": "మిర్చి కల్లాలు",
+     "desc": "In season the chilli yards around Guntur turn red, field after field of chillies drying in the sun. 19 seconds.",
+     "text": [
+      "In season, the chilli yards around Guntur turn red, field after field of chillies laid out to dry in the sun. Our Sannam chilli powder is grown in Palnadu and Guntur."
+     ],
+     "packs": [
+      "SANN"
+     ],
+     "secs": 19,
+     "date": "2026-12-13T20:07:02-08:00"
+    },
+    {
+     "slug": "where-konda-pasupu-grows",
+     "yt": "Gm6Rk2zdDyc",
+     "title": "Where Konda Pasupu Grows: Hill Turmeric",
+     "te": "కొండ పసుపు",
+     "desc": "Misty hills, whole turmeric fingers out of hill soil, then the fine powder we pack. Hill turmeric in 18 seconds.",
+     "text": [
+      "Our hill turmeric comes from the Araku and Maredumilli hills of the Eastern Ghats. The roots come out of hill soil as whole fingers, and we pack them as fine powder."
+     ],
+     "packs": [
+      "KPAS"
+     ],
+     "secs": 18,
+     "date": "2026-12-13T20:03:34-08:00"
+    },
+    {
+     "slug": "palmyra-at-dawn",
+     "yt": "VSF8s-zpIyY",
+     "title": "Palmyra at Dawn: Where Thati Bellam Begins",
+     "te": "తాటి బెల్లం",
+     "desc": "Palm jaggery starts as palmyra sap, gathered at first light, boiled down till dark and set into rounds. 20 seconds.",
+     "text": [
+      "Palm jaggery starts as palmyra sap, gathered early in the morning, boiled down until it turns dark and set into rounds. Ours comes from the palmyra country of the Godavari delta."
+     ],
+     "packs": [
+      "TBEL"
+     ],
+     "secs": 20,
+     "date": "2026-12-13T20:06:28-08:00"
+    },
+    {
+     "slug": "cashews-on-the-festive-table",
+     "yt": "4njOBYtzXOI",
+     "title": "Cashews on the Festive Table",
+     "te": "జీడిపప్పు",
+     "desc": "Into the ghee first, then the laddus, the pulao and the payasam. Jeedipappu on a festive table in 18 seconds.",
+     "text": [
+      "The cashews go into the ghee first, then into the laddus, the pulao and the payasam, and one more bowl waits on the table for whoever walks in."
+     ],
+     "packs": [
+      "CASH"
+     ],
+     "secs": 18,
+     "date": "2026-12-13T20:02:58-08:00"
+    },
+    {
+     "slug": "bhogi-fire",
+     "yt": "Pj7XuG10ENo",
+     "title": "Bhogi Festival: Fire at Dawn, Kites by Noon",
+     "te": "భోగి మంటలు",
+     "desc": "The Bhogi fire at dawn, a new muggu at the door and kites on the terrace. A festival morning in 20 seconds.",
+     "text": [
+      "Ammamma had us up before sunrise for the Bhogi fire. By the time it burned down there was a new muggu at the door with a diya on it, and by noon all of us were on the terrace with our kites."
+     ],
+     "packs": [
+      "CBEL"
+     ],
+     "secs": 20,
+     "date": "2026-12-13T20:07:34-08:00"
+    },
+    {
+     "slug": "sankranti-pongali",
+     "yt": "C7stfkWDvgA",
+     "title": "Sankranti Pongali: Bellam and Ghee Cashews",
+     "te": "సంక్రాంతి పొంగలి",
+     "desc": "The clay pot boils over, then in go the dark bellam and the cashews from the ghee. Sankranti pongali in 17 seconds.",
+     "text": [
+      "Everyone gathered round the clay pot to watch the milk boil over. Then in went the dark bellam and the cashews from the ghee, and it came to us hot, on a banana leaf."
+     ],
+     "packs": [
+      "CBEL",
+      "CASH"
+     ],
+     "recipe": "bellam-pongali",
+     "secs": 17,
+     "date": "2026-12-14T20:22:20-08:00"
+    }
+   ]
+  }
+ ],
+ "history": {
+  "narasaraopet-p1": {
+   "slug": "how-atluru-became-narasaraopet",
+   "title": "Narasaraopet History: How Atluru Became Narasaraopet"
+  },
+  "narasaraopet-p2": {
+   "slug": "kotappakonda-prabhalu",
+   "title": "Kotappakonda Prabhalu: From Bamboo Vows to Towers of Light"
+  },
+  "narasaraopet-p3": {
+   "slug": "shivaratri-1909-the-night-the-hill-rose",
+   "title": "Kotappakonda History: The Night the Hill Rose, 1909"
+  },
+  "narasaraopet-p4": {
+   "slug": "kondaveedu-and-the-town-of-cannons",
+   "title": "Kondaveedu History: Why Is It Called Phirangipuram?"
+  },
+  "nizamabad-p1": {
+   "slug": "why-ammamma-still-says-induru",
+   "title": "Nizamabad History: Why Ammamma Still Says Induru"
+  },
+  "nizamabad-p2": {
+   "slug": "bathukamma-gauramma-and-the-turmeric-town",
+   "title": "Bathukamma Gauramma: Turmeric Town Nizamabad History"
+  },
+  "nizamabad-p3": {
+   "slug": "pasupu-danchadam-and-the-variety-that-leads",
+   "title": "Pasupu Danchadam: Nizamabad Turmeric Variety Story"
+  },
+  "turmeric-p1": {
+   "slug": "turmeric-in-a-harappan-pot",
+   "title": "History of Turmeric: Traces in a 4,500-Year-Old Harappan Pot"
+  },
+  "turmeric-p2": {
+   "slug": "why-pasupu-comes-first",
+   "title": "Why Pasupu Comes First: Pasupu Ganapathi and Nalugu"
+  },
+  "turmeric-p3": {
+   "slug": "pasupu-kumkuma-in-a-court-judgment",
+   "title": "Pasupu Kumkuma: The Gift Andhra’s Courts Know"
+  },
+  "rayalaseema-p1": {
+   "slug": "why-is-it-called-rayalaseema",
+   "title": "Why Is It Called Rayalaseema? Nandyal, 1928"
+  },
+  "rayalaseema-p2": {
+   "slug": "gandikota-the-fort-above-the-gorge",
+   "title": "Gandikota Fort History: The Gorge, Tavernier and a Granary"
+  },
+  "rayalaseema-p3": {
+   "slug": "what-rayalaseema-ate-every-day",
+   "title": "What Rayalaseema Ate Every Day: Jonna Sangati and Chillies"
+  },
+  "atreyapuram-p1": {
+   "slug": "paper-from-fire-by-hand",
+   "title": "Atreyapuram Putharekulu History: Paper from Fire, by Hand"
+  },
+  "atreyapuram-p2": {
+   "slug": "bellam-or-sugar-which-came-first",
+   "title": "Bellam or Sugar, Which Came First?"
+  },
+  "atreyapuram-p3": {
+   "slug": "how-one-villages-sweet-travels",
+   "title": "Atreyapuram Putharekulu: How One Village’s Sweet Travels"
+  },
+  "canejaggery-p1": {
+   "slug": "bellampatnam-the-jaggery-town",
+   "title": "Jaggery History: Bellampatnam, the Jaggery Town"
+  },
+  "canejaggery-p2": {
+   "slug": "why-english-says-jaggery",
+   "title": "Why English Says Jaggery: Bellam and Sugar"
+  },
+  "teja-p1": {
+   "slug": "how-chilli-reached-goa",
+   "title": "History of Chilli in India: How Chilli Reached Goa"
+  },
+  "teja-p2": {
+   "slug": "a-poet-a-river-and-a-1795-map",
+   "title": "History of Chilli in Palnadu: A Poet, a River and a 1795 Map"
+  },
+  "teja-p3": {
+   "slug": "palnadus-red-harvest",
+   "title": "Teja Chilli Harvest: Palnadu’s Red Harvest"
+  },
+  "sannam-p1": {
+   "slug": "why-is-it-called-sannam",
+   "title": "Sannam Chilli History: Why Is It Called Sannam?"
+  },
+  "sannam-p2": {
+   "slug": "why-karempudi-worships-weapons",
+   "title": "Karempudi History: Why It Worships Weapons"
+  },
+  "sannam-p3": {
+   "slug": "who-put-palnadus-war-into-verse",
+   "title": "Palnati Yuddham Story: Who Put Palnadu’s War Into Verse?"
+  },
+  "hillturmeric-p1": {
+   "slug": "1907-the-hills-own-crop",
+   "title": "Konda Pasupu History: 1907, the Hills’ Own Crop"
+  },
+  "hillturmeric-p2": {
+   "slug": "araku-ghat-road-and-58-tunnels",
+   "title": "Araku Ghat Road: 58 Tunnels, the Hills’ Way Out"
+  },
+  "palmjaggery-p1": {
+   "slug": "65-feet-up-a-palmyra-for-munjalu",
+   "title": "Palm Jaggery Making: 65 Feet Up a Palmyra Tree for Munjalu"
+  },
+  "palmjaggery-p2": {
+   "slug": "arthur-cotton-and-the-dowleswaram-anicut",
+   "title": "Sir Arthur Cotton and the Dowleswaram Anicut"
+  },
+  "cashew-p1": {
+   "slug": "how-cashew-sailed-from-brazil",
+   "title": "Cashew Nut History: How Cashew Sailed From Brazil to Andhra"
+  },
+  "cashew-p2": {
+   "slug": "what-does-jeedi-mean",
+   "title": "Jeedipappu Meaning: What Does Jeedi Mean?"
+  },
+  "machilipatnam-p1": {
+   "slug": "what-filled-the-ships-at-bandar",
+   "title": "Machilipatnam Port History: What Filled the Ships at Bandar?"
+  },
+  "machilipatnam-p2": {
+   "slug": "run-from-machilipatnam-until-1904",
+   "title": "Narasaraopet History: Run From Machilipatnam Until 1904"
+  },
+  "nellore-p1": {
+   "slug": "vikrama-simhapuri-where-tikkana-wrote",
+   "title": "Nellore History: Vikrama Simhapuri, Where Tikkana Wrote"
+  },
+  "nellore-p2": {
+   "slug": "nellore-chepala-pulusu",
+   "title": "Nellore Chepala Pulusu History: One River, One Plate"
+  },
+  "uddanam-palasa-p1": {
+   "slug": "uddanam-the-garden-coast",
+   "title": "Cashew Nut History: Uddanam, Andhra’s Garden Coast"
+  },
+  "uddanam-palasa-p2": {
+   "slug": "why-boats-came-to-baruva-in-1882",
+   "title": "Cashew Nut History: Why Boats Came to Baruva in 1882"
+  },
+  "uddanam-palasa-p3": {
+   "slug": "palasa-the-cashew-kernel-town",
+   "title": "Cashew Nut History: Palasa, Andhra’s Cashew Kernel Town"
+  }
+ }
+}

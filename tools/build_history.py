@@ -110,7 +110,7 @@ def reel(part, i, n, first):
             <img src="/assets/history/{name}.webp" alt="{e(ALT.get(name, "Reel: " + title))}" width="540" height="960" {load} decoding="async" />
             <span class="reel-play"{at} aria-hidden="true"></span>
           </a>
-          <p class="reel-t"><span class="reel-n">{label} · {VIDEOS[name]['secs']} seconds</span>{e(title)}</p>
+          <p class="reel-t"><span class="reel-n">{label} · {VIDEOS[name]['secs']} seconds</span><a href="/videos/{bp.VIDEO_PAGES['history'][name]['slug']}/">{e(title)}</a></p>
           <p class="reel-l">{e(line)}</p>
         </li>"""
 
@@ -319,6 +319,7 @@ def hub_page(live):
       <div class="hs-by">
 {rows}
       </div>
+      <p><a class="hs-see" href="/videos/">All our videos</a></p>
 {watch_on("New reels go up on")}
     </section>
   </main>
