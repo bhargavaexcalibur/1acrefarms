@@ -19,12 +19,16 @@ Run from the repo root:
   python3 tools/build_guides.py    # only the guide pages
 """
 import json
+import os
 import re
 import sys
+from pathlib import Path
 
 sys.dont_write_bytecode = True  # no tools/__pycache__ left in the repo
 import build_pages as bp  # noqa: E402
 import build_recipes as br  # noqa: E402
+import claim_allow as ca  # noqa: E402
+from guide_answers import ANSWERS  # noqa: E402
 
 ROOT = bp.ROOT
 SITE = bp.SITE
@@ -32,6 +36,9 @@ e = br.e
 
 RISKY = re.compile(r"\breal\b|\breally\b|genuine|\bfake|\bsafe\b|unsafe|toxic|poison|cancer|\bharm|danger|"
                    r"guarantee|certified|lab[- ]tested", re.I)
+# The answer pages (tools/guide_answers.py) explain words we never use for our own goods. There these words are
+# checked too, and each sentence that needs one stands in the guide's own "allow" list, letter by letter.
+ASKED = re.compile(r"organic|natural|\bpure|\bpurity|original|genuine|authentic", re.I)
 
 WATER_GLASS_SVG = """<svg class="gd-glasses" viewBox="0 0 340 236" role="img" aria-labelledby="gd-glass-title" xmlns="http://www.w3.org/2000/svg">
             <title id="gd-glass-title">Two glasses of water after the turmeric check. Left: pale yellow water with the powder settled at the bottom. Right: strong yellow water with yellow trails running down from the powder.</title>
@@ -1324,6 +1331,19 @@ GUIDES = [
 PACK_BY_SLUG = {p["slug"]: p for p in bp.PACKS}
 
 
+GUIDES += ANSWERS
+# A guide with "draft": True is checked on every build, but never written into learn/: the language builder takes every page
+# it finds there, and a page in the tree is public after a push. To look at drafts: GUIDE_DRAFTS=/some/folder outside the
+# site. They stand in no list, menu or sitemap. Take the flag out after Bhargava's yes.
+LISTED = [g for g in GUIDES if not g.get("draft")]
+
+
+def list_name(g):
+    """The name in lists (hub, home page, llms.txt). These stand next to our packs and prices, so a guide whose heading
+    asks about a word we never use there ("allow") is listed under its short name."""
+    return g["short"] if packs_last(g) else g["name"]
+
+
 def amazon(p):
     """The order link for a pack: its Amazon.in listing while buyable, otherwise our Amazon store (Amazon.in only)."""
     a = bp.amazon_link(p)
@@ -1333,9 +1353,11 @@ def amazon(p):
 
 
 def links_by_pack():
-    """{pack slug: [(url, short name)]} for the pack pages' guide links."""
+    """{pack slug: [(url, short name)]} for the pack pages' guide links. Not the answer pages with packs_last()."""
     out = {}
-    for g in GUIDES:
+    for g in LISTED:
+        if packs_last(g):
+            continue
         for s in g["packs"]:
             out.setdefault(s, []).append((f"/learn/{g['slug']}/", g["short"]))
     return out
@@ -1347,7 +1369,7 @@ def article_ld(g, url):
         "@id": url + "#article",
         "headline": g["name"],
         "description": g["desc"],
-        "image": [f"{SITE}/assets/og-image.jpg"],
+        "image": [SITE + g.get("image", "/assets/og-image.jpg")],
         "inLanguage": "en-IN",
         "datePublished": g["published"],
         "dateModified": g.get("modified", g["published"]),  # set "modified" when the guide's own data changes
@@ -1417,8 +1439,9 @@ def our_packs(g):
             </div>
           </div>""")
     note = f"""\n          <p class="rcp-also">{g['packs_note'].format(wa=wa)}</p>""" if g["packs_note"] else ""
+    first = f"""\n          <p class="gd-first">{e(g['packs_first'])}</p>""" if g.get("packs_first") else ""
     return f"""        <div class="rcp-made">
-          <p class="eyebrow">{e(g['packs_label'])}</p>
+          <p class="eyebrow">{e(g['packs_label'])}</p>{first}
 {chr(10).join(cards)}
 {note}
         </div>"""
@@ -1427,14 +1450,22 @@ def our_packs(g):
 def tile(g):
     return f"""        <a class="gd-tile" href="/learn/{g['slug']}/">
           <span class="eyebrow">{e(g['eyebrow'])}</span>
-          <span class="gd-tile-name">{e(g['name'])}</span>
+          <span class="gd-tile-name">{e(list_name(g))}</span>
           <span class="gd-tile-line">{e(g['tile_line'])}</span>
           <span class="gd-tile-go">Read the guide</span>
         </a>"""
 
 
+def packs_last(g):
+    """An answer page: its heading asks about a word we never put next to a pack, a price or a buy button. So no pack
+    under the heading and none beside the text: the packs come last, in a block of their own."""
+    return "allow" in g
+
+
 def guide_page(g, live):
     url = f"{SITE}/learn/{g['slug']}/"
+    last = packs_last(g)
+    image = f"{SITE}{g['image']}" if g.get("image") else f"{SITE}/assets/og-image.jpg"  # answer pages: a drawing, not our packs
     ld = json.dumps({"@context": "https://schema.org", "@graph": [
         article_ld(g, url),
         br.faq_ld(g, url),
@@ -1452,8 +1483,20 @@ def guide_page(g, live):
     sources = "\n".join(f'              <li><a href="{u}" target="_blank" rel="noopener">{e(label)}</a></li>'
                         for label, u in g["sources"])
     fig = g["figure"]
-    return br.head(g["title"], g["desc"], url, "article", f"{g['name']} · 1acrefarms",
-                   f"{SITE}/assets/og-image.jpg", ld) + f"""
+    near = f"""\n          <p class="gd-near"><a href="{g['near'][1]}">{e(g['near'][0])}</a></p>""" if g.get("near") else ""
+    top = "" if last else packs_top(g)
+    late = top if g.get("packs_after_quick") else ""  # the answer first, then the packs
+    aside = f"""
+        <aside class="rcp-aside">
+{our_packs(g)}
+        </aside>
+      </div>""" if not last else f"""      </div>
+
+      <aside class="gd-last">
+{our_packs(g)}
+      </aside>"""
+    return br.head(g["title"], g["desc"], url, "article", g["name"] if last else f"{g['name']} · 1acrefarms",
+                   image, ld, g.get("image_alt")) + f"""
 <body class="pdp-page rcp-page gd-page">
 {bp.HEADER}
 
@@ -1465,10 +1508,10 @@ def guide_page(g, live):
         <div class="rcp-hero-text">
           <p class="eyebrow">{e(g['eyebrow'])}</p>
           <h1>{e(g['name'])}</h1>
-          <p class="pdp-names">{g['names']}</p>{packs_top(g)}
+          <p class="pdp-names">{g['names']}</p>{"" if late else top}
           <div class="rcp-intro">
 {intro}
-          </div>
+          </div>{near}
         </div>
         <figure class="rcp-card gd-figure">
           {fig.get('svg') or pack_figure(fig['packs'])}
@@ -1481,9 +1524,9 @@ def guide_page(g, live):
         <p>{e(g['quick'])}</p>
         <p class="pdp-lang" lang="te">{g['te_line']}</p>
         <p class="pdp-lang" lang="hi">{g['hi_line']}</p>
-      </section>
+      </section>{late}
 
-      <div class="rcp-body gd-body">
+      <div class="rcp-body gd-body{' gd-one' if last else ''}">
         <div class="rcp-rest">
 {sections}
 
@@ -1499,13 +1542,9 @@ def guide_page(g, live):
             </ul>
           </section>
         </div>
-
-        <aside class="rcp-aside">
-{our_packs(g)}
-        </aside>
-      </div>
+{aside}
     </article>
-  </main>{offer_js(g)}
+  </main>{"" if last else offer_js(g)}
 
 {bp.footer(live)}
 </body>
@@ -1519,11 +1558,11 @@ def hub_page(live):
         {"@type": "CollectionPage", "@id": url + "#page", "name": "Guides", "url": url,
          "publisher": {"@id": f"{SITE}/#business"},
          "mainEntity": {"@type": "ItemList", "itemListElement": [
-             {"@type": "ListItem", "position": i, "url": f"{SITE}/learn/{g['slug']}/", "name": g["name"]}
-             for i, g in enumerate(GUIDES, 1)]}},
+             {"@type": "ListItem", "position": i, "url": f"{SITE}/learn/{g['slug']}/", "name": list_name(g)}
+             for i, g in enumerate(LISTED, 1)]}},
         br.crumbs_ld(("Home", f"{SITE}/"), ("Guides", url)),
     ]}, ensure_ascii=False, indent=2)
-    tiles = "\n".join(tile(g) for g in GUIDES)
+    tiles = "\n".join(tile(g) for g in LISTED)
     desc = "Plain answers to what buyers ask us, starting with how to check turmeric powder at home."
     return br.head("Buyer Guides for Turmeric & Jaggery | 1acrefarms", desc, url,
                    "website", "Guides · 1acrefarms", f"{SITE}/assets/og-image.jpg", ld) + f"""
@@ -1553,7 +1592,7 @@ def sitemap_rows():
     """Rows for build_pages.sitemap(): the guide list, then each guide with the pack photos its finished page shows."""
     return [(f"{SITE}/learn/", "monthly", "0.6")] + [
         (f"{SITE}/learn/{g['slug']}/", "monthly", "0.7", bp.shown_images(f"{SITE}/learn/{g['slug']}/", "/assets/packs/"))
-        for g in GUIDES]
+        for g in LISTED]
 
 
 def check_copy(name, page):
@@ -1564,8 +1603,28 @@ def check_copy(name, page):
         sys.exit(f"Risky word in {name}: {hit.group(0)!r}")
 
 
+def check_answer(name, g, page):
+    """An answer page: the usual checks plus ASKED, on everything but its listed sentences and its source addresses. A
+    listed sentence that is no longer on the page stops the build, and so does one inside the pack block, except
+    "packs_first" (the line that says what our packs are not)."""
+    for s in g.get("allow", ()):
+        if not any(f in page for f in (s, e(s), json.dumps(s, ensure_ascii=False)[1:-1])):
+            sys.exit(f"{name}: listed sentence is not on the page: {s!r}")
+    rest = ca.without(page, g)
+    for _, u in g["sources"]:
+        rest = rest.replace(u, "")
+    check_copy(name, rest)
+    packs = our_packs({**g, "packs_first": ""})
+    for part, where in ((rest, "outside the listed sentences"), (packs, "in the pack block")):
+        for rx in (br.CLAIMS, RISKY, ASKED):
+            hit = rx.search(re.sub(r"<!--.*?-->", " ", part, flags=re.S))
+            if hit:
+                sys.exit(f"{name}: {hit.group(0)!r} {where}")
+
+
 def build(live):
     live_slugs = {p["slug"] for p in live}
+    ca.check_lists(GUIDES)
     for g in GUIDES:
         missing = [s for s in g["packs"] if s not in live_slugs]
         if missing:
@@ -1576,8 +1635,25 @@ def build(live):
     pages = {ROOT / "learn" / "index.html": hub_page(live)}
     for g in GUIDES:
         pages[ROOT / "learn" / g["slug"] / "index.html"] = guide_page(g, live)
+    answers = {ROOT / "learn" / g["slug"] / "index.html": g for g in ANSWERS}
+    drafts = {ROOT / "learn" / g["slug"] / "index.html" for g in GUIDES if g.get("draft")}
+    preview = Path(os.environ["GUIDE_DRAFTS"]).resolve() if os.environ.get("GUIDE_DRAFTS") else None
+    if preview and preview.is_relative_to(ROOT):
+        sys.exit("GUIDE_DRAFTS must be a folder outside the site")
     for path, body in pages.items():
-        check_copy(path.relative_to(ROOT), body)
+        if path in answers:
+            check_answer(path.relative_to(ROOT), answers[path], body)
+        else:
+            check_copy(path.relative_to(ROOT), body)
+        if path in drafts:
+            if path.exists():
+                sys.exit(f"{path.relative_to(ROOT)} is a draft and must not stand in the site: take the folder away")
+            if not preview:
+                continue
+            path = preview / path.parent.name / "index.html"
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(body, encoding="utf-8")
+            continue
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(body, encoding="utf-8")
         print("wrote", path.relative_to(ROOT))

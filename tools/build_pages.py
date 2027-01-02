@@ -1397,7 +1397,7 @@ def llms_txt(live):
         out.append(f"- [{md(p['name'])} ({md(p['local'])}, {p['te']})]({url}): {plain(p['origin'])}. {plain(p['lede'])} "
                    f"Net weight {p['g']} g." + (f" Order: {', '.join(buy)}." if buy else " Not available to order online yet."))
     out += ["", "## Buyer guides", "", f"- [All guides]({SITE}/learn/)"]
-    out += [f"- [{md(g['name'])}]({SITE}/learn/{g['slug']}/)" for g in bg.GUIDES]
+    out += [f"- [{md(bg.list_name(g))}]({SITE}/learn/{g['slug']}/)" for g in bg.LISTED]
     import build_history as bh
     out += ["", "## History (Andhra and Telangana food history: short reels with text and sources)", "", f"- [All stories]({SITE}/history/)"]
     out += [f"- [{md(s['h1'])}]({SITE}/history/{s['slug']}/)" for s in bh.STORIES]

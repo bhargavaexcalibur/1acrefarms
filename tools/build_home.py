@@ -213,8 +213,8 @@ def guides_row():
     zero impressions). Link text = each guide's H1 (build_guides.GUIDES name), so the language homes reuse the guide
     pages' approved translations."""
     import build_guides as bg  # lazy: build_guides imports build_pages
-    items = "\n".join(f'          <li><a href="{UP}learn/{g["slug"]}/">{html.escape(g["name"], quote=False)}</a></li>'
-                      for g in bg.GUIDES if (ROOT / "learn" / g["slug"] / "index.html").exists())
+    items = "\n".join(f'          <li><a href="{UP}learn/{g["slug"]}/">{html.escape(bg.list_name(g), quote=False)}</a></li>'
+                      for g in bg.LISTED if (ROOT / "learn" / g["slug"] / "index.html").exists())
     return f'''
       <div class="gd-row">
         <p class="kicker kicker-ink">Guides</p>

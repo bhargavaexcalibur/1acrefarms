@@ -627,6 +627,16 @@ svg.veg-mark { display: inline-block; vertical-align: middle; margin: -2px 4px 0
 .gd-figure .gd-glasses { width: 100%; height: auto; background: var(--surface); border-radius: 8px; padding: 10px 6px 2px; }
 .gd-body .rcp-aside { margin-top: 36px; }
 .gd-body .rcp-rest { grid-column: 1; grid-row: 1; }
+/* Answer pages: one column of text, our packs at the very end in a block of their own */
+.gd-body.gd-one { display: block; }
+.gd-section > p + .gd-dl { margin-top: 14px; }
+.gd-section > p + .rcp-bullets { margin-top: 10px; }
+.gd-section > .rcp-bullets + p { margin-top: 12px; }
+.gd-near { margin-top: 12px; }
+.gd-near a { color: var(--green); text-decoration: underline; text-underline-offset: 2px; display: inline-block; padding: 6px 0; }
+.gd-first { margin: 2px 0 10px; font-weight: 600; }
+.gd-page .rcp-quick + .gd-top { margin: 20px 0 8px; max-width: 560px; }
+.gd-last { max-width: 560px; margin: 8px 0 48px; padding-top: 28px; border-top: 1px solid var(--line); }
 .gd-section p, .gd-dl dd { max-width: 38em; }
 .gd-section > p + p, .gd-results + p { margin-top: 12px; }
 .gd-dl { border-top: 1px solid var(--hairline); max-width: 40em; }
@@ -683,6 +693,9 @@ svg.veg-mark { display: inline-block; vertical-align: middle; margin: -2px 4px 0
 .gd-table thead th span { display: block; font-weight: 500; color: var(--ink-soft); }
 .gd-table tbody th { font-weight: 600; color: var(--ink); width: 26%; }
 .gd-table td { color: var(--ink-soft); }
+.gd-table.gd-two tbody th { width: 68%; font-weight: 500; }
+.gd-section > p + .gd-table-wrap { margin-top: 14px; }
+.gd-table-wrap + p { margin-top: 14px; }
 .gd-te { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 18px 20px; max-width: 42em; }
 .gd-te p + p, .gd-te ul + p, .gd-te p + ul { margin-top: 10px; }
 .gd-section a:not(.btn) { color: var(--green); text-decoration: underline; text-underline-offset: 2px; }
