@@ -105,12 +105,12 @@ ANSWERS = [
               "word organic alone is not enough. One exception: small farmers' food needs no certificate if they, or someone who "
               "collected it from them, sell it straight to you.",
         te_line="ప్యాకెట్ మీద మూడు విషయాలు వెతకండి: FSSAI వారి ఆకుపచ్చ Jaivik Bharat లోగో; India Organic లేదా "
-                "PGS-India Organic గుర్తు; సర్టిఫికెట్ ఇచ్చిన సంస్థ పేరు, దాని గుర్తింపు నంబర్, లేదా PGS-India అయితే "
-                "ఒక కోడ్. తర్వాత FSSAI వారి Jaivik Bharat వెబ్‌సైట్‌లో, ఆ ఆహారాన్ని తయారు చేసిన లేదా ప్యాక్ చేసిన "
-                "కంపెనీ పేరు వెతికి చూడండి. organic అనే పదం ఒక్కటే సరిపోదు. ఒక మినహాయింపు ఉంది: చిన్న రైతులు పండించిన "
-                "ఆహారాన్ని వాళ్లు గానీ, వాళ్ల దగ్గర నుంచి సేకరించినవాళ్లు గానీ నేరుగా మీకు అమ్మితే, దానికి "
-                "సర్టిఫికెట్ అవసరం లేదు. మా పసుపు, బెల్లం certified organic కావు; వాటిని organic అని చెప్పి మేము "
-                "అమ్మడం లేదు.",
+                "PGS-India Organic గుర్తు; సర్టిఫికెట్ ఇచ్చిన సంస్థ పేరు, దాని గుర్తింపు నంబర్ (PGS-India అయితే "
+                "వీటికి బదులు ఒక కోడ్). తర్వాత FSSAI వారి Jaivik Bharat వెబ్‌సైట్‌లో, ఆ ఆహారాన్ని తయారు చేసిన లేదా "
+                "ప్యాక్ చేసిన కంపెనీ పేరు వెతికి చూడండి. organic అనే పదం ఒక్కటే సరిపోదు. ఒక మినహాయింపు ఉంది: చిన్న "
+                "రైతులు పండించిన ఆహారాన్ని వాళ్లు గానీ, వాళ్ల దగ్గర నుంచి సేకరించినవాళ్లు గానీ నేరుగా మీకు అమ్మితే, "
+                "దానికి సర్టిఫికెట్ అవసరం లేదు. మా పసుపు, బెల్లం certified organic కావు; వాటిని organic అని చెప్పి "
+                "మేము అమ్మడం లేదు.",
         hi_line="पैकेट पर तीन चीज़ें देखें: FSSAI का हरा Jaivik Bharat लोगो, India Organic या PGS-India Organic का "
                 "निशान, और सर्टिफ़िकेट देने वाली संस्था का नाम और उसका मान्यता नंबर (PGS-India हो तो इनकी जगह एक "
                 "कोड)। फिर FSSAI की Jaivik Bharat वेबसाइट पर उस कंपनी का नाम खोजें जिसने यह सामान बनाया या पैक किया "
@@ -193,7 +193,7 @@ ANSWERS = [
             'How to check an organic label in India in 5 steps.',
             "On a packet, find three things: FSSAI's green Jaivik Bharat logo; the India Organic or PGS-India Organic mark; and the certifier's name and number, or for PGS-India a code.",
             'The word organic alone is not enough.',
-            'ప్యాకెట్ మీద మూడు విషయాలు వెతకండి: FSSAI వారి ఆకుపచ్చ Jaivik Bharat లోగో; India Organic లేదా PGS-India Organic గుర్తు; సర్టిఫికెట్ ఇచ్చిన సంస్థ పేరు, దాని గుర్తింపు నంబర్, లేదా PGS-India అయితే ఒక కోడ్.',
+            'ప్యాకెట్ మీద మూడు విషయాలు వెతకండి: FSSAI వారి ఆకుపచ్చ Jaivik Bharat లోగో; India Organic లేదా PGS-India Organic గుర్తు; సర్టిఫికెట్ ఇచ్చిన సంస్థ పేరు, దాని గుర్తింపు నంబర్ (PGS-India అయితే వీటికి బదులు ఒక కోడ్).',
             'organic అనే పదం ఒక్కటే సరిపోదు.',
             'మా పసుపు, బెల్లం certified organic కావు; వాటిని organic అని చెప్పి మేము అమ్మడం లేదు.',
             'पैकेट पर तीन चीज़ें देखें: FSSAI का हरा Jaivik Bharat लोगो, India Organic या PGS-India Organic का निशान, और सर्टिफ़िकेट देने वाली संस्था का नाम और उसका मान्यता नंबर (PGS-India हो तो इनकी जगह एक कोड)।',
@@ -316,7 +316,7 @@ ANSWERS = [
             ("lab", "When you need a lab", """            <p>Tell the lab what you are looking for, and ask for the figures, not only for pass or fail:</p>
             <ul class="rcp-bullets">
               <li><strong>A white layer:</strong> matter that does not dissolve in water.</li>
-              <li><strong>Added sugar:</strong> sucrose, reducing sugars and ash (sulphated ash for cane jaggery, total ash for palm jaggery). Jaggery with some added sugar can still reach FSSAI's figures.</li>
+              <li><strong>Added sugar:</strong> sucrose, reducing sugars and ash, which is what stays behind when jaggery is burnt (sulphated ash for cane jaggery, total ash for palm jaggery). Jaggery with some added sugar can still reach FSSAI's figures.</li>
               <li><strong>Washing soda or dyes:</strong> each needs a test of its own.</li>
             </ul>
             <p>FSSAI publishes """ + LAB_LIST + """. Call first and ask for the price and how much to send.</p>"""),
