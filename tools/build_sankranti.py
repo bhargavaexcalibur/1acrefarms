@@ -29,6 +29,21 @@ TIP_UNTIL = bp.OFFER_SHOW[OFFER]["tip_until"]    # most of India
 FAQ_UNTIL = bp.OFFER_SHOW[OFFER]["tip2_until"]   # Andhra Pradesh and Telangana
 PATH = {"en": "/sankranti/", "te": "/sankranti/te/"}
 FIVE_PACKS = "Our 5 packs for Sankranti cooking"         # says that packs are sold here, not cooked food
+# The card above the packs on the home page (02-01-2027): four fresh viewers who came "from a reel" did not find the dish they
+# had tapped for, and the first price they saw was that of five packs together.
+REEL = "Came from a reel? Tap a dish to cook it"
+HOME_DISHES = ("ariselu", "sunnundalu", "andhra-kodi-kura")
+SHORT = {"andhra-kodi-kura": "Chicken curry"}              # a name that fits under a photo on a phone; others keep their own
+WEEKS = (  # from when, which dishes: the week's reels, Google cards and WhatsApp statuses (Narada, 02-01-2027). The last row stays
+    ("2027-01-18T00:00:00+05:30", ("chepala-pulusu", "kodi-vepudu", "kaju-upma")),
+    ("2027-01-25T00:00:00+05:30", ("royyala-iguru", "guddu-pulusu", "tomato-pappu")),
+    ("2027-02-01T00:00:00+05:30", ("gutti-vankaya-kura", "chepala-pulusu", "tomato-pachadi")),
+)
+OPEN_END = "2099-01-01T00:00:00+05:30"
+DAILY = "Our 5 packs for daily cooking"
+FIVE_NAMES = "Cane jaggery, cashew, palm jaggery, chilli, turmeric. 540\u00a0g each."     # the packs of CODES, in that order
+ONE_PACK, ALL_FIVE = "One pack from", "All 5 packs"        # the price stands after each
+STORIES = '<p class="sk-stories" translate="no"><a href="/history/">All stories</a></p>'  # English only, like the History pages
 PHOTO = "/assets/home/sk-{}.webp"                          # 480 x 360, cut from the recipe's own dish photo
 
 T = {
@@ -183,31 +198,68 @@ def buy(lang, ps):
 
 
 # ---------------------------------------------------------------- the home page's block (called by build_home)
-def home_block():
-    """Above the shelf: the four dishes, the five pouches, today's total and one button. Made only of pieces every language
-    file already has, so it is right in all 22 languages. Shown while the Sankranti prices run, then gone by itself."""
-    o, ps = offer(), packs()
-    if not o or len(ps) != len(CODES) or not bp.CHECKOUT_LIVE or bp.BUILD_NOW >= bp._win(o)[1]:
-        return ""
-    names = ' <span aria-hidden="true">&middot;</span> '.join(f"<span>{e(r['name'])}</span>" for r in map(recipe, DISHES))
-    pics = "".join(f'<img src="{PHOTO.format(s)}" alt="" width="480" height="360" decoding="async" />'
-                   for s in DISHES if has_photo(s))
-    pouches = "".join(f'<img src="/assets/home/pouch-{p["code"]}.webp" alt="" width="195" height="300" decoding="async" />' for p in ps)
+def short_from(ps):
+    """Today's lowest website price of one pack, digits only, in the shape of bp.short_total: read from the price list, so it
+    changes by itself when the Sankranti prices end."""
+    states = {o["id"]: o for p in ps for o, _, _ in bp.offer_states(p)}
+    low = min(p["mrp"] for p in ps)
+    if not states:
+        return f'<span class="s-price" translate="no" dir="ltr"><b>₹{low:,}</b></span>'
+    out = ['<span class="s-price price-states" translate="no" dir="ltr">']
+    for o in states.values():
+        now = min((o.get("prices") or {}).get(p["code"], p["mrp"]) for p in ps)
+        out.append(f'<span data-offer="{o["id"]}"{bp.when(o["start"], o["end"])}{"" if bp.running(o) else " hidden"}><b>₹{now:,}</b></span>')
+    out.append(f'<span class="mrp-only"{" hidden" if any(bp.running(o) for o in states.values()) else ""}><b>₹{low:,}</b></span></span>')
+    return "".join(out)
+
+
+def card(dishes, kicker, tips, attrs, off):
+    """One card: the reel line, three dish photos that each open their recipe, then one pack or all five. A card that does not
+    show yet loads its photos only when it does."""
+    ps, lazy = packs(), ' loading="lazy"' if off else ""
+    sold = [p for p in bp.PACKS if bp.direct(p) and bp.shows_price(p)]
+    for s in dishes:
+        if not has_photo(s):
+            sys.exit(f"build_sankranti: {PHOTO.format(s)} is missing (480 x 360, cut from the dish photo of {s})")
+    tiles = "".join(f'<a href="/recipes/{s}/"><img src="{PHOTO.format(s)}" alt="" width="480" height="360"{lazy} decoding="async" />'
+                    f'<span>{e(SHORT.get(s) or recipe(s)["name"])}</span></a>' for s in dishes)
+    pouches = "".join(f'<img src="/assets/home/pouch-{p["code"]}.webp" alt="" width="195" height="300"{lazy} decoding="async" />' for p in ps)
     return f"""
-      <div class="sk-wrap price-states">
-        <div class="sk" data-offer="{OFFER}"{bp.when(o["start"], o["end"])}{"" if bp.running(o) else " hidden"}>
-          <a class="sk-pics" href="/sankranti/" tabindex="-1" aria-hidden="true">{pics}</a>
+        <div class="sk"{attrs}{" hidden" if off else ""}>
+          <h2 class="sk-reel">{e(REEL)}</h2>
+          <div class="sk-dishes">{tiles}</div>
           <div class="sk-in">
-            <p class="sk-rep">Representative photo</p>
-            <p class="sk-k">{e(FIVE_PACKS)}</p>
-            <h2 class="sk-h"><a href="/sankranti/">{names}</a></h2>
-            {tip()}
-            <div class="sk-row">
-              <span class="sk-pouches" aria-hidden="true">{pouches}</span>
-              <a class="sk-buy" href="{buy(None, ps)}" rel="nofollow"><span>Buy now</span> {bp.short_total(ps)}</a>
+            <div class="sk-more"><p><a href="/recipes/">All recipes</a></p>{STORIES}<p class="sk-rep">Representative photo</p></div>
+            <p class="sk-k">{kicker}</p>{tips}
+            <div class="sk-row"><span class="sk-pouches" aria-hidden="true">{pouches}</span><p class="sk-five">{e(FIVE_NAMES)}</p></div>
+            <div class="sk-two">
+              <a class="sk-buy" href="#shelf-h"><span>{e(ONE_PACK)}</span> {short_from(sold)}</a>
+              <a class="sk-buy sk-all" href="{buy(None, ps)}" rel="nofollow"><span>{e(ALL_FIVE)}</span> {bp.short_total(ps)}</a>
             </div>
+            <p class="sk-free">Free delivery across India</p>
           </div>
-        </div>
+        </div>"""
+
+
+def home_block():
+    """Above the shelf. Until the Sankranti prices end: three Sankranti dishes and the order-by dates; from then on the dishes
+    of WEEKS. Both are on the page and change by their dates, also without a new build. Every text is in the language files."""
+    o, ps = offer(), packs()
+    if len(ps) != len(CODES) or not bp.CHECKOUT_LIVE:
+        return ""
+    out, end = [], WEEKS[0][0]
+    if o and bp.BUILD_NOW < bp._win(o)[1]:
+        end = o["end"]
+        out.append(card(HOME_DISHES, f'<a href="/sankranti/">{e(FIVE_PACKS)}</a>', f"\n            {tip()}",
+                        f' data-offer="{OFFER}"{bp.when(o["start"], o["end"])}', not bp.running(o)))
+    day = bp.dt.datetime.fromisoformat
+    rows = [(max(a, end, key=day), b, d) for (a, d), b in zip(WEEKS, [w[0] for w in WEEKS[1:]] + [OPEN_END])]
+    rows = [r for r in rows if day(r[1]) > max(bp.BUILD_NOW, day(r[0]))][:2 - len(out)]   # this week's card and the next one
+    for start, until, dishes in rows:
+        out.append(card(dishes, e(DAILY), "", f' data-when{bp.when(start, OPEN_END if dishes is rows[-1][2] else until)}',
+                        not day(start) <= bp.BUILD_NOW))
+    return f"""
+      <div class="sk-wrap price-states">{"".join(out)}
       </div>"""
 
 
@@ -465,6 +517,9 @@ def build(live):
     f.write_text(f.read_text(encoding="utf-8").replace(f'href="{PATH["en"]}"', f'href="{PATH["te"]}"'), encoding="utf-8")
     for f in homes():  # the language builder does not carry the script over from the English home
         s = f.read_text(encoding="utf-8")
+        if STORIES in s:
+            s = s.replace(STORIES, "")
+            f.write_text(s, encoding="utf-8")
         if 'class="sk-wrap' in s and bp.OFFER_JS not in s:
             if s.count("</main>") != 1:
                 sys.exit(f"build_sankranti: no single </main> in {f.relative_to(ROOT)}")
