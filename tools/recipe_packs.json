@@ -27,6 +27,7 @@
  "poornam-boorelu": {"needs": ["CBEL"], "optional": []},
  "ragi-java": {"needs": ["TBEL"], "optional": []},
  "royyala-iguru": {"needs": ["KPAS", "TEJA"], "optional": []},
+ "semiya-payasam": {"needs": ["CASH"], "optional": [], "later_needs": ["green-long-raisins"]},
  "sunnundalu": {"needs": ["TBEL"], "optional": []},
  "tomato-pachadi": {"needs": ["SANN", "TURM"], "optional": [], "later_needs": ["seedless-tamarind"]},
  "tomato-pappu": {"needs": ["TURM", "SANN"], "optional": [], "later_optional": ["seedless-tamarind"]},

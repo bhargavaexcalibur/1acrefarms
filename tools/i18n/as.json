@@ -16125,6 +16125,401 @@
    "src": "Avise Ginjala Karam Podi recipe card",
    "t": "অৱিচে গিঞ্জালা কাৰাম পোডিৰ ৰেচিপি কাৰ্ড",
    "back": "Avise Ginjala Karam Podi recipe card"
+  },
+  "seg.764625c58330": {
+   "src": "Semiya Payasam",
+   "t": "চেমিয়া পায়সম",
+   "back": "Semiya payasam"
+  },
+  "seg.24fbc3d6d37c": {
+   "src": "Sweet · makes 4 bowls",
+   "t": "মিঠাই · 4 বাটি হয়",
+   "back": "Sweet · makes 4 bowls"
+  },
+  "seg.29929495472d": {
+   "src": "Semiya Payasam ⟦1⟧(Vermicelli Kheer with Cashews and Raisins)⟦/1⟧",
+   "t": "চেমিয়া পায়সম ⟦1⟧(কাজু-কিচমিচ দিয়া চেমাইৰ পায়স)⟦/1⟧",
+   "back": "Semiya payasam ⟦1⟧(vermicelli payas (milk pudding) with cashews and raisins)⟦/1⟧"
+  },
+  "seg.bb92938e05a6": {
+   "src": "⟦#1⟧ · ⟦#2⟧ · Semiya Payasam · Sevaiyon Ki Kheer",
+   "t": "⟦#1⟧ · ⟦#2⟧ · চেমিয়া পায়সম · চেৱইয়োঁ কী খীৰ",
+   "back": "⟦#1⟧ · ⟦#2⟧ · Semiya payasam · Sewaiyon ki kheer"
+  },
+  "seg.2e16a8f91d5c": {
+   "src": "Semiya payasam is thin wheat vermicelli roasted in ghee, simmered in milk and sweetened with sugar and cardamom. Telugu homes make it for birthdays, for festivals and on days when a sweet is wanted quickly. In Hindi it is seviyan kheer.",
+   "t": "চেমিয়া পায়সম হৈছে ঘেঁহুৰ মিহি চেমাইৰ মিঠাই: চেমাই ঘিঁউত ভাজি গাখীৰত কম জুইত উতলোৱা হয়, আৰু চেনি আৰু ইলাচিৰে মিঠা কৰা হয়। তেলুগু ঘৰত ইয়াক জন্মদিনত আৰু উৎসৱত বনোৱা হয়, আৰু যিদিনা সোনকালে মিঠাই এটাৰ প্ৰয়োজন হয়, সেইদিনাও। হিন্দীত ইয়াক চেৱইয়াঁ খীৰ বোলে।",
+   "back": "Semiya payasam is a sweet of fine wheat vermicelli: the vermicelli is fried in ghee and boiled in milk on a low fire, and made sweet with sugar and cardamom. In Telugu homes it is made on birthdays and at festivals, and also on the day when a sweet is needed quickly. In Hindi it is called seviyan kheer."
+  },
+  "seg.98c398308e14": {
+   "src": "Half the pleasure is in the topping: golden cashews, and raisins that puff up round in hot ghee. Our cashew kernels go into the pot first. The raisins follow on the lowest flame, because they need only seconds. This recipe makes 4 bowls in about 40 minutes, with no condensed milk and nothing to soak.",
+   "t": "পায়সমৰ আধা মজা ওপৰত দিয়া বস্তুত: সোণালী কাজু, আৰু গৰম ঘিঁউত ফুলি ঘূৰণীয়া হৈ উঠা কিচমিচ। চৰুত সকলোতকৈ আগতে দিয়া হয় আমাৰ কাজু বাদাম। তাৰ পিছত আটাইতকৈ কম জুইত কিচমিচ দিয়া হয়, কিয়নো কিচমিচ ভাজিবলৈ মাত্ৰ কেইছেকেণ্ডমান লাগে। এই ৰেচিপিত প্ৰায় 40 মিনিটত 4 বাটি পায়সম হয়; কনডেন্সড মিল্ক নালাগে, একো তিয়াই থ’বও নালাগে।",
+   "back": "Half the fun of payasam is in the things put on top: golden cashews, and raisins that swell and become round in hot ghee. Our cashews are put into the pot before everything else. After that the raisins are put in on the lowest fire of all, because raisins take only a few seconds to fry. In this recipe 4 bowls of payasam are made in about 40 minutes; condensed milk is not needed, and nothing needs to be soaked either."
+  },
+  "seg.d191cecc5d76": {
+   "src": "⟦1⟧Cook⟦/1⟧30 min",
+   "t": "⟦1⟧ৰন্ধা⟦/1⟧30 মিনিট",
+   "back": "⟦1⟧Cooking⟦/1⟧30 minutes"
+  },
+  "seg.753eb271ce7d": {
+   "src": "⟦1⟧Makes⟦/1⟧4 bowls",
+   "t": "⟦1⟧হয়⟦/1⟧ 4 বাটি",
+   "back": "⟦1⟧Makes⟦/1⟧ 4 bowls"
+  },
+  "seg.eee984e9df7c": {
+   "src": "Total includes 5 minutes for the payasam to stand.",
+   "t": "মুঠ সময়ৰ ভিতৰত পায়সম ৰাখি থোৱাৰ 5 মিনিটো ধৰা আছে।",
+   "back": "The total time also includes the 5 minutes of leaving the payasam to stand."
+  },
+  "seg.abbf89b94af2": {
+   "src": "Fry split cashews in ghee till golden and lift them out. Puff the raisins on the lowest flame for 20–30 seconds and lift them out too. Roast ¾ cup semiya in ghee till light golden and take it out. Boil ½ cup water with 4 cups milk and simmer the semiya in it on a low flame for 8–10 minutes. Add ½ cup sugar, simmer 3–5 minutes more, and finish with cardamom, cashews and raisins.",
+   "t": "আধাকৈ ভঙা কাজু ঘিঁউত সোণালী হোৱালৈকে ভাজি তুলি লওক। আটাইতকৈ কম জুইত কিচমিচ 20–30 ছেকেণ্ড ভাজি ফুলাই লওক, আৰু কিচমিচো তুলি লওক। ¾ কাপ চেমাই ঘিঁউত পাতল সোণালী হোৱালৈকে ভাজি তুলি লওক। ½ কাপ পানীৰ সৈতে 4 কাপ গাখীৰ উতলাই লওক, আৰু তাত চেমাই কম জুইত 8–10 মিনিট উতলাওক। ½ কাপ চেনি দি কম জুইত আৰু 3–5 মিনিট উতলাওক, আৰু শেষত ইলাচি, কাজু আৰু কিচমিচ দিয়ক।",
+   "back": "Fry the cashews broken in half in ghee until golden and take them out. On the lowest fire of all fry the raisins 20–30 seconds so that they swell, and take the raisins out too. Fry ¾ cup vermicelli in ghee until light golden and take it out. Bring 4 cups milk to the boil together with ½ cup water, and boil the vermicelli in it on a low fire for 8–10 minutes. Add ½ cup sugar and boil on a low fire for 3–5 minutes more, and at the end add the cardamom, cashews and raisins."
+  },
+  "seg.0cc10a5c24ee": {
+   "src": "Ingredients ⟦1⟧makes 4 bowls⟦/1⟧",
+   "t": "উপাদান ⟦1⟧4 বাটিৰ বাবে⟦/1⟧",
+   "back": "Ingredients ⟦1⟧for 4 bowls⟦/1⟧"
+  },
+  "seg.8b651790568b": {
+   "src": "For the payasam",
+   "t": "পায়সমৰ বাবে",
+   "back": "For the payasam"
+  },
+  "seg.87d22f537231": {
+   "src": "¾ cup semiya ⟦1⟧wheat vermicelli, about 75 g, in short pieces; not the thread-thin kind, which softens much sooner⟦/1⟧",
+   "t": "¾ কাপ চেমাই ⟦1⟧চেমিয়া, ঘেঁহুৰ, প্ৰায় 75 g, সৰু সৰু টুকুৰা কৰা; সূতাৰ দৰে মিহি চেমাই নল’ব, সেয়া বহুত সোনকালে কোমল হৈ যায়⟦/1⟧",
+   "back": "¾ cup vermicelli ⟦1⟧semiya, of wheat, about 75 g, made into small small pieces; do not take vermicelli as fine as thread, that goes soft very quickly⟦/1⟧"
+  },
+  "seg.3bf02a7c49cd": {
+   "src": "1 tbsp ghee ⟦1⟧neyyi, 14 g, to roast the semiya⟦/1⟧",
+   "t": "1 ডাঙৰ চামুচ ঘিঁউ ⟦1⟧নেয়্যি, 14 g, চেমাই ভাজিবলৈ⟦/1⟧",
+   "back": "1 tablespoon ghee ⟦1⟧neyyi, 14 g, for frying the vermicelli⟦/1⟧"
+  },
+  "seg.5a854e607d0f": {
+   "src": "½ cup water ⟦1⟧120 ml⟦/1⟧",
+   "t": "½ কাপ পানী ⟦1⟧120 ml⟦/1⟧",
+   "back": "½ cup water ⟦1⟧120 ml⟦/1⟧"
+  },
+  "seg.d9f5cd8855f4": {
+   "src": "4 cups milk ⟦1⟧960 ml, full-fat if you can; keep ½ cup more for loosening⟦/1⟧",
+   "t": "4 কাপ গাখীৰ ⟦1⟧960 ml, পাৰিলে ফুল ক্ৰীম; পায়সম পাতল কৰিবলৈ আৰু ½ কাপ বেলেগকৈ ৰাখক⟦/1⟧",
+   "back": "4 cups milk ⟦1⟧960 ml, full cream if possible; keep another ½ cup separately for thinning the payasam⟦/1⟧"
+  },
+  "seg.3416536587b4": {
+   "src": "½ cup sugar ⟦1⟧100 g; ¾ cup if you like it very sweet⟦/1⟧",
+   "t": "½ কাপ চেনি ⟦1⟧100 g; বৰ মিঠা ভাল পালে ¾ কাপ⟦/1⟧",
+   "back": "½ cup sugar ⟦1⟧100 g; ¾ cup if you like it very sweet⟦/1⟧"
+  },
+  "seg.b0b50ed528ce": {
+   "src": "½ tsp cardamom powder ⟦1⟧elakula podi⟦/1⟧",
+   "t": "½ চাহ চামুচ ইলাচি গুড়ি ⟦1⟧এলাকুলা পোডি⟦/1⟧",
+   "back": "½ teaspoon cardamom powder ⟦1⟧elakula podi⟦/1⟧"
+  },
+  "seg.2c4ffe485e7e": {
+   "src": "For the topping",
+   "t": "ওপৰত দিবলৈ",
+   "back": "For putting on top"
+  },
+  "seg.8ebda725113b": {
+   "src": "1 tbsp ghee ⟦1⟧14 g, to fry the cashews and raisins⟦/1⟧",
+   "t": "1 ডাঙৰ চামুচ ঘিঁউ ⟦1⟧14 g, কাজু আৰু কিচমিচ ভাজিবলৈ⟦/1⟧",
+   "back": "1 tablespoon ghee ⟦1⟧14 g, for frying the cashews and raisins⟦/1⟧"
+  },
+  "seg.da1596a92295": {
+   "src": "2 tbsp cashews ⟦1⟧jeedipappu, about 15, 20 g, split in halves⟦/1⟧",
+   "t": "2 ডাঙৰ চামুচ কাজু ⟦1⟧জিডিপাপ্পু, প্ৰায় 15টা, 20 g, আধাকৈ ভঙা⟦/1⟧",
+   "back": "2 tablespoons cashews ⟦1⟧jidipappu, about 15 pieces, 20 g, broken in half⟦/1⟧"
+  },
+  "seg.9447164f0d2e": {
+   "src": "2 tbsp green raisins ⟦1⟧kismis or endu draksha, about 20 g, stalks picked off⟦/1⟧",
+   "t": "2 ডাঙৰ চামুচ সেউজীয়া কিচমিচ ⟦1⟧কিচমিচ বা এণ্ডু দ্ৰাক্ষা, প্ৰায় 20 g, ঠাৰি গুচোৱা⟦/1⟧",
+   "back": "2 tablespoons green raisins ⟦1⟧kismis or endu draksha, about 20 g, stalks removed⟦/1⟧"
+  },
+  "seg.07f6988d222b": {
+   "src": "Care with hot ghee and milk",
+   "t": "গৰম ঘিঁউ আৰু গৰম গাখীৰত সাৱধান",
+   "back": "Careful with hot ghee and hot milk"
+  },
+  "seg.ed2859dc9dd5": {
+   "src": "Stir hot ghee, milk and syrup with a spoon. Never touch them or taste them straight from the pot.",
+   "t": "গৰম ঘিঁউ, গাখীৰ বা গুড়ৰ ৰস লৰাবলৈ সদায় চামুচ ব্যৱহাৰ কৰক। এইবোৰত কেতিয়াও হাত নিদিব, আৰু চৰুৰ পৰা পোনে পোনে তুলি কেতিয়াও চাখি নাচাব।",
+   "back": "Always use a spoon to stir hot ghee, milk or jaggery syrup. Never put your hand in these, and never taste by lifting it straight from the pot."
+  },
+  "seg.fce0252d0e0e": {
+   "src": "Let the pot stand off the flame before the water goes in. Water on very hot ghee spits.",
+   "t": "পানী ঢলাৰ আগতে চৰুটো জুইৰ পৰা নমাই অলপ সময় ৰাখি দিয়ক। বৰ গৰম ঘিঁউত পানী পৰিলে ঘিঁউ ছিটিকি উঠে।",
+   "back": "Before pouring in the water, take the pot down from the fire and leave it for a little while. If water falls into very hot ghee, the ghee spatters up."
+  },
+  "seg.fe7fb6954cdd": {
+   "src": "Keep children away from the stove.",
+   "t": "ল’ৰা-ছোৱালীক চৌকাৰ পৰা আঁতৰত ৰাখক।",
+   "back": "Keep children away from the stove."
+  },
+  "seg.f12f0770b80f": {
+   "src": "Split the cashews and pick the stalks off the raisins.",
+   "t": "কাজুবোৰ আধাকৈ ভাঙি লওক আৰু কিচমিচৰ ঠাৰি গুচাই লওক।",
+   "back": "Break the cashews in half and remove the stalks of the raisins."
+  },
+  "seg.ff6f22a56e80": {
+   "src": "If you rinse the raisins, dry them completely in a cloth, because water spits in hot ghee. Keep two plates and a slotted spoon beside the stove.",
+   "t": "কিচমিচ ধুলে কাপোৰেৰে মচি সম্পূৰ্ণ শুকুৱাই লওক, কিয়নো গৰম ঘিঁউত পানী পৰিলে ঘিঁউ ছিটিকি উঠে। চৌকাৰ কাষত দুখন থাল আৰু এখন জাঁজৰি হেতা ৰাখক।",
+   "back": "If you wash the raisins, wipe them with a cloth and dry them completely, because if water falls into hot ghee the ghee spatters up. Keep two plates and a slotted ladle beside the stove."
+  },
+  "seg.948ae431f6a2": {
+   "src": "Fry the cashews in 1 tbsp ghee on a low flame till golden, then lift them out.",
+   "t": "1 ডাঙৰ চামুচ ঘিঁউত কম জুইত কাজু সোণালী হোৱালৈকে ভাজক, তাৰ পিছত তুলি লওক।",
+   "back": "Fry the cashews in 1 tablespoon ghee on a low fire until golden, then take them out."
+  },
+  "seg.ac3e193bc181": {
+   "src": "Use a heavy pot that holds about 3 litres, so the milk has room to rise later. Keep stirring; they take about 2 minutes. Leave the ghee in the pot.",
+   "t": "গধুৰ তলিৰ এনে এটা চৰু লওক, য’ত প্ৰায় 3 লিটাৰ ধৰে, যাতে পিছত গাখীৰ ফুলি উঠিবলৈ ঠাই পায়। কাজু লৰাই থাকক; ভাজিবলৈ প্ৰায় 2 মিনিট লাগে। ঘিঁউখিনি চৰুতে ৰাখক।",
+   "back": "Take a heavy-bottomed pot that holds about 3 litres, so that later the milk gets room to rise. Keep stirring the cashews; they take about 2 minutes to fry. Leave the ghee in the pot itself."
+  },
+  "seg.2c849ff60eef": {
+   "src": "Turn the flame to its lowest, add the raisins and lift them out as soon as they puff, 20–30 seconds.",
+   "t": "জুই আটাইতকৈ কম কৰি দিয়ক, কিচমিচ দিয়ক আৰু ফুলি উঠাৰ লগে লগে তুলি লওক, 20–30 ছেকেণ্ডত।",
+   "back": "Make the fire the lowest of all, put in the raisins and take them out as soon as they swell up, in 20–30 seconds."
+  },
+  "seg.f11c28518a1f": {
+   "src": "Stir all the time. They burn fast, and the hot pot goes on frying them even when the flame is off.",
+   "t": "গোটেই সময় লৰাই থাকক। কিচমিচ বৰ সোনকালে পুৰি যায়, আৰু জুই বন্ধ কৰাৰ পিছতো গৰম চৰুত কিচমিচ ভজা হৈয়েই থাকে।",
+   "back": "Keep stirring the whole time. Raisins burn very quickly, and even after the fire is turned off the raisins go on frying in the hot pot."
+  },
+  "seg.d4c7a8ca5ecb": {
+   "src": "Roast the semiya in 1 tbsp ghee on a low flame till light golden, about 5 minutes.",
+   "t": "1 ডাঙৰ চামুচ ঘিঁউত কম জুইত চেমাই পাতল সোণালী হোৱালৈকে ভাজক, প্ৰায় 5 মিনিট।",
+   "back": "Fry the vermicelli in 1 tablespoon ghee on a low fire until light golden, about 5 minutes."
+  },
+  "seg.9bea2ec1eb78": {
+   "src": "This spoon of ghee joins what is left in the pot. Keep stirring, so that the strands colour evenly. If the packet says roasted, 1 minute is enough. Tip the semiya onto a second plate and take the pot off the flame for 2 minutes. Measure the milk meanwhile.",
+   "t": "চৰুত যিখিনি ঘিঁউ ৰৈ গৈছে, তাৰ লগতে এই এক ডাঙৰ চামুচ ঘিঁউ দিয়ক। চেমাই লৰাই থাকক, যাতে সকলো চেমাইৰ ৰং সমান হয়। পেকেটত ৰোষ্টেড (আগতেই ভজা) বুলি লিখা থাকিলে 1 মিনিটেই যথেষ্ট। চেমাইখিনি দ্বিতীয়খন থালত ঢালি লওক আৰু চৰুটো জুইৰ পৰা নমাই 2 মিনিট ৰাখি দিয়ক। সেই সময়তে গাখীৰ জুখি লওক।",
+   "back": "Add this one tablespoon of ghee to the ghee that has remained in the pot. Keep stirring the vermicelli so that all the vermicelli becomes the same colour. If roasted (already fried) is written on the packet, 1 minute is enough. Tip the vermicelli onto the second plate, and take the pot down from the fire and leave it for 2 minutes. In that time measure the milk."
+  },
+  "seg.75fd9629a5e9": {
+   "src": "Pour in the water first, then the milk, and bring it to a boil.",
+   "t": "চৰুত আগতে পানী ঢালক, তাৰ পিছত গাখীৰ, আৰু উতলাই লওক।",
+   "back": "Pour the water into the pot first, then the milk, and bring to the boil."
+  },
+  "seg.659f284e9173": {
+   "src": "The water helps to keep the milk from sticking. Use a medium flame, and stir and scrape the bottom. Stay beside it: milk rises suddenly. Turn the flame low as soon as the milk starts to rise.",
+   "t": "পানী থাকিলে গাখীৰ চৰুৰ তলিত কমকৈ লাগি ধৰে। জুই মধ্যমীয়া ৰাখক, লৰাই থাকক আৰু তলি চাঁচি লওক। চৰুৰ কাষতে থাকক: গাখীৰ হঠাতে উফন্দি ওপৰলৈ উঠি আহে। গাখীৰ ওপৰলৈ উঠিবলৈ ধৰিলেই জুই কম কৰি দিয়ক।",
+   "back": "When there is water, the milk sticks less to the bottom of the pot. Keep the fire medium, keep stirring and scrape the bottom. Stay right beside the pot: milk suddenly swells and comes up. As soon as the milk starts to rise up, lower the fire."
+  },
+  "seg.bc3068c69373": {
+   "src": "Simmer the semiya in the boiling milk on a low flame till soft, 8–10 minutes.",
+   "t": "উতলি থকা গাখীৰত চেমাই দি কম জুইত কোমল হোৱালৈকে উতলাওক, 8–10 মিনিট।",
+   "back": "Put the vermicelli into the boiling milk and boil on a low fire until soft, 8–10 minutes."
+  },
+  "seg.2b3da6e3ee8d": {
+   "src": "Sprinkle it in a little at a time while you stir, so that it does not clump. Stir every minute or two. Start testing after 5 minutes, because some semiya softens sooner. Lift out a strand, let it cool and press it: it should squash, with no hard centre. If not, give it a few minutes more.",
+   "t": "গাখীৰ লৰাই থাকোঁতে চেমাই অলপ অলপকৈ ছটিয়াই দিয়ক, যাতে দলা নাবান্ধে। এক-দুই মিনিটৰ মূৰে মূৰে লৰাওক। 5 মিনিটৰ পিছৰে পৰা পৰীক্ষা কৰিবলৈ আৰম্ভ কৰক, কিয়নো কোনো কোনো চেমাই অধিক সোনকালে কোমল হয়। এডাল চেমাই তুলি চেঁচা হ’বলৈ দিয়ক আৰু হেঁচি চাওক: সেইডাল সম্পূৰ্ণ থেতেলা খাই যাব লাগে, মাজত টান একো থাকিব নালাগে। তেতিয়াও টান হৈ থাকিলে আৰু কেইমিনিটমান উতলাওক।",
+   "back": "While stirring the milk, sprinkle in the vermicelli little by little, so that it does not form lumps. Stir every one or two minutes. Start testing from after 5 minutes, because some vermicelli goes soft more quickly. Lift out one strand of vermicelli, let it cool and press it to see: that strand should get completely crushed, nothing hard should remain in the middle. If it is still hard then, boil it some minutes more."
+  },
+  "seg.f2f582005d36": {
+   "src": "Add the sugar and simmer 3–5 minutes, then turn off the flame while the payasam still pours easily.",
+   "t": "চেনি দি কম জুইত 3–5 মিনিট উতলাওক, তাৰ পিছত পায়সম সহজে ঢালিব পৰাকৈ পাতল থাকোঁতেই জুই বন্ধ কৰক।",
+   "back": "Add the sugar and boil on a low fire for 3–5 minutes, then turn off the fire while the payasam is still thin enough to pour easily."
+  },
+  "seg.65260bc7c8c6": {
+   "src": "Add the sugar only when the semiya is soft. The payasam should coat the spoon and still run off it.",
+   "t": "চেমাই কোমল হ’লেহে চেনি দিয়ক। পায়সম চামুচৰ গাত লাগি থাকিব লাগে, আৰু তথাপি চামুচৰ পৰা বৈ পৰিব লাগে।",
+   "back": "Add the sugar only once the vermicelli has become soft. The payasam should cling to the spoon, and still should run down off the spoon."
+  },
+  "seg.861f91ccdc91": {
+   "src": "Finish with the cardamom, cashews and raisins.",
+   "t": "শেষত ইলাচি, কাজু আৰু কিচমিচ দিয়ক।",
+   "back": "At the end add the cardamom, cashews and raisins."
+  },
+  "seg.52b774cb03d5": {
+   "src": "Stir them in, but keep a few cashews and raisins for the top. Let the payasam stand for 5 minutes.",
+   "t": "ইলাচি, কাজু আৰু কিচমিচ লৰাই মিহলাই দিয়ক, কিন্তু ওপৰত দিবলৈ কেইটামান কাজু আৰু কিচমিচ ৰাখি থওক। পায়সম 5 মিনিট ৰাখি দিয়ক।",
+   "back": "Stir in the cardamom, cashews and raisins, but keep back a few cashews and raisins for putting on top. Leave the payasam to stand for 5 minutes."
+  },
+  "seg.ab388d36b37b": {
+   "src": "It thickens as it stands: loosen it with a little hot milk.",
+   "t": "ৰাখি থ’লে পায়সম ডাঠ হৈ যায়: অলপ গৰম গাখীৰ মিহলাই পাতল কৰি লওক।",
+   "back": "If left to stand the payasam becomes thick: thin it by mixing in a little hot milk."
+  },
+  "seg.dbb7bf250986": {
+   "src": "Only if it needs it, heat the ½ cup of milk you kept aside and stir it in, 2 tbsp at a time. Spoon it into 4 bowls and put the last cashews and raisins on top.",
+   "t": "প্ৰয়োজন হ’লেহে বেলেগকৈ ৰখা ½ কাপ গাখীৰ গৰম কৰক, আৰু এবাৰত 2 ডাঙৰ চামুচকৈ পায়সমত লৰাই মিহলাওক। পায়সম 4টা বাটিত দিয়ক, আৰু ৰাখি থোৱা কাজু আৰু কিচমিচ ওপৰত দিয়ক।",
+   "back": "Only if needed, heat the ½ cup milk kept separately, and stir it into the payasam 2 tablespoons at a time. Put the payasam into 4 bowls, and put the cashews and raisins that were kept back on top."
+  },
+  "seg.7c2700d1cd02": {
+   "src": "Tip the semiya out of the pot as soon as it is light golden. Strands that turn dark brown make the whole pot bitter.",
+   "t": "চেমাই পাতল সোণালী হোৱাৰ লগে লগে চৰুৰ পৰা থালত ঢালি লওক। চেমাই গাঢ় মুগা হৈ গ’লে গোটেই চৰুৰ পায়সম তিতা হৈ যায়।",
+   "back": "As soon as the vermicelli becomes light golden, tip it out of the pot onto a plate. If the vermicelli becomes dark brown, the whole pot of payasam becomes bitter."
+  },
+  "seg.917352793794": {
+   "src": "Turn off the flame while the payasam still looks a little thin. The semiya goes on drinking milk as it stands.",
+   "t": "পায়সম দেখাত অলপ পাতল থাকোঁতেই জুই বন্ধ কৰক। ৰাখি থ’লেও চেমাইয়ে গাখীৰ শুহি লৈ থাকে।",
+   "back": "Turn off the fire while the payasam still looks a little thin. Even when left to stand, the vermicelli keeps soaking up milk."
+  },
+  "seg.b459bd16f5ef": {
+   "src": "Scrape the bottom each time you stir. That is where milk burns first.",
+   "t": "যিমানবাৰ লৰাব, সিমানবাৰ চৰুৰ তলি চাঁচি লওক। গাখীৰ সকলোতকৈ আগতে তলিতে পুৰি যায়।",
+   "back": "Every time you stir, scrape the bottom of the pot. Milk burns first of all at the bottom."
+  },
+  "seg.de92fc7e9e55": {
+   "src": "Sweeter: use ¾ cup sugar (150 g).",
+   "t": "অধিক মিঠা কৰিবলৈ: মুঠতে ¾ কাপ চেনি (150 g) দিয়ক।",
+   "back": "To make it more sweet: put ¾ cup of sugar (150 g) in total."
+  },
+  "seg.d2168ab9504f": {
+   "src": "With cane jaggery: leave out the sugar. Before you start, melt ¾ cup grated or pounded Cane Jaggery (135 g) in ¼ cup water on a low flame, 3–5 minutes, strain it and let it cool completely; allow extra time for this. When the semiya is soft, turn off the flame and wait 5–10 minutes, until the milk has stopped bubbling and steaming hard. Pour the syrup in slowly while you stir. Do not boil the payasam again. Then go on with step 8. If it needs loosening, use lukewarm milk, off the flame.",
+   "t": "কুঁহিয়াৰৰ গুড়েৰে: চেনি বাদ দিয়ক। ৰান্ধিবলৈ আৰম্ভ কৰাৰ আগতে ¾ কাপ খুৰুচা বা থেকেচা কুঁহিয়াৰৰ গুড় (135 g) ¼ কাপ পানীত কম জুইত 3–5 মিনিট গলাই লওক, ছেকি লওক আৰু সম্পূৰ্ণ চেঁচা হ’বলৈ দিয়ক; ইয়াৰ বাবে অতিৰিক্ত সময় হাতত ৰাখক। চেমাই কোমল হ’লে জুই বন্ধ কৰি 5–10 মিনিট অপেক্ষা কৰক, যেতিয়ালৈকে গাখীৰত বুদবুদ উঠা আৰু জোৰেৰে ভাপ ওলোৱা বন্ধ নহয়। তাৰ পিছত লৰাই লৰাই গুড়ৰ চেঁচা ৰস লাহে লাহে ঢালক। পায়সম আকৌ নুতলাব। তাৰ পিছত 8 নম্বৰ ঢাপৰ পৰা আগবাঢ়ক। পাতল কৰাৰ প্ৰয়োজন হ’লে জুইৰ পৰা নমোৱা অৱস্থাত কুহুমীয়া গাখীৰ মিহলাওক।",
+   "back": "With sugarcane jaggery: leave out the sugar. Before starting to cook, melt ¾ cup scraped or pounded sugarcane jaggery (135 g) in ¼ cup water on a low fire for 3–5 minutes, strain it and let it cool completely; keep extra time in hand for this. When the vermicelli is soft, turn off the fire and wait 5–10 minutes, until the bubbling in the milk and the strong steaming stop. Then, stirring all along, pour in the cold jaggery syrup slowly. Do not boil the payasam again. After that go on from step number 8. If it needs thinning, mix in lukewarm milk with the pot down from the fire."
+  },
+  "seg.b446e7d88cdc": {
+   "src": "With saffron: add a few strands together with the sugar.",
+   "t": "জাফৰাণেৰে: চেনিৰ লগতে জাফৰাণৰ কেইডালমান আঁহ দিয়ক।",
+   "back": "With saffron: add a few strands of saffron together with the sugar."
+  },
+  "seg.dc7efbc1afe2": {
+   "src": "Serve it warm in small bowls, after a meal or beside garelu on a festival plate. It is good chilled too: keep it covered in the fridge and loosen it with a little boiled and chilled milk.",
+   "t": "সৰু সৰু বাটিত সামান্য গৰম পায়সম পৰিৱেশন কৰক, আহাৰৰ পিছত বা উৎসৱৰ থালত গাৰেলুৰ কাষত। পায়সম চেঁচাকৈও ভাল লাগে: ঢাকি ফ্ৰীজত ৰাখক, আৰু উতলাই চেঁচা কৰা অলপ গাখীৰ মিহলাই পাতল কৰি লওক।",
+   "back": "Serve the payasam slightly warm in small bowls, after the meal or beside garelu on the festival plate. Payasam is good cold too: cover and keep in the fridge, and thin it by mixing in a little milk that has been boiled and cooled."
+  },
+  "seg.b5b44df35d8a": {
+   "src": "Put leftovers in the fridge within 2 hours of cooking (1 hour if the kitchen is above 32°C), in a shallow covered box, and eat them within 2 days. Take out only what you will eat and have it chilled, or add a splash of milk and heat it once, stirring, until it is steaming hot. Eat the jaggery version chilled, because the milk can split if it boils. Throw the payasam away if it smells sour.",
+   "t": "বাকী থকা পায়সম ৰন্ধাৰ পিছত 2 ঘণ্টাৰ ভিতৰত (পাকঘৰ 32°Cতকৈ বেছি গৰম হ’লে 1 ঘণ্টাৰ ভিতৰত) কম দ, ঢাকনি থকা পাত্ৰত ভৰাই ফ্ৰীজত ৰাখক আৰু 2 দিনৰ ভিতৰত খাই লওক। যিমানখিনি খাব, কেৱল সিমানখিনিহে উলিয়াই চেঁচাকৈ খাওক, নহ’লে অলপ গাখীৰ দি লৰাই লৰাই কেৱল এবাৰ গৰম কৰক, গোটেইখিনি খুব গৰম হৈ ভাপ ওলোৱালৈকে। গুড় দিয়া পায়সম চেঁচাকৈয়ে খাওক, কিয়নো উতলিলে গাখীৰ ফাটি যাব পাৰে। পায়সমৰ পৰা টেঙা গোন্ধ ওলালে পায়সম পেলাই দিয়ক।",
+   "back": "Within 2 hours after cooking (within 1 hour if the kitchen is hotter than 32°C) fill the leftover payasam into a shallow vessel that has a lid and keep it in the fridge, and eat it up within 2 days. Take out only as much as you will eat and eat it cold, or else add a little milk and, stirring and stirring, heat it only one time, until the whole of it is very hot and steam comes out. Eat payasam with jaggery in it only cold, because the milk can split if it boils. If a sour smell comes from the payasam, throw the payasam away."
+  },
+  "seg.9c647228100f": {
+   "src": "Wheat (gluten) from the semiya, milk (milk and ghee) and cashew (a tree nut). Some packed raisins contain sulphites, so read the label. Whole nuts and big pieces are not for children under 5, who can choke on them: crush the cashews finely. Chop the raisins small for young children too.",
+   "t": "ঘেঁহু (গ্লুটেন, চেমাইত), গাখীৰ (গাখীৰ আৰু ঘিঁউ) আৰু কাজু (ট্ৰী নাট)। পেকেটৰ কিছুমান কিচমিচত চালফাইট থাকে, সেয়েহে লেবেল পঢ়ি লওক। 5 বছৰতকৈ কম বয়সৰ ল’ৰা-ছোৱালীক গোটা কাজু বা আন কোনো গোটা বাদাম, বা সেইবোৰৰ ডাঙৰ টুকুৰা নিদিব, কিয়নো সেয়া লাগি ধৰি সিহঁতৰ উশাহ বন্ধ হৈ যাব পাৰে: কাজু মিহি গুড়ি কৰি দিয়ক। সৰু ল’ৰা-ছোৱালীৰ বাবে কিচমিচো সৰু সৰুকৈ কাটি দিয়ক।",
+   "back": "Wheat (gluten, in the vermicelli), milk (milk and ghee) and cashew (tree nut). Some packet raisins contain sulphite, so read the label. Do not give children under 5 years of age whole cashews or any other whole nuts, or big pieces of them, because these can get stuck and stop their breath: give cashews ground to a fine powder. For small children, give raisins too cut up small."
+  },
+  "seg.566273ceb49e": {
+   "src": "How do I make raisins puff in ghee without burning them?",
+   "t": "কিচমিচ নোপোৰাকৈ ঘিঁউত কেনেকৈ ফুলাম?",
+   "back": "How do I swell raisins in ghee without burning them?"
+  },
+  "seg.a818c5accc05": {
+   "src": "Take the cashews out first. Turn the flame to its lowest, add dry raisins and stir. They swell in 20–30 seconds. Lift them out at once.",
+   "t": "আগতে কাজু তুলি লওক। জুই আটাইতকৈ কম কৰি দিয়ক, কিচমিচ দিয়ক (কিচমিচৰ গাত পানী থাকিব নালাগে) আৰু লৰাই থাকক। 20–30 ছেকেণ্ডত কিচমিচ ফুলি উঠে। লগে লগে তুলি লওক।",
+   "back": "Take the cashews out first. Make the fire the lowest of all, put in the raisins (there must be no water on the raisins) and keep stirring. In 20–30 seconds the raisins swell up. Take them out at once."
+  },
+  "seg.67de1d2fa4ec": {
+   "src": "How much milk do I need for 1 cup of semiya?",
+   "t": "1 কাপ চেমাইৰ বাবে কিমান গাখীৰ লাগে?",
+   "back": "How much milk is needed for 1 cup of vermicelli?"
+  },
+  "seg.b1fe35f0b7ef": {
+   "src": "About 1¼ litres of milk (5⅓ cups) and ⅔ cup water, with ⅔ cup sugar. That is the ratio of this recipe, and it gives a payasam you can pour.",
+   "t": "প্ৰায় 1¼ লিটাৰ গাখীৰ (5⅓ কাপ) আৰু ⅔ কাপ পানী, লগত ⅔ কাপ চেনি। এই ৰেচিপিৰ অনুপাতো এইটোৱেই, আৰু ইয়াত পায়সম ইমান পাতল হয় যে ঢালিব পাৰি।",
+   "back": "About 1¼ litres of milk (5⅓ cups) and ⅔ cup water, along with ⅔ cup sugar. The proportion of this recipe is this same one too, and with it the payasam becomes so thin that it can be poured."
+  },
+  "seg.224072b5c9e1": {
+   "src": "Can I use jaggery in place of sugar without splitting the milk?",
+   "t": "গাখীৰ ফাটি নোযোৱাকৈ চেনিৰ সলনি গুড় দিব পাৰিনে?",
+   "back": "Can jaggery be added instead of sugar without the milk curdling?"
+  },
+  "seg.f8d5be3fd475": {
+   "src": "Yes. Cook the semiya first, turn off the flame and wait 5–10 minutes. Stir in completely cooled jaggery syrup and do not boil it again.",
+   "t": "হয়, পাৰি। আগতে চেমাই ৰান্ধি লওক, জুই বন্ধ কৰক আৰু 5–10 মিনিট অপেক্ষা কৰক। তাৰ পিছত সম্পূৰ্ণ চেঁচা হোৱা গুড়ৰ ৰস লৰাই মিহলাওক, আৰু পায়সম আকৌ নুতলাব।",
+   "back": "Yes, it can. First cook the vermicelli, turn off the fire and wait 5–10 minutes. Then stir in jaggery syrup that has become completely cold, and do not boil the payasam again."
+  },
+  "seg.5d8ef5b3809d": {
+   "src": "Why did my semiya payasam turn into a thick lump?",
+   "t": "মোৰ চেমিয়া পায়সম গোট মাৰি এটা ডাঠ দলা হৈ গ’ল কিয়?",
+   "back": "Why did my semiya payasam set and become one thick lump?"
+  },
+  "seg.4c94ea9cc3d6": {
+   "src": "Semiya goes on soaking up milk after the flame is off. Stop while it still pours easily. If it has set, stir in hot milk, 2 tbsp at a time.",
+   "t": "জুই বন্ধ কৰাৰ পিছতো চেমাইয়ে গাখীৰ শুহি লৈ থাকে। পায়সম সহজে ঢালিব পৰাকৈ পাতল থাকোঁতেই জুই বন্ধ কৰক। গোট মাৰি গ’লে গৰম গাখীৰ লৰাই মিহলাওক, এবাৰত 2 ডাঙৰ চামুচকৈ।",
+   "back": "Even after the fire is turned off, the vermicelli keeps soaking up milk. Turn off the fire while the payasam is still thin enough to pour easily. If it has set, stir in hot milk, 2 tablespoons at a time."
+  },
+  "seg.ff48b9056b6e": {
+   "src": "Semiya payasam for 4: semiya roasted in ghee, simmered in milk 8–10 minutes, topped with golden cashews and puffed raisins. Jaggery version too.",
+   "t": "4 জনৰ বাবে চেমিয়া পায়সম: ঘিঁউত ভজা চেমাই, গাখীৰত কম জুইত 8–10 মিনিট উতলোৱা, ওপৰত সোণালী কাজু আৰু ফুলা কিচমিচ। গুড়েৰে বনোৱাৰ উপায়ো আছে।",
+   "back": "Semiya payasam for 4 people: vermicelli fried in ghee, boiled in milk on a low fire for 8–10 minutes, with golden cashews and swollen raisins on top. There is also a way to make it with jaggery."
+  },
+  "seg.934d40a58063": {
+   "src": "Semiya Payasam (Vermicelli Kheer with Cashews and Raisins) · 1acrefarms",
+   "t": "চেমিয়া পায়সম (কাজু-কিচমিচ দিয়া চেমাইৰ পায়স) · 1acrefarms",
+   "back": "Semiya payasam (vermicelli payas with cashews and raisins) · 1acrefarms"
+  },
+  "seg.5991883d1665": {
+   "src": "Semiya Payasam: the recipe card from 1acrefarms, with ingredients and method",
+   "t": "চেমিয়া পায়সম: 1acrefarms-ৰ ৰেচিপি কাৰ্ড, উপকৰণ আৰু প্ৰণালীৰ সৈতে",
+   "back": "Semiya payasam: 1acrefarms recipe card, with ingredients and method"
+  },
+  "seg.a6e955687c79": {
+   "src": "¾ cup semiya",
+   "t": "¾ কাপ চেমাই",
+   "back": "¾ cup vermicelli"
+  },
+  "seg.736ee417891e": {
+   "src": "½ cup sugar",
+   "t": "½ কাপ চেনি",
+   "back": "½ cup sugar"
+  },
+  "seg.78019436d462": {
+   "src": "2 tbsp cashews",
+   "t": "2 ডাঙৰ চামুচ কাজু",
+   "back": "2 tablespoons cashews"
+  },
+  "seg.ab1d80512f17": {
+   "src": "2 tbsp green raisins",
+   "t": "2 ডাঙৰ চামুচ সেউজীয়া কিচমিচ",
+   "back": "2 tablespoons green raisins"
+  },
+  "seg.e914bb742faf": {
+   "src": "Split the cashews and pick the stalks off the raisins. If you rinse the raisins, dry them completely in a cloth, because water spits in hot ghee. Keep two plates and a slotted spoon beside the stove.",
+   "t": "কাজুবোৰ আধাকৈ ভাঙি লওক আৰু কিচমিচৰ ঠাৰি গুচাই লওক। কিচমিচ ধুলে কাপোৰেৰে মচি সম্পূৰ্ণ শুকুৱাই লওক, কিয়নো গৰম ঘিঁউত পানী পৰিলে ঘিঁউ ছিটিকি উঠে। চৌকাৰ কাষত দুখন থাল আৰু এখন জাঁজৰি হেতা ৰাখক।",
+   "back": "Break the cashews in half and remove the stalks of the raisins. If you wash the raisins, wipe them with a cloth and dry them completely, because if water falls into hot ghee the ghee spatters up. Keep two plates and a slotted ladle beside the stove."
+  },
+  "seg.4f92ba8b9cad": {
+   "src": "Fry the cashews in 1 tbsp ghee on a low flame till golden, then lift them out. Use a heavy pot that holds about 3 litres, so the milk has room to rise later. Keep stirring; they take about 2 minutes. Leave the ghee in the pot.",
+   "t": "1 ডাঙৰ চামুচ ঘিঁউত কম জুইত কাজু সোণালী হোৱালৈকে ভাজক, তাৰ পিছত তুলি লওক। গধুৰ তলিৰ এনে এটা চৰু লওক, য’ত প্ৰায় 3 লিটাৰ ধৰে, যাতে পিছত গাখীৰ ফুলি উঠিবলৈ ঠাই পায়। কাজু লৰাই থাকক; ভাজিবলৈ প্ৰায় 2 মিনিট লাগে। ঘিঁউখিনি চৰুতে ৰাখক।",
+   "back": "Fry the cashews in 1 tablespoon ghee on a low fire until golden, then take them out. Take a heavy-bottomed pot that holds about 3 litres, so that later the milk gets room to rise. Keep stirring the cashews; they take about 2 minutes to fry. Leave the ghee in the pot itself."
+  },
+  "seg.65f483ecbf6c": {
+   "src": "Turn the flame to its lowest, add the raisins and lift them out as soon as they puff, 20–30 seconds. Stir all the time. They burn fast, and the hot pot goes on frying them even when the flame is off.",
+   "t": "জুই আটাইতকৈ কম কৰি দিয়ক, কিচমিচ দিয়ক আৰু ফুলি উঠাৰ লগে লগে তুলি লওক, 20–30 ছেকেণ্ডত। গোটেই সময় লৰাই থাকক। কিচমিচ বৰ সোনকালে পুৰি যায়, আৰু জুই বন্ধ কৰাৰ পিছতো গৰম চৰুত কিচমিচ ভজা হৈয়েই থাকে।",
+   "back": "Make the fire the lowest of all, put in the raisins and take them out as soon as they swell up, in 20–30 seconds. Keep stirring the whole time. Raisins burn very quickly, and even after the fire is turned off the raisins go on frying in the hot pot."
+  },
+  "seg.cb6a1b562b8f": {
+   "src": "Roast the semiya in 1 tbsp ghee on a low flame till light golden, about 5 minutes. This spoon of ghee joins what is left in the pot. Keep stirring, so that the strands colour evenly. If the packet says roasted, 1 minute is enough. Tip the semiya onto a second plate and take the pot off the flame for 2 minutes. Measure the milk meanwhile.",
+   "t": "1 ডাঙৰ চামুচ ঘিঁউত কম জুইত চেমাই পাতল সোণালী হোৱালৈকে ভাজক, প্ৰায় 5 মিনিট। চৰুত যিখিনি ঘিঁউ ৰৈ গৈছে, তাৰ লগতে এই এক ডাঙৰ চামুচ ঘিঁউ দিয়ক। চেমাই লৰাই থাকক, যাতে সকলো চেমাইৰ ৰং সমান হয়। পেকেটত ৰোষ্টেড (আগতেই ভজা) বুলি লিখা থাকিলে 1 মিনিটেই যথেষ্ট। চেমাইখিনি দ্বিতীয়খন থালত ঢালি লওক আৰু চৰুটো জুইৰ পৰা নমাই 2 মিনিট ৰাখি দিয়ক। সেই সময়তে গাখীৰ জুখি লওক।",
+   "back": "Fry the vermicelli in 1 tablespoon ghee on a low fire until light golden, about 5 minutes. Add this one tablespoon of ghee to the ghee that has remained in the pot. Keep stirring the vermicelli so that all the vermicelli becomes the same colour. If roasted (already fried) is written on the packet, 1 minute is enough. Tip the vermicelli onto the second plate, and take the pot down from the fire and leave it for 2 minutes. In that time measure the milk."
+  },
+  "seg.7e7a32ceee10": {
+   "src": "Pour in the water first, then the milk, and bring it to a boil. The water helps to keep the milk from sticking. Use a medium flame, and stir and scrape the bottom. Stay beside it: milk rises suddenly. Turn the flame low as soon as the milk starts to rise.",
+   "t": "চৰুত আগতে পানী ঢালক, তাৰ পিছত গাখীৰ, আৰু উতলাই লওক। পানী থাকিলে গাখীৰ চৰুৰ তলিত কমকৈ লাগি ধৰে। জুই মধ্যমীয়া ৰাখক, লৰাই থাকক আৰু তলি চাঁচি লওক। চৰুৰ কাষতে থাকক: গাখীৰ হঠাতে উফন্দি ওপৰলৈ উঠি আহে। গাখীৰ ওপৰলৈ উঠিবলৈ ধৰিলেই জুই কম কৰি দিয়ক।",
+   "back": "Pour the water into the pot first, then the milk, and bring to the boil. When there is water, the milk sticks less to the bottom of the pot. Keep the fire medium, keep stirring and scrape the bottom. Stay right beside the pot: milk suddenly swells and comes up. As soon as the milk starts to rise up, lower the fire."
+  },
+  "seg.f35fdd15ecf7": {
+   "src": "Simmer the semiya in the boiling milk on a low flame till soft, 8–10 minutes. Sprinkle it in a little at a time while you stir, so that it does not clump. Stir every minute or two. Start testing after 5 minutes, because some semiya softens sooner. Lift out a strand, let it cool and press it: it should squash, with no hard centre. If not, give it a few minutes more.",
+   "t": "উতলি থকা গাখীৰত চেমাই দি কম জুইত কোমল হোৱালৈকে উতলাওক, 8–10 মিনিট। গাখীৰ লৰাই থাকোঁতে চেমাই অলপ অলপকৈ ছটিয়াই দিয়ক, যাতে দলা নাবান্ধে। এক-দুই মিনিটৰ মূৰে মূৰে লৰাওক। 5 মিনিটৰ পিছৰে পৰা পৰীক্ষা কৰিবলৈ আৰম্ভ কৰক, কিয়নো কোনো কোনো চেমাই অধিক সোনকালে কোমল হয়। এডাল চেমাই তুলি চেঁচা হ’বলৈ দিয়ক আৰু হেঁচি চাওক: সেইডাল সম্পূৰ্ণ থেতেলা খাই যাব লাগে, মাজত টান একো থাকিব নালাগে। তেতিয়াও টান হৈ থাকিলে আৰু কেইমিনিটমান উতলাওক।",
+   "back": "Put the vermicelli into the boiling milk and boil on a low fire until soft, 8–10 minutes. While stirring the milk, sprinkle in the vermicelli little by little, so that it does not form lumps. Stir every one or two minutes. Start testing from after 5 minutes, because some vermicelli goes soft more quickly. Lift out one strand of vermicelli, let it cool and press it to see: that strand should get completely crushed, nothing hard should remain in the middle. If it is still hard then, boil it some minutes more."
+  },
+  "seg.2d61aefed466": {
+   "src": "Add the sugar and simmer 3–5 minutes, then turn off the flame while the payasam still pours easily. Add the sugar only when the semiya is soft. The payasam should coat the spoon and still run off it.",
+   "t": "চেনি দি কম জুইত 3–5 মিনিট উতলাওক, তাৰ পিছত পায়সম সহজে ঢালিব পৰাকৈ পাতল থাকোঁতেই জুই বন্ধ কৰক। চেমাই কোমল হ’লেহে চেনি দিয়ক। পায়সম চামুচৰ গাত লাগি থাকিব লাগে, আৰু তথাপি চামুচৰ পৰা বৈ পৰিব লাগে।",
+   "back": "Add the sugar and boil on a low fire for 3–5 minutes, then turn off the fire while the payasam is still thin enough to pour easily. Add the sugar only once the vermicelli has become soft. The payasam should cling to the spoon, and still should run down off the spoon."
+  },
+  "seg.cb722891b69d": {
+   "src": "Finish with the cardamom, cashews and raisins. Stir them in, but keep a few cashews and raisins for the top. Let the payasam stand for 5 minutes.",
+   "t": "শেষত ইলাচি, কাজু আৰু কিচমিচ দিয়ক। ইলাচি, কাজু আৰু কিচমিচ লৰাই মিহলাই দিয়ক, কিন্তু ওপৰত দিবলৈ কেইটামান কাজু আৰু কিচমিচ ৰাখি থওক। পায়সম 5 মিনিট ৰাখি দিয়ক।",
+   "back": "At the end add the cardamom, cashews and raisins. Stir in the cardamom, cashews and raisins, but keep back a few cashews and raisins for putting on top. Leave the payasam to stand for 5 minutes."
+  },
+  "seg.37bcdcbc5489": {
+   "src": "It thickens as it stands: loosen it with a little hot milk. Only if it needs it, heat the ½ cup of milk you kept aside and stir it in, 2 tbsp at a time. Spoon it into 4 bowls and put the last cashews and raisins on top.",
+   "t": "ৰাখি থ’লে পায়সম ডাঠ হৈ যায়: অলপ গৰম গাখীৰ মিহলাই পাতল কৰি লওক। প্ৰয়োজন হ’লেহে বেলেগকৈ ৰখা ½ কাপ গাখীৰ গৰম কৰক, আৰু এবাৰত 2 ডাঙৰ চামুচকৈ পায়সমত লৰাই মিহলাওক। পায়সম 4টা বাটিত দিয়ক, আৰু ৰাখি থোৱা কাজু আৰু কিচমিচ ওপৰত দিয়ক।",
+   "back": "If left to stand the payasam becomes thick: thin it by mixing in a little hot milk. Only if needed, heat the ½ cup milk kept separately, and stir it into the payasam 2 tablespoons at a time. Put the payasam into 4 bowls, and put the cashews and raisins that were kept back on top."
+  },
+  "seg.403d97fd7eea": {
+   "src": "Semiya Payasam recipe card",
+   "t": "চেমিয়া পায়সমৰ ৰেচিপি কাৰ্ড",
+   "back": "Semiya payasam recipe card"
+  },
+  "seg.ef54356f1c22": {
+   "src": "With Cashew Kernels · 40 minutes",
+   "t": "কাজু বাদামেৰে · 40 মিনিট",
+   "back": "With cashew nuts · 40 minutes"
   }
  }
 }

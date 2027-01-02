@@ -16122,6 +16122,401 @@
    "src": "Avise Ginjala Karam Podi recipe card",
    "t": "अविसे गिंजला कारम पोडिनि संनाय आदबनि कार्ड",
    "back": "Avise Ginjala Karam Podi recipe card"
+  },
+  "seg.764625c58330": {
+   "src": "Semiya Payasam",
+   "t": "सेमिया पायसम",
+   "back": "Semiya payasam"
+  },
+  "seg.24fbc3d6d37c": {
+   "src": "Sweet · makes 4 bowls",
+   "t": "मिथाय · 4 बाटि जायो",
+   "back": "Sweet · makes 4 bowls"
+  },
+  "seg.29929495472d": {
+   "src": "Semiya Payasam ⟦1⟧(Vermicelli Kheer with Cashews and Raisins)⟦/1⟧",
+   "t": "सेमिया पायसम ⟦1⟧(खाजु आरो किसमिस होनाय सेमाइनि खिर)⟦/1⟧",
+   "back": "Semiya payasam ⟦1⟧(vermicelli kheer with cashews and raisins put in)⟦/1⟧"
+  },
+  "seg.bb92938e05a6": {
+   "src": "⟦#1⟧ · ⟦#2⟧ · Semiya Payasam · Sevaiyon Ki Kheer",
+   "t": "⟦#1⟧ · ⟦#2⟧ · सेमिया पायसम · सेवइयों की खीर",
+   "back": "⟦#1⟧ · ⟦#2⟧ · Semiya payasam · vermicelli kheer"
+  },
+  "seg.2e16a8f91d5c": {
+   "src": "Semiya payasam is thin wheat vermicelli roasted in ghee, simmered in milk and sweetened with sugar and cardamom. Telugu homes make it for birthdays, for festivals and on days when a sweet is wanted quickly. In Hindi it is seviyan kheer.",
+   "t": "सेमिया पायसमआ गेहुनि मिहि सेमाइनि मिथाय: सेमाइखौ घिआव सावो, गाइखेराव गुरै अराव संयो, आरो चिनि आरो एलाचीजों गोदै खालामो. तेलुगु न'फोराव बेखौ जोनोम सानाव, फोरबोफोराव आरो मिथायखौ गोख्रै बानायनो नांनाय सानफोराव बानायो. हिन्दीआव बेखौ सेवियां खीर होनना बुङो.",
+   "back": "Semiya payasam is a sweet of fine wheat vermicelli: the vermicelli is roasted in ghee, cooked in milk on a soft fire, and made sweet with sugar and cardamom. In Telugu homes it is made on birthdays, at festivals and on days when a sweet has to be made quickly. In Hindi it is called seviyan kheer."
+  },
+  "seg.98c398308e14": {
+   "src": "Half the pleasure is in the topping: golden cashews, and raisins that puff up round in hot ghee. Our cashew kernels go into the pot first. The raisins follow on the lowest flame, because they need only seconds. This recipe makes 4 bowls in about 40 minutes, with no condensed milk and nothing to soak.",
+   "t": "बे मिथायनि खावसे गोजोननाया सायाव होनाय मुवाफोराव दं: सोनानि गाब जानाय खाजु, आरो गुदुं घिआव फुलिनानै दुलुर जानाय किसमिस. हाण्डिआव बयनिख्रुइ सिगां जोंनि खाजुखौ दोनो. बेनि उनाव किसमिसखौ बयनिख्रुइ गुरै अराव दोनो, मानोना किसमिसनो सेकेन्ड खायसेल' नांगौ. बे संनाय आदबआव मोटामुटि 40 मिनिटआव 4 बाटि जायो; बेयाव कन्डेन्स्ड मिल्क नाङा, आरो जेबो मुवाखौ दैआव हुबनो नाङा.",
+   "back": "Half the joy of this sweet is in the things put on top: cashews that have turned golden, and raisins that have puffed up round in hot ghee. Put the cashews into the pan first of all. After that put in the raisins on the very gentlest fire, because raisins need only a few seconds. This recipe makes 4 bowls in about 40 minutes; condensed milk is not needed in it, and nothing needs to be soaked in water."
+  },
+  "seg.d191cecc5d76": {
+   "src": "⟦1⟧Cook⟦/1⟧30 min",
+   "t": "⟦1⟧संनाय⟦/1⟧30 मिनिट",
+   "back": "⟦1⟧Cooking⟦/1⟧30 minutes"
+  },
+  "seg.753eb271ce7d": {
+   "src": "⟦1⟧Makes⟦/1⟧4 bowls",
+   "t": "⟦1⟧जायो⟦/1⟧4 बाटि",
+   "back": "⟦1⟧Makes⟦/1⟧4 bowls"
+  },
+  "seg.eee984e9df7c": {
+   "src": "Total includes 5 minutes for the payasam to stand.",
+   "t": "गासैआव पायसमखौ थादनो होनायनि थाखाय 5 मिनिट लाफाबाय.",
+   "back": "The total includes 5 minutes for letting the payasam stand."
+  },
+  "seg.abbf89b94af2": {
+   "src": "Fry split cashews in ghee till golden and lift them out. Puff the raisins on the lowest flame for 20–30 seconds and lift them out too. Roast ¾ cup semiya in ghee till light golden and take it out. Boil ½ cup water with 4 cups milk and simmer the semiya in it on a low flame for 8–10 minutes. Add ½ cup sugar, simmer 3–5 minutes more, and finish with cardamom, cashews and raisins.",
+   "t": "खावसे खावसे खालामनाय खाजुखौ घिआव सोनानि गाब जानो सिम साव आरो बेखार ला. किसमिसखौ बयनिख्रुइ गुरै अराव 20–30 सेकेन्ड साव, बेयो फुलियोब्ला बेखौबो बेखार ला. ¾ कप सेमाइखौ घिआव इसे सोनानि गाब जानो सिम साव आरो बेखार ला. ½ कप दै आरो 4 कप गाइखेरखौ लोगोसे फुदुं, आरो बेयाव सेमाइखौ गुरै अराव 8–10 मिनिट सं. ½ कप चिनि दोन, गुरै अराव गुबुन 3–5 मिनिट सं, आरो जोबनायाव एलाची, खाजु आरो किसमिस दोन.",
+   "back": "Fry the cashews, split into halves, in ghee until golden and take them out. Fry the raisins on the very gentlest fire for 20–30 seconds, and when they puff up take them out too. Fry ¾ cup vermicelli in ghee until slightly golden and take it out. Heat ½ cup water and 4 cups milk together to a boil, and cook the vermicelli in it on a gentle fire for 8–10 minutes. Put in ½ cup sugar, cook on a gentle fire for another 3–5 minutes, and at the end put in cardamom, cashews and raisins."
+  },
+  "seg.0cc10a5c24ee": {
+   "src": "Ingredients ⟦1⟧makes 4 bowls⟦/1⟧",
+   "t": "मुवाफोर ⟦1⟧4 बाटि जायो⟦/1⟧",
+   "back": "Ingredients ⟦1⟧makes 4 bowls⟦/1⟧"
+  },
+  "seg.8b651790568b": {
+   "src": "For the payasam",
+   "t": "पायसमनि थाखाय",
+   "back": "For the payasam"
+  },
+  "seg.87d22f537231": {
+   "src": "¾ cup semiya ⟦1⟧wheat vermicelli, about 75 g, in short pieces; not the thread-thin kind, which softens much sooner⟦/1⟧",
+   "t": "¾ कप सेमाइ ⟦1⟧गेहुनि सेमाइ, मोटामुटि 75 g, फिसा फिसा दुकुरा; खुन्दुं बादि जोबोद मिहि सेमाइ नङा, बेयो जोबोद गोख्रै गुरै जायो⟦/1⟧",
+   "back": "¾ cup vermicelli ⟦1⟧wheat vermicelli, roughly 75 g, small small pieces; not the very fine vermicelli like thread, that becomes soft very quickly⟦/1⟧"
+  },
+  "seg.3bf02a7c49cd": {
+   "src": "1 tbsp ghee ⟦1⟧neyyi, 14 g, to roast the semiya⟦/1⟧",
+   "t": "1 गेदेर सामुस घि ⟦1⟧नेय्यि, 14 g, सेमाइ सावनो⟦/1⟧",
+   "back": "1 big spoon ghee ⟦1⟧neyyi, 14 g, for frying the vermicelli⟦/1⟧"
+  },
+  "seg.5a854e607d0f": {
+   "src": "½ cup water ⟦1⟧120 ml⟦/1⟧",
+   "t": "½ कप दै ⟦1⟧120 ml⟦/1⟧",
+   "back": "½ cup water ⟦1⟧120 ml⟦/1⟧"
+  },
+  "seg.d9f5cd8855f4": {
+   "src": "4 cups milk ⟦1⟧960 ml, full-fat if you can; keep ½ cup more for loosening⟦/1⟧",
+   "t": "4 कप गाइखेर ⟦1⟧960 ml, हायोब्ला फुल क्रिम गाइखेर; पातला खालामनो गुबुन ½ कप सेराव लाखि⟦/1⟧",
+   "back": "4 cups milk ⟦1⟧960 ml, full cream milk if possible; keep another ½ cup aside for thinning⟦/1⟧"
+  },
+  "seg.3416536587b4": {
+   "src": "½ cup sugar ⟦1⟧100 g; ¾ cup if you like it very sweet⟦/1⟧",
+   "t": "½ कप चिनि ⟦1⟧100 g; जोबोद गोदै मोजां मोनोब्ला ¾ कप⟦/1⟧",
+   "back": "½ cup sugar ⟦1⟧100 g; ¾ cup if you like it very sweet⟦/1⟧"
+  },
+  "seg.b0b50ed528ce": {
+   "src": "½ tsp cardamom powder ⟦1⟧elakula podi⟦/1⟧",
+   "t": "½ फिसा सामुस एलाची गुन्दै ⟦1⟧एलाकुला पोडि⟦/1⟧",
+   "back": "½ small spoon cardamom powder ⟦1⟧elakula podi⟦/1⟧"
+  },
+  "seg.2c4ffe485e7e": {
+   "src": "For the topping",
+   "t": "सायाव दोननायनि थाखाय",
+   "back": "For putting on top"
+  },
+  "seg.8ebda725113b": {
+   "src": "1 tbsp ghee ⟦1⟧14 g, to fry the cashews and raisins⟦/1⟧",
+   "t": "1 गेदेर सामुस घि ⟦1⟧14 g, खाजु आरो किसमिस सावनो⟦/1⟧",
+   "back": "1 big spoon ghee ⟦1⟧14 g, for frying the cashews and raisins⟦/1⟧"
+  },
+  "seg.da1596a92295": {
+   "src": "2 tbsp cashews ⟦1⟧jeedipappu, about 15, 20 g, split in halves⟦/1⟧",
+   "t": "2 गेदेर सामुस खाजु ⟦1⟧जीडिपप्पु, मोटामुटि 15 खाजु, 20 g, खावसे खावसे खालामनाय⟦/1⟧",
+   "back": "2 big spoons cashews ⟦1⟧jeedipappu, about 15 cashews, 20 g, split into halves⟦/1⟧"
+  },
+  "seg.9447164f0d2e": {
+   "src": "2 tbsp green raisins ⟦1⟧kismis or endu draksha, about 20 g, stalks picked off⟦/1⟧",
+   "t": "2 गेदेर सामुस सोमखोर किसमिस ⟦1⟧किसमिस एबा एन्डु द्राक्ष, मोटामुटि 20 g, फिसा दालाइखौ बोखारनाय⟦/1⟧",
+   "back": "2 big spoons green raisins ⟦1⟧kismis or endu draksha, about 20 g, small stalks pulled off⟦/1⟧"
+  },
+  "seg.07f6988d222b": {
+   "src": "Care with hot ghee and milk",
+   "t": "गुदुं घि आरो गाइखेरनिफ्राय सांग्रां था",
+   "back": "Be careful of hot ghee and milk"
+  },
+  "seg.ed2859dc9dd5": {
+   "src": "Stir hot ghee, milk and syrup with a spoon. Never touch them or taste them straight from the pot.",
+   "t": "गुदुं घि, गाइखेर आरो गुरनि रसखौ सामुसजों लोरसोर. माब्लाबाबो बेफोरखौ आखायजों दा दां, आरो हाण्डिनिफ्राय थोंजोङै लानानै सोवाद दा नाय.",
+   "back": "Stir the hot ghee, milk and jaggery syrup with a spoon. Do not touch these with the hand at any time, and do not taste by taking straight from the pot."
+  },
+  "seg.fce0252d0e0e": {
+   "src": "Let the pot stand off the flame before the water goes in. Water on very hot ghee spits.",
+   "t": "दै दोननायनि सिगां हाण्डिखौ अरनिफ्राय बेखार लानानै थादनो हो. जोबोद गुदुं घिआव दै दोनोब्ला थोपाफोरा बारनानै बाहेराव ओंखारो.",
+   "back": "Before putting in water, take the pan off the fire and let it stand. If water is put into very hot ghee, the drops jump and come out."
+  },
+  "seg.fe7fb6954cdd": {
+   "src": "Keep children away from the stove.",
+   "t": "गथ'फोरखौ संग्रा अरनिफ्राय गोजानाव लाखि.",
+   "back": "Keep children far away from the cooking fire."
+  },
+  "seg.f12f0770b80f": {
+   "src": "Split the cashews and pick the stalks off the raisins.",
+   "t": "खाजुखौ खावसे खावसे खालाम आरो किसमिसनि फिसा दालाइखौ बोखार.",
+   "back": "Split the cashews into halves and pull off the small stalks of the raisins."
+  },
+  "seg.ff6f22a56e80": {
+   "src": "If you rinse the raisins, dry them completely in a cloth, because water spits in hot ghee. Keep two plates and a slotted spoon beside the stove.",
+   "t": "किसमिसखौ सुयोब्ला, सिजों हुगारनानै आबुङै गोरान खालाम, मानोना गुदुं घिआव दै गोग्लैयोब्ला थोपाफोरा बारनानै बाहेराव ओंखारो. संग्रा अरनि खाथियाव गंनै थोरसि आरो मोनसे खोर गोनां सामुस लाखि.",
+   "back": "If you wash the raisins, wipe them with a cloth and make them completely dry, because when water falls into hot ghee the drops jump and come out. Keep two plates and one spoon with holes near the cooking fire."
+  },
+  "seg.948ae431f6a2": {
+   "src": "Fry the cashews in 1 tbsp ghee on a low flame till golden, then lift them out.",
+   "t": "खाजुखौ 1 गेदेर सामुस घिआव गुरै अराव सोनानि गाब जानो सिम साव, बेनि उनाव बेखार ला.",
+   "back": "Fry the cashews in 1 big spoon of ghee on a gentle fire until golden, after that take them out."
+  },
+  "seg.ac3e193bc181": {
+   "src": "Use a heavy pot that holds about 3 litres, so the milk has room to rise later. Keep stirring; they take about 2 minutes. Leave the ghee in the pot.",
+   "t": "मोटामुटि 3 लिटार हाबनाय गिलिर हाण्डि बाहाय, अब्ला उनाव गाइखेरआ गोजौ उदोंनो जायगा मोनो. सारासे लोरसोर; खाजुआ मोटामुटि 2 मिनिट लायो. घिखौ हाण्डिआवनो लाखि.",
+   "back": "Use a heavy pan that holds about 3 litres, then later the milk has room to boil up high. Keep stirring all the time; the cashews take about 2 minutes. Keep the ghee in the pan itself."
+  },
+  "seg.2c849ff60eef": {
+   "src": "Turn the flame to its lowest, add the raisins and lift them out as soon as they puff, 20–30 seconds.",
+   "t": "अरखौ बयनिख्रुइ गुरै खालाम, किसमिस दोन आरो बेयो फुलिनाय समावनो बेखार ला; बेयो 20–30 सेकेन्ड लायो.",
+   "back": "Make the fire the very gentlest, put in the raisins and take them out the moment they puff up; it takes 20–30 seconds."
+  },
+  "seg.f11c28518a1f": {
+   "src": "Stir all the time. They burn fast, and the hot pot goes on frying them even when the flame is off.",
+   "t": "सारासे लोरसोर. किसमिसआ जोबोद गोख्रै खामो, आरो अरखौ बन्द खालामोब्लाबो गुदुं हाण्डिआ बेखौ सावबाय थायो.",
+   "back": "Keep stirring all the time. Raisins burn very quickly, and even if you turn the fire off the hot pan goes on frying them."
+  },
+  "seg.d4c7a8ca5ecb": {
+   "src": "Roast the semiya in 1 tbsp ghee on a low flame till light golden, about 5 minutes.",
+   "t": "सेमाइखौ 1 गेदेर सामुस घिआव गुरै अराव इसे सोनानि गाब जानो सिम साव, मोटामुटि 5 मिनिट.",
+   "back": "Fry the vermicelli in 1 big spoon of ghee on a gentle fire until slightly golden, about 5 minutes."
+  },
+  "seg.9bea2ec1eb78": {
+   "src": "This spoon of ghee joins what is left in the pot. Keep stirring, so that the strands colour evenly. If the packet says roasted, 1 minute is enough. Tip the semiya onto a second plate and take the pot off the flame for 2 minutes. Measure the milk meanwhile.",
+   "t": "बे सामुस मोनसे घिखौ हाण्डिआव थानाय घिजों लोगोसे दोन. सारासे लोरसोर, अब्ला गासै सेमाइनि गाबआ समान जायो. पेकेटआव रोस्टेड (सावनाय) होनना लिरनाय थायोब्ला, 1 मिनिटआनो थोजासिनो. सेमाइखौ नैथि थोरसियाव दोन आरो हाण्डिखौ 2 मिनिटनि थाखाय अरनिफ्राय बेखार ला. बे समाव गाइखेरखौ जोखा खालाम.",
+   "back": "Put this one spoon of ghee in together with the ghee that is in the pan. Keep stirring all the time, then the colour of all the vermicelli becomes even. If roasted (fried) is written on the packet, 1 minute alone is enough. Put the vermicelli on the second plate and take the pan off the fire for 2 minutes. Measure the milk at this time."
+  },
+  "seg.75fd9629a5e9": {
+   "src": "Pour in the water first, then the milk, and bring it to a boil.",
+   "t": "हाण्डिआव सिगां दै दोन, बेनि उनाव गाइखेर दोन, आरो बुरबुरि ओंखारनो सिम फुदुं.",
+   "back": "Put water in the pot first, after that put the milk, and heat until bubbles come out."
+  },
+  "seg.659f284e9173": {
+   "src": "The water helps to keep the milk from sticking. Use a medium flame, and stir and scrape the bottom. Stay beside it: milk rises suddenly. Turn the flame low as soon as the milk starts to rise.",
+   "t": "दै दोनोब्ला गाइखेरआ हाण्डिनि गाहायाव खम नांथायो. माजारि अर बाहाय, लोरसोर आरो हाण्डिनि गाहायखौ खुरुन. अरनि खाथियावनो था: गाइखेरआ हरखाब गोजौ उदोङो. गाइखेरआ गोजौ उदोंनो जागायनाय समावनो अरखौ गुरै खालाम.",
+   "back": "If water is put in, the milk sticks less to the bottom of the pan. Use a medium fire, stir and scrape the bottom of the pan. Stay right near the fire: milk suddenly boils up high. The moment the milk begins to boil up high, make the fire gentle."
+  },
+  "seg.bc3068c69373": {
+   "src": "Simmer the semiya in the boiling milk on a low flame till soft, 8–10 minutes.",
+   "t": "सेमाइखौ फुदुंबाय थानाय गाइखेराव गुरै अराव गुरै जानो सिम सं, 8–10 मिनिट.",
+   "back": "Cook the vermicelli in the milk that is boiling, on a soft fire, until it becomes soft, 8–10 minutes."
+  },
+  "seg.2b3da6e3ee8d": {
+   "src": "Sprinkle it in a little at a time while you stir, so that it does not clump. Stir every minute or two. Start testing after 5 minutes, because some semiya softens sooner. Lift out a strand, let it cool and press it: it should squash, with no hard centre. If not, give it a few minutes more.",
+   "t": "लोरसोर लोरसोर सेमाइखौ इसे इसेयै सार, अब्ला सेमाइआ गुटि जाया. मोनसे एबा नै मिनिटनि उनाव उनाव लोरसोर. 5 मिनिटनि उनावनिफ्राय आनजाद नायनो जागाय, मानोना खायसे सेमाइआ गोख्रै गुरै जायो. मोनसे सेमाइ बेखार ला, गुसुनो हो आरो आसिजों नेसेनानै नाय: बेयो निसिजानांगौ, आरो गेजेराव गोरा थानो नङा. दासिमबो गोरा थायोब्ला, आरोबाव खायसे मिनिट सं.",
+   "back": "Stirring and stirring, sprinkle in the vermicelli little by little, then the vermicelli does not turn into lumps. Stir again after every one or two minutes. From after 5 minutes begin to test it, because some vermicelli becomes soft quickly. Pull out one vermicelli, let it get cold and press it with a finger and look: it has to get squashed, and it should not stay hard in the middle. If it is still hard, cook some more minutes."
+  },
+  "seg.f2f582005d36": {
+   "src": "Add the sugar and simmer 3–5 minutes, then turn off the flame while the payasam still pours easily.",
+   "t": "चिनि दोन आरो गुरै अराव 3–5 मिनिट सं, बेनि उनाव पायसमआ गोरलैयै बोहैनो हानाय समावनो अरखौ बन्द खालाम.",
+   "back": "Put in the sugar and cook on a gentle fire for 3–5 minutes, after that turn the fire off while the payasam is loose and can flow."
+  },
+  "seg.65260bc7c8c6": {
+   "src": "Add the sugar only when the semiya is soft. The payasam should coat the spoon and still run off it.",
+   "t": "सेमाइआ गुरै जानायनि उनावसो चिनि दोन. पायसमआ सामुसाव इसे नांथानांगौ, आरो थेवबो सामुसनिफ्राय बोहैनानै गोग्लैनांगौ.",
+   "back": "Put the sugar only after the vermicelli has become soft. The payasam should stick a little to the spoon, and still it should flow and fall from the spoon."
+  },
+  "seg.861f91ccdc91": {
+   "src": "Finish with the cardamom, cashews and raisins.",
+   "t": "एलाची, खाजु आरो किसमिसजों जोबनो खालाम.",
+   "back": "Finish with cardamom, cashews and raisins."
+  },
+  "seg.52b774cb03d5": {
+   "src": "Stir them in, but keep a few cashews and raisins for the top. Let the payasam stand for 5 minutes.",
+   "t": "एलाची, खाजु आरो किसमिस दोननानै लोरसोर, नाथाय सायाव दोननो खायसे खाजु आरो किसमिस लाखि. पायसमखौ 5 मिनिट थादनो हो.",
+   "back": "Put in the cardamom, cashews and raisins and stir, but keep some cashews and raisins to put on top. Let the payasam stand for 5 minutes."
+  },
+  "seg.ab388d36b37b": {
+   "src": "It thickens as it stands: loosen it with a little hot milk.",
+   "t": "पायसमआ थायोब्ला गाढा जायो: इसे गुदुं गाइखेर दोननानै पातला खालाम.",
+   "back": "The payasam becomes thick when it stands: thin it by putting in a little hot milk."
+  },
+  "seg.dbb7bf250986": {
+   "src": "Only if it needs it, heat the ½ cup of milk you kept aside and stir it in, 2 tbsp at a time. Spoon it into 4 bowls and put the last cashews and raisins on top.",
+   "t": "नांब्लासो सेराव लाखिनाय ½ कप गाइखेरखौ गुदुं खालाम, आरो खेबसेयाव 2 गेदेर सामुस दोननानै लोरसोर. पायसमखौ 4 बाटिआव दोन आरो लाखिनाय खाजु आरो किसमिसखौ सायाव दोन.",
+   "back": "Only if needed, heat the ½ cup milk kept aside, and stir it in putting 2 big spoons at a time. Put the payasam into 4 bowls and put the kept cashews and raisins on top."
+  },
+  "seg.7c2700d1cd02": {
+   "src": "Tip the semiya out of the pot as soon as it is light golden. Strands that turn dark brown make the whole pot bitter.",
+   "t": "सेमाइआ इसे सोनानि गाब जानाय समावनो बेखौ हाण्डिनिफ्राय बेखार ला. खोमसि बादामि गाब जानाय सेमाइआ हाण्डिनि गासै पायसमखौ गोखा खालामो.",
+   "back": "Take the vermicelli out of the pan the moment it turns slightly golden. Vermicelli that has turned dark brown makes all the payasam in the pan bitter."
+  },
+  "seg.917352793794": {
+   "src": "Turn off the flame while the payasam still looks a little thin. The semiya goes on drinking milk as it stands.",
+   "t": "पायसमआ दासिमबो इसे पातला नुनाय समावनो अरखौ बन्द खालाम. थादनो होनाय समावबो सेमाइआ गाइखेरखौ सोबबाय थायो.",
+   "back": "Turn the fire off while the payasam still looks a little thin. The vermicelli goes on sucking up the milk even while it is left to stand."
+  },
+  "seg.b459bd16f5ef": {
+   "src": "Scrape the bottom each time you stir. That is where milk burns first.",
+   "t": "लोरसोरनाय मोनफ्रोम खेबाव हाण्डिनि गाहायखौ खुरुन. गाइखेरआ बयनिख्रुइ सिगां बेयावनो खामो.",
+   "back": "Every time you stir, scrape the bottom of the pot. The milk burns right there first of all."
+  },
+  "seg.de92fc7e9e55": {
+   "src": "Sweeter: use ¾ cup sugar (150 g).",
+   "t": "बांसिन गोदै: ¾ कप चिनि (150 g) बाहाय.",
+   "back": "More sweet: use ¾ cup sugar (150 g)."
+  },
+  "seg.d2168ab9504f": {
+   "src": "With cane jaggery: leave out the sugar. Before you start, melt ¾ cup grated or pounded Cane Jaggery (135 g) in ¼ cup water on a low flame, 3–5 minutes, strain it and let it cool completely; allow extra time for this. When the semiya is soft, turn off the flame and wait 5–10 minutes, until the milk has stopped bubbling and steaming hard. Pour the syrup in slowly while you stir. Do not boil the payasam again. Then go on with step 8. If it needs loosening, use lukewarm milk, off the flame.",
+   "t": "खुसेरनि गुरजों: चिनि दा दोन. जागायनायनि सिगां ¾ कप रुखुनाय एबा सुंनाय खुसेरनि गुरखौ (135 g) ¼ कप दैआव गुरै अराव 3–5 मिनिट गलाय, छाक आरो बे गुरनि रसखौ आबुङै गुसुनो हो; बेनि थाखाय बांसिन सम लाखि. सेमाइआ गुरै जायोब्ला अरखौ बन्द खालाम आरो 5–10 मिनिट नेथ', गाइखेराव बुरबुरि ओंखारनाय आरो गोबां भाप ओंखारनाया बन्द जानो सिम. लोरसोर लोरसोर गुरनि रसखौ लासै लासै दोन. पायसमखौ फिन फुदुंनानै बुरबुरि ओंखारनो दा हो. बेनि उनाव 8 नम्बर आगाननिफ्राय मावबाय था. पातला खालामनो नांब्ला, हाण्डिखौ अरनिफ्राय बेखार लानानै इसेल' गुदुं गाइखेर बाहाय.",
+   "back": "With sugarcane jaggery: do not put sugar. Before starting, melt ¾ cup of grated or pounded sugarcane jaggery (135 g) in ¼ cup of water on a soft fire for 3–5 minutes, strain it and let this jaggery syrup cool completely; keep more time for this. When the vermicelli has become soft, turn off the fire and wait 5–10 minutes, until the bubbles coming out in the milk and the lot of steam coming out stop. Stirring and stirring, put in the jaggery syrup slowly. Do not let bubbles come out of the payasam by heating it again. After that keep working from step number 8. If it needs to be made thin, take the pot off the fire and use only slightly warm milk."
+  },
+  "seg.b446e7d88cdc": {
+   "src": "With saffron: add a few strands together with the sugar.",
+   "t": "केसरजों: चिनिजों लोगोसे केसरनि खुन्दुं खायसे दोन.",
+   "back": "With saffron: put in a few threads of saffron together with the sugar."
+  },
+  "seg.dc7efbc1afe2": {
+   "src": "Serve it warm in small bowls, after a meal or beside garelu on a festival plate. It is good chilled too: keep it covered in the fridge and loosen it with a little boiled and chilled milk.",
+   "t": "पायसमखौ इसे गुदुं थानाय समावनो फिसा बाटिफोराव जानो हो, ओंखाम जानायनि उनाव एबा फोरबोनि थोरसियाव गारेलुजों लोगोसे. गुसुयैबो बेयो मोजां: खुबुमनानै फ्रिजआव लाखि, आरो फुदुंनानै गुसु खालामनाय इसे गाइखेर दोननानै पातला खालाम.",
+   "back": "Give the payasam to eat in small bowls while it is still a little warm, after the meal or on the festival plate together with garelu. Cold it is good too: cover it and keep it in the fridge, and make it thin by putting in a little milk that was boiled and cooled."
+  },
+  "seg.b5b44df35d8a": {
+   "src": "Put leftovers in the fridge within 2 hours of cooking (1 hour if the kitchen is above 32°C), in a shallow covered box, and eat them within 2 days. Take out only what you will eat and have it chilled, or add a splash of milk and heat it once, stirring, until it is steaming hot. Eat the jaggery version chilled, because the milk can split if it boils. Throw the payasam away if it smells sour.",
+   "t": "बांसिन पायसमखौ संनायनि उनाव 2 घन्टानि सिङाव (संनाय न'आ 32°C निख्रुइ गुदुं जायोब्ला 1 घन्टानि सिङाव) गोथौ नङि, खुबुमनाय बाक्सुआव दोननानै फ्रिजआव लाखि, आरो 2 साननि सिङाव जा. जेसेबां जागोन एसेबांल' बेखार ला आरो गुसुयै जा, एबा इसे गाइखेर दोननानै लोरसोर लोरसोर खेबसेल' गुदुं खालाम, गेजेर सिमबो गुदुं जानानै भाप ओंखारनो सिम. गुर होनाय पायसमखौ गुसुयै जा, मानोना फुदुंनानै बुरबुरि ओंखारब्ला गाइखेरआ बायनो हागौ. पायसमआ गोखै मोनामोब्ला बेखौ गारहर.",
+   "back": "Within 2 hours after cooking (within 1 hour if the kitchen is hotter than 32°C) put the extra payasam in a box that is not deep and is covered, keep it in the fridge, and eat it within 2 days. Take out only as much as will be eaten and eat it cold, or put in a little milk and, stirring and stirring, heat it only once, until it is hot right to the middle and steam comes out. Eat payasam with jaggery in it cold, because if it is heated and bubbles come out the milk can break. If the payasam smells sour, throw it away."
+  },
+  "seg.9c647228100f": {
+   "src": "Wheat (gluten) from the semiya, milk (milk and ghee) and cashew (a tree nut). Some packed raisins contain sulphites, so read the label. Whole nuts and big pieces are not for children under 5, who can choke on them: crush the cashews finely. Chop the raisins small for young children too.",
+   "t": "गेहु (ग्लुटेन) सेमाइनिफ्राय, गाइखेर (गाइखेर आरो घि) आरो खाजु (बिफांनि बादाम). खायसे पेकेटनि किसमिसआव सल्फाइट थायो, बेनिखायनो लेबेलखौ फराय. 5 बोसोरनिख्रुइ खम बैसोनि गथ'फोरनो आबुं खाजु-बादाम आरो गेदेर दुकुरा दा हो; बेफोरा नांथानानै बिसोरनि हां लानायखौ बन्द खालामनो हागौ. बेनिखायनो खाजुखौ जोबोद मिहियै गुन्दै खालाम. उन्दै गथ'फोरनि थाखाय किसमिसखौबो फिसा फिसा खाव.",
+   "back": "Wheat (gluten) from the vermicelli, milk (milk and ghee) and cashews (tree nuts). The raisins in some packets have sulphite, so read the label. Do not give whole cashews-nuts and big pieces to children aged less than 5 years; they can get stuck and stop their breathing. So make the cashews into a very fine powder. For small children cut the raisins small too."
+  },
+  "seg.566273ceb49e": {
+   "src": "How do I make raisins puff in ghee without burning them?",
+   "t": "किसमिसखौ खामनो होयालासे घिआव माबोरै फुलिनो होनो?",
+   "back": "How to let raisins puff up in ghee without letting them burn?"
+  },
+  "seg.a818c5accc05": {
+   "src": "Take the cashews out first. Turn the flame to its lowest, add dry raisins and stir. They swell in 20–30 seconds. Lift them out at once.",
+   "t": "सिगां खाजुखौ बेखार ला. अरखौ बयनिख्रुइ गुरै खालाम, दै गैयि गोरान किसमिस दोन आरो लोरसोर. किसमिसआ 20–30 सेकेन्डआव फुलियो. बेखौ अब्लानो बेखार ला.",
+   "back": "First take out the cashews. Make the fire the very gentlest, put in dry raisins with no water on them and stir. The raisins puff up in 20–30 seconds. Take them out right then."
+  },
+  "seg.67de1d2fa4ec": {
+   "src": "How much milk do I need for 1 cup of semiya?",
+   "t": "1 कप सेमाइनि थाखाय बेसेबां गाइखेर नांगौ?",
+   "back": "How much milk is needed for 1 cup of vermicelli?"
+  },
+  "seg.b1fe35f0b7ef": {
+   "src": "About 1¼ litres of milk (5⅓ cups) and ⅔ cup water, with ⅔ cup sugar. That is the ratio of this recipe, and it gives a payasam you can pour.",
+   "t": "मोटामुटि 1¼ लिटार गाइखेर (5⅓ कप) आरो ⅔ कप दै, बेजों लोगोसे ⅔ कप चिनि. बे संनाय आदबआवबो मुवाफोरनि अनुपातआ बेनो, आरो बेनिफ्राय बोहैनो हानाय पायसम जायो.",
+   "back": "About 1¼ litre of milk (5⅓ cups) and ⅔ cup of water, together with ⅔ cup of sugar. In this way of cooking too the ratio of the things is just this, and from it comes a payasam that can flow."
+  },
+  "seg.224072b5c9e1": {
+   "src": "Can I use jaggery in place of sugar without splitting the milk?",
+   "t": "गाइखेरखौ बायनो होयालासे चिनिनि सोलायाव गुर बाहायनो हागोमा?",
+   "back": "Can I use jaggery in place of sugar without letting the milk break?"
+  },
+  "seg.f8d5be3fd475": {
+   "src": "Yes. Cook the semiya first, turn off the flame and wait 5–10 minutes. Stir in completely cooled jaggery syrup and do not boil it again.",
+   "t": "औ. सिगां सेमाइखौ सं, अरखौ बन्द खालाम आरो 5–10 मिनिट नेथ'. आबुङै गुसुनाय गुरनि रस दोननानै लोरसोर आरो पायसमखौ फिन फुदुंनानै बुरबुरि ओंखारनो दा हो.",
+   "back": "Yes. First cook the vermicelli, turn off the fire and wait 5–10 minutes. Put in the completely cooled jaggery syrup and stir, and do not let bubbles come out of the payasam by heating it again."
+  },
+  "seg.5d8ef5b3809d": {
+   "src": "Why did my semiya payasam turn into a thick lump?",
+   "t": "आंनि सेमिया पायसमआ मानो गाढा जानानै गुटि जाबाय?",
+   "back": "Why has my semiya payasam become thick and lumpy?"
+  },
+  "seg.4c94ea9cc3d6": {
+   "src": "Semiya goes on soaking up milk after the flame is off. Stop while it still pours easily. If it has set, stir in hot milk, 2 tbsp at a time.",
+   "t": "अरखौ बन्द खालामनायनि उनावबो सेमाइआ गाइखेरखौ सोबबाय थायो. पायसमआ गोरलैयै बोहैनो हानाय समावनो अरखौ बन्द खालाम. पायसमआ गोरा जायोब्ला, खेबसेयाव 2 गेदेर सामुस गुदुं गाइखेर दोननानै लोरसोर.",
+   "back": "Even after the fire is turned off the vermicelli goes on sucking up the milk. Turn the fire off while the payasam is loose and can flow. If the payasam becomes hard, stir in hot milk putting 2 big spoons at a time."
+  },
+  "seg.ff48b9056b6e": {
+   "src": "Semiya payasam for 4: semiya roasted in ghee, simmered in milk 8–10 minutes, topped with golden cashews and puffed raisins. Jaggery version too.",
+   "t": "4 मानसिनि थाखाय सेमिया पायसम: घिआव सावनाय सेमाइ, गाइखेराव गुरै अराव 8–10 मिनिट संनाय, सायाव सोनानि गाब जानाय खाजु आरो फुलिनाय किसमिस. गुरजों बानायनाय आदबबो दं.",
+   "back": "Semiya payasam for 4 people: vermicelli fried in ghee, cooked in milk on a gentle fire for 8–10 minutes, on top cashews that have turned golden and raisins that have puffed up. There is also a method for making it with jaggery."
+  },
+  "seg.934d40a58063": {
+   "src": "Semiya Payasam (Vermicelli Kheer with Cashews and Raisins) · 1acrefarms",
+   "t": "सेमिया पायसम (खाजु आरो किसमिस होनाय सेमाइनि खिर) · 1acrefarms",
+   "back": "Semiya payasam (vermicelli kheer with cashews and raisins put in) · 1acrefarms"
+  },
+  "seg.5991883d1665": {
+   "src": "Semiya Payasam: the recipe card from 1acrefarms, with ingredients and method",
+   "t": "सेमिया पायसम: 1acrefarmsनि संनाय आदबनि कार्ड, मुवा आरो आदबजों",
+   "back": "Semiya payasam: the recipe card of 1acrefarms, with ingredients and method"
+  },
+  "seg.a6e955687c79": {
+   "src": "¾ cup semiya",
+   "t": "¾ कप सेमाइ",
+   "back": "¾ cup vermicelli"
+  },
+  "seg.736ee417891e": {
+   "src": "½ cup sugar",
+   "t": "½ कप चिनि",
+   "back": "½ cup sugar"
+  },
+  "seg.78019436d462": {
+   "src": "2 tbsp cashews",
+   "t": "2 गेदेर सामुस खाजु",
+   "back": "2 big spoons cashews"
+  },
+  "seg.ab1d80512f17": {
+   "src": "2 tbsp green raisins",
+   "t": "2 गेदेर सामुस सोमखोर किसमिस",
+   "back": "2 big spoons green raisins"
+  },
+  "seg.e914bb742faf": {
+   "src": "Split the cashews and pick the stalks off the raisins. If you rinse the raisins, dry them completely in a cloth, because water spits in hot ghee. Keep two plates and a slotted spoon beside the stove.",
+   "t": "खाजुखौ खावसे खावसे खालाम आरो किसमिसनि फिसा दालाइखौ बोखार. किसमिसखौ सुयोब्ला, सिजों हुगारनानै आबुङै गोरान खालाम, मानोना गुदुं घिआव दै गोग्लैयोब्ला थोपाफोरा बारनानै बाहेराव ओंखारो. संग्रा अरनि खाथियाव गंनै थोरसि आरो मोनसे खोर गोनां सामुस लाखि.",
+   "back": "Split the cashews into halves and pull off the small stalks of the raisins. If you wash the raisins, wipe them with a cloth and make them completely dry, because when water falls into hot ghee the drops jump and come out. Keep two plates and one spoon with holes near the cooking fire."
+  },
+  "seg.4f92ba8b9cad": {
+   "src": "Fry the cashews in 1 tbsp ghee on a low flame till golden, then lift them out. Use a heavy pot that holds about 3 litres, so the milk has room to rise later. Keep stirring; they take about 2 minutes. Leave the ghee in the pot.",
+   "t": "खाजुखौ 1 गेदेर सामुस घिआव गुरै अराव सोनानि गाब जानो सिम साव, बेनि उनाव बेखार ला. मोटामुटि 3 लिटार हाबनाय गिलिर हाण्डि बाहाय, अब्ला उनाव गाइखेरआ गोजौ उदोंनो जायगा मोनो. सारासे लोरसोर; खाजुआ मोटामुटि 2 मिनिट लायो. घिखौ हाण्डिआवनो लाखि.",
+   "back": "Fry the cashews in 1 big spoon of ghee on a gentle fire until golden, after that take them out. Use a heavy pan that holds about 3 litres, then later the milk has room to boil up high. Keep stirring all the time; the cashews take about 2 minutes. Keep the ghee in the pan itself."
+  },
+  "seg.65f483ecbf6c": {
+   "src": "Turn the flame to its lowest, add the raisins and lift them out as soon as they puff, 20–30 seconds. Stir all the time. They burn fast, and the hot pot goes on frying them even when the flame is off.",
+   "t": "अरखौ बयनिख्रुइ गुरै खालाम, किसमिस दोन आरो बेयो फुलिनाय समावनो बेखार ला; बेयो 20–30 सेकेन्ड लायो. सारासे लोरसोर. किसमिसआ जोबोद गोख्रै खामो, आरो अरखौ बन्द खालामोब्लाबो गुदुं हाण्डिआ बेखौ सावबाय थायो.",
+   "back": "Make the fire the very gentlest, put in the raisins and take them out the moment they puff up; it takes 20–30 seconds. Keep stirring all the time. Raisins burn very quickly, and even if you turn the fire off the hot pan goes on frying them."
+  },
+  "seg.cb6a1b562b8f": {
+   "src": "Roast the semiya in 1 tbsp ghee on a low flame till light golden, about 5 minutes. This spoon of ghee joins what is left in the pot. Keep stirring, so that the strands colour evenly. If the packet says roasted, 1 minute is enough. Tip the semiya onto a second plate and take the pot off the flame for 2 minutes. Measure the milk meanwhile.",
+   "t": "सेमाइखौ 1 गेदेर सामुस घिआव गुरै अराव इसे सोनानि गाब जानो सिम साव, मोटामुटि 5 मिनिट. बे सामुस मोनसे घिखौ हाण्डिआव थानाय घिजों लोगोसे दोन. सारासे लोरसोर, अब्ला गासै सेमाइनि गाबआ समान जायो. पेकेटआव रोस्टेड (सावनाय) होनना लिरनाय थायोब्ला, 1 मिनिटआनो थोजासिनो. सेमाइखौ नैथि थोरसियाव दोन आरो हाण्डिखौ 2 मिनिटनि थाखाय अरनिफ्राय बेखार ला. बे समाव गाइखेरखौ जोखा खालाम.",
+   "back": "Fry the vermicelli in 1 big spoon of ghee on a gentle fire until slightly golden, about 5 minutes. Put this one spoon of ghee in together with the ghee that is in the pan. Keep stirring all the time, then the colour of all the vermicelli becomes even. If roasted (fried) is written on the packet, 1 minute alone is enough. Put the vermicelli on the second plate and take the pan off the fire for 2 minutes. Measure the milk at this time."
+  },
+  "seg.7e7a32ceee10": {
+   "src": "Pour in the water first, then the milk, and bring it to a boil. The water helps to keep the milk from sticking. Use a medium flame, and stir and scrape the bottom. Stay beside it: milk rises suddenly. Turn the flame low as soon as the milk starts to rise.",
+   "t": "हाण्डिआव सिगां दै दोन, बेनि उनाव गाइखेर दोन, आरो बुरबुरि ओंखारनो सिम फुदुं. दै दोनोब्ला गाइखेरआ हाण्डिनि गाहायाव खम नांथायो. माजारि अर बाहाय, लोरसोर आरो हाण्डिनि गाहायखौ खुरुन. अरनि खाथियावनो था: गाइखेरआ हरखाब गोजौ उदोङो. गाइखेरआ गोजौ उदोंनो जागायनाय समावनो अरखौ गुरै खालाम.",
+   "back": "Put water in the pot first, after that put the milk, and heat until bubbles come out. If water is put in, the milk sticks less to the bottom of the pan. Use a medium fire, stir and scrape the bottom of the pan. Stay right near the fire: milk suddenly boils up high. The moment the milk begins to boil up high, make the fire gentle."
+  },
+  "seg.f35fdd15ecf7": {
+   "src": "Simmer the semiya in the boiling milk on a low flame till soft, 8–10 minutes. Sprinkle it in a little at a time while you stir, so that it does not clump. Stir every minute or two. Start testing after 5 minutes, because some semiya softens sooner. Lift out a strand, let it cool and press it: it should squash, with no hard centre. If not, give it a few minutes more.",
+   "t": "सेमाइखौ फुदुंबाय थानाय गाइखेराव गुरै अराव गुरै जानो सिम सं, 8–10 मिनिट. लोरसोर लोरसोर सेमाइखौ इसे इसेयै सार, अब्ला सेमाइआ गुटि जाया. मोनसे एबा नै मिनिटनि उनाव उनाव लोरसोर. 5 मिनिटनि उनावनिफ्राय आनजाद नायनो जागाय, मानोना खायसे सेमाइआ गोख्रै गुरै जायो. मोनसे सेमाइ बेखार ला, गुसुनो हो आरो आसिजों नेसेनानै नाय: बेयो निसिजानांगौ, आरो गेजेराव गोरा थानो नङा. दासिमबो गोरा थायोब्ला, आरोबाव खायसे मिनिट सं.",
+   "back": "Cook the vermicelli in the milk that is boiling, on a soft fire, until it becomes soft, 8–10 minutes. Stirring and stirring, sprinkle in the vermicelli little by little, then the vermicelli does not turn into lumps. Stir again after every one or two minutes. From after 5 minutes begin to test it, because some vermicelli becomes soft quickly. Pull out one vermicelli, let it get cold and press it with a finger and look: it has to get squashed, and it should not stay hard in the middle. If it is still hard, cook some more minutes."
+  },
+  "seg.2d61aefed466": {
+   "src": "Add the sugar and simmer 3–5 minutes, then turn off the flame while the payasam still pours easily. Add the sugar only when the semiya is soft. The payasam should coat the spoon and still run off it.",
+   "t": "चिनि दोन आरो गुरै अराव 3–5 मिनिट सं, बेनि उनाव पायसमआ गोरलैयै बोहैनो हानाय समावनो अरखौ बन्द खालाम. सेमाइआ गुरै जानायनि उनावसो चिनि दोन. पायसमआ सामुसाव इसे नांथानांगौ, आरो थेवबो सामुसनिफ्राय बोहैनानै गोग्लैनांगौ.",
+   "back": "Put in the sugar and cook on a gentle fire for 3–5 minutes, after that turn the fire off while the payasam is loose and can flow. Put the sugar only after the vermicelli has become soft. The payasam should stick a little to the spoon, and still it should flow and fall from the spoon."
+  },
+  "seg.cb722891b69d": {
+   "src": "Finish with the cardamom, cashews and raisins. Stir them in, but keep a few cashews and raisins for the top. Let the payasam stand for 5 minutes.",
+   "t": "एलाची, खाजु आरो किसमिसजों जोबनो खालाम. एलाची, खाजु आरो किसमिस दोननानै लोरसोर, नाथाय सायाव दोननो खायसे खाजु आरो किसमिस लाखि. पायसमखौ 5 मिनिट थादनो हो.",
+   "back": "Finish with cardamom, cashews and raisins. Put in the cardamom, cashews and raisins and stir, but keep some cashews and raisins to put on top. Let the payasam stand for 5 minutes."
+  },
+  "seg.37bcdcbc5489": {
+   "src": "It thickens as it stands: loosen it with a little hot milk. Only if it needs it, heat the ½ cup of milk you kept aside and stir it in, 2 tbsp at a time. Spoon it into 4 bowls and put the last cashews and raisins on top.",
+   "t": "पायसमआ थायोब्ला गाढा जायो: इसे गुदुं गाइखेर दोननानै पातला खालाम. नांब्लासो सेराव लाखिनाय ½ कप गाइखेरखौ गुदुं खालाम, आरो खेबसेयाव 2 गेदेर सामुस दोननानै लोरसोर. पायसमखौ 4 बाटिआव दोन आरो लाखिनाय खाजु आरो किसमिसखौ सायाव दोन.",
+   "back": "The payasam becomes thick when it stands: thin it by putting in a little hot milk. Only if needed, heat the ½ cup milk kept aside, and stir it in putting 2 big spoons at a time. Put the payasam into 4 bowls and put the kept cashews and raisins on top."
+  },
+  "seg.403d97fd7eea": {
+   "src": "Semiya Payasam recipe card",
+   "t": "सेमिया पायसमनि संनाय आदबनि कार्ड",
+   "back": "Semiya payasam recipe card"
+  },
+  "seg.ef54356f1c22": {
+   "src": "With Cashew Kernels · 40 minutes",
+   "t": "खाजुजों · 40 मिनिट",
+   "back": "With cashew nuts · 40 minutes"
   }
  }
 }
