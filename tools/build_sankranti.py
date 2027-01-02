@@ -53,6 +53,7 @@ T = {
         "uses": "Packs",
         "recipe": "Recipe",
         "photo": "Representative photos",
+        "all_in": "₹{mrp} includes tax and delivery.",  # under a pack without an offer price; the others have their lowest-price line there
         "more": "More for the Sankranti plate",
         "faq_h": "Questions",
         # "Send it home" (Narada, 02-01-2027): for children working away who order to Amma's address. No gift wrap, note or
@@ -61,6 +62,7 @@ T = {
                  "packs": {"CBEL": "Cane jaggery, one pack: about 22 ariselu + pongali for 4",
                            "TBEL": "Palm jaggery, one pack: about 45 sunnundalu"},
                  "free": "Free delivery to Amma's home.",
+                 "paid": "You pay online. Amma pays nothing.",  # this site is prepaid only
                  "how": "Type Amma's name, number and address in the order. Put your own e-mail. Tell Amma beforehand: the courier may phone her."},
         "faq_by": ["When should I order for Bhogi?",
              "By Wednesday 6 January; in most of Andhra Pradesh and Telangana you have until Friday 8 January. We ship on the next working day; after that it usually takes 2–4 days in Andhra Pradesh and "
@@ -105,12 +107,14 @@ T = {
         "uses": "వాడే ప్యాక్‌లు",
         "recipe": "తయారీ విధానం",
         "photo": "ప్రతీకాత్మక చిత్రాలు",
+        "all_in": "₹{mrp} లోనే పన్నులు, డెలివరీ అన్నీ కలిసి ఉన్నాయి.",
         "more": "సంక్రాంతికి మరికొన్ని పిండివంటలు",
         "faq_h": "ప్రశ్నలు",
         "home": {"h": "ప్రతి పండక్కీ అమ్మే పంపుతుంది. ఈసారి మీరు పంపండి.",
                  "packs": {"CBEL": "చెరుకు బెల్లం, ఒక ప్యాక్: సుమారు 22 అరిసెలు + 4 మందికి పొంగలి",
                            "TBEL": "తాటి బెల్లం, ఒక ప్యాక్: సుమారు 45 సున్నుండలు"},
                  "free": "అమ్మ ఇంటికి ఉచిత డెలివరీ.",
+                 "paid": "డబ్బు మీరు ముందే ఆన్‌లైన్‌లో కడతారు. అమ్మ ఏమీ కట్టక్కర్లేదు.",
                  "how": "ఆర్డర్‌లో అమ్మ పేరు, ఫోన్ నంబర్, ఇంటి అడ్రస్ ఇవ్వండి. ఈమెయిల్ మాత్రం మీది. అమ్మకి ముందే చెప్పండి: కొరియర్ నుంచి ఫోన్ రావచ్చు."},
         "faq_by": ["భోగికి అందాలంటే ఎప్పటిలోపు ఆర్డర్ చేయాలి?",
              "భోగి జనవరి 14, గురువారం. ఆ రోజుకల్లా అందాలంటే జనవరి 6, బుధవారం లోపు ఆర్డర్ చేయండి; ఆంధ్రప్రదేశ్, తెలంగాణలో చాలా ప్రాంతాలకైతే జనవరి 8, శుక్రవారం వరకు చేయవచ్చు. పంపిన తర్వాత ఆంధ్రప్రదేశ్, "
@@ -242,10 +246,12 @@ def main_html(lang, shell):
         return sa if lang == "te" else f'<span lang="te">{r["te"]}</span> · {sa}'
 
     pouches = "".join(f'<img src="/assets/home/pouch-{p["code"]}.webp" alt="" width="195" height="300" decoding="async" />' for p in ps)
+    def all_in(p):
+        return "" if bp.offer_states(p) else f'<span class="po-prior">{e(t["all_in"].format(mrp=p["mrp"]))}</span>'
     rows = "\n".join(f"""          <li class="sk-pack">
             <a href="{pre}/{p['slug']}/"><img src="/assets/home/pouch-{p['code']}.webp" alt="{e(name_of(p))} 540 g" width="195" height="300" loading="lazy" decoding="async" /></a>
             <div><a class="po-name" href="{pre}/{p['slug']}/">{name_of(p)}</a>
-              {bp.offer_card_price(p, f'<span class="po-price">MRP <b>₹{p["mrp"]}</b> · {p["g"]}&nbsp;g</span>', w)}</div>
+              {bp.offer_card_price(p, f'<span class="po-price">MRP <b>₹{p["mrp"]}</b> · {p["g"]}&nbsp;g{all_in(p)}</span>', w)}</div>
           </li>""" for p in ps)
 
     cards = []
@@ -289,7 +295,7 @@ def main_html(lang, shell):
         </ul>
         {tip(tr, sep=chr(10) + "        ")}
         <a class="btn btn-primary sk-fill" href="{buy(lang, gift)}" rel="nofollow"><span>{tr('Buy now')}</span> {bp.short_total(gift)}</a>
-        <p class="sk-note"><b>{e(hm['free'])}</b> {e(hm['how'])}</p>
+        <p class="sk-note"><b>{e(hm['free'])}</b> {e(hm['paid'])} {e(hm['how'])}</p>
       </div>
     </section>
 """
