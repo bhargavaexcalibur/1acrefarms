@@ -3331,10 +3331,10 @@
    "t": "½ டீஸ்பூன் மஞ்சள் தூள் ⟦1⟧ஊறவைக்க ¼ டீஸ்பூன், குழம்புக்கு ¼ டீஸ்பூன்⟦/1⟧",
    "back": "½ tsp turmeric powder ⟦1⟧¼ tsp to marinate, ¼ tsp for the curry⟦/1⟧"
   },
-  "seg.c78341163232": {
-   "src": "2 tbsp Sannam chilli powder ⟦1⟧1 tsp for the marinade, the rest for the gravy⟦/1⟧",
-   "t": "2 டேபிள்ஸ்பூன் சன்னம் மிளகாய் தூள் ⟦1⟧ஊறவைக்க 1 டீஸ்பூன், மீதி குழம்புக்கு⟦/1⟧",
-   "back": "2 tbsp Sannam chilli powder ⟦1⟧1 tsp to marinate, the rest for the curry⟦/1⟧"
+  "seg.ed6ceae591c8": {
+   "src": "2 tbsp Sannam chilli powder ⟦1⟧hot; use 1½ tbsp for medium heat or 1 tbsp for mild. 1 tsp of it goes on the fish, the rest into the gravy⟦/1⟧",
+   "t": "2 டேபிள்ஸ்பூன் சன்னம் மிளகாய் தூள் ⟦1⟧அதிக காரம்; மிதமான காரத்துக்கு 1½ டேபிள்ஸ்பூன், குறைந்த காரத்துக்கு 1 டேபிள்ஸ்பூன் எடுத்துக்கொள்ளுங்கள். அதில் 1 டீஸ்பூனை மீனில் தடவி, மீதியைக் குழம்பில் போடுங்கள்⟦/1⟧",
+   "back": "2 tablespoons Sannam chilli powder ⟦1⟧high heat; for moderate heat take 1½ tablespoons, for low heat take 1 tablespoon. Out of that, rub 1 teaspoon on the fish and put the rest in the kuzhambu (gravy)⟦/1⟧"
   },
   "seg.bcbd97cd906a": {
    "src": "1 tsp salt ⟦1⟧for the gravy, or to taste⟦/1⟧",
@@ -3416,20 +3416,25 @@
    "t": "தடிமனான துண்டுகள் கொண்ட உறுதியான மீனைத் தேர்ந்தெடுங்கள்; மெல்லிய ஃபில்லட்கள் நீண்ட நேரம் கொதிக்கும்போது உடைந்துவிடும்.",
    "back": "Choose a firm fish with thick pieces; thin fillets break when boiled for a long time."
   },
-  "seg.dd6f5d867621": {
-   "src": "Sannam chilli powder gives a medium heat. Use 1½ tbsp for a milder pulusu, or the full 2 tbsp for the usual Andhra heat.",
-   "t": "சன்னம் மிளகாய் தூள் மிதமான காரம் தரும். குறைந்த காரமான புலுசுக்கு 1½ டேபிள்ஸ்பூன், வழக்கமான ஆந்திரக் காரத்துக்கு முழு 2 டேபிள்ஸ்பூன் போடுங்கள்.",
-   "back": "Sannam chilli powder gives medium heat. For a less hot pulusu use 1½ tbsp, for the usual Andhra heat use the full 2 tbsp."
+  "seg.e00fd729fae0": {
+   "src": "Fish has fine bones. Take every bone out before you give fish to children, and stay with them while they eat.",
+   "t": "மீனில் மெல்லிய முட்கள் இருக்கும். குழந்தைகளுக்கு மீன் கொடுக்கும் முன் எல்லா முட்களையும் ஒன்று விடாமல் எடுத்துவிடுங்கள்; அவர்கள் சாப்பிடும்போது பக்கத்திலேயே இருங்கள்.",
+   "back": "Fish will have thin bones. Before giving fish to children, take out all the bones without missing one; stay right beside them while they eat."
+  },
+  "seg.4ce9ec74eaba": {
+   "src": "Measure the Sannam chilli powder in level tablespoons and count the 1 tsp on the fish. For 500 g fish, 1 tbsp is mild, 1½ tbsp medium and 2 tbsp hot.",
+   "t": "டேபிள்ஸ்பூனைக் குவியலாக நிரப்பாமல், விளிம்புக்குச் சமமாக நிரப்பி சன்னம் மிளகாய் தூளை அளந்துகொள்ளுங்கள்; மீனில் தடவும் 1 டீஸ்பூனும் இந்த அளவுக்குள்ளேயே அடங்கும். 500 g மீனுக்கு 1 டேபிள்ஸ்பூன் போட்டால் குறைந்த காரம், 1½ டேபிள்ஸ்பூன் போட்டால் மிதமான காரம், 2 டேபிள்ஸ்பூன் போட்டால் அதிக காரம்.",
+   "back": "Measure the Sannam chilli powder by filling the tablespoon level with the rim, not heaped; the 1 teaspoon rubbed on the fish is also contained within this measure. For 500 g fish, 1 tablespoon gives low heat, 1½ tablespoons gives moderate heat, 2 tablespoons gives high heat."
   },
   "seg.6196c7ae078f": {
    "src": "Boil the tamarind gravy well before the fish goes in; once the fish is in, you cannot cook it much longer without it breaking.",
    "t": "மீனைச் சேர்க்கும் முன் புளிக் குழம்பை நன்றாகக் கொதிக்கவிடுங்கள்; மீன் சேர்த்த பின், அது உடையாமல் அதிக நேரம் சமைக்க முடியாது.",
    "back": "Let the tamarind curry boil well before adding the fish; after the fish is added, it cannot be cooked for long without breaking."
   },
-  "seg.cadf91d0b4a1": {
-   "src": "Teja chilli powder: for a hotter pulusu, use 1 tbsp Teja chilli powder in place of the Sannam in the gravy. Teja is very hot; start with 2 tsp if unsure.",
-   "t": "தேஜா மிளகாய் தூள்: இன்னும் காரமான புலுசுக்கு, குழம்பில் சன்னத்துக்குப் பதில் 1 டேபிள்ஸ்பூன் தேஜா மிளகாய் தூள் போடுங்கள். தேஜா மிக அதிக காரம்; உறுதியில்லையென்றால் 2 டீஸ்பூனில் தொடங்குங்கள்.",
-   "back": "Teja chilli powder: for an even hotter pulusu, use 1 tbsp Teja chilli powder in the curry instead of Sannam. Teja is very hot; if unsure, start with 2 tsp."
+  "seg.a030c3b512c2": {
+   "src": "Teja chilli powder: for a very hot pulusu, keep the 1 tsp Sannam chilli powder on the fish and use 2 tsp Teja chilli powder in the gravy instead of the rest. Start with 1 tsp if unsure.",
+   "t": "தேஜா மிளகாய் தூள்: மிகவும் காரமான புலுசு வேண்டுமென்றால், மீனில் வழக்கம்போல 1 டீஸ்பூன் சன்னம் மிளகாய் தூளையே தடவுங்கள்; குழம்பில் மட்டும் மீதிச் சன்னம் மிளகாய் தூளுக்குப் பதில் 2 டீஸ்பூன் தேஜா மிளகாய் தூள் போடுங்கள். உறுதியில்லையென்றால் 1 டீஸ்பூன் தேஜா மிளகாய் தூளில் தொடங்குங்கள்.",
+   "back": "Teja chilli powder: if you want a very spicy pulusu, rub 1 teaspoon of Sannam chilli powder itself on the fish as usual; only in the gravy, put 2 teaspoons of Teja chilli powder instead of the remaining Sannam chilli powder. If you are not sure, start with 1 teaspoon of Teja chilli powder."
   },
   "seg.f5f2c78097e7": {
    "src": "Mamidikaya pulusu: in summer, Godavari homes add slices of raw mango and use less tamarind.",
@@ -3471,10 +3476,10 @@
    "t": "500 g மீனுக்கு எவ்வளவு புளி?",
    "back": "How much tamarind for 500 g of fish?"
   },
-  "seg.a35869dec03c": {
-   "src": "40 g, about two lemon-sized balls, soaked in 2 cups of warm water for 15 minutes. Use a little less if you add tomato or raw mango.",
-   "t": "40 g, சுமார் இரண்டு எலுமிச்சை அளவு உருண்டைகள், 2 கப் வெதுவெதுப்பான தண்ணீரில் 15 நிமிடம் ஊறவைத்தது. தக்காளி அல்லது மாங்காய் சேர்த்தால் சற்றுக் குறைவாகப் போடுங்கள்.",
-   "back": "40 g, about two lemon-sized balls (or: balls about the size of two lemons), soaked in 2 cups of lukewarm water for 15 minutes. If you add tomato or raw mango, put slightly less."
+  "seg.810c82675596": {
+   "src": "40 g: one-fifth of a 200 g pack, or a ball about 4 cm across. Soak it in 2 cups of warm water for 15 minutes. Use a little less if you add tomato or raw mango.",
+   "t": "40 g, அதாவது ஒரு 200 g புளிப் பாக்கெட்டில் ஐந்தில் ஒரு பங்கு, அல்லது சுமார் 4 cm அகலமுள்ள ஒரு உருண்டை. அதை 2 கப் வெதுவெதுப்பான தண்ணீரில் 15 நிமிடம் ஊறவையுங்கள். தக்காளி அல்லது மாங்காய் சேர்த்தால் புளியைச் சற்றுக் குறைவாகப் போடுங்கள்.",
+   "back": "40 g, that is one part in five of one 200 g tamarind packet, or one ball about 4 cm wide. Soak it in 2 cups of lukewarm water for 15 minutes. If you add tomato or raw mango, put in a little less tamarind."
   },
   "seg.d9010e0c2ca6": {
    "src": "చేపల పులుసు · Andhra Fish Curry Recipe | 1acrefarms",
@@ -4076,10 +4081,10 @@
    "t": "ஒரு சிட்டிகை மஞ்சள் தூள் ⟦1⟧முட்டைகளை வறுக்க (விருப்பப்பட்டால்)⟦/1⟧",
    "back": "A pinch of turmeric powder ⟦1⟧to fry the eggs (optional)⟦/1⟧"
   },
-  "seg.3a31dc522e29": {
-   "src": "20 g tamarind ⟦1⟧a lemon-sized ball, soaked in 1½ cups warm water⟦/1⟧",
-   "t": "20 g புளி ⟦1⟧எலுமிச்சை அளவு உருண்டை, 1½ கப் வெதுவெதுப்பான தண்ணீரில் ஊறவைத்தது⟦/1⟧",
-   "back": "20 g tamarind ⟦1⟧a lemon-sized ball, soaked in 1½ cups lukewarm water⟦/1⟧"
+  "seg.95ccacb5192a": {
+   "src": "20 g tamarind ⟦1⟧one-tenth of a 200 g pack, or a ball about 3 cm across; soaked in 1½ cups warm water⟦/1⟧",
+   "t": "20 g புளி ⟦1⟧200 g பாக்கெட்டில் பத்தில் ஒரு பங்கு, அல்லது சுமார் 3 cm அகலமுள்ள ஒரு உருண்டை; 1½ கப் வெதுவெதுப்பான தண்ணீரில் ஊறவைத்தது⟦/1⟧",
+   "back": "20 g tamarind ⟦1⟧one part in ten of a 200 g packet, or one ball about 3 cm wide; soaked in 1½ cups of lukewarm water⟦/1⟧"
   },
   "seg.d56c07ca17af": {
    "src": "3 tbsp oil ⟦1⟧groundnut or sesame oil⟦/1⟧",
@@ -7226,10 +7231,10 @@
    "t": "500 g மீன் துண்டுகள் ⟦1⟧தடிமனான துண்டுகளாக வெட்டிய உறுதியான மீன்: ரோகு, கட்லா (போச்சா), கொரமீனு (விரால்) அல்லது வஞ்சிரம்⟦/1⟧",
    "back": "500 g fish pieces ⟦1⟧firm fish cut into thick pieces: rohu, katla (bocha), koramenu (viral/murrel) or vanjaram⟦/1⟧"
   },
-  "seg.3248f0a2bb4b": {
-   "src": "40 g tamarind ⟦1⟧about two lemon-sized balls, soaked in 2 cups warm water for 15 minutes⟦/1⟧",
-   "t": "40 g புளி ⟦1⟧சுமார் இரண்டு எலுமிச்சை அளவு உருண்டைகள், 2 கப் வெதுவெதுப்பான தண்ணீரில் 15 நிமிடம் ஊறவைத்தது⟦/1⟧",
-   "back": "40 g tamarind ⟦1⟧about two lemon-sized balls, soaked 15 minutes in 2 cups of lukewarm water⟦/1⟧"
+  "seg.189b73e47def": {
+   "src": "40 g tamarind ⟦1⟧one-fifth of a 200 g pack, or a ball about 4 cm across; soaked in 2 cups warm water for 15 minutes⟦/1⟧",
+   "t": "40 g புளி ⟦1⟧200 g பாக்கெட்டில் ஐந்தில் ஒரு பங்கு, அல்லது சுமார் 4 cm அகலமுள்ள ஒரு உருண்டை; 2 கப் வெதுவெதுப்பான தண்ணீரில் 15 நிமிடம் ஊறவைத்தது⟦/1⟧",
+   "back": "40 g tamarind ⟦1⟧one part in five of a 200 g packet, or one ball about 4 cm wide; soaked in 2 cups of lukewarm water for 15 minutes⟦/1⟧"
   },
   "seg.379b410c6994": {
    "src": "Firm river or sea fish cut into thick steaks: rohu, catla (bochcha), murrel (korameenu) or seer fish. Bony small fish also work but need gentle handling.",
@@ -12161,10 +12166,10 @@
    "t": "கோழியில் தயிர், தேஜா மிளகாய் தூள், மஞ்சள் தூள், உப்பு தடவுங்கள். 30 நிமிடம் ஃப்ரிட்ஜில் ஊறவிடுங்கள். ஊறும்போது கிண்ணத்தை மூடி வையுங்கள்; உங்கள் கைகளையும் கத்தியையும் வெட்டும் பலகையையும் சோப்பு போட்டுக் கழுவுங்கள்.",
    "back": "Rub yogurt, Teja chilli powder, turmeric powder and salt onto the chicken. Let it soak in the fridge for 30 minutes. While it soaks keep the bowl covered; wash your hands, the knife and the cutting board with soap."
   },
-  "seg.53e227866982": {
-   "src": "Royyala pulusu: use 400 g cleaned prawns and simmer only 5–6 minutes, until they are pink outside, and white and opaque all the way through.",
-   "t": "ரொய்யல புலுசு (இறால் குழம்பு): சுத்தம் செய்த 400 g இறால் பயன்படுத்தி, அவை வெளியே இளஞ்சிவப்பாகி, உள்ளே நடுப்பகுதி வரை வெண்மையாகி, கண்ணாடி போலத் தெரிவது முழுவதும் மறையும் வரை குறைந்த தீயில் 5–6 நிமிடம் மட்டும் கொதிக்கவிடுங்கள்.",
-   "back": "Royyala pulusu (prawn kuzhambu): Use 400 g cleaned prawns and let them boil on a low flame for only 5–6 minutes, until they turn pink on the outside, turn white inside as far as the middle part, and the glass-like look completely disappears."
+  "seg.837781ff2569": {
+   "src": "Royyala pulusu: use 400 g cleaned prawns and simmer only 5–6 minutes, until they are pink outside, and white and opaque all the way through. Put prawn leftovers in the fridge within 2 hours of cooking and eat them within 1 day.",
+   "t": "ரொய்யல புலுசு (இறால் குழம்பு): சுத்தம் செய்த 400 g இறால் பயன்படுத்தி, அவை வெளியே இளஞ்சிவப்பாகி, உள்ளே நடுப்பகுதி வரை வெண்மையாகி, கண்ணாடி போலத் தெரிவது முழுவதும் மறையும் வரை குறைந்த தீயில் 5–6 நிமிடம் மட்டும் கொதிக்கவிடுங்கள். இறால் குழம்பு மீதமிருந்தால், சமைத்ததிலிருந்து 2 மணி நேரத்துக்குள் ஃப்ரிட்ஜில் வையுங்கள்; 1 நாளுக்குள் சாப்பிடுங்கள்.",
+   "back": "Royyala pulusu (prawn kuzhambu): use 400 g cleaned prawns and let them boil on a low flame for 5–6 minutes only, until they turn pink outside, turn white inside right to the middle part, and the glass-like look disappears completely. If prawn kuzhambu is left over, put it in the fridge within 2 hours from when it was cooked; eat within 1 day."
   },
   "seg.5ca46c4f2cdb": {
    "src": "4 cups gongura leaves ⟦1⟧about 2 bunches (200 g), picked from the stems, washed and drained well⟦/1⟧",
@@ -14026,10 +14031,10 @@
    "t": "பிசைந்த மாவில் ஒரு சிறிய, தட்டையான துண்டைக் கரண்டியிலிருந்து எண்ணெயில் சரியவிட்டு, பின்னால் நகருங்கள்: அந்தத் துண்டு 3–5 நொடிகளில், தொடர்ந்து வரும் குமிழிகளுடன் மேலே எழும்ப வேண்டும். மாவுத் துண்டு அடியிலேயே கிடந்தால், இன்னும் கொஞ்சம் காத்திருங்கள். அது போட்ட உடனேயே பழுப்பானால், அடுப்பை 2 நிமிடம் அணைத்து வைத்து, பிறகு மீண்டும் பற்ற வைத்து, இன்னொரு முறை சோதியுங்கள்.",
    "back": "Let a small, flat piece of the kneaded dough slide from the ladle into the oil, and move back: that piece must rise up within 3–5 seconds, with bubbles that keep coming. If the piece of dough stays lying at the bottom, wait a little longer. If it turns brown as soon as it is put in, keep the stove off for 2 minutes, then light it again, and test one more time."
   },
-  "seg.29ea95b5253a": {
-   "src": "Milder: 1½ tbsp",
-   "t": "குறைந்த காரத்துக்கு: 1½ டேபிள்ஸ்பூன்",
-   "back": "For less heat: 1½ tablespoons"
+  "seg.d7973a3c4770": {
+   "src": "Hot. Medium: 1½ tbsp, mild: 1 tbsp",
+   "t": "அதிக காரம். மிதமான காரத்துக்கு: 1½ டேபிள்ஸ்பூன், குறைந்த காரத்துக்கு: 1 டேபிள்ஸ்பூன்",
+   "back": "High heat. For moderate heat: 1½ tablespoons, for low heat: 1 tablespoon"
   },
   "seg.75b2048d448d": {
    "src": "1 onion ⟦1⟧medium, sliced⟦/1⟧",

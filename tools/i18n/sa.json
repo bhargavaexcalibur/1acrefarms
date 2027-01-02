@@ -3331,10 +3331,10 @@
    "t": "½ लघुचमसः हरिद्राचूर्णम् ⟦1⟧¼ लघुचमसः लेपनाय, ¼ लघुचमसः रसाय⟦/1⟧",
    "back": "½ teaspoon turmeric powder ⟦1⟧¼ teaspoon for the marinade, ¼ teaspoon for the gravy⟦/1⟧"
   },
-  "seg.c78341163232": {
-   "src": "2 tbsp Sannam chilli powder ⟦1⟧1 tsp for the marinade, the rest for the gravy⟦/1⟧",
-   "t": "2 महाचमसौ सन्नम-रक्तमरिचचूर्णम् ⟦1⟧1 लघुचमसः लेपनाय, शेषं रसाय⟦/1⟧",
-   "back": "2 tablespoons Sannam red chilli powder ⟦1⟧1 teaspoon for the marinade, the rest for the gravy⟦/1⟧"
+  "seg.ed6ceae591c8": {
+   "src": "2 tbsp Sannam chilli powder ⟦1⟧hot; use 1½ tbsp for medium heat or 1 tbsp for mild. 1 tsp of it goes on the fish, the rest into the gravy⟦/1⟧",
+   "t": "2 महाचमसौ सन्नम-रक्तमरिचचूर्णम् ⟦1⟧तीक्ष्णम्; मध्यमतीक्ष्णतायै तस्य स्थाने 1½ महाचमसमितम्, अल्पतीक्ष्णतायै वा 1 महाचमसमितं प्रयुङ्क्ताम्। तस्मात् एव परिमाणात् 1 लघुचमसमितेन चूर्णेन मत्स्यखण्डान् लेपयतु, शेषं रसे योजयतु⟦/1⟧",
+   "back": "2 tablespoons Sannam red chilli powder ⟦1⟧hot; for medium heat use 1½ tablespoons in its place, or for slight heat 1 tablespoon. From that same quantity smear the fish pieces with 1 teaspoon of powder, add the rest to the juice (gravy)⟦/1⟧"
   },
   "seg.bcbd97cd906a": {
    "src": "1 tsp salt ⟦1⟧for the gravy, or to taste⟦/1⟧",
@@ -3416,20 +3416,25 @@
    "t": "स्थूलखण्डयुक्तं दृढमांसं मत्स्यं चिनोतु; तनुखण्डाः दीर्घक्वाथने भिद्यन्ते।",
    "back": "Choose a firm-fleshed fish with thick pieces; thin pieces break in long simmering."
   },
-  "seg.dd6f5d867621": {
-   "src": "Sannam chilli powder gives a medium heat. Use 1½ tbsp for a milder pulusu, or the full 2 tbsp for the usual Andhra heat.",
-   "t": "सन्नम-रक्तमरिचचूर्णं मध्यमां तीक्ष्णतां ददाति। मृदुतरस्य पुलुसोः कृते 1½ महाचमसान् प्रयुङ्क्ताम्, अथवा आन्ध्रस्य सामान्यतीक्ष्णतायै पूर्णौ 2 महाचमसौ।",
-   "back": "Sannam red chilli powder gives medium heat. For a milder pulusu use 1½ tablespoons, or a full 2 tablespoons for Andhra's usual heat."
+  "seg.e00fd729fae0": {
+   "src": "Fish has fine bones. Take every bone out before you give fish to children, and stay with them while they eat.",
+   "t": "मत्स्येषु सूक्ष्माः कण्टकाः भवन्ति। बालेभ्यः मत्स्यदानात् पूर्वं सर्वान् कण्टकान् एकैकशः निष्कासयतु, यावत् च बालाः खादन्ति तावत् तेषां समीपे एव तिष्ठतु।",
+   "back": "There are fine bones in fish. Before giving fish to children, take out all the bones one by one, and as long as the children are eating, stay right near them."
+  },
+  "seg.4ce9ec74eaba": {
+   "src": "Measure the Sannam chilli powder in level tablespoons and count the 1 tsp on the fish. For 500 g fish, 1 tbsp is mild, 1½ tbsp medium and 2 tbsp hot.",
+   "t": "सन्नम-रक्तमरिचचूर्णं समतलं पूरितेन महाचमसेन मापयतु, चमसस्य उपरि राशिः न भवेत्। मत्स्यलेपनाय प्रयुक्तं 1 लघुचमसमितं चूर्णम् अपि तस्मिन् एव परिमाणे गणयतु। 500 g मत्स्यानां कृते 1 महाचमसमितेन चूर्णेन अल्पतीक्ष्णता, 1½ महाचमसमितेन मध्यमतीक्ष्णता, 2 महाचमसमितेन च तीक्ष्णता भवति।",
+   "back": "Measure the Sannam red chilli powder with a tablespoon filled level; there should be no heap on top of the spoon. Count the 1 teaspoon of powder used for smearing the fish in that same quantity too. For 500 g fish, 1 tablespoon of powder gives slight heat, 1½ tablespoons medium heat, and 2 tablespoons hotness."
   },
   "seg.6196c7ae078f": {
    "src": "Boil the tamarind gravy well before the fish goes in; once the fish is in, you cannot cook it much longer without it breaking.",
    "t": "मत्स्ययोजनात् पूर्वं चिञ्चारसं सम्यक् क्वाथयतु; मत्स्येषु योजितेषु तान् अभित्त्वा दीर्घकालं पक्तुं न शक्यते।",
    "back": "Boil the tamarind gravy well before adding the fish; once the fish are added they cannot be cooked a long time without breaking them."
   },
-  "seg.cadf91d0b4a1": {
-   "src": "Teja chilli powder: for a hotter pulusu, use 1 tbsp Teja chilli powder in place of the Sannam in the gravy. Teja is very hot; start with 2 tsp if unsure.",
-   "t": "तेजा-रक्तमरिचचूर्णम्: अधिकतीक्ष्णाय पुलुसवे रसे सन्नमस्य स्थाने 1 महाचमसं तेजा-रक्तमरिचचूर्णं प्रयुङ्क्ताम्। तेजा अतितीक्ष्णम्; संशये 2 लघुचमसैः आरभताम्।",
-   "back": "Teja red chilli powder: for a hotter pulusu use 1 tablespoon Teja red chilli powder in the gravy instead of Sannam. Teja is very hot; if in doubt start with 2 teaspoons."
+  "seg.a030c3b512c2": {
+   "src": "Teja chilli powder: for a very hot pulusu, keep the 1 tsp Sannam chilli powder on the fish and use 2 tsp Teja chilli powder in the gravy instead of the rest. Start with 1 tsp if unsure.",
+   "t": "तेजा-रक्तमरिचचूर्णम्: अतितीक्ष्णाय पुलुसवे मत्स्यखण्डान् 1 लघुचमसमितेन सन्नम-रक्तमरिचचूर्णेन एव लेपयतु, रसे तु शेषस्य सन्नमस्य स्थाने 2 लघुचमसमितं तेजा-रक्तमरिचचूर्णं योजयतु। संशये प्रथमवारं केवलं 1 लघुचमसमितं तेजा-रक्तमरिचचूर्णं योजयतु।",
+   "back": "Teja red chilli powder: for a very hot pulusu, smear the fish pieces with 1 teaspoon of Sannam red chilli powder only (not another kind), but in the juice (gravy) add 2 teaspoons of Teja red chilli powder in place of the remaining Sannam. If in doubt, the first time add only 1 teaspoon of Teja red chilli powder."
   },
   "seg.f5f2c78097e7": {
    "src": "Mamidikaya pulusu: in summer, Godavari homes add slices of raw mango and use less tamarind.",
@@ -3471,10 +3476,10 @@
    "t": "500 g मत्स्याय कियती चिञ्चा?",
    "back": "How much tamarind for 500 g of fish?"
   },
-  "seg.a35869dec03c": {
-   "src": "40 g, about two lemon-sized balls, soaked in 2 cups of warm water for 15 minutes. Use a little less if you add tomato or raw mango.",
-   "t": "40 g, प्रायः जम्बीरप्रमाणौ द्वौ गोलौ, 2 चषकेषु कोष्णजलेषु 15 निमेषान् आर्द्रीकृतौ। टमाटाम् अपक्वाम्रं वा योजयति चेत् किञ्चित् न्यूनां प्रयुङ्क्ताम्।",
-   "back": "40 g, two balls about the size of a lemon, moistened in 2 cups, in lukewarm waters, for 15 minutes. If one adds tomato or unripe mango, let one use somewhat less (of it, feminine)."
+  "seg.810c82675596": {
+   "src": "40 g: one-fifth of a 200 g pack, or a ball about 4 cm across. Soak it in 2 cups of warm water for 15 minutes. Use a little less if you add tomato or raw mango.",
+   "t": "40 g: चिञ्चायाः 200 g पुटकस्य पञ्चमांशः, अथवा प्रायः 4 cm व्यासयुतः गोलः। चिञ्चां 2 चषकमिते कोष्णजले 15 निमेषान् आर्द्रीकरोतु। टमाटाम् अपक्वाम्रं वा योजयति चेत् चिञ्चां किञ्चित् न्यूनां प्रयुङ्क्ताम्।",
+   "back": "40 g: one fifth of a 200 g packet of tamarind, or a ball about 4 cm in diameter. Wet the tamarind in 2 cups of lukewarm water for 15 minutes. If you add tomato or unripe mango, use a little less tamarind."
   },
   "seg.d9010e0c2ca6": {
    "src": "చేపల పులుసు · Andhra Fish Curry Recipe | 1acrefarms",
@@ -4076,10 +4081,10 @@
    "t": "हरिद्राचूर्णस्य चिमटिका ⟦1⟧अण्डभर्जनाय (ऐच्छिकम्)⟦/1⟧",
    "back": "A pinch of turmeric powder ⟦1⟧for frying the eggs (optional)⟦/1⟧"
   },
-  "seg.3a31dc522e29": {
-   "src": "20 g tamarind ⟦1⟧a lemon-sized ball, soaked in 1½ cups warm water⟦/1⟧",
-   "t": "20 g चिञ्चा ⟦1⟧जम्बीरप्रमाणः गोलः, 1½ चषकयोः कोष्णजलयोः आर्द्रीकृतः⟦/1⟧",
-   "back": "20 g tamarind ⟦1⟧lemon-sized ball, soaked in 1½ cups of lukewarm water⟦/1⟧"
+  "seg.95ccacb5192a": {
+   "src": "20 g tamarind ⟦1⟧one-tenth of a 200 g pack, or a ball about 3 cm across; soaked in 1½ cups warm water⟦/1⟧",
+   "t": "20 g चिञ्चा ⟦1⟧200 g पुटकस्य दशमांशः, अथवा प्रायः 3 cm व्यासयुतः गोलः; 1½ चषकमिते कोष्णजले आर्द्रीकृता⟦/1⟧",
+   "back": "20 g tamarind ⟦1⟧one tenth of a 200 g packet, or a ball about 3 cm in diameter; wetted in 1½ cups of lukewarm water⟦/1⟧"
   },
   "seg.d56c07ca17af": {
    "src": "3 tbsp oil ⟦1⟧groundnut or sesame oil⟦/1⟧",
@@ -7226,10 +7231,10 @@
    "t": "500 g मत्स्यखण्डाः ⟦1⟧दृढमांसः मत्स्यः स्थूलखण्डेषु कर्तितः: रोहितः, कतला (बोच्चा), कोरमीनु (मरेल्), सीर्-मत्स्यः (वंजरम्) वा⟦/1⟧",
    "back": "500 g fish pieces ⟦1⟧firm-fleshed fish cut into thick pieces: rohu, catla (boccha), korameenu (murrel), or seer fish (vanjaram)⟦/1⟧"
   },
-  "seg.3248f0a2bb4b": {
-   "src": "40 g tamarind ⟦1⟧about two lemon-sized balls, soaked in 2 cups warm water for 15 minutes⟦/1⟧",
-   "t": "40 g चिञ्चा ⟦1⟧प्रायः जम्बीरप्रमाणौ द्वौ गोलौ, 2 चषकेषु कोष्णजलेषु 15 निमेषान् आर्द्रीकृतौ⟦/1⟧",
-   "back": "40 g tamarind ⟦1⟧about two lemon-sized balls, soaked 15 minutes in 2 cups of lukewarm water⟦/1⟧"
+  "seg.189b73e47def": {
+   "src": "40 g tamarind ⟦1⟧one-fifth of a 200 g pack, or a ball about 4 cm across; soaked in 2 cups warm water for 15 minutes⟦/1⟧",
+   "t": "40 g चिञ्चा ⟦1⟧200 g पुटकस्य पञ्चमांशः, अथवा प्रायः 4 cm व्यासयुतः गोलः; 2 चषकमिते कोष्णजले 15 निमेषान् आर्द्रीकृता⟦/1⟧",
+   "back": "40 g tamarind ⟦1⟧one fifth of a 200 g packet, or a ball about 4 cm in diameter; wetted in 2 cups of lukewarm water for 15 minutes⟦/1⟧"
   },
   "seg.379b410c6994": {
    "src": "Firm river or sea fish cut into thick steaks: rohu, catla (bochcha), murrel (korameenu) or seer fish. Bony small fish also work but need gentle handling.",
@@ -12161,10 +12166,10 @@
    "t": "कुक्कुटमांसे दधि, तेजा-रक्तमरिचचूर्णं, हरिद्राचूर्णं, लवणं च मर्दयतु। 30 निमेषान् शीतकपेटिकायां स्थापयतु। एतस्मिन् काले पात्रम् आच्छाद्य रक्षतु, स्वहस्तौ, छुरिकां, कर्तनफलकं च फेनकेन प्रक्षालयतु।",
    "back": "Rub curd, Teja red chilli powder, turmeric powder and salt into the chicken meat. Keep it in the fridge for 30 minutes. During this time keep the vessel covered, and wash your own hands, the knife and the cutting board with soap."
   },
-  "seg.53e227866982": {
-   "src": "Royyala pulusu: use 400 g cleaned prawns and simmer only 5–6 minutes, until they are pink outside, and white and opaque all the way through.",
-   "t": "रोय्यल पुलुसु: 400 g शोधितान् चिङ्गटान् प्रयुज्य केवलं 5–6 निमेषान् मन्दं क्वाथयतु, यावत् ते पाटलवर्णाः भवन्ति, मध्यभागपर्यन्तं च तेषां पारदर्शकता पूर्णतया अपगच्छति।",
-   "back": "Royyala pulusu: use 400 g cleaned prawns and boil them gently for only 5–6 minutes, until they become pink in colour and their transparency goes away completely, right to the middle part."
+  "seg.837781ff2569": {
+   "src": "Royyala pulusu: use 400 g cleaned prawns and simmer only 5–6 minutes, until they are pink outside, and white and opaque all the way through. Put prawn leftovers in the fridge within 2 hours of cooking and eat them within 1 day.",
+   "t": "रोय्यल पुलुसु: 400 g शोधितान् चिङ्गटान् प्रयुज्य केवलं 5–6 निमेषान् मन्दं क्वाथयतु, यावत् ते बहिः पाटलाः, अन्तः मध्यभागपर्यन्तं श्वेताः अपारदर्शकाः च भवन्ति। अवशिष्टं चिङ्गटव्यञ्जनं पाकात् परं 2 होरयोः अन्तः शीतकपेटिकायां स्थापयतु, 1 दिनस्य अन्तः च भक्षयतु।",
+   "back": "Royyala pulusu: using 400 g cleaned prawns, boil gently for only 5–6 minutes, until they are pink outside and white and opaque inside right to the middle part. Put the leftover prawn curry in the refrigerator within 2 hours after cooking, and eat it within 1 day."
   },
   "seg.5ca46c4f2cdb": {
    "src": "4 cups gongura leaves ⟦1⟧about 2 bunches (200 g), picked from the stems, washed and drained well⟦/1⟧",
@@ -12188,8 +12193,8 @@
   },
   "seg.05e94ea8cf75": {
    "src": "Gongura royyalu: use 500 g cleaned prawns with the same spices, and skip the pressure cooker and the water. Add them after the onions and cook 5–6 minutes, just until they are pink outside, and white and opaque all the way through, then add the gongura and garam masala and cook only 2–3 minutes more.",
-   "t": "गोंगूर रोय्यलु: 500 g शोधितान् चिङ्गटान् ताभिः एव मसालाभिः सह प्रयुङ्क्ताम्, प्रेशर-कुकरं जलं च न प्रयुङ्क्ताम्। चिङ्गटान् पलाण्डूनाम् अनन्तरं योजयित्वा 5–6 निमेषान् पचतु, केवलं यावत् ते पाटलवर्णाः भवन्ति, मध्यभागपर्यन्तं च तेषां पारदर्शकता पूर्णतया अपगच्छति, ततः गोंगूरं गरम-मसालां च योजयित्वा केवलं 2–3 निमेषान् अधिकं पचतु।",
-   "back": "Gongura royyalu: use 500 g cleaned prawns with those same spices, and do not use a pressure cooker or water. Add the prawns after the onions and cook for 5–6 minutes, only until they become pink in colour and their transparency goes away completely, right to the middle part, then add the gongura and garam masala and cook for only 2–3 minutes more."
+   "t": "गोंगूर रोय्यलु: 500 g शोधितान् चिङ्गटान् ताभिः एव मसालाभिः सह प्रयुङ्क्ताम्, प्रेशर-कुकरं जलं च न प्रयुङ्क्ताम्। चिङ्गटान् पलाण्डूनाम् अनन्तरं योजयित्वा 5–6 निमेषान् पचतु, केवलं यावत् ते बहिः पाटलाः, अन्तः मध्यभागपर्यन्तं श्वेताः अपारदर्शकाः च भवन्ति, ततः गोंगूरं गरम-मसालां च योजयित्वा केवलं 2–3 निमेषान् अधिकं पचतु।",
+   "back": "Gongura royyalu: use 500 g cleaned prawns with those same spices, and do not use a pressure cooker or water. Add the prawns after the onions and cook 5–6 minutes, only until they are pink outside and white and opaque inside right to the middle part, then add gongura and garam masala and cook only 2–3 minutes more."
   },
   "seg.e3f7164c4b2a": {
    "src": "Red chilli gongura: fry 6 dried red chillies with the gongura, let them cool completely and grind them together for a darker, sharper curry.",
@@ -13983,8 +13988,8 @@
   },
   "seg.9474a5fd70d5": {
    "src": "Hotter: 1½ tsp",
-   "t": "अधिकतीक्ष्णम्: 1½ लघुचमसौ",
-   "back": "Hotter: 1½ small spoon"
+   "t": "अधिकतीक्ष्णम्: 1½ लघुचमसः",
+   "back": "More hot: 1½ teaspoons"
   },
   "seg.32fb870c117f": {
    "src": "Stir in the cashews. Keep a few for the top, and add the extra spoon of ghee and the coriander leaves, if using.",
@@ -14026,10 +14031,10 @@
    "t": "पिष्टपिण्डस्य एकं लघु समतलं खण्डं सच्छिद्रदर्व्याः तैले सारयतु, पृष्ठतः अपसरतु च: तत् खण्डं 3–5 क्षणेषु (सेकण्ड) उपरि आगच्छेत्, तत् परितः बुद्बुदाः सततम् उत्तिष्ठेयुः च। यदि तत् खण्डम् अधः एव तिष्ठति, तर्हि प्रतीक्षताम्। यदि तत् पातनमात्रेण पिङ्गलं भवति, तर्हि 2 निमेषयोः कृते अग्निं निर्वापयतु, ततः अग्निं पुनः ज्वालयतु, तैलं पुनः परीक्षतां च।",
    "back": "Slide one small flat piece of the dough from the slotted ladle into the oil, and move back: that piece should come up in 3–5 moments (seconds), and bubbles should rise continuously around it. If the piece stays at the bottom, wait. If it becomes brown the moment it is dropped in, put out the fire for 2 minutes, then light the fire again, and test the oil again."
   },
-  "seg.29ea95b5253a": {
-   "src": "Milder: 1½ tbsp",
-   "t": "न्यूनतीक्ष्णम्: 1½ महाचमसौ",
-   "back": "Less hot: 1½ big spoon"
+  "seg.d7973a3c4770": {
+   "src": "Hot. Medium: 1½ tbsp, mild: 1 tbsp",
+   "t": "तीक्ष्णम्। मध्यमतीक्ष्णम्: 1½ महाचमसः, अल्पतीक्ष्णम्: 1 महाचमसः",
+   "back": "Hot. Medium hot: 1½ tablespoons, slightly hot: 1 tablespoon"
   },
   "seg.75b2048d448d": {
    "src": "1 onion ⟦1⟧medium, sliced⟦/1⟧",
@@ -14238,8 +14243,8 @@
   },
   "seg.e2f35a2f0037": {
    "src": "Milder: 1½ tsp",
-   "t": "न्यूनतीक्ष्णम्: 1½ लघुचमसौ",
-   "back": "Less hot: 1½ small spoon"
+   "t": "न्यूनतीक्ष्णम्: 1½ लघुचमसः",
+   "back": "Less hot: 1½ teaspoons"
   },
   "seg.608b2221112f": {
    "src": "¼ cup",
@@ -14448,8 +14453,8 @@
   },
   "seg.3003d0956c16": {
    "src": "Milder: 1½ tsp. Hotter: up to 1 tbsp",
-   "t": "न्यूनतीक्ष्णम्: 1½ लघुचमसौ। अधिकतीक्ष्णम्: 1 महाचमसं यावत्",
-   "back": "Less hot: 1½ small spoon. Hotter: up to 1 big spoon"
+   "t": "न्यूनतीक्ष्णम्: 1½ लघुचमसः। अधिकतीक्ष्णम्: 1 महाचमसं यावत्",
+   "back": "Less hot: 1½ teaspoons. More hot: up to 1 tablespoon"
   },
   "seg.944767267120": {
    "src": "Total includes 30 minutes for the marinade. Allow 10 minutes more for the curry to rest before serving.",

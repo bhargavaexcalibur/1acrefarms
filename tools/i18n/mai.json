@@ -3331,10 +3331,10 @@
    "t": "½ छोट चम्मच हरदि बुकनी ⟦1⟧¼ छोट चम्मच मसाला लगाबऽ लेल, ¼ छोट चम्मच ग्रेवी लेल⟦/1⟧",
    "back": "½ teaspoon turmeric powder ⟦1⟧¼ teaspoon for marinating, ¼ teaspoon for the gravy⟦/1⟧"
   },
-  "seg.c78341163232": {
-   "src": "2 tbsp Sannam chilli powder ⟦1⟧1 tsp for the marinade, the rest for the gravy⟦/1⟧",
-   "t": "2 पैघ चम्मच सन्नम मरचाइ बुकनी ⟦1⟧1 छोट चम्मच मसाला लगाबऽ लेल, बाकी ग्रेवी लेल⟦/1⟧",
-   "back": "2 tablespoons Sannam chilli powder ⟦1⟧1 teaspoon for marinating, the rest for the gravy⟦/1⟧"
+  "seg.ed6ceae591c8": {
+   "src": "2 tbsp Sannam chilli powder ⟦1⟧hot; use 1½ tbsp for medium heat or 1 tbsp for mild. 1 tsp of it goes on the fish, the rest into the gravy⟦/1⟧",
+   "t": "2 पैघ चम्मच सन्नम मरचाइ बुकनी ⟦1⟧तीख; मध्यम तीख लेल एकर बदलामे 1½ पैघ चम्मच, वा हल्लुक तीख लेल 1 पैघ चम्मच लिअ। जतेक ली, ओहीमे सँ 1 छोट चम्मच माछमे मलू, बाकी बुकनी ग्रेवीमे दिअ⟦/1⟧",
+   "back": "2 tablespoons (big spoons) Sannam chilli powder ⟦1⟧hot; for medium hot take 1½ tablespoons instead of this, or for lightly hot 1 tablespoon. However much you take, rub 1 teaspoon (small spoon) out of that same amount on the fish, put the remaining powder in the gravy⟦/1⟧"
   },
   "seg.bcbd97cd906a": {
    "src": "1 tsp salt ⟦1⟧for the gravy, or to taste⟦/1⟧",
@@ -3416,20 +3416,25 @@
    "t": "मोट टुकड़ाबला कड़ा माछ चुनू; पातर फिले देर धरि पकेला सँ टूटि जाइत अछि।",
    "back": "Choose firm fish with thick pieces; thin fillets break when cooked long."
   },
-  "seg.dd6f5d867621": {
-   "src": "Sannam chilli powder gives a medium heat. Use 1½ tbsp for a milder pulusu, or the full 2 tbsp for the usual Andhra heat.",
-   "t": "सन्नम मरचाइ बुकनी मध्यम तीख दैत अछि। कम तीख पुलुसु लेल 1½ पैघ चम्मच लिअ, वा आन्ध्रक सामान्य तीख लेल पूरा 2 पैघ चम्मच।",
-   "back": "Sannam chilli powder gives medium heat. For a less hot pulusu take 1½ tablespoons, or the full 2 tablespoons for usual Andhra heat."
+  "seg.e00fd729fae0": {
+   "src": "Fish has fine bones. Take every bone out before you give fish to children, and stay with them while they eat.",
+   "t": "माछमे महीन काँट होइत अछि। धिया-पुताकेँ माछ देबा सँ पहिने सभटा काँट एक-एक कऽ निकालि दिअ, आ जा धरि ओ सभ खाइत रहय, ओकरा सभक लगेमे रहू।",
+   "back": "There are fine bones in the fish. Before giving fish to children take out all the bones one by one, and as long as they keep eating, stay near them."
+  },
+  "seg.4ce9ec74eaba": {
+   "src": "Measure the Sannam chilli powder in level tablespoons and count the 1 tsp on the fish. For 500 g fish, 1 tbsp is mild, 1½ tbsp medium and 2 tbsp hot.",
+   "t": "सन्नम मरचाइ बुकनी पैघ चम्मच सँ नापू, चम्मच सपाट भरल हो, ऊपर ढेरी नहि हो; माछमे लगाओल जाय बला 1 छोट चम्मच एही कुल नापमे सँ अछि, अलग सँ नहि। 500 g माछ लेल 1 पैघ चम्मच माने हल्लुक तीख, 1½ पैघ चम्मच माने मध्यम तीख आ 2 पैघ चम्मच माने तीख।",
+   "back": "Measure the Sannam chilli powder with the big spoon (tablespoon), the spoon should be filled level, with no heap on top; the 1 small spoon (teaspoon) that is put on the fish is out of this same total measure, not separate. For 500 g of fish, 1 tablespoon means lightly hot, 1½ tablespoons means medium hot and 2 tablespoons means hot."
   },
   "seg.6196c7ae078f": {
    "src": "Boil the tamarind gravy well before the fish goes in; once the fish is in, you cannot cook it much longer without it breaking.",
    "t": "माछ डालबा सँ पहिने इमलीक ग्रेवी नीक जकाँ खौला लिअ; माछ पड़लाक बाद ओकरा बेसी काल नहि पका सकैत छी, नहि तँ टूटि जायत।",
    "back": "Boil the tamarind gravy well before adding the fish; after the fish goes in you cannot cook it long, otherwise it will break."
   },
-  "seg.cadf91d0b4a1": {
-   "src": "Teja chilli powder: for a hotter pulusu, use 1 tbsp Teja chilli powder in place of the Sannam in the gravy. Teja is very hot; start with 2 tsp if unsure.",
-   "t": "तेजा मरचाइ बुकनी: बेसी तीख पुलुसु लेल ग्रेवीमे सन्नमक बदला 1 पैघ चम्मच तेजा मरचाइ बुकनी लिअ। तेजा बड्ड तीख अछि; पक्का नहि होइ तँ 2 छोट चम्मच सँ शुरू करू।",
-   "back": "Teja chilli powder: for a hotter pulusu take 1 tablespoon Teja chilli powder in the gravy instead of Sannam. Teja is very hot; if unsure start with 2 teaspoons."
+  "seg.a030c3b512c2": {
+   "src": "Teja chilli powder: for a very hot pulusu, keep the 1 tsp Sannam chilli powder on the fish and use 2 tsp Teja chilli powder in the gravy instead of the rest. Start with 1 tsp if unsure.",
+   "t": "तेजा मरचाइ बुकनी: बड्ड तीख पुलुसु लेल माछमे सभ बेर जकाँ 1 छोट चम्मच सन्नम मरचाइ बुकनी मलू, आ ग्रेवीमे बाकी सन्नम मरचाइ बुकनीक बदलामे 2 छोट चम्मच तेजा मरचाइ बुकनी दिअ। पक्का नहि होइ तँ 1 छोट चम्मच तेजा मरचाइ बुकनी सँ शुरू करू।",
+   "back": "Teja chilli powder: for a very hot pulusu rub 1 teaspoon of Sannam chilli powder on the fish like every time, and in the gravy put 2 teaspoons of Teja chilli powder in place of the remaining Sannam chilli powder. If you are not sure, start with 1 teaspoon of Teja chilli powder."
   },
   "seg.f5f2c78097e7": {
    "src": "Mamidikaya pulusu: in summer, Godavari homes add slices of raw mango and use less tamarind.",
@@ -3471,10 +3476,10 @@
    "t": "500 g माछ लेल कतेक इमली?",
    "back": "How much tamarind for 500 g fish?"
   },
-  "seg.a35869dec03c": {
-   "src": "40 g, about two lemon-sized balls, soaked in 2 cups of warm water for 15 minutes. Use a little less if you add tomato or raw mango.",
-   "t": "40 g, नेबो जतेक पैघ करीब दूटा गोला, 2 कप गुनगुन पानिमे 15 मिनट भिजाओल। टमाटर वा काँच आम डालैत छी तँ कनेक कम लिअ।",
-   "back": "40 g, about two balls as big as a lemon, soaked in 2 cups of lukewarm water for 15 minutes. If you are adding tomato or raw mango, take a little less."
+  "seg.810c82675596": {
+   "src": "40 g: one-fifth of a 200 g pack, or a ball about 4 cm across. Soak it in 2 cups of warm water for 15 minutes. Use a little less if you add tomato or raw mango.",
+   "t": "40 g: इमलीक 200 g बला पैकेटक पाँचम हिस्सा, वा करीब 4 cm चौड़ा गोला। एकरा 2 कप गुनगुन पानिमे 15 मिनट भिजाउ। टमाटर वा काँच आम डालैत छी तँ इमली कनेक कम लिअ।",
+   "back": "40 g: one fifth of the 200 g pack of tamarind, or a ball about 4 cm wide. Soak it in 2 cups of lukewarm water for 15 minutes. If you put in tomato or raw mango, take a little less tamarind."
   },
   "seg.d9010e0c2ca6": {
    "src": "చేపల పులుసు · Andhra Fish Curry Recipe | 1acrefarms",
@@ -4076,10 +4081,10 @@
    "t": "एक चुटकी हरदि बुकनी ⟦1⟧अंडा भुजबा लेल (मन हो तँ)⟦/1⟧",
    "back": "A pinch of turmeric powder ⟦1⟧for frying the eggs (if you wish)⟦/1⟧"
   },
-  "seg.3a31dc522e29": {
-   "src": "20 g tamarind ⟦1⟧a lemon-sized ball, soaked in 1½ cups warm water⟦/1⟧",
-   "t": "20 g इमली ⟦1⟧नेबो जतेक पैघ गोला, 1½ कप गुनगुन पानिमे भिजाओल⟦/1⟧",
-   "back": "20 g tamarind ⟦1⟧a ball as big as a lemon, soaked in 1½ cups lukewarm water⟦/1⟧"
+  "seg.95ccacb5192a": {
+   "src": "20 g tamarind ⟦1⟧one-tenth of a 200 g pack, or a ball about 3 cm across; soaked in 1½ cups warm water⟦/1⟧",
+   "t": "20 g इमली ⟦1⟧200 g बला पैकेटक दसम हिस्सा, वा करीब 3 cm चौड़ा गोला; 1½ कप गुनगुन पानिमे भिजाओल⟦/1⟧",
+   "back": "20 g tamarind ⟦1⟧one tenth of the 200 g pack, or a ball about 3 cm wide; soaked in 1½ cups of lukewarm water⟦/1⟧"
   },
   "seg.d56c07ca17af": {
    "src": "3 tbsp oil ⟦1⟧groundnut or sesame oil⟦/1⟧",
@@ -7226,10 +7231,10 @@
    "t": "500 g माछक टुकड़ा ⟦1⟧कड़ा माछ, मोट टुकड़ामे काटल: रोहु, भाकुर (बोच्चा), कोरमीनु (सौरा) वा सुरमई (वंजरम)⟦/1⟧",
    "back": "500 g fish pieces ⟦1⟧firm fish, cut into thick pieces: rohu, bhakur (bochcha), korameenu (saura) or surmai (vanjaram)⟦/1⟧"
   },
-  "seg.3248f0a2bb4b": {
-   "src": "40 g tamarind ⟦1⟧about two lemon-sized balls, soaked in 2 cups warm water for 15 minutes⟦/1⟧",
-   "t": "40 g इमली ⟦1⟧नेबो जतेक पैघ करीब दूटा गोला, 2 कप गुनगुन पानिमे 15 मिनट भिजाओल⟦/1⟧",
-   "back": "40 g tamarind ⟦1⟧about two balls as big as a lemon, soaked 15 minutes in 2 cups of lukewarm water⟦/1⟧"
+  "seg.189b73e47def": {
+   "src": "40 g tamarind ⟦1⟧one-fifth of a 200 g pack, or a ball about 4 cm across; soaked in 2 cups warm water for 15 minutes⟦/1⟧",
+   "t": "40 g इमली ⟦1⟧200 g बला पैकेटक पाँचम हिस्सा, वा करीब 4 cm चौड़ा गोला; 2 कप गुनगुन पानिमे 15 मिनट भिजाओल⟦/1⟧",
+   "back": "40 g tamarind ⟦1⟧one fifth of the 200 g pack, or a ball about 4 cm wide; soaked in 2 cups of lukewarm water for 15 minutes⟦/1⟧"
   },
   "seg.379b410c6994": {
    "src": "Firm river or sea fish cut into thick steaks: rohu, catla (bochcha), murrel (korameenu) or seer fish. Bony small fish also work but need gentle handling.",
@@ -12161,10 +12166,10 @@
    "t": "चिकनमे दही, तेजा मरचाइ बुकनी, हरदि बुकनी आ नोन मलि दिअ। 30 मिनट फ्रिजमे राखि दिअ। एहि समयमे बर्तन झाँपि कऽ राखू, आ अपन हाथ, चक्कू आ कटिंग बोर्ड साबुन सँ धो लिअ।",
    "back": "Rub curd, Teja chilli powder, turmeric powder and salt into the chicken. Put it in the fridge for 30 minutes. During this time keep the vessel covered, and wash your hands, knife and cutting board with soap."
   },
-  "seg.53e227866982": {
-   "src": "Royyala pulusu: use 400 g cleaned prawns and simmer only 5–6 minutes, until they are pink outside, and white and opaque all the way through.",
-   "t": "रोय्याला पुलुसु: 400 g साफ कयल झींगा लिअ आ मात्र 5–6 मिनट धीमा आँच पर पकाउ, एतेक जे ओ बाहर सँ गुलाबी भऽ जाय, भीतर बीच धरि उज्जर भऽ जाय आ कतहु सँ आर-पार नहि देखाय।",
-   "back": "Royyala pulusu: take 400 g cleaned prawns and cook only 5–6 minutes on a low flame, just so much that they become pink on the outside, become white inside up to the middle and nothing can be seen through them from anywhere."
+  "seg.837781ff2569": {
+   "src": "Royyala pulusu: use 400 g cleaned prawns and simmer only 5–6 minutes, until they are pink outside, and white and opaque all the way through. Put prawn leftovers in the fridge within 2 hours of cooking and eat them within 1 day.",
+   "t": "रोय्याला पुलुसु: 400 g साफ कयल झींगा लिअ आ मात्र 5–6 मिनट धीमा आँच पर पकाउ, एतेक जे ओ बाहर सँ गुलाबी भऽ जाय, भीतर बीच धरि उज्जर भऽ जाय आ कतहु सँ आर-पार नहि देखाय। पकलाक बाद 2 घंटाक भीतर झींगाक बचल पुलुसु फ्रिजमे राखि दिअ आ 1 दिनक भीतर खा लिअ।",
+   "back": "Royyala pulusu: take 400 g cleaned prawns and cook them on a low flame for only 5–6 minutes, so much that they become pink on the outside, become white inside up to the middle and are not see-through anywhere. Within 2 hours after it is cooked put the leftover prawn pulusu in the fridge and eat it within 1 day."
   },
   "seg.5ca46c4f2cdb": {
    "src": "4 cups gongura leaves ⟦1⟧about 2 bunches (200 g), picked from the stems, washed and drained well⟦/1⟧",
@@ -14026,10 +14031,10 @@
    "t": "सानल आटाक एकटा छोट, चपटा टुकड़ा झंझरा सँ तेलमे ससारू आ पाछाँ हटि जाउ: टुकड़ा 3–5 सेकेंडमे ऊपर आबि जयबाक चाही आ ओकर चारू कात लगातार बुलबुला उठबाक चाही। जँ टुकड़ा नीचेमे पड़ल रहय, तँ रुकू। जँ ओ डालिते भूरा भऽ जाय, तँ आँच 2 मिनट लेल बन्द कऽ दिअ, फेर दोबारा जराउ आ तेलकेँ फेर सँ जाँचू।",
    "back": "Slide a small, flat piece of the kneaded dough into the oil with a skimmer and move back: the piece should come up in 3–5 seconds and bubbles should keep rising all around it. If the piece stays lying at the bottom, wait. If it turns brown as soon as it is put in, turn off the heat for 2 minutes, then light it again and test the oil again."
   },
-  "seg.29ea95b5253a": {
-   "src": "Milder: 1½ tbsp",
-   "t": "कम तीख: 1½ पैघ चम्मच",
-   "back": "Less hot: 1½ big spoon"
+  "seg.d7973a3c4770": {
+   "src": "Hot. Medium: 1½ tbsp, mild: 1 tbsp",
+   "t": "तीख। मध्यम तीख: 1½ पैघ चम्मच, हल्लुक तीख: 1 पैघ चम्मच",
+   "back": "Hot. Medium hot: 1½ tablespoons, lightly hot: 1 tablespoon"
   },
   "seg.75b2048d448d": {
    "src": "1 onion ⟦1⟧medium, sliced⟦/1⟧",

@@ -3331,10 +3331,10 @@
    "t": "½ छोटा चमचा हळद पावडर ⟦1⟧¼ छोटा चमचा मॅरिनेडसाठी, ¼ छोटा चमचा ग्रेव्हीसाठी⟦/1⟧",
    "back": "½ teaspoon turmeric powder ⟦1⟧¼ teaspoon for the marinade, ¼ teaspoon for the gravy⟦/1⟧"
   },
-  "seg.c78341163232": {
-   "src": "2 tbsp Sannam chilli powder ⟦1⟧1 tsp for the marinade, the rest for the gravy⟦/1⟧",
-   "t": "2 मोठे चमचे सन्नम मिरची पावडर ⟦1⟧1 छोटा चमचा मॅरिनेडसाठी, उरलेली ग्रेव्हीसाठी⟦/1⟧",
-   "back": "2 tablespoons Sannam chilli powder ⟦1⟧1 teaspoon for the marinade, the rest for the gravy⟦/1⟧"
+  "seg.ed6ceae591c8": {
+   "src": "2 tbsp Sannam chilli powder ⟦1⟧hot; use 1½ tbsp for medium heat or 1 tbsp for mild. 1 tsp of it goes on the fish, the rest into the gravy⟦/1⟧",
+   "t": "2 मोठे चमचे सन्नम मिरची पावडर ⟦1⟧तिखट; मध्यम तिखटपणासाठी त्याऐवजी 1½ मोठा चमचा, किंवा सौम्य तिखटपणासाठी 1 मोठा चमचा वापरा. जेवढी घ्याल त्यातूनच 1 छोटा चमचा पावडर माशांना चोळा, उरलेली पावडर ग्रेव्हीत घाला⟦/1⟧",
+   "back": "2 tablespoons (big spoons) Sannam chilli powder ⟦1⟧hot; for medium hotness use 1½ tablespoons instead of that, or for mild hotness 1 tablespoon. However much you take, rub 1 teaspoon (small spoon) of powder out of that same amount on the fish, put the remaining powder in the gravy⟦/1⟧"
   },
   "seg.bcbd97cd906a": {
    "src": "1 tsp salt ⟦1⟧for the gravy, or to taste⟦/1⟧",
@@ -3416,20 +3416,25 @@
    "t": "जाड तुकड्यांचा घट्ट मासा निवडा; पातळ फिले दीर्घ वेळ उकळताना तुटतात.",
    "back": "Choose firm fish in thick pieces; thin fillets break during long simmering."
   },
-  "seg.dd6f5d867621": {
-   "src": "Sannam chilli powder gives a medium heat. Use 1½ tbsp for a milder pulusu, or the full 2 tbsp for the usual Andhra heat.",
-   "t": "सन्नम मिरची पावडरने मध्यम तिखटपणा येतो. कमी तिखट पुलुसुसाठी 1½ मोठा चमचा वापरा, किंवा नेहमीच्या आंध्र तिखटपणासाठी पूर्ण 2 मोठे चमचे.",
-   "back": "Sannam chilli powder gives medium heat. For a less hot pulusu use 1½ tablespoons, or for the usual Andhra heat the full 2 tablespoons."
+  "seg.e00fd729fae0": {
+   "src": "Fish has fine bones. Take every bone out before you give fish to children, and stay with them while they eat.",
+   "t": "माशांमध्ये बारीक काटे असतात. मुलांना मासे देण्यापूर्वी एकूण एक काटा काढा, आणि मुले खात असताना त्यांच्याजवळच थांबा.",
+   "back": "There are fine bones in fish. Before giving fish to children take out every single bone, and stay right near the children while they are eating."
+  },
+  "seg.4ce9ec74eaba": {
+   "src": "Measure the Sannam chilli powder in level tablespoons and count the 1 tsp on the fish. For 500 g fish, 1 tbsp is mild, 1½ tbsp medium and 2 tbsp hot.",
+   "t": "सन्नम मिरची पावडर सपाट भरलेल्या मोठ्या चमच्याने मोजा, चमच्यावर ढीग नको; माशांना चोळायचा 1 छोटा चमचा याच एकूण मापातला आहे, वेगळा नाही. 500 g माशांसाठी 1 मोठा चमचा म्हणजे सौम्य तिखट, 1½ मोठा चमचा म्हणजे मध्यम तिखट आणि 2 मोठे चमचे म्हणजे तिखट.",
+   "back": "Measure the Sannam chilli powder with a level-filled big spoon (tablespoon), no heap on the spoon; the 1 small spoon (teaspoon) to be rubbed on the fish is from this same total measure, not separate. For 500 g of fish, 1 tablespoon means mildly hot, 1½ tablespoons means medium hot and 2 tablespoons means hot."
   },
   "seg.6196c7ae078f": {
    "src": "Boil the tamarind gravy well before the fish goes in; once the fish is in, you cannot cook it much longer without it breaking.",
    "t": "मासे घालण्याआधी चिंचेची ग्रेव्ही चांगली उकळा; मासे घातल्यावर ते न तुटता जास्त वेळ शिजवता येत नाहीत.",
    "back": "Boil the tamarind gravy well before adding fish; after adding fish it cannot be cooked long without breaking."
   },
-  "seg.cadf91d0b4a1": {
-   "src": "Teja chilli powder: for a hotter pulusu, use 1 tbsp Teja chilli powder in place of the Sannam in the gravy. Teja is very hot; start with 2 tsp if unsure.",
-   "t": "तेजा मिरची पावडर: जास्त तिखट पुलुसुसाठी ग्रेव्हीत सन्नमऐवजी 1 मोठा चमचा तेजा मिरची पावडर वापरा. तेजा खूप तिखट असते; खात्री नसेल तर 2 छोट्या चमच्यांपासून सुरुवात करा.",
-   "back": "Teja chilli powder: for a hotter pulusu use 1 tablespoon Teja chilli powder in the gravy instead of Sannam. Teja is very hot; if not sure, start from 2 teaspoons."
+  "seg.a030c3b512c2": {
+   "src": "Teja chilli powder: for a very hot pulusu, keep the 1 tsp Sannam chilli powder on the fish and use 2 tsp Teja chilli powder in the gravy instead of the rest. Start with 1 tsp if unsure.",
+   "t": "तेजा मिरची पावडर: खूप तिखट पुलुसुसाठी माशांना नेहमीप्रमाणे 1 छोटा चमचा सन्नम मिरची पावडर चोळा, आणि ग्रेव्हीत उरलेल्या सन्नम मिरची पावडरऐवजी 2 छोटे चमचे तेजा मिरची पावडर घाला. खात्री नसेल तर पहिल्यांदा फक्त 1 छोटा चमचा तेजा मिरची पावडर घाला.",
+   "back": "Teja chilli powder: for a very hot pulusu, rub 1 small spoon (teaspoon) of Sannam chilli powder on the fish as usual, and in the gravy put 2 teaspoons of Teja chilli powder instead of the remaining Sannam chilli powder. If you are not sure, the first time put in only 1 teaspoon of Teja chilli powder."
   },
   "seg.f5f2c78097e7": {
    "src": "Mamidikaya pulusu: in summer, Godavari homes add slices of raw mango and use less tamarind.",
@@ -3471,10 +3476,10 @@
    "t": "500 g माशांसाठी किती चिंच?",
    "back": "How much tamarind for 500 g fish?"
   },
-  "seg.a35869dec03c": {
-   "src": "40 g, about two lemon-sized balls, soaked in 2 cups of warm water for 15 minutes. Use a little less if you add tomato or raw mango.",
-   "t": "40 g, साधारण दोन लिंबाएवढे गोळे, 2 कप कोमट पाण्यात 15 मिनिटे भिजवलेले. टोमॅटो किंवा कैरी घालत असाल तर थोडी कमी वापरा.",
-   "back": "40 g, roughly two lemon-sized balls, soaked in 2 cups of lukewarm water for 15 minutes. If you are adding tomato or raw mango, use a little less (of it, feminine)."
+  "seg.810c82675596": {
+   "src": "40 g: one-fifth of a 200 g pack, or a ball about 4 cm across. Soak it in 2 cups of warm water for 15 minutes. Use a little less if you add tomato or raw mango.",
+   "t": "40 g: चिंचेच्या 200 g पॅकचा पाचवा भाग, किंवा साधारण 4 cm रुंद गोळा. ही चिंच 2 कप कोमट पाण्यात 15 मिनिटे भिजवा. टोमॅटो किंवा कैरी घालत असाल तर चिंच थोडी कमी वापरा.",
+   "back": "40 g: one fifth of the 200 g pack of tamarind, or a ball about 4 cm wide. Soak this tamarind in 2 cups of lukewarm water for 15 minutes. If you are putting in tomato or raw mango, use a little less tamarind."
   },
   "seg.d9010e0c2ca6": {
    "src": "చేపల పులుసు · Andhra Fish Curry Recipe | 1acrefarms",
@@ -4076,10 +4081,10 @@
    "t": "चिमूटभर हळद पावडर ⟦1⟧अंडी परतण्यासाठी (हवी असल्यास)⟦/1⟧",
    "back": "A pinch of turmeric powder ⟦1⟧for frying the eggs (if wanted)⟦/1⟧"
   },
-  "seg.3a31dc522e29": {
-   "src": "20 g tamarind ⟦1⟧a lemon-sized ball, soaked in 1½ cups warm water⟦/1⟧",
-   "t": "20 g चिंच ⟦1⟧लिंबाएवढा गोळा, 1½ कप कोमट पाण्यात भिजवलेला⟦/1⟧",
-   "back": "20 g tamarind ⟦1⟧lemon-sized ball, soaked in 1½ cups lukewarm water⟦/1⟧"
+  "seg.95ccacb5192a": {
+   "src": "20 g tamarind ⟦1⟧one-tenth of a 200 g pack, or a ball about 3 cm across; soaked in 1½ cups warm water⟦/1⟧",
+   "t": "20 g चिंच ⟦1⟧200 g च्या पॅकचा दहावा भाग, किंवा साधारण 3 cm रुंद गोळा; 1½ कप कोमट पाण्यात भिजवलेली⟦/1⟧",
+   "back": "20 g tamarind ⟦1⟧one tenth of the 200 g pack, or a ball about 3 cm wide; soaked in 1½ cups of lukewarm water⟦/1⟧"
   },
   "seg.d56c07ca17af": {
    "src": "3 tbsp oil ⟦1⟧groundnut or sesame oil⟦/1⟧",
@@ -7226,10 +7231,10 @@
    "t": "500 g माशांचे तुकडे ⟦1⟧घट्ट मासा, जाड तुकड्यांत कापलेला: रोहू, कटला, कोरमीनु (मरळ) किंवा सुरमई (वंजरम)⟦/1⟧",
    "back": "500 g fish pieces ⟦1⟧firm fish, cut into thick pieces: rohu, katla, korameenu (maral) or surmai (vanjaram)⟦/1⟧"
   },
-  "seg.3248f0a2bb4b": {
-   "src": "40 g tamarind ⟦1⟧about two lemon-sized balls, soaked in 2 cups warm water for 15 minutes⟦/1⟧",
-   "t": "40 g चिंच ⟦1⟧साधारण दोन लिंबाएवढे गोळे, 2 कप कोमट पाण्यात 15 मिनिटे भिजवलेले⟦/1⟧",
-   "back": "40 g tamarind ⟦1⟧about two lemon-sized balls, soaked 15 minutes in 2 cups lukewarm water⟦/1⟧"
+  "seg.189b73e47def": {
+   "src": "40 g tamarind ⟦1⟧one-fifth of a 200 g pack, or a ball about 4 cm across; soaked in 2 cups warm water for 15 minutes⟦/1⟧",
+   "t": "40 g चिंच ⟦1⟧200 g च्या पॅकचा पाचवा भाग, किंवा साधारण 4 cm रुंद गोळा; 2 कप कोमट पाण्यात 15 मिनिटे भिजवलेली⟦/1⟧",
+   "back": "40 g tamarind ⟦1⟧one fifth of the 200 g pack, or a ball about 4 cm wide; soaked for 15 minutes in 2 cups of lukewarm water⟦/1⟧"
   },
   "seg.379b410c6994": {
    "src": "Firm river or sea fish cut into thick steaks: rohu, catla (bochcha), murrel (korameenu) or seer fish. Bony small fish also work but need gentle handling.",
@@ -12161,10 +12166,10 @@
    "t": "चिकनला दही, तेजा मिरची पावडर, हळद पावडर आणि मीठ चोळून लावा. 30 मिनिटे फ्रिजमध्ये ठेवा. तेवढा वेळ भांडे झाकून ठेवा, आणि आपले हात, सुरी व चॉपिंग बोर्ड साबणाने धुवा.",
    "back": "Rub curd, Teja chilli powder, turmeric powder and salt onto the chicken. Keep it in the fridge for 30 minutes. For that much time keep the vessel covered, and wash your hands, the knife and the chopping board with soap."
   },
-  "seg.53e227866982": {
-   "src": "Royyala pulusu: use 400 g cleaned prawns and simmer only 5–6 minutes, until they are pink outside, and white and opaque all the way through.",
-   "t": "रोय्याला पुलुसु: 400 g साफ केलेली कोळंबी वापरा आणि फक्त 5–6 मिनिटे मंद उकळा, ती बाहेरून गुलाबी होऊन आत अगदी मध्यापर्यंत पांढरी आणि आरपार न दिसणारी होईपर्यंत.",
-   "back": "Royyala pulusu: use 400 g cleaned prawns and boil gently for only 5–6 minutes, until they become pink on the outside and, inside right up to the very middle, white and not see-through."
+  "seg.837781ff2569": {
+   "src": "Royyala pulusu: use 400 g cleaned prawns and simmer only 5–6 minutes, until they are pink outside, and white and opaque all the way through. Put prawn leftovers in the fridge within 2 hours of cooking and eat them within 1 day.",
+   "t": "रोय्याला पुलुसु: 400 g साफ केलेली कोळंबी वापरा आणि मंद आचेवर फक्त 5–6 मिनिटे शिजवा, ती बाहेरून गुलाबी होऊन आत अगदी मध्यापर्यंत पांढरी आणि आरपार न दिसणारी होईपर्यंत. कोळंबीचा उरलेला पुलुसु शिजवल्यापासून 2 तासांच्या आत फ्रिजमध्ये ठेवा आणि 1 दिवसाच्या आत खा.",
+   "back": "Royyala pulusu: use 400 g of cleaned prawns and cook them on a low flame for only 5–6 minutes, until they turn pink on the outside and, inside right to the very middle, white and not see-through. Put the leftover prawn pulusu in the fridge within 2 hours of cooking and eat it within 1 day."
   },
   "seg.5ca46c4f2cdb": {
    "src": "4 cups gongura leaves ⟦1⟧about 2 bunches (200 g), picked from the stems, washed and drained well⟦/1⟧",
@@ -14026,10 +14031,10 @@
    "t": "मळलेल्या पिठाचा एक छोटा, चपटा तुकडा झाऱ्यावरून तेलात सरकवा आणि मागे सरका: तो 3–5 सेकंदांत वर यायला हवा आणि त्याच्याभोवती सतत बुडबुडे यायला हवेत. तुकडा तळाशीच राहिला, तर थांबा. तो लगेच तपकिरी झाला, तर आच 2 मिनिटे बंद करा, मग ती पुन्हा पेटवा आणि हीच चाचणी परत करा.",
    "back": "Slide a small, flat piece of dough off the slotted spoon into the oil and move back: it should come up in 3–5 seconds and bubbles should come around it steadily. If the piece stays at the bottom, wait. If it turns brown at once, turn the heat off for 2 minutes, then light it again and repeat this same test."
   },
-  "seg.29ea95b5253a": {
-   "src": "Milder: 1½ tbsp",
-   "t": "कमी तिखट: 1½ मोठा चमचा",
-   "back": "Less hot: 1½ big spoon"
+  "seg.d7973a3c4770": {
+   "src": "Hot. Medium: 1½ tbsp, mild: 1 tbsp",
+   "t": "तिखट. मध्यम तिखट: 1½ मोठा चमचा, सौम्य तिखट: 1 मोठा चमचा",
+   "back": "Hot. Medium hot: 1½ tablespoons, mildly hot: 1 tablespoon"
   },
   "seg.75b2048d448d": {
    "src": "1 onion ⟦1⟧medium, sliced⟦/1⟧",

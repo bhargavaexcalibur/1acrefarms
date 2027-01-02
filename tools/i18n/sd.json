@@ -3331,10 +3331,10 @@
    "t": "½ ننڍو چمچو هيڊ پائوڊر ⟦1⟧¼ ننڍو چمچو مصالحي ۾ رکڻ لاءِ، ¼ ننڍو چمچو شوربي لاءِ⟦/1⟧",
    "back": "½ small spoon turmeric powder ⟦1⟧¼ small spoon for keeping in the masala, ¼ small spoon for the gravy⟦/1⟧"
   },
-  "seg.c78341163232": {
-   "src": "2 tbsp Sannam chilli powder ⟦1⟧1 tsp for the marinade, the rest for the gravy⟦/1⟧",
-   "t": "2 وڏا چمچا سنّم مرچ پائوڊر ⟦1⟧1 ننڍو چمچو مصالحي ۾ رکڻ لاءِ، باقي شوربي لاءِ⟦/1⟧",
-   "back": "2 big spoons Sannam chilli powder ⟦1⟧1 small spoon for keeping in the masala, the rest for the gravy⟦/1⟧"
+  "seg.ed6ceae591c8": {
+   "src": "2 tbsp Sannam chilli powder ⟦1⟧hot; use 1½ tbsp for medium heat or 1 tbsp for mild. 1 tsp of it goes on the fish, the rest into the gravy⟦/1⟧",
+   "t": "2 وڏا چمچا سنّم مرچ پائوڊر ⟦1⟧تکو؛ وچولي تکاڻ لاءِ 1½ وڏا چمچا، هلڪي لاءِ 1 وڏو چمچو وجهو. ان مان 1 ننڍو چمچو مڇيءَ تي مکيو، باقي مرچ پائوڊر شوربي ۾ وجهو⟦/1⟧",
+   "back": "2 tablespoons Sannam chilli powder ⟦1⟧hot; for medium heat put 1½ tablespoons, for mild 1 tablespoon. Out of this rub 1 teaspoon on the fish, put the rest of the chilli powder in the gravy⟦/1⟧"
   },
   "seg.bcbd97cd906a": {
    "src": "1 tsp salt ⟦1⟧for the gravy, or to taste⟦/1⟧",
@@ -3416,20 +3416,25 @@
    "t": "ٿلهن ٽڪرن واري سخت گوشت جي مڇي چونڊيو؛ سنها فليٽ ڊگهي پچاءَ ۾ ڀڄي پون ٿا.",
    "back": "Choose firm-fleshed fish with thick pieces; thin fillets break apart in long cooking."
   },
-  "seg.dd6f5d867621": {
-   "src": "Sannam chilli powder gives a medium heat. Use 1½ tbsp for a milder pulusu, or the full 2 tbsp for the usual Andhra heat.",
-   "t": "سنّم مرچ پائوڊر وچولي تکاڻ ڏئي ٿو. گهٽ تکي پلوسو لاءِ 1½ وڏا چمچا وجهو، يا آنڌرا جي عام تکاڻ لاءِ پورا 2 وڏا چمچا.",
-   "back": "Sannam chilli powder gives medium heat. For a less hot pulusu add 1½ big spoons, or for the usual Andhra heat a full 2 big spoons."
+  "seg.e00fd729fae0": {
+   "src": "Fish has fine bones. Take every bone out before you give fish to children, and stay with them while they eat.",
+   "t": "مڇيءَ ۾ سنها ڪنڊا ٿيندا آهن. ٻارن کي مڇي ڏيڻ کان اڳ هڪ هڪ ڪنڊو ڪڍي ڇڏيو، ۽ جيستائين اهي کائين، انهن جي ڀرسان ويٺا رهو.",
+   "back": "Fish has fine bones. Before giving fish to children take out every single bone, and as long as they eat, keep sitting near them."
+  },
+  "seg.4ce9ec74eaba": {
+   "src": "Measure the Sannam chilli powder in level tablespoons and count the 1 tsp on the fish. For 500 g fish, 1 tbsp is mild, 1½ tbsp medium and 2 tbsp hot.",
+   "t": "سنّم مرچ پائوڊر وڏي چمچي سان ماپيو، چمچو مٿان برابر هجي، ڍير ٿيل نه هجي، ۽ مڇيءَ تي مکڻ وارو 1 ننڍو چمچو به ان ۾ ئي ڳڻيو. 500 g مڇيءَ لاءِ 1 وڏو چمچو هلڪي تکاڻ ڏئي ٿو، 1½ وڏا چمچا وچولي تکاڻ، ۽ 2 وڏن چمچن سان پلوسو تکو ٿئي ٿو.",
+   "back": "Measure the Sannam chilli powder with a tablespoon, the spoon should be level on top, not heaped, and count the 1 teaspoon for rubbing on the fish in it too. For 500 g fish 1 tablespoon gives mild heat, 1½ tablespoons medium heat, and with 2 tablespoons the pulusu becomes hot."
   },
   "seg.6196c7ae078f": {
    "src": "Boil the tamarind gravy well before the fish goes in; once the fish is in, you cannot cook it much longer without it breaking.",
    "t": "مڇي وجهڻ کان اڳ املي جو شوربو چڱيءَ طرح اٻاريو؛ مڇي پوڻ کان پوءِ ان کي گهڻو دير پچائي نٿو سگهجي، نه ته ڀڄي پوندي.",
    "back": "Boil the tamarind gravy well before adding the fish; after the fish goes in it cannot be cooked for long, otherwise it will break apart."
   },
-  "seg.cadf91d0b4a1": {
-   "src": "Teja chilli powder: for a hotter pulusu, use 1 tbsp Teja chilli powder in place of the Sannam in the gravy. Teja is very hot; start with 2 tsp if unsure.",
-   "t": "تيجا مرچ پائوڊر: وڌيڪ تکي پلوسو لاءِ شوربي ۾ سنّم بدران 1 وڏو چمچو تيجا مرچ پائوڊر وجهو. تيجا تمام تکو آهي؛ پڪ نه هجي ته 2 ننڍن چمچن سان شروع ڪريو.",
-   "back": "Teja chilli powder: for a hotter pulusu add 1 big spoon Teja chilli powder in the gravy instead of Sannam. Teja is very hot; if not sure start with 2 small spoons."
+  "seg.a030c3b512c2": {
+   "src": "Teja chilli powder: for a very hot pulusu, keep the 1 tsp Sannam chilli powder on the fish and use 2 tsp Teja chilli powder in the gravy instead of the rest. Start with 1 tsp if unsure.",
+   "t": "تيجا مرچ پائوڊر: تمام تکي پلوسو لاءِ مڇيءَ تي هميشه وانگر 1 ننڍو چمچو سنّم مرچ پائوڊر مکيو، ۽ شوربي ۾ باقي سنّم مرچ پائوڊر جي بدران 2 ننڍا چمچا تيجا مرچ پائوڊر وجهو. پڪ نه هجي ته 1 ننڍي چمچي تيجا مرچ پائوڊر سان شروع ڪريو.",
+   "back": "Teja chilli powder: for a very hot pulusu rub 1 teaspoon of Sannam chilli powder on the fish as always, and in the gravy put 2 teaspoons of Teja chilli powder instead of the rest of the Sannam chilli powder. If you are not sure, start with 1 teaspoon of Teja chilli powder."
   },
   "seg.f5f2c78097e7": {
    "src": "Mamidikaya pulusu: in summer, Godavari homes add slices of raw mango and use less tamarind.",
@@ -3471,10 +3476,10 @@
    "t": "500 g مڇيءَ لاءِ ڪيتري املي گهرجي؟",
    "back": "How much tamarind is needed for 500 g fish?"
   },
-  "seg.a35869dec03c": {
-   "src": "40 g, about two lemon-sized balls, soaked in 2 cups of warm water for 15 minutes. Use a little less if you add tomato or raw mango.",
-   "t": "40 g، لڳ ڀڳ ليمي جيڏا ٻه گولا، 2 ڪپ ڪوسي پاڻيءَ ۾ 15 منٽ پسايل. ٽماٽو يا ڪچو انب وجهو ته ٿوري گهٽ وجهو.",
-   "back": "40 g, two balls about as big as a lemon, soaked in 2 cups of lukewarm water for 15 minutes. If you put in tomato or raw mango, put a little less (of it, feminine)."
+  "seg.810c82675596": {
+   "src": "40 g: one-fifth of a 200 g pack, or a ball about 4 cm across. Soak it in 2 cups of warm water for 15 minutes. Use a little less if you add tomato or raw mango.",
+   "t": "40 g: املي جي 200 g واري پيڪ جو پنجون حصو، يا املي جو لڳ ڀڳ 4 cm ويڪرو هڪ گولو. ان کي 2 ڪپ ڪوسي پاڻيءَ ۾ 15 منٽ پسائي رکو. ٽماٽو يا ڪچو انب وجهو ته املي ٿوري گهٽ وجهو.",
+   "back": "40 g: the fifth part of a 200 g pack of tamarind, or one ball of tamarind about 4 cm wide. Keep it soaked in 2 cups of lukewarm water for 15 minutes. If you put in tomato or raw mango, put in a little less tamarind."
   },
   "seg.d9010e0c2ca6": {
    "src": "చేపల పులుసు · Andhra Fish Curry Recipe | 1acrefarms",
@@ -4076,10 +4081,10 @@
    "t": "هڪ چپٽي هيڊ پائوڊر ⟦1⟧آنا ترڻ لاءِ (مرضي)⟦/1⟧",
    "back": "a pinch of turmeric powder ⟦1⟧for frying the eggs (optional)⟦/1⟧"
   },
-  "seg.3a31dc522e29": {
-   "src": "20 g tamarind ⟦1⟧a lemon-sized ball, soaked in 1½ cups warm water⟦/1⟧",
-   "t": "20 g املي ⟦1⟧ليمي جيڏو گولو، 1½ ڪپ ڪوسي پاڻيءَ ۾ پسايل⟦/1⟧",
-   "back": "20 g tamarind ⟦1⟧a lemon-sized ball, soaked in 1½ cups lukewarm water⟦/1⟧"
+  "seg.95ccacb5192a": {
+   "src": "20 g tamarind ⟦1⟧one-tenth of a 200 g pack, or a ball about 3 cm across; soaked in 1½ cups warm water⟦/1⟧",
+   "t": "20 g املي ⟦1⟧200 g واري پيڪ جو ڏهون حصو، يا لڳ ڀڳ 3 cm ويڪرو هڪ گولو؛ 1½ ڪپ ڪوسي پاڻيءَ ۾ پسايل⟦/1⟧",
+   "back": "20 g tamarind ⟦1⟧the tenth part of a 200 g pack, or one ball about 3 cm wide; soaked in 1½ cups of lukewarm water⟦/1⟧"
   },
   "seg.d56c07ca17af": {
    "src": "3 tbsp oil ⟦1⟧groundnut or sesame oil⟦/1⟧",
@@ -7226,10 +7231,10 @@
    "t": "500 g مڇيءَ جا ٽڪرا ⟦1⟧ٿلهن ٽڪرن ۾ ڪٽيل سخت گوشت واري مڇي: روهو، ڪتلا (بوچا)، ڪورامينو (مرل) يا سير مڇي (ونجارم)⟦/1⟧",
    "back": "500 g fish pieces ⟦1⟧firm-fleshed fish cut into thick pieces: rohu, katla (bocha), koramenu (murrel) or seer fish (vanjaram)⟦/1⟧"
   },
-  "seg.3248f0a2bb4b": {
-   "src": "40 g tamarind ⟦1⟧about two lemon-sized balls, soaked in 2 cups warm water for 15 minutes⟦/1⟧",
-   "t": "40 g املي ⟦1⟧لڳ ڀڳ ليمي جيڏا ٻه گولا، 2 ڪپ ڪوسي پاڻيءَ ۾ 15 منٽ پسايل⟦/1⟧",
-   "back": "40 g tamarind ⟦1⟧about two lemon-sized balls, soaked 15 minutes in 2 cups of lukewarm water⟦/1⟧"
+  "seg.189b73e47def": {
+   "src": "40 g tamarind ⟦1⟧one-fifth of a 200 g pack, or a ball about 4 cm across; soaked in 2 cups warm water for 15 minutes⟦/1⟧",
+   "t": "40 g املي ⟦1⟧200 g واري پيڪ جو پنجون حصو، يا لڳ ڀڳ 4 cm ويڪرو هڪ گولو؛ 2 ڪپ ڪوسي پاڻيءَ ۾ 15 منٽ پسايل⟦/1⟧",
+   "back": "40 g tamarind ⟦1⟧the fifth part of a 200 g pack, or one ball about 4 cm wide; soaked for 15 minutes in 2 cups of lukewarm water⟦/1⟧"
   },
   "seg.379b410c6994": {
    "src": "Firm river or sea fish cut into thick steaks: rohu, catla (bochcha), murrel (korameenu) or seer fish. Bony small fish also work but need gentle handling.",
@@ -12161,10 +12166,10 @@
    "t": "ڪڪڙ تي ڏهي، تيجا مرچ پائوڊر، هيڊ پائوڊر ۽ لوڻ مکيو. 30 منٽ فريج ۾ رکو. ان دوران پيالو ڍڪيل رکو، ۽ پنهنجا هٿ، چاقو ۽ ڪٽنگ بورڊ صابڻ سان ڌوئو.",
    "back": "Rub yogurt, Teja chilli powder, turmeric powder and salt onto the chicken. Keep it in the fridge for 30 minutes. During this time keep the bowl covered, and wash your hands, the knife and the cutting board with soap."
   },
-  "seg.53e227866982": {
-   "src": "Royyala pulusu: use 400 g cleaned prawns and simmer only 5–6 minutes, until they are pink outside, and white and opaque all the way through.",
-   "t": "رويّالا پلوسو: 400 g صاف ڪيل جهينگا وٺو ۽ رڳو 5–6 منٽ هلڪي باهه تي پچايو، بس ايترو جو اهي ٻاهران گلابي ۽ اندر وچ تائين اڇا ٿي وڃن، ۽ ڪو به آرپار نظر ايندڙ حصو نه رهي.",
-   "back": "Royyala pulusu: take 400 g cleaned prawns and cook them only 5–6 minutes on a low fire, just so much that they become pink on the outside and white inside up to the middle, and no see-through part is left."
+  "seg.837781ff2569": {
+   "src": "Royyala pulusu: use 400 g cleaned prawns and simmer only 5–6 minutes, until they are pink outside, and white and opaque all the way through. Put prawn leftovers in the fridge within 2 hours of cooking and eat them within 1 day.",
+   "t": "رويّالا پلوسو: 400 g صاف ڪيل جهينگا وٺو ۽ رڳو 5–6 منٽ هلڪي باهه تي پچايو، بس ايترو جو اهي ٻاهران گلابي ۽ اندر وچ تائين اڇا ٿي وڃن، ۽ ڪو به آرپار نظر ايندڙ حصو نه رهي. پچڻ کان پوءِ 2 ڪلاڪن اندر جهينگن جو بچيل ٻوڙ فريج ۾ رکو ۽ 1 ڏينهن اندر کائو.",
+   "back": "Royyala pulusu: take 400 g cleaned prawns and cook them only 5–6 minutes on low fire, just so much that they turn pink outside and white inside up to the middle, and no see-through part is left. Within 2 hours after cooking put the leftover prawn curry in the fridge and eat it within 1 day."
   },
   "seg.5ca46c4f2cdb": {
    "src": "4 cups gongura leaves ⟦1⟧about 2 bunches (200 g), picked from the stems, washed and drained well⟦/1⟧",
@@ -14026,10 +14031,10 @@
    "t": "ڳوهيل اٽي جو هڪ ننڍو، چپٽو ٽڪرو ڪڙڇي تان تيل ۾ ترڪڻ ڏيو ۽ پوئتي هٽي وڃو: ٽڪري کي 3–5 سيڪنڊن ۾ مٿي اچڻ گهرجي ۽ ان جي چوڌاري لڳاتار بلبلا اٿڻ گهرجن. جيڪڏهن ٽڪرو هيٺ ئي پيو رهي ته ترسو. جيڪڏهن اهو وجهڻ سان ئي ناسي ٿي وڃي ته 2 منٽن لاءِ باهه بند ڪريو، پوءِ ٻيهر ٻاريو ۽ تيل کي وري جانچيو.",
    "back": "Let a small, flat piece of kneaded dough slip from the ladle into the oil and move back: the piece should come up in 3–5 seconds and bubbles should keep rising all around it. If the piece just stays lying at the bottom, wait. If it turns brown as soon as it is put in, turn off the fire for 2 minutes, then light it again and test the oil again."
   },
-  "seg.29ea95b5253a": {
-   "src": "Milder: 1½ tbsp",
-   "t": "مرچ جي گهٽ تکاڻ: 1½ وڏا چمچا",
-   "back": "Less chilli heat: 1½ big spoons"
+  "seg.d7973a3c4770": {
+   "src": "Hot. Medium: 1½ tbsp, mild: 1 tbsp",
+   "t": "تکو. مرچ جي وچولي تکاڻ: 1½ وڏا چمچا، هلڪي تکاڻ: 1 وڏو چمچو",
+   "back": "Hot. Medium chilli heat: 1½ tablespoons, mild heat: 1 tablespoon"
   },
   "seg.75b2048d448d": {
    "src": "1 onion ⟦1⟧medium, sliced⟦/1⟧",

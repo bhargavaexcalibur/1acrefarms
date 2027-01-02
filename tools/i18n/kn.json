@@ -3331,10 +3331,10 @@
    "t": "½ ಟೀ ಚಮಚ ಅರಿಶಿನ ಪುಡಿ ⟦1⟧¼ ಟೀ ಚಮಚ ನೆನೆಸುವ ಮಸಾಲೆಗೆ, ¼ ಟೀ ಚಮಚ ಗ್ರೇವಿಗೆ⟦/1⟧",
    "back": "½ teaspoon turmeric powder ⟦1⟧¼ teaspoon for the marinade, ¼ teaspoon for the gravy⟦/1⟧"
   },
-  "seg.c78341163232": {
-   "src": "2 tbsp Sannam chilli powder ⟦1⟧1 tsp for the marinade, the rest for the gravy⟦/1⟧",
-   "t": "2 ಟೇಬಲ್ ಚಮಚ ಸನ್ನಂ ಮೆಣಸಿನ ಪುಡಿ ⟦1⟧1 ಟೀ ಚಮಚ ನೆನೆಸುವ ಮಸಾಲೆಗೆ, ಉಳಿದದ್ದು ಗ್ರೇವಿಗೆ⟦/1⟧",
-   "back": "2 tablespoons Sannam chilli powder ⟦1⟧1 teaspoon for the marinade, the rest for the gravy⟦/1⟧"
+  "seg.ed6ceae591c8": {
+   "src": "2 tbsp Sannam chilli powder ⟦1⟧hot; use 1½ tbsp for medium heat or 1 tbsp for mild. 1 tsp of it goes on the fish, the rest into the gravy⟦/1⟧",
+   "t": "2 ಟೇಬಲ್ ಚಮಚ ಸನ್ನಂ ಮೆಣಸಿನ ಪುಡಿ ⟦1⟧ಹೆಚ್ಚು ಖಾರ; ಮಧ್ಯಮ ಖಾರಕ್ಕೆ 1½ ಟೇಬಲ್ ಚಮಚ, ಕಡಿಮೆ ಖಾರಕ್ಕೆ 1 ಟೇಬಲ್ ಚಮಚ ತೆಗೆದುಕೊಳ್ಳಿ. ಅದರಲ್ಲಿ 1 ಟೀ ಚಮಚ ಮೀನಿಗೆ ಹಚ್ಚಿ, ಉಳಿದದ್ದನ್ನು ಗ್ರೇವಿಗೆ ಹಾಕಿ⟦/1⟧",
+   "back": "2 tablespoons Sannam chilli powder ⟦1⟧very spicy (high heat); for medium heat take 1½ tablespoons, for low heat take 1 tablespoon. Out of that, rub 1 teaspoon on the fish and put the rest in the gravy⟦/1⟧"
   },
   "seg.bcbd97cd906a": {
    "src": "1 tsp salt ⟦1⟧for the gravy, or to taste⟦/1⟧",
@@ -3416,20 +3416,25 @@
    "t": "ದಪ್ಪ ತುಂಡುಗಳಿರುವ ಗಟ್ಟಿ ಮೀನು ಆರಿಸಿ; ತೆಳು ಫಿಲೆಗಳು ಹೆಚ್ಚು ಹೊತ್ತು ಕುದಿಯುವಾಗ ಮುರಿದುಹೋಗುತ್ತವೆ.",
    "back": "Choose a firm fish with thick pieces; thin fillets break when simmered long."
   },
-  "seg.dd6f5d867621": {
-   "src": "Sannam chilli powder gives a medium heat. Use 1½ tbsp for a milder pulusu, or the full 2 tbsp for the usual Andhra heat.",
-   "t": "ಸನ್ನಂ ಮೆಣಸಿನ ಪುಡಿ ಮಧ್ಯಮ ಖಾರ ಕೊಡುತ್ತದೆ. ಕಡಿಮೆ ಖಾರದ ಪುಲುಸಿಗೆ 1½ ಟೇಬಲ್ ಚಮಚ, ಆಂಧ್ರದ ಎಂದಿನ ಖಾರಕ್ಕೆ ಪೂರ್ತಿ 2 ಟೇಬಲ್ ಚಮಚ ಬಳಸಿ.",
-   "back": "Sannam chilli powder gives medium heat. For a less hot pulusu use 1½ tablespoons, for the usual Andhra heat the full 2 tablespoons."
+  "seg.e00fd729fae0": {
+   "src": "Fish has fine bones. Take every bone out before you give fish to children, and stay with them while they eat.",
+   "t": "ಮೀನಿನಲ್ಲಿ ತೆಳ್ಳಗಿನ ಸಣ್ಣ ಮುಳ್ಳುಗಳಿರುತ್ತವೆ. ಮಕ್ಕಳಿಗೆ ಮೀನು ಕೊಡುವ ಮೊದಲು ಪ್ರತಿಯೊಂದು ಮುಳ್ಳನ್ನೂ ತೆಗೆಯಿರಿ, ಅವರು ತಿನ್ನುವಷ್ಟು ಹೊತ್ತೂ ಪಕ್ಕದಲ್ಲೇ ಇರಿ.",
+   "back": "Fish has thin small bones. Before giving fish to children, take out every single bone, and stay right beside them for as long as they are eating."
+  },
+  "seg.4ce9ec74eaba": {
+   "src": "Measure the Sannam chilli powder in level tablespoons and count the 1 tsp on the fish. For 500 g fish, 1 tbsp is mild, 1½ tbsp medium and 2 tbsp hot.",
+   "t": "ಟೇಬಲ್ ಚಮಚವನ್ನು ರಾಶಿಯಾಗಿ ತುಂಬದೆ, ಅಂಚಿಗೆ ಸಮವಾಗಿ ತುಂಬಿ ಸನ್ನಂ ಮೆಣಸಿನ ಪುಡಿ ಅಳೆಯಿರಿ; ಮೀನಿಗೆ ಹಚ್ಚುವ 1 ಟೀ ಚಮಚವೂ ಈ ಅಳತೆಯಲ್ಲೇ ಸೇರಿದೆ. 500 g ಮೀನಿಗೆ 1 ಟೇಬಲ್ ಚಮಚ ಹಾಕಿದರೆ ಕಡಿಮೆ ಖಾರ, 1½ ಟೇಬಲ್ ಚಮಚ ಹಾಕಿದರೆ ಮಧ್ಯಮ ಖಾರ, 2 ಟೇಬಲ್ ಚಮಚ ಹಾಕಿದರೆ ಹೆಚ್ಚು ಖಾರ.",
+   "back": "Measure the Sannam chilli powder by filling the tablespoon level with the rim, not heaped; the 1 teaspoon rubbed on the fish is also included in this measure. For 500 g fish, 1 tablespoon gives low heat, 1½ tablespoons gives medium heat, 2 tablespoons gives high heat."
   },
   "seg.6196c7ae078f": {
    "src": "Boil the tamarind gravy well before the fish goes in; once the fish is in, you cannot cook it much longer without it breaking.",
    "t": "ಮೀನು ಹಾಕುವ ಮೊದಲು ಹುಣಸೆ ಗ್ರೇವಿಯನ್ನು ಚೆನ್ನಾಗಿ ಕುದಿಸಿ; ಮೀನು ಹಾಕಿದ ಮೇಲೆ ಅದು ಮುರಿಯದಂತೆ ಹೆಚ್ಚು ಹೊತ್ತು ಬೇಯಿಸಲು ಆಗುವುದಿಲ್ಲ.",
    "back": "Boil the tamarind gravy well before adding the fish; after the fish is added it cannot be cooked long without breaking."
   },
-  "seg.cadf91d0b4a1": {
-   "src": "Teja chilli powder: for a hotter pulusu, use 1 tbsp Teja chilli powder in place of the Sannam in the gravy. Teja is very hot; start with 2 tsp if unsure.",
-   "t": "ತೇಜ ಮೆಣಸಿನ ಪುಡಿ: ಹೆಚ್ಚು ಖಾರದ ಪುಲುಸಿಗೆ ಗ್ರೇವಿಯಲ್ಲಿ ಸನ್ನಂ ಬದಲು 1 ಟೇಬಲ್ ಚಮಚ ತೇಜ ಮೆಣಸಿನ ಪುಡಿ ಬಳಸಿ. ತೇಜ ತುಂಬಾ ಖಾರ; ಖಚಿತವಿಲ್ಲದಿದ್ದರೆ 2 ಟೀ ಚಮಚದಿಂದ ಶುರು ಮಾಡಿ.",
-   "back": "Teja chilli powder: for a hotter pulusu use 1 tablespoon Teja chilli powder instead of Sannam in the gravy. Teja is very hot; if not sure, start with 2 teaspoons."
+  "seg.a030c3b512c2": {
+   "src": "Teja chilli powder: for a very hot pulusu, keep the 1 tsp Sannam chilli powder on the fish and use 2 tsp Teja chilli powder in the gravy instead of the rest. Start with 1 tsp if unsure.",
+   "t": "ತೇಜ ಮೆಣಸಿನ ಪುಡಿ: ತುಂಬಾ ಖಾರದ ಪುಲುಸು ಬೇಕಾದರೆ, ಮೀನಿಗೆ ಎಂದಿನಂತೆ 1 ಟೀ ಚಮಚ ಸನ್ನಂ ಮೆಣಸಿನ ಪುಡಿಯನ್ನೇ ಹಚ್ಚಿ; ಗ್ರೇವಿಯಲ್ಲಿ ಮಾತ್ರ ಉಳಿದ ಸನ್ನಂ ಮೆಣಸಿನ ಪುಡಿಯ ಬದಲು 2 ಟೀ ಚಮಚ ತೇಜ ಮೆಣಸಿನ ಪುಡಿ ಬಳಸಿ. ಖಚಿತವಿಲ್ಲದಿದ್ದರೆ 1 ಟೀ ಚಮಚ ತೇಜ ಮೆಣಸಿನ ಪುಡಿಯಿಂದ ಶುರು ಮಾಡಿ.",
+   "back": "Teja chilli powder: if you want a very spicy pulusu, rub 1 teaspoon of Sannam chilli powder itself on the fish as usual; only in the gravy, use 2 teaspoons of Teja chilli powder instead of the remaining Sannam chilli powder. If you are not sure, start with 1 teaspoon of Teja chilli powder."
   },
   "seg.f5f2c78097e7": {
    "src": "Mamidikaya pulusu: in summer, Godavari homes add slices of raw mango and use less tamarind.",
@@ -3471,10 +3476,10 @@
    "t": "500 g ಮೀನಿಗೆ ಎಷ್ಟು ಹುಣಸೆಹಣ್ಣು?",
    "back": "How much tamarind for 500 g fish?"
   },
-  "seg.a35869dec03c": {
-   "src": "40 g, about two lemon-sized balls, soaked in 2 cups of warm water for 15 minutes. Use a little less if you add tomato or raw mango.",
-   "t": "40 g, ನಿಂಬೆಗಾತ್ರದ ಸುಮಾರು ಎರಡು ಉಂಡೆ, 2 ಕಪ್ ಉಗುರುಬೆಚ್ಚಗಿನ ನೀರಿನಲ್ಲಿ 15 ನಿಮಿಷ ನೆನೆಸಿದ್ದು. ಟೊಮೆಟೊ ಅಥವಾ ಮಾವಿನಕಾಯಿ ಹಾಕುವುದಾದರೆ ಸ್ವಲ್ಪ ಕಡಿಮೆ ಬಳಸಿ.",
-   "back": "40 g, about two lemon-sized balls, soaked in 2 cups of lukewarm water for 15 minutes. If you are adding tomato or raw mango, use a little less."
+  "seg.810c82675596": {
+   "src": "40 g: one-fifth of a 200 g pack, or a ball about 4 cm across. Soak it in 2 cups of warm water for 15 minutes. Use a little less if you add tomato or raw mango.",
+   "t": "40 g, ಅಂದರೆ ಹುಣಸೆಹಣ್ಣಿನ ಒಂದು 200 g ಪ್ಯಾಕ್‌ನ ಐದರಲ್ಲಿ ಒಂದು ಭಾಗ, ಅಥವಾ ಸುಮಾರು 4 cm ಅಗಲದ ಒಂದು ಉಂಡೆ. ಅದನ್ನು 2 ಕಪ್ ಉಗುರುಬೆಚ್ಚಗಿನ ನೀರಿನಲ್ಲಿ 15 ನಿಮಿಷ ನೆನೆಸಿ. ಟೊಮೆಟೊ ಅಥವಾ ಮಾವಿನಕಾಯಿ ಹಾಕುವುದಾದರೆ ಹುಣಸೆಹಣ್ಣನ್ನು ಸ್ವಲ್ಪ ಕಡಿಮೆ ಬಳಸಿ.",
+   "back": "40 g, that is one part in five of one 200 g pack of tamarind, or one ball about 4 cm wide. Soak it in 2 cups of lukewarm water for 15 minutes. If you are putting in tomato or raw mango, use a little less tamarind."
   },
   "seg.d9010e0c2ca6": {
    "src": "చేపల పులుసు · Andhra Fish Curry Recipe | 1acrefarms",
@@ -4076,10 +4081,10 @@
    "t": "ಒಂದು ಚಿಟಿಕೆ ಅರಿಶಿನ ಪುಡಿ ⟦1⟧ಮೊಟ್ಟೆ ಹುರಿಯಲು (ಬೇಕಿದ್ದರೆ)⟦/1⟧",
    "back": "A pinch of turmeric powder ⟦1⟧to fry the eggs (if you want)⟦/1⟧"
   },
-  "seg.3a31dc522e29": {
-   "src": "20 g tamarind ⟦1⟧a lemon-sized ball, soaked in 1½ cups warm water⟦/1⟧",
-   "t": "20 g ಹುಣಸೆಹಣ್ಣು ⟦1⟧ನಿಂಬೆಗಾತ್ರದ ಉಂಡೆ, 1½ ಕಪ್ ಉಗುರುಬೆಚ್ಚಗಿನ ನೀರಿನಲ್ಲಿ ನೆನೆಸಿದ್ದು⟦/1⟧",
-   "back": "20 g tamarind ⟦1⟧lemon-sized ball, soaked in 1½ cups lukewarm water⟦/1⟧"
+  "seg.95ccacb5192a": {
+   "src": "20 g tamarind ⟦1⟧one-tenth of a 200 g pack, or a ball about 3 cm across; soaked in 1½ cups warm water⟦/1⟧",
+   "t": "20 g ಹುಣಸೆಹಣ್ಣು ⟦1⟧200 g ಪ್ಯಾಕ್‌ನ ಹತ್ತರಲ್ಲಿ ಒಂದು ಭಾಗ, ಅಥವಾ ಸುಮಾರು 3 cm ಅಗಲದ ಒಂದು ಉಂಡೆ; 1½ ಕಪ್ ಉಗುರುಬೆಚ್ಚಗಿನ ನೀರಿನಲ್ಲಿ ನೆನೆಸಿದ್ದು⟦/1⟧",
+   "back": "20 g tamarind ⟦1⟧one part in ten of a 200 g pack, or one ball about 3 cm wide; soaked in 1½ cups of lukewarm water⟦/1⟧"
   },
   "seg.d56c07ca17af": {
    "src": "3 tbsp oil ⟦1⟧groundnut or sesame oil⟦/1⟧",
@@ -7226,10 +7231,10 @@
    "t": "500 g ಮೀನಿನ ತುಂಡುಗಳು ⟦1⟧ಗಟ್ಟಿ ಮೀನು, ದಪ್ಪ ತುಂಡುಗಳಾಗಿ ಕತ್ತರಿಸಿದ್ದು: ರೋಹು, ಕಾಟ್ಲಾ (ಬೊಚ್ಚ), ಕೊರಮೀನು (ಮರ್ರೆಲ್) ಅಥವಾ ಅಂಜಲ್ (ವಂಜರಂ)⟦/1⟧",
    "back": "500 g fish pieces ⟦1⟧firm fish, cut into thick pieces: rohu, katla (bocha), murrel (korameenu) or anjal (vanjaram)⟦/1⟧"
   },
-  "seg.3248f0a2bb4b": {
-   "src": "40 g tamarind ⟦1⟧about two lemon-sized balls, soaked in 2 cups warm water for 15 minutes⟦/1⟧",
-   "t": "40 g ಹುಣಸೆಹಣ್ಣು ⟦1⟧ನಿಂಬೆಗಾತ್ರದ ಸುಮಾರು ಎರಡು ಉಂಡೆ, 2 ಕಪ್ ಉಗುರುಬೆಚ್ಚಗಿನ ನೀರಿನಲ್ಲಿ 15 ನಿಮಿಷ ನೆನೆಸಿದ್ದು⟦/1⟧",
-   "back": "40 g tamarind ⟦1⟧about two lemon-sized balls, soaked for 15 minutes in 2 cups of lukewarm water⟦/1⟧"
+  "seg.189b73e47def": {
+   "src": "40 g tamarind ⟦1⟧one-fifth of a 200 g pack, or a ball about 4 cm across; soaked in 2 cups warm water for 15 minutes⟦/1⟧",
+   "t": "40 g ಹುಣಸೆಹಣ್ಣು ⟦1⟧200 g ಪ್ಯಾಕ್‌ನ ಐದರಲ್ಲಿ ಒಂದು ಭಾಗ, ಅಥವಾ ಸುಮಾರು 4 cm ಅಗಲದ ಒಂದು ಉಂಡೆ; 2 ಕಪ್ ಉಗುರುಬೆಚ್ಚಗಿನ ನೀರಿನಲ್ಲಿ 15 ನಿಮಿಷ ನೆನೆಸಿದ್ದು⟦/1⟧",
+   "back": "40 g tamarind ⟦1⟧one part in five of a 200 g pack, or one ball about 4 cm wide; soaked in 2 cups of lukewarm water for 15 minutes⟦/1⟧"
   },
   "seg.379b410c6994": {
    "src": "Firm river or sea fish cut into thick steaks: rohu, catla (bochcha), murrel (korameenu) or seer fish. Bony small fish also work but need gentle handling.",
@@ -12161,10 +12166,10 @@
    "t": "ಚಿಕನ್‌ಗೆ ಮೊಸರು, ತೇಜ ಮೆಣಸಿನ ಪುಡಿ, ಅರಿಶಿನ ಪುಡಿ ಮತ್ತು ಉಪ್ಪು ಹಚ್ಚಿ ಕಲಸಿ. 30 ನಿಮಿಷ ಫ್ರಿಜ್‌ನಲ್ಲಿ ಇಡಿ. ಹಾಗೆ ಇಟ್ಟಿರುವಾಗ ಬಟ್ಟಲು ಮುಚ್ಚಿರಲಿ; ನಿಮ್ಮ ಕೈಗಳನ್ನು, ಚಾಕುವನ್ನು ಮತ್ತು ಕಟಿಂಗ್ ಬೋರ್ಡ್ ಅನ್ನು ಸೋಪಿನಿಂದ ತೊಳೆಯಿರಿ.",
    "back": "Rub yogurt, Teja chilli powder, turmeric powder and salt onto the chicken and mix. Keep it in the fridge for 30 minutes. While it is kept that way, let the bowl stay covered; wash your hands, the knife and the cutting board with soap."
   },
-  "seg.53e227866982": {
-   "src": "Royyala pulusu: use 400 g cleaned prawns and simmer only 5–6 minutes, until they are pink outside, and white and opaque all the way through.",
-   "t": "ರೊಯ್ಯಲ ಪುಲುಸು: 400 g ಸ್ವಚ್ಛಗೊಳಿಸಿದ ಸಿಗಡಿ ಬಳಸಿ, ಅವು ಹೊರಗೆ ಗುಲಾಬಿ ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿ, ಒಳಗೆ ನಡುವಿನವರೆಗೂ ಬಿಳಿಯಾಗಿ, ಗಾಜಿನಂತೆ ಕಾಣುವುದು ಪೂರ್ತಿ ಹೋಗುವವರೆಗೆ ಕೇವಲ 5–6 ನಿಮಿಷ ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಬೇಯಿಸಿ.",
-   "back": "Royyala pulusu: Use 400 g cleaned prawns and cook them on a small flame for only 5–6 minutes, until they turn pink on the outside, become white inside as far as the middle, and the glass-like look goes completely."
+  "seg.837781ff2569": {
+   "src": "Royyala pulusu: use 400 g cleaned prawns and simmer only 5–6 minutes, until they are pink outside, and white and opaque all the way through. Put prawn leftovers in the fridge within 2 hours of cooking and eat them within 1 day.",
+   "t": "ರೊಯ್ಯಲ ಪುಲುಸು: 400 g ಸ್ವಚ್ಛಗೊಳಿಸಿದ ಸಿಗಡಿ ಬಳಸಿ, ಅವು ಹೊರಗೆ ಗುಲಾಬಿ ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿ, ಒಳಗೆ ನಡುವಿನವರೆಗೂ ಬಿಳಿಯಾಗಿ, ಗಾಜಿನಂತೆ ಕಾಣುವುದು ಪೂರ್ತಿ ಹೋಗುವವರೆಗೆ ಕೇವಲ 5–6 ನಿಮಿಷ ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಬೇಯಿಸಿ. ಸಿಗಡಿ ಪುಲುಸು ಉಳಿದರೆ, ಅಡುಗೆ ಮಾಡಿದ 2 ಗಂಟೆಯೊಳಗೆ ಫ್ರಿಜ್‌ನಲ್ಲಿ ಇಡಿ; 1 ದಿನದೊಳಗೆ ತಿನ್ನಿ.",
+   "back": "Royyala pulusu: use 400 g cleaned prawns and cook on a low flame for only 5–6 minutes, until they turn pink outside, are white inside right to the middle, and the glass-like look is completely gone. If prawn pulusu is left over, put it in the fridge within 2 hours of cooking; eat within 1 day."
   },
   "seg.5ca46c4f2cdb": {
    "src": "4 cups gongura leaves ⟦1⟧about 2 bunches (200 g), picked from the stems, washed and drained well⟦/1⟧",
@@ -14026,10 +14031,10 @@
    "t": "ಕಲಸಿದ ಹಿಟ್ಟಿನ ಸಣ್ಣ, ಚಪ್ಪಟೆ ತುಂಡನ್ನು ಸೌಟಿನಿಂದ ಎಣ್ಣೆಗೆ ಜಾರಿಸಿ ಹಿಂದೆ ಸರಿಯಿರಿ: ಆ ತುಂಡು 3–5 ಸೆಕೆಂಡಿನಲ್ಲಿ, ಎಡೆಬಿಡದೆ ಬರುವ ಗುಳ್ಳೆಗಳೊಂದಿಗೆ ಮೇಲೆ ಬರಬೇಕು. ಹಿಟ್ಟಿನ ತುಂಡು ತಳದಲ್ಲೇ ಉಳಿದರೆ, ಇನ್ನೂ ಸ್ವಲ್ಪ ಹೊತ್ತು ಕಾಯಿರಿ. ಅದು ಹಾಕಿದ ಕೂಡಲೇ ಕಂದಾದರೆ, ಒಲೆಯನ್ನು 2 ನಿಮಿಷ ಆರಿಸಿ, ನಂತರ ಮತ್ತೆ ಹಚ್ಚಿ, ಇನ್ನೊಮ್ಮೆ ಪರೀಕ್ಷಿಸಿ.",
    "back": "Slide a small, flat piece of the kneaded dough from the ladle into the oil and move back: that piece must come up within 3–5 seconds, with bubbles coming without a break. If the piece of dough stays at the bottom, wait a little while longer. If it turns brown as soon as it is put in, turn the stove off for 2 minutes, then light it again, and test once more."
   },
-  "seg.29ea95b5253a": {
-   "src": "Milder: 1½ tbsp",
-   "t": "ಕಡಿಮೆ ಖಾರಕ್ಕೆ: 1½ ಟೇಬಲ್ ಚಮಚ",
-   "back": "For less heat: 1½ tablespoons"
+  "seg.d7973a3c4770": {
+   "src": "Hot. Medium: 1½ tbsp, mild: 1 tbsp",
+   "t": "ಹೆಚ್ಚು ಖಾರ. ಮಧ್ಯಮ ಖಾರಕ್ಕೆ: 1½ ಟೇಬಲ್ ಚಮಚ, ಕಡಿಮೆ ಖಾರಕ್ಕೆ: 1 ಟೇಬಲ್ ಚಮಚ",
+   "back": "High heat (very spicy). For medium heat: 1½ tablespoons, for low heat: 1 tablespoon"
   },
   "seg.75b2048d448d": {
    "src": "1 onion ⟦1⟧medium, sliced⟦/1⟧",

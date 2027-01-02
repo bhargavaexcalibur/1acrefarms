@@ -2818,8 +2818,8 @@
   },
   "seg.22f96ed1f76e": {
    "src": "Check a thick piece: the chicken is cooked when no pink remains near the bone and the juices run clear. Taste the gravy and add salt if needed.",
-   "t": "मोनसे मोटा दुकुरा नाय: बेगेरनि खाथियाव गोलाबि रं मोनसेबो गैयै जायोब्ला आरो रसआ साफ ओंखारोब्ला दाव बेदोरआ संजाबाय. झोलनि सोवाद नाय आरो नांब्ला संख्रि दोन.",
-   "back": "Check one thick piece: the chicken is cooked when no pink colour remains near the bone and the juice comes out clear. Taste the gravy and add salt if needed."
+   "t": "मोनसे मोटा दुकुरा नाय: बेगेंनि खाथियाव गोलाबि रं मोनसेबो गैयै जायोब्ला आरो रसआ साफ ओंखारोब्ला दाव बेदोरआ संजाबाय. झोलनि सोवाद नाय आरो नांब्ला संख्रि दोन.",
+   "back": "Check one thick piece: when there is no pink colour at all near the bone and the juice comes out clear, the chicken is cooked. Check the taste of the gravy and add salt if needed."
   },
   "seg.f10b1f5ae914": {
    "src": "Stir in garam masala and coriander leaves. Simmer 3 minutes, uncovered, until the gravy is as thick as you like and a red film of oil floats on top.",
@@ -2843,8 +2843,8 @@
   },
   "seg.57940a63282d": {
    "src": "Use bone-in pieces; the bones give the gravy its depth.",
-   "t": "बेगेर थानाय दुकुरा बाहाय; बेगेरफोरा झोलखौ गोहो सोवाद होयो.",
-   "back": "Use bone-in pieces; the bones give the gravy a deep taste."
+   "t": "बेगें थानाय दुकुरा बाहाय; बेगेंफोरा झोलखौ गोहो सोवाद होयो.",
+   "back": "Use pieces with bone; the bones give the gravy a strong taste."
   },
   "seg.4f9718c3bc6f": {
    "src": "Let the oil separate from the tomato masala before the chicken goes in, or the gravy tastes raw.",
@@ -2893,8 +2893,8 @@
   },
   "seg.1445f73d2fc1": {
    "src": "Cut into the thickest piece near the bone. The chicken is cooked when no pink remains near the bone and the juices run clear.",
-   "t": "बेगेरनि खाथियाव खोब मोटा दुकुराखौ दान. बेगेरनि खाथियाव गोलाबि रं मोनसेबो गैयै जायोब्ला आरो रसआ साफ ओंखारोब्ला दाव बेदोरआ संजाबाय.",
-   "back": "Cut the thickest piece near the bone. The chicken is cooked when no pink colour remains near the bone and the juice comes out clear."
+   "t": "बेगेंनि खाथियाव खोब मोटा दुकुराखौ दान. बेगेंनि खाथियाव गोलाबि रं मोनसेबो गैयै जायोब्ला आरो रसआ साफ ओंखारोब्ला दाव बेदोरआ संजाबाय.",
+   "back": "Cut a very thick piece near the bone. When there is no pink colour at all near the bone and the juice comes out clear, the chicken is cooked."
   },
   "seg.736c9b09bcd3": {
    "src": "Can I make kodi kura without curd?",
@@ -3331,10 +3331,10 @@
    "t": "½ फिसा सामुस हालदै गुन्दै ⟦1⟧फोथेरनायनि थाखाय ¼ फिसा सामुस, झोलनि थाखाय ¼ फिसा सामुस⟦/1⟧",
    "back": "½ teaspoon turmeric powder ⟦1⟧¼ teaspoon for marinating, ¼ teaspoon for the gravy⟦/1⟧"
   },
-  "seg.c78341163232": {
-   "src": "2 tbsp Sannam chilli powder ⟦1⟧1 tsp for the marinade, the rest for the gravy⟦/1⟧",
-   "t": "2 गेदेर सामुस सन्नम बानलु गुन्दै ⟦1⟧फोथेरनायनि थाखाय 1 फिसा सामुस, बांसिनखौ झोलनि थाखाय⟦/1⟧",
-   "back": "2 tablespoons Sannam chilli powder ⟦1⟧1 teaspoon for marinating, the rest for the gravy⟦/1⟧"
+  "seg.ed6ceae591c8": {
+   "src": "2 tbsp Sannam chilli powder ⟦1⟧hot; use 1½ tbsp for medium heat or 1 tbsp for mild. 1 tsp of it goes on the fish, the rest into the gravy⟦/1⟧",
+   "t": "2 गेदेर सामुस सन्नम बानलु गुन्दै ⟦1⟧गुदुं; माजारि गुदुंनि थाखाय 1½ गेदेर सामुस, गुरैनि थाखाय 1 गेदेर सामुस बाहाय. बेनि 1 फिसा सामुसजों नाखौ हुर, आद्रा थानाय बानलु गुन्दैखौ झोलआव दोन⟦/1⟧",
+   "back": "2 big spoons Sannam chilli powder ⟦1⟧hot; for medium hot 1½ big spoons, for mild use 1 big spoon. With 1 small spoon of this rub the fish, put the remaining chilli powder in the broth⟦/1⟧"
   },
   "seg.bcbd97cd906a": {
    "src": "1 tsp salt ⟦1⟧for the gravy, or to taste⟦/1⟧",
@@ -3398,8 +3398,8 @@
   },
   "seg.9fed4db6e81b": {
    "src": "Check one piece at the thickest part: the fish is cooked when the flesh is white or opaque right through and comes away from the bone easily.",
-   "t": "मोनसे दुकुरानि खोब मोटा जायगाखौ नाय: बेदोरआ गेजेर सिम गुफुर एबा गेजेरजों नुनो हायै जायोब्ला आरो बेगेरनिफ्राय गोरलैयै ओंखारोब्ला नाआ संजाबाय.",
-   "back": "Look at the thickest place of one piece: if the flesh is white right to the middle, or cannot be seen through in the middle, and comes off the bone easily, the fish is cooked."
+   "t": "मोनसे दुकुरानि खोब मोटा जायगाखौ नाय: बेदोरआ गेजेर सिम गुफुर एबा गेजेरजों नुनो हायै जायोब्ला आरो बेगेंनिफ्राय गोरलैयै ओंखारोब्ला नाआ संजाबाय.",
+   "back": "Look at the very thick place of one piece: when the flesh is white up to the middle, or cannot be seen through the middle, and comes away from the bone easily, the fish is cooked."
   },
   "seg.8a5166c34dc3": {
    "src": "Sprinkle the coriander leaves, switch off and let the pulusu rest at least 30 minutes, covered, before serving.",
@@ -3416,20 +3416,25 @@
    "t": "मोटा दानजानाय गोरा ना सायख'; पातला दुकुराफोरा गोलाव समाव फुदुंनायाव बायो.",
    "back": "Choose thick-cut firm fish; thin pieces break with long boiling."
   },
-  "seg.dd6f5d867621": {
-   "src": "Sannam chilli powder gives a medium heat. Use 1½ tbsp for a milder pulusu, or the full 2 tbsp for the usual Andhra heat.",
-   "t": "सन्नम बानलु गुन्दैआ माजारि गुदुं होयो. गुरै पुलुसुनि थाखाय 1½ गेदेर सामुस बाहाय, एबा आन्ध्रनि सरासनस्राय गुदुंनि थाखाय आबुं 2 गेदेर सामुस बाहाय.",
-   "back": "Sannam chilli powder gives medium heat. For a mild pulusu use 1½ tablespoons, or for usual Andhra heat use the full 2 tablespoons."
+  "seg.e00fd729fae0": {
+   "src": "Fish has fine bones. Take every bone out before you give fish to children, and stay with them while they eat.",
+   "t": "नायाव मिहि बेगें थायो. गथ'फोरनो ना होनायनि सिगां गासैबो बेगेंखौ दिहुन, आरो बिसोर जाबाय थानाय समाव बिसोरनि लोगोआव था.",
+   "back": "There are fine bones in fish. Before giving fish to children take out all the bones, and stay with them while they are eating."
+  },
+  "seg.4ce9ec74eaba": {
+   "src": "Measure the Sannam chilli powder in level tablespoons and count the 1 tsp on the fish. For 500 g fish, 1 tbsp is mild, 1½ tbsp medium and 2 tbsp hot.",
+   "t": "सन्नम बानलु गुन्दैखौ गेदेर सामुसजों जखनानै ला, सामुसआ सायाव समान जाथों, गुन्दैआ गोजौ दा जाथों, आरो नाखौ हुरनाय 1 फिसा सामुसखौबो बेनि गेजेरावनो सान. 500 g नानि थाखाय 1 गेदेर सामुसआ गुरै गुदुं, 1½ गेदेर सामुसआ माजारि गुदुं आरो 2 गेदेर सामुसआ गुदुं.",
+   "back": "Measure the Sannam chilli powder with the big spoon, the spoon should be level on top, the powder should not stand high, and count the 1 small spoon rubbed on the fish inside this same amount too. For 500 g fish 1 big spoon is mildly hot, 1½ big spoons medium hot and 2 big spoons hot."
   },
   "seg.6196c7ae078f": {
    "src": "Boil the tamarind gravy well before the fish goes in; once the fish is in, you cannot cook it much longer without it breaking.",
    "t": "ना दोननायनि सिगां तेंतेलिनि झोलखौ मोजांङै फुदुं; ना दोननायनि उनाव, नाआ बायाखै बेखौ गोलाव समाव संनो हाया.",
    "back": "Boil the tamarind gravy well before adding the fish; after adding the fish, it cannot be cooked a long time without breaking."
   },
-  "seg.cadf91d0b4a1": {
-   "src": "Teja chilli powder: for a hotter pulusu, use 1 tbsp Teja chilli powder in place of the Sannam in the gravy. Teja is very hot; start with 2 tsp if unsure.",
-   "t": "तेजा बानलु गुन्दै: बांसिन गुदुं पुलुसुनि थाखाय झोलआव सन्नमनि सोलायाव 1 गेदेर सामुस तेजा बानलु गुन्दै बाहाय. तेजाआ जोबोद गुदुं; सन्देहो जायोब्ला 2 फिसा सामुसजों जागाय.",
-   "back": "Teja chilli powder: for a hotter pulusu use 1 tablespoon Teja chilli powder in the gravy instead of Sannam. Teja is very hot; if in doubt start with 2 teaspoons."
+  "seg.a030c3b512c2": {
+   "src": "Teja chilli powder: for a very hot pulusu, keep the 1 tsp Sannam chilli powder on the fish and use 2 tsp Teja chilli powder in the gravy instead of the rest. Start with 1 tsp if unsure.",
+   "t": "तेजा बानलु गुन्दै: जोबोद गुदुं पुलुसुनि थाखाय नाखौ जेब्लाबोनि बायदिनो 1 फिसा सामुस सन्नम बानलु गुन्दैजों हुर, आरो झोलआव आद्रा थानाय सन्नम बानलु गुन्दैनि सोलायाव 2 फिसा सामुस तेजा बानलु गुन्दै बाहाय. सन्देहो जायोब्ला 1 फिसा सामुस तेजा बानलु गुन्दैजों जागाय.",
+   "back": "Teja chilli powder: for a very hot pulusu rub the fish with 1 small spoon of Sannam chilli powder as always, and in the broth use 2 small spoons of Teja chilli powder in place of the remaining Sannam chilli powder. If there is doubt, start with 1 small spoon of Teja chilli powder."
   },
   "seg.f5f2c78097e7": {
    "src": "Mamidikaya pulusu: in summer, Godavari homes add slices of raw mango and use less tamarind.",
@@ -3471,10 +3476,10 @@
    "t": "500 g नानि थाखाय माखाव तेंतेलि?",
    "back": "How much tamarind for 500 g fish?"
   },
-  "seg.a35869dec03c": {
-   "src": "40 g, about two lemon-sized balls, soaked in 2 cups of warm water for 15 minutes. Use a little less if you add tomato or raw mango.",
-   "t": "40 g, नेमु महरनि मोटामुटि गुटि मोननै, 2 कप गुदुं दैआव 15 मिनिट हुबनाय. टोमाटो एबा मिनिया आम दोनोब्ला इसे खमाय बाहाय.",
-   "back": "40 g, roughly two lemon-shaped pellets/seeds, [hubnay: soaked?] in 2 cups of warm/hot water for 15 minutes. If you put in tomato or [miniya] mango, use a little less."
+  "seg.810c82675596": {
+   "src": "40 g: one-fifth of a 200 g pack, or a ball about 4 cm across. Soak it in 2 cups of warm water for 15 minutes. Use a little less if you add tomato or raw mango.",
+   "t": "40 g: तेंतेलिनि 200 g पेकनि मोनबा समान बाहागोनि मोनसे बाहागो, एबा मोटामुटि 4 cm गुवार लाडु महरनि तेंतेलि. बेखौ 2 कप इसे गुदुं दैआव 15 मिनिट हुबनानै दोन. टोमाटो एबा गोथां थाइजौ दोनोब्ला तेंतेलिखौ इसे खमै बाहाय.",
+   "back": "40 g: one part out of five equal parts of a 200 g pack of tamarind, or tamarind shaped like a laddu about 4 cm wide. Keep it soaked in 2 cups of slightly hot water for 15 minutes. If you put in tomato or raw mango, use a little less tamarind."
   },
   "seg.d9010e0c2ca6": {
    "src": "చేపల పులుసు · Andhra Fish Curry Recipe | 1acrefarms",
@@ -3703,8 +3708,8 @@
   },
   "seg.5888ba63831a": {
    "src": "About 5–6 whistles on medium heat for bone-in curry-cut mutton. It is done when the meat pulls away from the bone easily; older mutton may need 1–2 more whistles.",
-   "t": "बेगेर थानाय ओंख्रीनि दुकुरा बरमा बेदोरनि थाखाय माजारि अराव मोटामुटि 5–6 सिटि. बेदोरआ बेगेरनिफ्राय गोरलैयै ओंखारोब्ला संजाबाय; बांसिन बोसोरनि बरमानि बेदोरनि थाखाय गुबुन 1–2 सिटि नांनो हागौ.",
-   "back": "For goat meat pieces with bone for curry, about 5–6 whistles on a medium fire. If the meat comes off the bone easily, it is cooked; for meat of a goat of more years another [?: 'gubun' = other, different, rather than additional] 1–2 whistles may be needed."
+   "t": "बेगें थानाय ओंख्रीनि दुकुरा बरमा बेदोरनि थाखाय माजारि अराव मोटामुटि 5–6 सिटि. बेदोरआ बेगेंनिफ्राय गोरलैयै ओंखारोब्ला संजाबाय; बांसिन बोसोरनि बरमानि बेदोरनि थाखाय गुबुन 1–2 सिटि नांनो हागौ.",
+   "back": "For bone-in curry pieces of goat meat, about 5–6 whistles on a medium flame. The meat is cooked when it comes away from the bone easily; for the meat of a goat of more years, other 1–2 whistles may be needed."
   },
   "seg.5f47c430018f": {
    "src": "How do I make gongura mutton less spicy?",
@@ -4076,10 +4081,10 @@
    "t": "इसे हालदै गुन्दै ⟦1⟧दाउदै सावनो (मोजां मोनोब्ला)⟦/1⟧",
    "back": "a little turmeric powder ⟦1⟧for frying the eggs (if you like)⟦/1⟧"
   },
-  "seg.3a31dc522e29": {
-   "src": "20 g tamarind ⟦1⟧a lemon-sized ball, soaked in 1½ cups warm water⟦/1⟧",
-   "t": "20 g तेंतेलि ⟦1⟧नेमु महरनि मोनसे गुटि, 1½ कप गुदुं दैआव हुबनाय⟦/1⟧",
-   "back": "20 g tamarind ⟦1⟧one ball the size of a lemon, soaked in 1½ cups hot water⟦/1⟧"
+  "seg.95ccacb5192a": {
+   "src": "20 g tamarind ⟦1⟧one-tenth of a 200 g pack, or a ball about 3 cm across; soaked in 1½ cups warm water⟦/1⟧",
+   "t": "20 g तेंतेलि ⟦1⟧200 g पेकनि मोनजि समान बाहागोनि मोनसे बाहागो, एबा मोटामुटि 3 cm गुवार लाडु महरनि तेंतेलि; 1½ कप इसे गुदुं दैआव हुबनाय⟦/1⟧",
+   "back": "20 g tamarind ⟦1⟧one part out of ten equal parts of a 200 g pack, or tamarind shaped like a laddu about 3 cm wide; soaked in 1½ cups of slightly hot water⟦/1⟧"
   },
   "seg.d56c07ca17af": {
    "src": "3 tbsp oil ⟦1⟧groundnut or sesame oil⟦/1⟧",
@@ -5143,8 +5148,8 @@
   },
   "seg.4cb33a348eb8": {
    "src": "500 g boneless chicken ⟦1⟧cut into 1-inch pieces; or 600 g small bone-in pieces⟦/1⟧",
-   "t": "500 g बेगेर गैयि दाव बेदोर ⟦1⟧1-इन्सि दुकुरा दानजानाय; एबा 600 g फिसा बेगेर थानाय दुकुरा⟦/1⟧",
-   "back": "500 g boneless chicken meat ⟦1⟧cut in 1-inch pieces; or 600 g small bone-in pieces⟦/1⟧"
+   "t": "500 g बेगें गैयि दाव बेदोर ⟦1⟧1-इन्सि दुकुरा दानजानाय; एबा 600 g बेगें थानाय फिसा दुकुरा⟦/1⟧",
+   "back": "500 g chicken meat without bone, ⟦1⟧cut into 1-inch pieces; or 600 g small pieces with the bone in⟦/1⟧"
   },
   "seg.db87516c1de2": {
    "src": "1 tbsp lemon juice",
@@ -5253,8 +5258,8 @@
   },
   "seg.62d6684e446e": {
    "src": "Bone-in: use 600 g small bone-in pieces and cook them in their juices for 18–20 minutes, until no pink remains near the bone.",
-   "t": "बेगेर थानाय: 600 g फिसा बेगेर थानाय दुकुरा बाहाय आरो बेगेरनि खाथियाव गोलाबि रं मोनसेबो गैयै जानो सिम बेफोरनि रसआव 18–20 मिनिट सं.",
-   "back": "Bone-in: use 600 g small bone-in pieces and cook in their juice 18–20 minutes until there is not a single pink colour near the bone."
+   "t": "बेगें थानाय: 600 g बेगें थानाय फिसा दुकुरा बाहाय आरो बेगेंनि खाथियाव गोलाबि रं मोनसेबो गैयै जानो सिम बेफोरनि रसआव 18–20 मिनिट सं.",
+   "back": "With bone: use 600 g of small bone-in pieces and cook them in their juice for 18–20 minutes, until there is no pink colour at all near the bone."
   },
   "seg.6960fe7f3ff8": {
    "src": "Kobbari vepudu: add 3 tbsp grated dry coconut to the fry with the masala and toss until it browns.",
@@ -5283,8 +5288,8 @@
   },
   "seg.439aacfe8e34": {
    "src": "Should I use boneless or bone-in chicken for vepudu?",
-   "t": "वेपुडुनि थाखाय बेगेर गैयि एबा बेगेर थानाय दाव बेदोर बाहायनांगौ?",
-   "back": "Should boneless or bone-in chicken meat be used for vepudu?"
+   "t": "वेपुडुनि थाखाय बेगें गैयि एबा बेगें थानाय दाव बेदोर बाहायनांगौ?",
+   "back": "For vepudu, must one use boneless or bone-in chicken?"
   },
   "seg.982f470b118d": {
    "src": "Both work. Boneless cooks faster and crisps more; small bone-in pieces have more flavour but need about 8 minutes longer in their juices.",
@@ -5293,8 +5298,8 @@
   },
   "seg.ade697e78f9b": {
    "src": "Cut open the thickest piece. The chicken is cooked when no pink remains in the middle (or near the bone) and the juices run clear.",
-   "t": "खोब मोटा दुकुराखौ दान. गेजेराव (एबा बेगेरनि खाथियाव) गोलाबि रं मोनसेबो गैयै जायोब्ला आरो रसआ साफ ओंखारोब्ला दाव बेदोरआ संजाबाय.",
-   "back": "Cut the thickest piece. The chicken is cooked when no pink colour remains in the middle (or near the bone) and the juice comes out clear."
+   "t": "खोब मोटा दुकुराखौ दान. गेजेराव (एबा बेगेंनि खाथियाव) गोलाबि रं मोनसेबो गैयै जायोब्ला आरो रसआ साफ ओंखारोब्ला दाव बेदोरआ संजाबाय.",
+   "back": "Cut a very thick piece. When there is no pink colour at all in the middle (or near the bone) and the juice comes out clear, the chicken is cooked."
   },
   "seg.eddd3046275b": {
    "src": "How do I make kodi vepudu less spicy?",
@@ -5328,8 +5333,8 @@
   },
   "seg.4577cfdda56e": {
    "src": "500 g boneless chicken",
-   "t": "500 g बेगेर गैयि दाव बेदोर",
-   "back": "500 g boneless chicken meat"
+   "t": "500 g बेगें गैयि दाव बेदोर",
+   "back": "500 g boneless chicken"
   },
   "seg.192d8791a2fa": {
    "src": "1 medium onion (optional)",
@@ -7226,20 +7231,20 @@
    "t": "500 g नानि दुकुरा ⟦1⟧गोसो दानजानाय गोरा ना: रोहु, कातला (बोच्चा), कोरामीनु (सौल ना) एबा सुरमाइ (वंजरम)⟦/1⟧",
    "back": "500 g fish pieces ⟦1⟧thick-cut firm fish: rohu, katla (boccha), korameenu (saul fish) or surmai (vanjaram)⟦/1⟧"
   },
-  "seg.3248f0a2bb4b": {
-   "src": "40 g tamarind ⟦1⟧about two lemon-sized balls, soaked in 2 cups warm water for 15 minutes⟦/1⟧",
-   "t": "40 g तेंतेलि ⟦1⟧नेमु महरनि मोटामुटि गुटि मोननै, 2 कप गुदुं दैआव 15 मिनिट हुबनाय⟦/1⟧",
-   "back": "40 g tamarind ⟦1⟧about two lemon-sized balls, soaked 15 minutes in 2 cups hot water⟦/1⟧"
+  "seg.189b73e47def": {
+   "src": "40 g tamarind ⟦1⟧one-fifth of a 200 g pack, or a ball about 4 cm across; soaked in 2 cups warm water for 15 minutes⟦/1⟧",
+   "t": "40 g तेंतेलि ⟦1⟧200 g पेकनि मोनबा समान बाहागोनि मोनसे बाहागो, एबा मोटामुटि 4 cm गुवार लाडु महरनि तेंतेलि; 2 कप इसे गुदुं दैआव 15 मिनिट हुबनाय⟦/1⟧",
+   "back": "40 g tamarind ⟦1⟧one part out of five equal parts of a 200 g pack, or tamarind shaped like a laddu about 4 cm wide; soaked for 15 minutes in 2 cups of slightly hot water⟦/1⟧"
   },
   "seg.379b410c6994": {
    "src": "Firm river or sea fish cut into thick steaks: rohu, catla (bochcha), murrel (korameenu) or seer fish. Bony small fish also work but need gentle handling.",
-   "t": "गोसो दानजानाय गोरा दैमानि एबा लैथोनि ना: रोहु, कातला (बोच्चा), सौल ना (कोरामीनु) एबा सुरमाइ. गोबां बेगेर गोनां फिसा नाफोरबो जायो, नाथाय गुरैयै बाहायनांगौ.",
-   "back": "Thick-cut firm river or sea fish: rohu, katla (boccha), saul fish (korameenu) or surmai. Small fish with many bones also work, but must be used carefully."
+   "t": "मोटा मोटा दुकुरा दानजानाय दैमानि एबा लैथोनि गोरा ना: रोहु, कातला (बोच्चा), सौल ना (कोरामीनु) एबा सुरमाइ. गोबां बेगें गोनां फिसा नाफोरबो जायो, नाथाय गुरैयै बाहायनांगौ.",
+   "back": "Firm (hard) river or sea fish cut into thick pieces: rohu, katla (boccha), sol fish (korameenu) or surmai. Small fish with many bones are also fine, but must be used gently."
   },
   "seg.04112853a660": {
    "src": "Both work. Boneless cooks faster and crisps more; small bone-in pieces have more flavour but need 6–8 minutes longer in their juices.",
-   "t": "मोननैबो जायो. बेगेर गैयिआ गोख्रोंयै संजायो आरो बांसिन खरखरा जायो; फिसा बेगेर थानाय दुकुराफोराव बांसिन सोवाद दं नाथाय बेफोरनि रसआव 6–8 मिनिट बांसिन नांगौ.",
-   "back": "Both work. Boneless cooks quickly and becomes crunchier; pieces with a little bone have more flavour but need 6–8 more minutes in their juice."
+   "t": "मोननैबो जायो. बेगें गैयिआ गोख्रोंयै संजायो आरो बांसिन खरखरा जायो; बेगें थानाय फिसा दुकुराफोराव बांसिन सोवाद दं नाथाय बेफोरनि रसआव 6–8 मिनिट बांसिन नांगौ.",
+   "back": "Both are fine. Boneless cooks quickly and becomes more crisp/rough; small pieces with the bone in have more taste but need 6–8 minutes more in their juice."
   },
   "seg.bc9078e02646": {
    "src": "Either the lemon juice was cooked or the turmeric burnt in the oil. Add the turmeric last, switch off the stove right after and stir for only 5–10 seconds; add the lemon juice to the rice, off the heat.",
@@ -11645,8 +11650,8 @@
   },
   "seg.e4afab8481f7": {
    "src": "750 g chicken ⟦1⟧bone-in, curry-cut pieces⟦/1⟧",
-   "t": "750 g दाव बेदोर ⟦1⟧बेगेर थानाय, ओंख्रीनि थाखाय दानजानाय दुकुरा⟦/1⟧",
-   "back": "750 g chicken ⟦1⟧with bones, pieces cut for curry⟦/1⟧"
+   "t": "750 g दाव बेदोर ⟦1⟧बेगें थानाय, ओंख्रीनि थाखाय दानजानाय दुकुरा⟦/1⟧",
+   "back": "750 g chicken ⟦1⟧with bone, pieces cut for curry⟦/1⟧"
   },
   "seg.24d08d19aac6": {
    "src": "Pressure cooker: after adding the chicken and water, cook for 2 whistles. Let the pressure drop on its own, open the lid only then, and check a thick piece as in step 8.",
@@ -11685,8 +11690,8 @@
   },
   "seg.5057e39dcb33": {
    "src": "750 g mutton ⟦1⟧bone-in curry cut⟦/1⟧",
-   "t": "750 g बरमा बेदोर ⟦1⟧बेगेर थानाय ओंख्रीनि थाखाय दानजानाय⟦/1⟧",
-   "back": "750 g goat meat ⟦1⟧with bones, cut for curry⟦/1⟧"
+   "t": "750 g बरमा बेदोर ⟦1⟧बेगें थानाय ओंख्रीनि थाखाय दानजानाय⟦/1⟧",
+   "back": "750 g goat meat ⟦1⟧with bone, cut for curry⟦/1⟧"
   },
   "seg.b34009507cbe": {
    "src": "Keep it in a clean, dry glass jar in the fridge for up to 4 days, always using a dry spoon.",
@@ -11805,8 +11810,8 @@
   },
   "seg.457015b67744": {
    "src": "Once the pressure has dropped on its own, open the cooker and check a piece: the mutton is done when it is tender and pulls away from the bone easily with a spoon. If not, cook for 1–2 more whistles and let the pressure drop on its own again.",
-   "t": "प्रेसारआ गावनो गावनो आबुङै जोबनायनि उनावसो कुकारखौ खेव आरो मोनसे दुकुरा नाय: बरमा बेदोरआ गुदुर जायोब्ला आरो सामुसजों बेगेरनिफ्राय गोरलैयै ओंखारोब्ला संजाबाय. नङाब्ला, गुबुन 1–2 सिटि जानो सिम सं आरो प्रेसारखौ फिन गावनो गावनो खमायनो हो.",
-   "back": "Open the cooker only after the pressure has completely finished on its own and look at one piece: it is cooked when the goat meat is soft and comes off the bone easily with a spoon. If not, cook until another 1–2 whistles and let the pressure go down on its own again."
+   "t": "प्रेसारआ गावनो गावनो आबुङै जोबनायनि उनावसो कुकारखौ खेव आरो मोनसे दुकुरा नाय: बरमा बेदोरआ गुदुर जायोब्ला आरो सामुसजों बेगेंनिफ्राय गोरलैयै ओंखारोब्ला संजाबाय. नङाब्ला, गुबुन 1–2 सिटि जानो सिम सं आरो प्रेसारखौ फिन गावनो गावनो खमायनो हो.",
+   "back": "Open the cooker only after the pressure has completely finished by itself, and check one piece: the goat meat is cooked when it has become soft and comes away from the bone easily with a spoon. If not, cook until another 1–2 whistles come and let the pressure go down by itself again."
   },
   "seg.e8cb94a327cc": {
    "src": "Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 3 days. Reheat until steaming hot all the way through. Like most sour curries, it tastes better the next day.",
@@ -11950,8 +11955,8 @@
   },
   "seg.b449485ea732": {
    "src": "Kodi kura is the chicken curry that fills Andhra homes on a Sunday afternoon: bone-in chicken marinated in chilli and turmeric, cooked down in a gravy of deep-golden onions and tomatoes, and finished with garam masala. It goes to the table with hot rice, and the leftovers, kept in the fridge and heated until steaming, with dosa or chapati at night.",
-   "t": "कोडी कूरा आ आन्ध्रनि न'फोराव रबिबारनि सान गेजेरनि उनाव संनाय दाव बेदोरनि ओंख्री: बेगेर थानाय दाव बेदोरखौ बानलु आरो हालदैआव फोथेरनानै, गोहो सोनानि गाब जानाय सामब्राम गोजा आरो टोमाटोनि झोलआव संनानै, गरम मसलाजों जोबनो हो. बेखौ गुदुं ओंखामजों जानो होयो, आरो फ्रिजआव लाखिनाय बांसिनखौ गेजेर सिमबो गुदुं जानानै भाप ओंखारनो सिम फिन गुदुं खालामनानै हरनि समाव दोसा एबा चापातिजों.",
-   "back": "Kodi kura is the chicken curry cooked in the afternoon on Sunday in the homes of Andhra: chicken with the bone is marinated in chilli and turmeric, cooked in a gravy of deep golden onion and tomato, and finished with garam masala. It is served with hot rice, and the leftover kept in the fridge is heated again until it is hot right to the middle and steam comes out, and eaten at night with dosa or chapati."
+   "t": "कोडी कूरा आ आन्ध्रनि न'फोराव रबिबारनि सान गेजेरनि उनाव संनाय दाव बेदोरनि ओंख्री: बेगें थानाय दाव बेदोरखौ बानलु आरो हालदैआव फोथेरनानै, गोहो सोनानि गाब जानाय सामब्राम गोजा आरो टोमाटोनि झोलआव संनानै, गरम मसलाजों जोबनो हो. बेखौ गुदुं ओंखामजों जानो होयो, आरो फ्रिजआव लाखिनाय बांसिनखौ गेजेर सिमबो गुदुं जानानै भाप ओंखारनो सिम फिन गुदुं खालामनानै हरनि समाव दोसा एबा चापातिजों.",
+   "back": "Kodi kura is the chicken curry cooked in the homes of Andhra on Sunday after midday: bone-in chicken is coated in chilli and turmeric, cooked in a gravy of onion turned a strong golden colour and tomato, and finished with garam masala. It is given to eat with hot rice, and the extra kept in the fridge is heated again until it is hot right to the middle and steam comes out, and eaten at night with dosa or chapati."
   },
   "seg.c359bedd6b18": {
    "src": "Add the jaggery and cardamom; pulse till it comes together. This takes 4–6 more short pulses; switch off the mixie and scrape down the sides once. A pinch pressed between your fingers should hold its shape.",
@@ -12015,8 +12020,8 @@
   },
   "seg.04148e1978f5": {
    "src": "Add the chicken and cook covered on medium heat till no pink remains near the bone. Do not cover it straight away: first fry it for 5 minutes until the pieces turn opaque, then pour in the hot water, cover and cook for about 20 minutes, stirring now and then. Wash the empty bowl with soap.",
-   "t": "दाव बेदोर दोन आरो बेगेरनि खाथियाव गोलाबि रं मोनसेबो गैयै जानो सिम माजारि अराव खुबुमनानै सं. थाबैनो दा खुबुम: गिबियाव 5 मिनिट साव, दुकुराफोरनि सायआ गुफुर जानो सिम, बेनि उनाव गुदुं दैखौ दोन, खुबुम आरो मोटामुटि 20 मिनिट सं, खन खन लोरसोरनानै. लांदां बाटिखौ साबुनजों सु.",
-   "back": "Put in the chicken and cook it covered on a medium fire until there is not any pink colour near the bone. Do not cover at once: first fry 5 minutes, until the surface of the pieces becomes white, after that put in hot water, cover and cook about 20 minutes, stirring from time to time. Wash the empty bowl with soap."
+   "t": "दाव बेदोर दोन आरो बेगेंनि खाथियाव गोलाबि रं मोनसेबो गैयै जानो सिम माजारि अराव खुबुमनानै सं. थाबैनो दा खुबुम: गिबियाव 5 मिनिट साव, दुकुराफोरनि सायआ गुफुर जानो सिम, बेनि उनाव गुदुं दैखौ दोन, खुबुम आरो मोटामुटि 20 मिनिट सं, खन खन लोरसोरनानै. लांदां बाटिखौ साबुनजों सु.",
+   "back": "Add the chicken and cook it covered on a medium flame until there is no pink colour at all near the bone. Do not cover it at once: first roast/sear it for 5 minutes, until the outside of the pieces becomes white, after that add the hot water, cover and cook for about 20 minutes, stirring now and then. Wash the empty bowl with soap."
   },
   "seg.ed7f9598fa21": {
    "src": "If you are using cashews, fry them in a little extra ghee in another small pan till golden, with the syrup off the heat.",
@@ -12158,10 +12163,10 @@
    "t": "दाव बेदोरखौ दहि, तेजा बानलु गुन्दै, हालदै गुन्दै आरो संख्रिजों हुर. 30 मिनिट फ्रिजआव थादनो हो. थादनाय समाव बाटिखौ खुबुम, आरो नोंनि आखाय, छुरि आरो खावनो बाहायनाय बोर्डखौ साबुनजों सु.",
    "back": "Rub the chicken with curd, Teja chilli powder, turmeric powder and salt. Let it stay in the fridge for 30 minutes. While it stays there cover the bowl, and wash your hands, the knife and the board used for cutting with soap."
   },
-  "seg.53e227866982": {
-   "src": "Royyala pulusu: use 400 g cleaned prawns and simmer only 5–6 minutes, until they are pink outside, and white and opaque all the way through.",
-   "t": "रोय्याला पुलुसु: 400 g साफ खालामनाय इचा ना बाहाय आरो बेफोरा बायजोआव गोलाबि, सिङाव गेजेर सिमबो गुफुर आरो गेजेरजों नुनो हायै जानो सिम 5–6 मिनिटल' गुरै अराव सं.",
-   "back": "Royyala pulusu: use 400 g cleaned prawns and cook them only 5–6 minutes on a gentle fire, until they become pink on the outside, white inside right up to the middle and cannot be seen through."
+  "seg.837781ff2569": {
+   "src": "Royyala pulusu: use 400 g cleaned prawns and simmer only 5–6 minutes, until they are pink outside, and white and opaque all the way through. Put prawn leftovers in the fridge within 2 hours of cooking and eat them within 1 day.",
+   "t": "रोय्याला पुलुसु: 400 g साफ खालामनाय इचा ना बाहाय आरो बेफोरा बायजोआव गोलाबि, सिङाव गेजेर सिमबो गुफुर आरो गेजेरजों नुनो हायै जानो सिम 5–6 मिनिटल' गुरै अराव सं. संनायनि उनाव 2 घन्टानि सिङाव बांसिन थानाय इचा ना पुलुसुखौ फ्रिजआव दोन आरो 1 साननि सिङाव जा.",
+   "back": "Royyala pulusu: use 400 g cleaned \"icha\" fish (prawns) and cook them on a soft fire only 5–6 minutes, until they are pink outside, white inside up to the middle and cannot be seen through. Within 2 hours after cooking put the leftover \"icha\" fish (prawn) pulusu in the fridge and eat it within 1 day."
   },
   "seg.5ca46c4f2cdb": {
    "src": "4 cups gongura leaves ⟦1⟧about 2 bunches (200 g), picked from the stems, washed and drained well⟦/1⟧",
@@ -13955,7 +13960,7 @@
   },
   "seg.e17beb990e49": {
    "src": "500 g boneless chicken, 4 servings",
-   "t": "500 g बेगेर गैयि दाव बेदोर, 4 मानसिनि थाखाय",
+   "t": "500 g बेगें गैयि दाव बेदोर, 4 मानसिनि थाखाय",
    "back": "500 g boneless chicken, for 4 people"
   },
   "seg.387fb3b8518a": {
@@ -14023,10 +14028,10 @@
    "t": "हातानिफ्राय गलायनाय गुन्दैनि फिसा, सेबनाय दुकुरा मोनसेखौ गुरैयै थाउआव हाबनो हो आरो उनथिं थां: बेयो 3–5 सेकेन्डआव थिर बुरबुरिजों सायाव उदोंनांगौ. बेयो थलायावनो थायोब्ला, सम नेथ'. बेयो थाबैनो बादामि जायोब्ला, अरखौ 2 मिनिटनि थाखाय बन्द खालाम, बेनि उनाव फिन सोजो आरो थाउखौ फिन आनजाद खालाम.",
    "back": "Let a small, pressed piece of kneaded flour go gently into the oil from the ladle and go back: it must float up in 3–5 seconds with steady bubbles. If it stays at the bottom, wait a while. If it becomes brown at once, turn off the fire for 2 minutes, after that light it again and test the oil again."
   },
-  "seg.29ea95b5253a": {
-   "src": "Milder: 1½ tbsp",
-   "t": "बानलुनि गुदुं खमनि थाखाय: 1½ गेदेर सामुस",
-   "back": "For less chilli heat: 1½ big spoons"
+  "seg.d7973a3c4770": {
+   "src": "Hot. Medium: 1½ tbsp, mild: 1 tbsp",
+   "t": "बानलुआ गुदुं. बानलुनि माजारि गुदुंनि थाखाय: 1½ गेदेर सामुस, गुरै गुदुंनि थाखाय: 1 गेदेर सामुस",
+   "back": "The chilli is hot. For medium chilli heat: 1½ big spoons, for mild heat: 1 big spoon"
   },
   "seg.75b2048d448d": {
    "src": "1 onion ⟦1⟧medium, sliced⟦/1⟧",
@@ -14220,8 +14225,8 @@
   },
   "seg.4513a6e1ffaa": {
    "src": "Gongura chicken: use 750 g bone-in chicken with the same spices, skip the pressure cooker and cook it covered in the masala with 1 cup hot water for 20–25 minutes, until no pink remains near the bone, before the gongura goes in.",
-   "t": "गोंगुरा दाव बेदोर: बे मसलाफोरजोंनो 750 g बेगेर थानाय दाव बेदोर बाहाय, प्रेसार कुकार बाहायनो नङा आरो गोंगुरा दोननायनि सिगां, बेगेरनि खाथियाव गोलाबि रं मोनसेबो गैयै जानो सिम मसलायाव 1 कप गुदुं दै दोननानै खुबुमनानै 20–25 मिनिट सं.",
-   "back": "Gongura chicken: with these same spices use 750 g chicken with bone, the pressure cooker is not to be used, and before putting in the gongura, put 1 cup hot water into the masala and cook it covered for 20–25 minutes until there is no pink colour at all near the bone."
+   "t": "गोंगुरा दाव बेदोर: बे मसलाफोरजोंनो 750 g बेगें थानाय दाव बेदोर बाहाय, प्रेसार कुकार बाहायनो नङा आरो गोंगुरा दोननायनि सिगां, बेगेंनि खाथियाव गोलाबि रं मोनसेबो गैयै जानो सिम मसलायाव 1 कप गुदुं दै दोननानै खुबुमनानै 20–25 मिनिट सं.",
+   "back": "Gongura chicken: with these same spices use 750 g bone-in chicken, a pressure cooker is not to be used, and before adding the gongura put 1 cup of hot water in the masala and cook covered for 20–25 minutes, until there is no pink colour at all near the bone."
   },
   "seg.e3858d8119e5": {
    "src": "500 g fish pieces, 4 servings",
@@ -14325,8 +14330,8 @@
   },
   "seg.7c607ab9ab34": {
    "src": "Add the chicken and cook covered on low to medium heat, so that it bubbles gently, till no pink remains near the bone. Do not cover it straight away: first fry it for 5 minutes until the pieces turn opaque, then pour in the hot water, cover and cook for about 20 minutes, stirring now and then. Wash the empty bowl with soap.",
-   "t": "दाव बेदोर दोन आरो बेगेरनि खाथियाव गोलाबि रं मोनसेबो गैयै जानो सिम गुरैनिफ्राय माजारि अराव खुबुमनानै सं, अब्ला बेयो गुरैयै बुरबुरि जायो. थाबैनो दा खुबुम: गिबियाव 5 मिनिट साव, दुकुराफोरनि सायआ गुफुर जानो सिम, बेनि उनाव गुदुं दैखौ दोन, खुबुम आरो मोटामुटि 20 मिनिट सं, खन खन लोरसोरनानै. लांदां बाटिखौ साबुनजों सु.",
-   "back": "Put in the chicken and cook it covered on a gentle to medium fire until there is no pink colour at all near the bone, then it bubbles gently. Do not cover it right away: first fry 5 minutes, until the outside of the pieces becomes white, after that put in the hot water, cover and cook about 20 minutes, stirring from time to time. Wash the empty bowl with soap."
+   "t": "दाव बेदोर दोन आरो बेगेंनि खाथियाव गोलाबि रं मोनसेबो गैयै जानो सिम गुरैनिफ्राय माजारि अराव खुबुमनानै सं, अब्ला बेयो गुरैयै बुरबुरि जायो. थाबैनो दा खुबुम: गिबियाव 5 मिनिट साव, दुकुराफोरनि सायआ गुफुर जानो सिम, बेनि उनाव गुदुं दैखौ दोन, खुबुम आरो मोटामुटि 20 मिनिट सं, खन खन लोरसोरनानै. लांदां बाटिखौ साबुनजों सु.",
+   "back": "Add the chicken and cook it covered on a low to medium flame until there is no pink colour at all near the bone, so that it bubbles gently. Do not cover it at once: first roast/sear it for 5 minutes, until the outside of the pieces becomes white, after that add the hot water, cover and cook for about 20 minutes, stirring now and then. Wash the empty bowl with soap."
   },
   "seg.b0cd054c7042": {
    "src": "Rub the prawns with half the turmeric and a little salt; set aside 10 minutes. Use ¼ tsp turmeric and ¼ tsp of the salt, then wash your hands, the knife and the cutting board with soap.",

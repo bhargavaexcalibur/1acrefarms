@@ -3238,8 +3238,8 @@
   },
   "seg.17fc336d9c12": {
    "src": "Our turmeric powder goes into the marinade and the gravy. Sannam chilli powder gives the pulusu its deep red colour and a steady heat that balances the tamarind. This recipe serves 4.",
-   "t": "మా పసుపు చేపలు నానబెట్టడానికి, పులుసులో కూడా వేస్తాం. సన్నం కారం పులుసుకు ముదురు ఎర్రటి రంగు, చింతపండు పులుపుకు సరిపడే స్థిరమైన ఘాటు ఇస్తుంది. ఈ వంటకం 4 మందికి.",
-   "back": "We use our turmeric for marinating the fish and also in the pulusu. Sannam chilli powder gives the pulusu a deep red colour and a steady heat that matches the tamarind sourness. This dish is for 4 people."
+   "t": "మా పసుపును చేప ముక్కలకు పట్టిస్తాం, పులుసులో కూడా వేస్తాం. సన్నం కారం పులుసుకు ముదురు ఎర్రటి రంగు, చింతపండు పులుపుకు సరిపడే స్థిరమైన ఘాటు ఇస్తుంది. ఈ వంటకం 4 మందికి.",
+   "back": "We rub our turmeric on the fish pieces and also put it in the pulusu. Sannam chilli powder gives the pulusu a deep red colour and a steady spiciness that is enough to match the sourness of the tamarind. This dish is for 4 people."
   },
   "seg.46269270f7eb": {
    "src": "⟦1⟧Prep⟦/1⟧25 min",
@@ -3253,8 +3253,8 @@
   },
   "seg.aed84f9a20f5": {
    "src": "Marinate fish with salt, turmeric and chilli powder, fry onions and spices, boil them in tamarind water, then simmer the fish gently in the gravy without stirring.",
-   "t": "చేపలను ఉప్పు, పసుపు, కారంతో నానబెట్టి, ఉల్లిపాయలు, మసాలాలు వేయించి, చింతపండు నీళ్లలో మరిగించి, తర్వాత చేప ముక్కలను కలపకుండా పులుసులో నెమ్మదిగా ఉడికించండి.",
-   "back": "Marinate the fish with salt, turmeric and chilli powder, fry onions and spices, boil in tamarind water, then cook the fish pieces slowly in the pulusu without stirring."
+   "t": "చేప ముక్కలకు ఉప్పు, పసుపు, కారం పట్టించి పక్కన పెట్టండి. ఉల్లిపాయలు, మసాలాలు వేయించి, చింతపండు రసం పోసి మరిగించండి. తర్వాత చేప ముక్కలు వేసి, గరిటెతో కలపకుండా సన్నని మంట మీద ఉడికించండి.",
+   "back": "Rub salt, turmeric and chilli powder on the fish pieces and set aside. Fry onions and spices, pour in tamarind juice and bring to a boil. Then add the fish pieces and cook on a low flame without stirring with a ladle."
   },
   "seg.7e0bd92e2df9": {
    "src": "For the fish",
@@ -3268,8 +3268,8 @@
   },
   "seg.33ec1eb3d9cf": {
    "src": "1 tsp salt ⟦1⟧for the marinade⟦/1⟧",
-   "t": "1 టీస్పూన్ ఉప్పు ⟦1⟧నానబెట్టడానికి⟦/1⟧",
-   "back": "1 teaspoon salt ⟦1⟧for marinating⟦/1⟧"
+   "t": "1 టీస్పూన్ ఉప్పు ⟦1⟧చేప ముక్కలకు పట్టించడానికి⟦/1⟧",
+   "back": "1 teaspoon salt ⟦1⟧for rubbing on the fish pieces⟦/1⟧"
   },
   "seg.f02e52458aee": {
    "src": "For the pulusu",
@@ -3328,13 +3328,13 @@
   },
   "seg.f8dec19a56f9": {
    "src": "½ tsp turmeric powder ⟦1⟧¼ tsp for the marinade, ¼ tsp for the gravy⟦/1⟧",
-   "t": "½ టీస్పూన్ పసుపు ⟦1⟧నానబెట్టడానికి ¼ టీస్పూన్, పులుసుకి ¼ టీస్పూన్⟦/1⟧",
-   "back": "½ teaspoon turmeric ⟦1⟧¼ teaspoon for marinating, ¼ teaspoon for the pulusu⟦/1⟧"
+   "t": "½ టీస్పూన్ పసుపు ⟦1⟧చేప ముక్కలకు పట్టించడానికి ¼ టీస్పూన్, పులుసులో ¼ టీస్పూన్⟦/1⟧",
+   "back": "½ teaspoon turmeric ⟦1⟧¼ teaspoon for rubbing on the fish pieces, ¼ teaspoon in the pulusu (gravy)⟦/1⟧"
   },
-  "seg.c78341163232": {
-   "src": "2 tbsp Sannam chilli powder ⟦1⟧1 tsp for the marinade, the rest for the gravy⟦/1⟧",
-   "t": "2 టేబుల్ స్పూన్ల సన్నం కారం ⟦1⟧నానబెట్టడానికి 1 టీస్పూన్, మిగతాది పులుసుకి⟦/1⟧",
-   "back": "2 tablespoons Sannam chilli powder ⟦1⟧1 teaspoon for marinating, the rest for the pulusu⟦/1⟧"
+  "seg.ed6ceae591c8": {
+   "src": "2 tbsp Sannam chilli powder ⟦1⟧hot; use 1½ tbsp for medium heat or 1 tbsp for mild. 1 tsp of it goes on the fish, the rest into the gravy⟦/1⟧",
+   "t": "2 టేబుల్ స్పూన్ల సన్నం కారం ⟦1⟧ఘాటు ఎక్కువ; మధ్యస్థ ఘాటుకి 1½ టేబుల్ స్పూన్లు, తక్కువ ఘాటుకి 1 టేబుల్ స్పూన్ మాత్రమే తీసుకోండి. అందులోంచే 1 టీస్పూన్ చేప ముక్కలకు పట్టించి, మిగతాది పులుసులో వేయండి⟦/1⟧",
+   "back": "2 tablespoons Sannam chilli powder ⟦1⟧the spiciness is high; for medium spiciness take only 1½ tablespoons, for low spiciness only 1 tablespoon. Out of that same amount, rub 1 teaspoon on the fish pieces and put the rest in the pulusu (gravy)⟦/1⟧"
   },
   "seg.bcbd97cd906a": {
    "src": "1 tsp salt ⟦1⟧for the gravy, or to taste⟦/1⟧",
@@ -3416,20 +3416,25 @@
    "t": "మందమైన ముక్కలు వచ్చే గట్టి చేప ఎంచుకోండి; సన్నని ముక్కలు ఎక్కువసేపు ఉడికితే విరిగిపోతాయి.",
    "back": "Choose a firm fish that gives thick pieces; thin pieces break if cooked long."
   },
-  "seg.dd6f5d867621": {
-   "src": "Sannam chilli powder gives a medium heat. Use 1½ tbsp for a milder pulusu, or the full 2 tbsp for the usual Andhra heat.",
-   "t": "సన్నం కారం మధ్యస్థ ఘాటు ఇస్తుంది. తక్కువ ఘాటు పులుసుకి 1½ టేబుల్ స్పూన్లు, మామూలు ఆంధ్రా ఘాటుకి పూర్తి 2 టేబుల్ స్పూన్లు వాడండి.",
-   "back": "Sannam chilli powder gives medium heat. For a less hot pulusu use 1½ tablespoons, for normal Andhra heat use the full 2 tablespoons."
+  "seg.e00fd729fae0": {
+   "src": "Fish has fine bones. Take every bone out before you give fish to children, and stay with them while they eat.",
+   "t": "చేపల్లో సన్నటి ముళ్లు ఉంటాయి. పిల్లలకు చేప పెట్టే ముందు ప్రతి ముల్లూ తీసేయండి, వాళ్లు తింటున్నంత సేపు పక్కనే ఉండండి.",
+   "back": "Fish has thin bones in it. Before giving fish to children, take out every bone, and stay right beside them the whole time they are eating."
+  },
+  "seg.4ce9ec74eaba": {
+   "src": "Measure the Sannam chilli powder in level tablespoons and count the 1 tsp on the fish. For 500 g fish, 1 tbsp is mild, 1½ tbsp medium and 2 tbsp hot.",
+   "t": "సన్నం కారాన్ని టేబుల్ స్పూన్‌తో కొలవండి; స్పూన్‌ను కుప్పగా కాకుండా, అంచు వరకు సమంగా నింపండి. చేప ముక్కలకు పట్టించే 1 టీస్పూన్ కూడా ఈ కొలతలో భాగమే. 500 g చేప ముక్కలకు 1 టేబుల్ స్పూన్ వేస్తే తక్కువ ఘాటు, 1½ టేబుల్ స్పూన్లు వేస్తే మధ్యస్థ ఘాటు, 2 టేబుల్ స్పూన్లు వేస్తే ఎక్కువ ఘాటు.",
+   "back": "Measure the Sannam chilli powder with a tablespoon; fill the spoon level to the rim, not heaped. The 1 teaspoon rubbed on the fish pieces is also part of this measure. For 500 g of fish pieces, 1 tablespoon gives low spiciness, 1½ tablespoons gives medium spiciness, 2 tablespoons gives high spiciness."
   },
   "seg.6196c7ae078f": {
    "src": "Boil the tamarind gravy well before the fish goes in; once the fish is in, you cannot cook it much longer without it breaking.",
    "t": "చేపలు వేసే ముందే చింతపండు పులుసు బాగా మరిగించండి; చేపలు వేశాక ఎక్కువసేపు ఉడికిస్తే ముక్కలు విరిగిపోతాయి.",
    "back": "Boil the tamarind pulusu well before adding the fish; if cooked long after adding fish, the pieces break."
   },
-  "seg.cadf91d0b4a1": {
-   "src": "Teja chilli powder: for a hotter pulusu, use 1 tbsp Teja chilli powder in place of the Sannam in the gravy. Teja is very hot; start with 2 tsp if unsure.",
-   "t": "తేజ కారం: ఇంకా ఘాటైన పులుసు కావాలంటే, పులుసులో సన్నం కారానికి బదులు 1 టేబుల్ స్పూన్ తేజ కారం వేయండి. తేజ ఘాటు చాలా ఎక్కువ; ఖచ్చితంగా తెలియకపోతే 2 టీస్పూన్లతో మొదలుపెట్టండి.",
-   "back": "Teja chilli powder: if you want an even hotter pulusu, add 1 tablespoon Teja chilli powder in the pulusu instead of Sannam chilli powder. Teja heat is very high; if not sure, start with 2 teaspoons."
+  "seg.a030c3b512c2": {
+   "src": "Teja chilli powder: for a very hot pulusu, keep the 1 tsp Sannam chilli powder on the fish and use 2 tsp Teja chilli powder in the gravy instead of the rest. Start with 1 tsp if unsure.",
+   "t": "తేజ కారం: చాలా ఘాటైన పులుసు కావాలంటే, చేప ముక్కలకు ఎప్పటిలాగే 1 టీస్పూన్ సన్నం కారం పట్టించండి; పులుసులో మాత్రం మిగతా సన్నం కారానికి బదులు 2 టీస్పూన్ల తేజ కారం వేయండి. ఎంత ఘాటు సరిపోతుందో తెలియకపోతే, మొదటిసారి 1 టీస్పూన్ తేజ కారం మాత్రమే వేయండి.",
+   "back": "Teja chilli powder: if you want a very spicy pulusu, rub the fish pieces with 1 teaspoon Sannam chilli powder as always; only in the pulusu, put 2 teaspoons of Teja chilli powder instead of the remaining Sannam chilli powder. If you do not know how much spiciness will be right, put only 1 teaspoon of Teja chilli powder the first time."
   },
   "seg.f5f2c78097e7": {
    "src": "Mamidikaya pulusu: in summer, Godavari homes add slices of raw mango and use less tamarind.",
@@ -3471,10 +3476,10 @@
    "t": "500 g చేపలకు ఎంత చింతపండు?",
    "back": "How much tamarind for 500 g fish?"
   },
-  "seg.a35869dec03c": {
-   "src": "40 g, about two lemon-sized balls, soaked in 2 cups of warm water for 15 minutes. Use a little less if you add tomato or raw mango.",
-   "t": "40 g, సుమారు రెండు నిమ్మకాయంత ఉండలు, 2 కప్పుల గోరువెచ్చని నీళ్లలో 15 నిమిషాలు నానబెట్టినవి. టమాటా లేదా పచ్చి మామిడికాయ వేస్తే కొంచెం తక్కువ వాడండి.",
-   "back": "40 g, about two lemon-sized balls, soaked in 2 cups of lukewarm water for 15 minutes. If you put in tomato or raw mango, use a little less."
+  "seg.810c82675596": {
+   "src": "40 g: one-fifth of a 200 g pack, or a ball about 4 cm across. Soak it in 2 cups of warm water for 15 minutes. Use a little less if you add tomato or raw mango.",
+   "t": "40 g, అంటే 200 g చింతపండు ప్యాక్‌లో ఐదో వంతు, లేదా సుమారు 4 cm వెడల్పున్న ఒక ఉండ. దాన్ని 2 కప్పుల గోరువెచ్చని నీళ్లలో 15 నిమిషాలు నానబెట్టండి. టమాటా లేదా పచ్చి మామిడికాయ వేస్తే, చింతపండు కొంచెం తగ్గించండి.",
+   "back": "40 g, that is one fifth of a 200 g tamarind pack, or one ball about 4 cm wide. Soak it in 2 cups of lukewarm water for 15 minutes. If you add tomato or raw green mango, reduce the tamarind a little."
   },
   "seg.d9010e0c2ca6": {
    "src": "చేపల పులుసు · Andhra Fish Curry Recipe | 1acrefarms",
@@ -4076,10 +4081,10 @@
    "t": "చిటికెడు పసుపు ⟦1⟧గుడ్లు వేయించడానికి (కావాలంటే)⟦/1⟧",
    "back": "A pinch of turmeric ⟦1⟧for frying the eggs (if you want)⟦/1⟧"
   },
-  "seg.3a31dc522e29": {
-   "src": "20 g tamarind ⟦1⟧a lemon-sized ball, soaked in 1½ cups warm water⟦/1⟧",
-   "t": "20 g చింతపండు ⟦1⟧నిమ్మకాయంత ఉండ, 1½ కప్పుల గోరువెచ్చని నీళ్లలో నానబెట్టినది⟦/1⟧",
-   "back": "20 g tamarind ⟦1⟧a lemon-sized ball, soaked in 1½ cups lukewarm water⟦/1⟧"
+  "seg.95ccacb5192a": {
+   "src": "20 g tamarind ⟦1⟧one-tenth of a 200 g pack, or a ball about 3 cm across; soaked in 1½ cups warm water⟦/1⟧",
+   "t": "20 g చింతపండు ⟦1⟧200 g ప్యాక్‌లో పదో వంతు, లేదా సుమారు 3 cm వెడల్పున్న ఒక ఉండ; 1½ కప్పుల గోరువెచ్చని నీళ్లలో నానబెట్టినది⟦/1⟧",
+   "back": "20 g tamarind ⟦1⟧one tenth of a 200 g pack, or one ball about 3 cm wide; soaked in 1½ cups of lukewarm water⟦/1⟧"
   },
   "seg.d56c07ca17af": {
    "src": "3 tbsp oil ⟦1⟧groundnut or sesame oil⟦/1⟧",
@@ -7226,10 +7231,10 @@
    "t": "500 g చేప ముక్కలు ⟦1⟧గట్టి చేప, మందమైన ముక్కలుగా: రోహు, బొచ్చె (కట్ల), కొరమీను లేదా వంజరం⟦/1⟧",
    "back": "500 g fish pieces ⟦1⟧firm fish, in thick pieces: rohu, bochche (katla), koramenu or vanjaram⟦/1⟧"
   },
-  "seg.3248f0a2bb4b": {
-   "src": "40 g tamarind ⟦1⟧about two lemon-sized balls, soaked in 2 cups warm water for 15 minutes⟦/1⟧",
-   "t": "40 g చింతపండు ⟦1⟧సుమారు రెండు నిమ్మకాయంత ఉండలు, 2 కప్పుల గోరువెచ్చని నీళ్లలో 15 నిమిషాలు నానబెట్టినవి⟦/1⟧",
-   "back": "40 g tamarind ⟦1⟧about two lemon-sized balls, soaked 15 minutes in 2 cups of lukewarm water⟦/1⟧"
+  "seg.189b73e47def": {
+   "src": "40 g tamarind ⟦1⟧one-fifth of a 200 g pack, or a ball about 4 cm across; soaked in 2 cups warm water for 15 minutes⟦/1⟧",
+   "t": "40 g చింతపండు ⟦1⟧200 g ప్యాక్‌లో ఐదో వంతు, లేదా సుమారు 4 cm వెడల్పున్న ఒక ఉండ; 2 కప్పుల గోరువెచ్చని నీళ్లలో 15 నిమిషాలు నానబెట్టినది⟦/1⟧",
+   "back": "40 g tamarind ⟦1⟧one fifth of a 200 g pack, or one ball about 4 cm wide; soaked in 2 cups of lukewarm water for 15 minutes⟦/1⟧"
   },
   "seg.379b410c6994": {
    "src": "Firm river or sea fish cut into thick steaks: rohu, catla (bochcha), murrel (korameenu) or seer fish. Bony small fish also work but need gentle handling.",
@@ -12053,8 +12058,8 @@
   },
   "seg.935c3596a8f2": {
    "src": "Rub the fish with salt, turmeric and 1 tsp chilli powder; rest 15 minutes. Use 1 tsp salt and ¼ tsp of the turmeric powder for the marinade, then wash your hands with soap.",
-   "t": "చేపలకు ఉప్పు, పసుపు, 1 టీస్పూన్ కారం పట్టించి 15 నిమిషాలు ఉంచండి. నానబెట్టడానికి 1 టీస్పూన్ ఉప్పు, ¼ టీస్పూన్ పసుపు వాడండి, తర్వాత మీ చేతులు సబ్బుతో కడుక్కోండి.",
-   "back": "Coat the fish with salt, turmeric and 1 teaspoon chilli powder and keep for 15 minutes. For the soaking use 1 teaspoon salt and ¼ teaspoon turmeric, then wash your hands with soap."
+   "t": "చేప ముక్కలకు ఉప్పు, పసుపు, 1 టీస్పూన్ కారం పట్టించి 15 నిమిషాలు ఉంచండి. ఇందుకు 1 టీస్పూన్ ఉప్పు, ¼ టీస్పూన్ పసుపు తీసుకోండి; పట్టించాక మీ చేతులు సబ్బుతో కడుక్కోండి.",
+   "back": "Rub salt, turmeric and 1 teaspoon chilli powder on the fish pieces and leave for 15 minutes. For this take 1 teaspoon salt and ¼ teaspoon turmeric; after rubbing, wash your hands with soap."
   },
   "seg.4ff7cf4652dd": {
    "src": "Put the mutton in a pressure cooker with the Teja chilli powder, turmeric powder, ginger-garlic paste and salt, mix well, wash your hands with soap and leave the mutton for 15 minutes.",
@@ -12161,10 +12166,10 @@
    "t": "చికెన్‌కు పెరుగు, తేజ కారం, పసుపు, ఉప్పు పట్టించండి. 30 నిమిషాలు ఫ్రిజ్‌లో ఉంచండి. అలా ఉంచినంత సేపు గిన్నెకు మూత పెట్టి ఉంచండి; మీ చేతులను, కత్తిని, కటింగ్ బోర్డును సబ్బుతో కడగండి.",
    "back": "Rub yogurt, Teja chilli powder, turmeric and salt onto the chicken. Keep it in the fridge for 30 minutes. For as long as it is kept that way, keep the bowl covered with a lid; wash your hands, the knife and the cutting board with soap."
   },
-  "seg.53e227866982": {
-   "src": "Royyala pulusu: use 400 g cleaned prawns and simmer only 5–6 minutes, until they are pink outside, and white and opaque all the way through.",
-   "t": "రొయ్యల పులుసు: 400 g శుభ్రం చేసిన రొయ్యలు వాడి, అవి గులాబీ రంగుకు మారి, లోపల మధ్య దాకా గాజులా కనిపించడం పూర్తిగా పోయే వరకు, సన్నని మంట మీద 5–6 నిమిషాలు మాత్రమే ఉడికించండి.",
-   "back": "Prawn pulusu: use 400 g cleaned prawns and cook them on a low flame for only 5–6 minutes, until they turn pink and the glass-like look inside, right to the middle, has gone completely."
+  "seg.837781ff2569": {
+   "src": "Royyala pulusu: use 400 g cleaned prawns and simmer only 5–6 minutes, until they are pink outside, and white and opaque all the way through. Put prawn leftovers in the fridge within 2 hours of cooking and eat them within 1 day.",
+   "t": "రొయ్యల పులుసు: 400 g శుభ్రం చేసిన రొయ్యలు వాడి, అవి బయట గులాబీ రంగులో, లోపల మధ్య దాకా తెల్లగా, పారదర్శకంగా కాకుండా మారే వరకు, సన్నని మంట మీద 5–6 నిమిషాలు మాత్రమే ఉడికించండి. రొయ్యల పులుసు మిగిలితే, వండిన 2 గంటల లోపే ఫ్రిజ్‌లో పెట్టండి; 1 రోజు లోపే తినేయండి.",
+   "back": "Prawn pulusu: use 400 g cleaned prawns and cook them on a low flame for only 5–6 minutes, until they turn pink outside and white inside right to the middle, not see-through. If prawn pulusu is left over, put it in the fridge within 2 hours of cooking; eat it up within 1 day."
   },
   "seg.5ca46c4f2cdb": {
    "src": "4 cups gongura leaves ⟦1⟧about 2 bunches (200 g), picked from the stems, washed and drained well⟦/1⟧",
@@ -12188,8 +12193,8 @@
   },
   "seg.05e94ea8cf75": {
    "src": "Gongura royyalu: use 500 g cleaned prawns with the same spices, and skip the pressure cooker and the water. Add them after the onions and cook 5–6 minutes, just until they are pink outside, and white and opaque all the way through, then add the gongura and garam masala and cook only 2–3 minutes more.",
-   "t": "గోంగూర రొయ్యలు: 500 g శుభ్రం చేసిన రొయ్యలను ఇవే మసాలాలతో వాడండి; ప్రెషర్ కుక్కర్ వాడకండి, నీళ్లు పోయకండి. ఉల్లిపాయల తర్వాత రొయ్యలు వేసి, అవి గులాబీ రంగుకు మారి, లోపల మధ్య దాకా గాజులా కనిపించడం పూర్తిగా పోయే వరకు మాత్రమే 5–6 నిమిషాలు ఉడికించి, తర్వాత గోంగూర, గరం మసాలా వేసి ఇంకో 2–3 నిమిషాలు మాత్రమే ఉడికించండి.",
-   "back": "Gongura prawns: use 500 g cleaned prawns with these same spices; do not use a pressure cooker, do not pour in water. Put in the prawns after the onions, and cook for 5–6 minutes, only until they turn pink and the glass-like look inside, right to the middle, has gone completely; afterwards add the gongura and garam masala and cook for only another 2–3 minutes."
+   "t": "గోంగూర రొయ్యలు: 500 g శుభ్రం చేసిన రొయ్యలను ఇవే మసాలాలతో వాడండి; ప్రెషర్ కుక్కర్ వాడకండి, నీళ్లు పోయకండి. ఉల్లిపాయల తర్వాత రొయ్యలు వేసి, అవి బయట గులాబీ రంగులో, లోపల మధ్య దాకా తెల్లగా, పారదర్శకంగా కాకుండా మారే వరకు మాత్రమే 5–6 నిమిషాలు ఉడికించి, తర్వాత గోంగూర, గరం మసాలా వేసి ఇంకో 2–3 నిమిషాలు మాత్రమే ఉడికించండి.",
+   "back": "Gongura prawns: use 500 g cleaned prawns with these same spices; do not use a pressure cooker, do not pour in water. Add the prawns after the onions and cook 5–6 minutes, only until they turn pink outside and white inside right to the middle, not see-through; then add gongura and garam masala and cook only 2–3 minutes more."
   },
   "seg.e3f7164c4b2a": {
    "src": "Red chilli gongura: fry 6 dried red chillies with the gongura, let them cool completely and grind them together for a darker, sharper curry.",
@@ -14026,10 +14031,10 @@
    "t": "చిన్న, చదునైన పిండి ముక్కను గరిటె మీద నుంచి నూనెలోకి జారనిచ్చి వెనక్కి జరగండి: ఆ ముక్క 3–5 సెకన్లలో, ఆగకుండా వచ్చే బుడగలతో పైకి తేలాలి. పిండి ముక్క అడుగునే ఉండిపోతే, ఇంకాసేపు ఆగండి. అది వేసిన వెంటనే గోధుమ రంగులోకి మారితే, స్టవ్‌ను 2 నిమిషాలు ఆపేసి, మళ్లీ వెలిగించి, ఇంకోసారి పరీక్షించండి.",
    "back": "Let a small, flat piece of dough slide from the ladle into the oil and move back: that piece must float up within 3–5 seconds, with bubbles that come without stopping. If the piece of dough stays at the bottom, wait a while longer. If it turns brown as soon as it is put in, turn the stove off for 2 minutes, light it again, and test once more."
   },
-  "seg.29ea95b5253a": {
-   "src": "Milder: 1½ tbsp",
-   "t": "తక్కువ ఘాటుకి: 1½ టేబుల్ స్పూన్",
-   "back": "For less heat: 1½ tablespoons"
+  "seg.d7973a3c4770": {
+   "src": "Hot. Medium: 1½ tbsp, mild: 1 tbsp",
+   "t": "ఎక్కువ ఘాటు. మధ్యస్థ ఘాటుకి: 1½ టేబుల్ స్పూన్, తక్కువ ఘాటుకి: 1 టేబుల్ స్పూన్",
+   "back": "High spiciness. For medium spiciness: 1½ tablespoons, for low spiciness: 1 tablespoon"
   },
   "seg.75b2048d448d": {
    "src": "1 onion ⟦1⟧medium, sliced⟦/1⟧",

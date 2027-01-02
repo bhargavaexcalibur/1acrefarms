@@ -85,7 +85,7 @@ CHILLI_AMOUNTS = [
         ("tomato-pappu", "Tomato pappu", "1 tsp", "¾ cup toor dal and 3 tomatoes, 4 servings", "Hotter: up to 2 tsp"),
         ("tomato-pachadi", "Tomato pachadi", "2 tsp", "5 medium tomatoes, 4 servings", "Hotter: up to 1 tbsp"),
         ("guddu-pulusu", "Kodi guddu pulusu", "2 tsp", "6 eggs, 4 servings", "Milder: 1½ tsp"),
-        ("chepala-pulusu", "Chepala pulusu", "2 tbsp", "500 g fish pieces, 4 servings", "Milder: 1½ tbsp"),
+        ("chepala-pulusu", "Chepala pulusu", "2 tbsp", "500 g fish pieces, 4 servings", "Hot. Medium: 1½ tbsp, mild: 1 tbsp"),
         ("jeedipappu-pakodi", "Jeedipappu pakodi", "1 tsp", "1 cup cashews and ½ cup besan, 4 servings", "Hotter: 1½ tsp"),
     ]),
     ("With Teja chilli powder (our pack is marked extra hot)", [
