@@ -550,7 +550,7 @@ svg.veg-mark { display: inline-block; vertical-align: middle; margin: -2px 4px 0
 .rcp-note { display: block; font-size: 0.8rem; color: var(--ink-faint); }
 .rcp-steps { list-style: none; counter-reset: step; max-width: 38em; }
 .rcp-steps li { counter-increment: step; position: relative; padding: 3px 0 18px; padding-inline-start: 46px; }
-.rcp-steps li p { margin: 0 0 9px; }
+.rcp-steps li p { margin: 0 0 9px; overflow-wrap: break-word; }  /* long Tamil and Malayalam words break instead of widening the page (02-01-2027) */
 .rcp-steps li p:last-child { margin-bottom: 0; }
 .rcp-steps .rcp-lead { font-weight: 600; color: var(--ink); }
 .rcp-steps li::before { content: counter(step); position: absolute; inset-inline-start: 0; top: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--green-deep); color: var(--cream); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; justify-content: center; }
