@@ -2621,10 +2621,10 @@
    "t": "रागि जावाको रेसिपी कार्ड",
    "back": "Recipe card for Ragi Java"
   },
-  "seg.f151f27465de": {
-   "src": "With Sannam Chilli Powder · makes about 1½ cups",
-   "t": "सन्नम खुर्सानीको धुलोसँग · लगभग 1½ कप बन्छ",
-   "back": "With Sannam chilli powder · makes about 1½ cups"
+  "seg.2deb6d35b08c": {
+   "src": "With Sannam Chilli Powder · makes about 1¼ to 1½ cups",
+   "t": "सन्नम खुर्सानीको धुलोसँग · लगभग 1¼ देखि 1½ कप बन्छ",
+   "back": "With Sannam chilli powder · about 1¼ to 1½ cups is made"
   },
   "seg.2aa376ceaeac": {
    "src": "Andhra home cooking with our kaaram, pasupu, bellam and jeedipappu, from Sunday kodi kura to festival paramannam. Each recipe links to the pack it uses.",
@@ -3250,6 +3250,11 @@
    "src": "⟦1⟧Total⟦/1⟧60 min",
    "t": "⟦1⟧जम्मा⟦/1⟧60 मिनेट",
    "back": "⟦1⟧Total⟦/1⟧60 minutes"
+  },
+  "seg.ef8d4d8b473c": {
+   "src": "⟦1⟧Total⟦/1⟧65 min",
+   "t": "⟦1⟧जम्मा⟦/1⟧65 मिनेट",
+   "back": "⟦1⟧Total⟦/1⟧65 minutes"
   },
   "seg.aed84f9a20f5": {
    "src": "Marinate fish with salt, turmeric and chilli powder, fry onions and spices, boil them in tamarind water, then simmer the fish gently in the gravy without stirring.",
@@ -6536,20 +6541,20 @@
    "t": "टमाटा पच्चडि आन्ध्रका भान्साको दैनिक चटनी हो: पाकेका गोलभेडा भुटेको दालसँग तेलमा गलुन्जेल पकाइन्छ, अनि खुर्सानी, लसुन र अलिकति इमलीसँग मोटो पिँधिन्छ। धेरै घरमा अझै पनि यसलाई ढुंगाको रोटि (सिलौटो) मा पिँधिन्छ, ताकि खस्रो, चम्चाले खान मिल्ने बनोट होस्, यद्यपि मिक्सरमा छोटो-छोटो घुमाए पनि काम चल्छ। यो तातो भात र घ्यू, डोसा, इडली र पेसरट्टुसँग खाइन्छ।",
    "back": "Tomata pachadi is the everyday chutney of Andhra kitchens: ripe tomatoes are cooked in oil with roasted dal until melted, then ground coarse with chilli, garlic and a little tamarind. In many homes it is still ground on a stone slab (silauto), so it has a coarse, spoonable texture, though pulsing briefly in a mixer also works. It is eaten with hot rice and ghee, dosa, idli and pesarattu."
   },
-  "seg.7735dff0ccd2": {
-   "src": "Our Sannam chilli powder gives it a deep red colour and steady, medium heat, and a little turmeric powder goes in with the tomatoes. This recipe makes about 1½ cups.",
-   "t": "हाम्रो सन्नम खुर्सानीको धुलोले यसलाई गाढा रातो रङ र एकनासको मध्यम पिरो दिन्छ, र गोलभेडासँगै अलिकति बेसार धुलो हालिन्छ। यो रेसिपीले लगभग 1½ कप बन्छ।",
-   "back": "Our Sannam chilli powder gives it a deep red colour and an even medium heat, and a little turmeric powder goes in with the tomatoes. This recipe makes about 1½ cups."
+  "seg.136823611ab2": {
+   "src": "Our Sannam chilli powder gives it a deep red colour and steady, medium heat, and a little turmeric powder goes in with the tomatoes. This recipe makes about 1¼ to 1½ cups.",
+   "t": "हाम्रो सन्नम खुर्सानीको धुलोले यसलाई गाढा रातो रङ र एकनासको मध्यम पिरो दिन्छ, र गोलभेडासँगै अलिकति बेसार धुलो हालिन्छ। यो रेसिपीले लगभग 1¼ देखि 1½ कप बन्छ।",
+   "back": "Our Sannam chilli powder gives it a deep red colour and an even medium hot (taste), and a little turmeric powder is put in along with the tomatoes. This recipe makes about 1¼ to 1½ cups."
   },
-  "seg.b1c1b86f9804": {
-   "src": "⟦1⟧Makes⟦/1⟧about 1½ cups",
-   "t": "⟦1⟧कति बन्छ⟦/1⟧लगभग 1½ कप",
-   "back": "⟦1⟧Makes⟦/1⟧about 1½ cups"
+  "seg.6a66c7e587a0": {
+   "src": "⟦1⟧Makes⟦/1⟧about 1¼ to 1½ cups",
+   "t": "⟦1⟧कति बन्छ⟦/1⟧लगभग 1¼ देखि 1½ कप",
+   "back": "⟦1⟧How much it makes⟦/1⟧about 1¼ to 1½ cups"
   },
-  "seg.009122dbb206": {
-   "src": "Ingredients ⟦1⟧makes about 1½ cups⟦/1⟧",
-   "t": "सामग्री ⟦1⟧लगभग 1½ कप बन्छ⟦/1⟧",
-   "back": "Ingredients ⟦1⟧makes about 1½ cups⟦/1⟧"
+  "seg.0a8ec3a1b9e0": {
+   "src": "Ingredients ⟦1⟧makes about 1¼ to 1½ cups⟦/1⟧",
+   "t": "सामग्री ⟦1⟧लगभग 1¼ देखि 1½ कप बन्छ⟦/1⟧",
+   "back": "Ingredients ⟦1⟧makes about 1¼ to 1½ cups⟦/1⟧"
   },
   "seg.4171dd59d18a": {
    "src": "2 tbsp oil ⟦1⟧groundnut or sesame oil⟦/1⟧",
@@ -6561,10 +6566,10 @@
    "t": "1 ठूलो चम्चा मासको दाल",
    "back": "1 tablespoon urad dal"
   },
-  "seg.826b52ef9f19": {
-   "src": "¼ tsp methi seeds ⟦1⟧fenugreek seeds; no more, or the pachadi turns bitter⟦/1⟧",
-   "t": "¼ सानो चम्चा मेथीको दाना ⟦1⟧यो भन्दा बढी नहाल्नुहोस्, नत्र पच्चडि तितो हुन्छ⟦/1⟧",
-   "back": "¼ teaspoon fenugreek seeds ⟦1⟧do not add more than this, otherwise the pachadi becomes bitter⟦/1⟧"
+  "seg.62aff7d600f3": {
+   "src": "¼ tsp methi seeds ⟦1⟧fenugreek seeds; lift them out when golden, burnt methi is bitter⟦/1⟧",
+   "t": "¼ सानो चम्चा मेथीको दाना ⟦1⟧सुनौलो हुनेबित्तिकै तेलबाट निकाल्नुहोस्, डढेको मेथी तितो हुन्छ⟦/1⟧",
+   "back": "¼ small spoon fenugreek seeds ⟦1⟧take out of the oil as soon as they turn golden, burnt fenugreek is bitter⟦/1⟧"
   },
   "seg.6cd60f9cc4c2": {
    "src": "5 medium tomatoes ⟦1⟧about 500 g, ripe and red, chopped⟦/1⟧",
@@ -6576,10 +6581,10 @@
    "t": "2 सानो चम्चा सन्नम खुर्सानीको धुलो ⟦1⟧अझ पिरो पच्चडिका लागि 1 ठूलो चम्चासम्म⟦/1⟧",
    "back": "2 teaspoons Sannam chilli powder ⟦1⟧up to 1 tablespoon for a hotter pachadi⟦/1⟧"
   },
-  "seg.f7c3bb463ff4": {
-   "src": "marble-sized tamarind ⟦1⟧about 5 g, seeds removed⟦/1⟧",
-   "t": "गुच्चा जत्रो इमली ⟦1⟧लगभग 5 g, बिउ निकालेको⟦/1⟧",
-   "back": "Marble-sized tamarind ⟦1⟧about 5 g, seeds removed⟦/1⟧"
+  "seg.fdbb70b14c33": {
+   "src": "marble-sized tamarind ⟦1⟧about 5 g, a ball about 2 cm across; seeds removed⟦/1⟧",
+   "t": "गुच्चा जत्रो इमली ⟦1⟧लगभग 5 g, लगभग 2 cm चौडा सानो डल्लो; बिउ निकालेको⟦/1⟧",
+   "back": "Tamarind the size of a marble ⟦1⟧about 5 g, a small lump about 2 cm wide; seeds removed⟦/1⟧"
   },
   "seg.2f8f5bd3f25f": {
    "src": "¼ cup coriander leaves (optional) ⟦1⟧roughly chopped⟦/1⟧",
@@ -6611,10 +6616,10 @@
    "t": "त्यही तेलमा काटेका गोलभेडा हालेर मध्यम आगोमा एक मिनेट चलाउनुहोस्।",
    "back": "In the same oil add the chopped tomatoes and stir on medium heat for a minute."
   },
-  "seg.8032f2a2778c": {
-   "src": "Cook the tomatoes with turmeric and salt till soft and the juice dries up. Cover for the first 5 minutes, then cook uncovered, stirring now and then, about 12–15 minutes in all, until the tomatoes are pulpy and oil shows at the edges.",
-   "t": "गोलभेडालाई बेसार र नुनसँग नरम भएर रस नसुकुन्जेल पकाउनुहोस्। पहिलो 5 मिनेट छोप्नुहोस्, अनि बीचबीचमा चलाउँदै नछोपी पकाउनुहोस्, जम्मा लगभग 12–15 मिनेट, गोलभेडा गलेर छेउमा तेल नदेखिउन्जेल।",
-   "back": "Cook the tomatoes with turmeric and salt until soft and the juice dries up. Cover for the first 5 minutes, then cook uncovered stirring now and then, about 12–15 minutes in total, until the tomatoes melt and oil shows at the edges."
+  "seg.975ced1070bd": {
+   "src": "Cook the tomatoes with turmeric and salt till soft and the juice dries up. Cover for the first 5 minutes, then cook uncovered, stirring now and then, about 12–15 minutes in all, until the tomatoes are pulpy and oil shows at the edges. Draw a line through the tomatoes with the spoon: if it stays open for a few seconds and no water runs in, they are done. Juicy tomatoes can take up to 20 minutes.",
+   "t": "गोलभेडालाई बेसार र नुनसँग नरम भएर रस नसुकुन्जेल पकाउनुहोस्। पहिलो 5 मिनेट छोप्नुहोस्, अनि बीचबीचमा चलाउँदै नछोपी पकाउनुहोस्, जम्मा लगभग 12–15 मिनेट, गोलभेडा गलेर छेउमा तेल नदेखिउन्जेल। चम्चाले गोलभेडाको बीचबाट एउटा धर्को तान्नुहोस्: धर्को केही सेकेन्ड खुलै रह्यो र त्यसमा पानी बगेर आएन भने गोलभेडा तयार भयो। धेरै रसिलो गोलभेडालाई जम्मा 20 मिनेटसम्म लाग्न सक्छ।",
+   "back": "Cook the tomatoes with turmeric and salt until they soften and the juice dries. Cover for the first 5 minutes, then cook uncovered, stirring now and then, about 12–15 minutes in total, until the tomatoes melt and oil is seen at the edge. With a spoon draw a line through the middle of the tomatoes: if the line stays open for a few seconds and water does not come flowing into it, the tomatoes are ready. Very juicy tomatoes can take up to 20 minutes in total."
   },
   "seg.c1820dcae462": {
    "src": "In the stone roti or a mixer jar, first grind the fried dals and methi to a coarse powder.",
@@ -6646,6 +6651,11 @@
    "t": "सन्नम खुर्सानीको धुलोले मध्यम पिरो दिन्छ। 2 सानो चम्चाबाट सुरु गर्नुहोस् र चाखेपछि थप्नुहोस्; पच्चडि राखिराख्दा पिरो अलिकति कम हुन्छ।",
    "back": "Sannam chilli powder gives medium heat. Start with 2 teaspoons and add more after tasting; the heat reduces slightly as the pachadi stands."
   },
+  "seg.e9ce630fb0cf": {
+   "src": "You can also stir the chilli powder into the hot tomatoes after switching off. Then do not add it again when you grind.",
+   "t": "आगो बन्द गरेपछि तातो गोलभेडामै खुर्सानीको धुलो मिसाउन पनि सकिन्छ। त्यसो गर्नुभयो भने पिँध्ने बेला खुर्सानीको धुलो फेरि नहाल्नुहोस्।",
+   "back": "After turning off the fire, the chilli powder can also be mixed into the hot tomatoes themselves. If you do that, do not add chilli powder again when grinding."
+  },
   "seg.d7301a50c407": {
    "src": "Onion-tomato: fry 1 sliced onion until soft before the tomatoes go in.",
    "t": "प्याज-गोलभेडा: गोलभेडा हाल्नुअघि 1 वटा काटेको प्याज नरम नहुन्जेल भुट्नुहोस्।",
@@ -6666,10 +6676,10 @@
    "t": "एक चम्चा तातो भातमा अलिकति घ्यूसँग मुछ्नुहोस्, वा डोसा, इडली, पेसरट्टु वा उपमासँग पस्कनुहोस्।",
    "back": "Mix into a spoon of hot rice with a little ghee, or serve with dosa, idli, pesarattu or upma."
   },
-  "seg.3f0b892d2728": {
-   "src": "Keep it in a clean, dry glass jar in the fridge and eat within 4 days. Always use a dry spoon.",
-   "t": "सफा, सुख्खा सिसाको बट्टामा फ्रिजमा राख्नुहोस् र 4 दिनभित्र खाइसक्नुहोस्। सधैँ सुख्खा चम्चा प्रयोग गर्नुहोस्।",
-   "back": "Keep in a clean, dry glass jar in the fridge and finish within 4 days. Always use a dry spoon."
+  "seg.88614bdbb786": {
+   "src": "Put it in the fridge within 2 hours of cooking, in a clean, dry glass jar, and eat it within 3 days. Always use a dry spoon.",
+   "t": "पच्चडि पकाएको 2 घण्टाभित्र सफा, सुख्खा काँचको बट्टामा भरेर फ्रिजमा राख्नुहोस् र 3 दिनभित्र खाइसक्नुहोस्। सधैँ सुख्खा चम्चा प्रयोग गर्नुहोस्।",
+   "back": "Within 2 hours of cooking the pachadi, fill it into a clean, dry glass jar and put it in the fridge, and finish eating it within 3 days. Always use a dry spoon."
   },
   "seg.20425f76c6e2": {
    "src": "How do you make Andhra tomato pachadi?",
@@ -6681,10 +6691,10 @@
    "t": "मेरो टमाटा पच्चडि किन तितो भयो?",
    "back": "Why did my tomata pachadi turn bitter?"
   },
-  "seg.b367557bedfc": {
-   "src": "Usually the methi seeds burnt or there were too many. Use only ¼ tsp for 500 g tomatoes and fry them on medium-low heat, lifting them out as soon as they turn golden.",
-   "t": "प्रायः मेथीको दाना डढेर वा धेरै परेर। 500 g गोलभेडाका लागि ¼ सानो चम्चा मात्र प्रयोग गर्नुहोस् र मध्यमभन्दा कम आगोमा भुट्नुहोस्, सुनौलो हुनेबित्तिकै निकाल्दै।",
-   "back": "Usually from the fenugreek seeds burning or too much going in. For 500 g tomatoes use only ¼ teaspoon and fry on less than medium heat, taking it out as soon as it is golden."
+  "seg.e09147d0e3f0": {
+   "src": "Usually the methi burnt. Burnt dal or burnt red chillies can do it too. Fry the dals and methi on medium-low heat and lift them out as soon as they turn golden. Give the red chillies only a few seconds in the oil.",
+   "t": "प्रायः मेथीको दाना डढेर। डढेको दाल वा डढेको रातो खुर्सानीले पनि पच्चडि तितो हुन सक्छ। दाल र मेथीलाई मध्यमभन्दा कम आगोमा भुट्नुहोस् र सुनौलो हुनेबित्तिकै तेलबाट निकाल्नुहोस्। रातो खुर्सानीलाई तेलमा केही सेकेन्ड मात्र राख्नुहोस्।",
+   "back": "Usually from the fenugreek seeds getting burnt. Burnt dal or burnt red chillies can also make the pachadi bitter. Roast the dal and fenugreek on a fire lower than medium and take them out of the oil as soon as they turn golden. Keep the red chillies in the oil for only a few seconds."
   },
   "seg.acdf33e5cc6d": {
    "src": "Can I make tomato pachadi without tamarind?",
@@ -11741,20 +11751,20 @@
    "t": "मिश्रणलाई अझ तातो घ्यू चाहिन्छ, वा यो सेलाइसक्यो। एक-दुई चम्चा घ्यू तताएर चम्चाले मिसाउनुहोस्। मिश्रण हातले छुन मिल्ने गरी नसेलाएसम्म पर्खनुहोस्, अनि मिश्रण अझै मनतातो छँदै लड्डु बनाउनुहोस्।",
    "back": "The mixture needs more hot ghee, or it has already gone cold. Heat one or two spoons of ghee and mix it in with a spoon. Wait until the mixture has cooled enough to touch with the hand, then make the laddus while the mixture is still lukewarm."
   },
-  "seg.3a52ff142205": {
-   "src": "Total includes 10 minutes for the tomatoes to cool before grinding.",
-   "t": "जम्मा समयमा पिँध्नुअघि गोलभेडा सेलाउने 10 मिनेट पनि जोडिएको छ।",
-   "back": "The total time also includes 10 minutes for the tomatoes to cool before grinding."
+  "seg.0ef570346893": {
+   "src": "Total includes 30 minutes for the tomatoes to cool before grinding.",
+   "t": "जम्मा समयमा पिँध्नुअघि गोलभेडा सेलाउने 30 मिनेट पनि जोडिएको छ।",
+   "back": "In the total time, the 30 minutes for cooling the tomatoes before grinding are also added."
   },
-  "seg.f6b37130ba42": {
-   "src": "Switch off and stir in the tamarind so it softens in the heat. Spread everything on a plate and let it cool completely, at least 10 minutes; hot tomatoes can blow the lid off a mixer jar.",
-   "t": "आगो बन्द गर्नुहोस् र तातोमा नरम होस् भनेर इमली मिसाउनुहोस्। सबैलाई थालमा फिँजाउनुहोस् र पूरै सेलाउन दिनुहोस्, कम्तीमा 10 मिनेट; तातो गोलभेडाले मिक्सरको जारको ढकनी उछिट्याउन सक्छ।",
-   "back": "Turn off the fire and mix in the tamarind so that it softens in the heat. Spread everything on a plate and let it cool completely, at least 10 minutes; hot tomatoes can throw off the lid of the mixer jar."
+  "seg.ac4f5ae83c72": {
+   "src": "Switch off and stir in the tamarind so it softens in the heat. Spread everything on a wide plate and let it cool for 20 to 30 minutes, until there is no steam and it feels cool to touch. Never grind it hot: steam can throw the lid off the mixer jar.",
+   "t": "आगो बन्द गर्नुहोस् र तातोमा नरम होस् भनेर इमली मिसाउनुहोस्। सबैलाई चौडा थालमा फिँजाउनुहोस् र 20 देखि 30 मिनेट सेलाउन दिनुहोस्, बाफ आउन बन्द नहुन्जेल र हातले छुँदा चिसो नलागुन्जेल। गोलभेडा तातो छँदै कहिल्यै नपिँध्नुहोस्: बाफले मिक्सरको जारको ढकनी उछिट्याउन सक्छ।",
+   "back": "Turn off the fire and mix in the tamarind so that it softens in the heat. Spread everything on a wide plate and let it cool for 20 to 30 minutes, until steam stops coming and it feels cold when touched by hand. Never grind the tomatoes while they are hot: the steam can throw off the lid of the mixer jar."
   },
-  "seg.bb3814514a20": {
-   "src": "Andhra tomato pachadi: tomatoes cooked down with turmeric, ground coarse with Sannam chilli powder, garlic and tamarind, then tempered. Serves 4 in 45 minutes.",
-   "t": "आन्ध्र टमाटा पच्चडि: गोलभेडा बेसारसँग गल्ने गरी पकाएर, सन्नम खुर्सानीको धुलो, लसुन र इमलीसँग दरदरो पिसिएको, अनि तड्का दिइएको। 45 मिनेटमा, 4 जनालाई।",
-   "back": "Andhra tomato pachadi: tomatoes cooked with turmeric until soft, coarsely ground with Sannam chilli powder, garlic and tamarind, then tempered. In 45 minutes, for 4 people."
+  "seg.d2004618ef21": {
+   "src": "Andhra tomato pachadi: tomatoes cooked down with turmeric, ground coarse with Sannam chilli powder, garlic and tamarind, then tempered. Serves 4 in 65 minutes.",
+   "t": "आन्ध्र टमाटा पच्चडि: गोलभेडा बेसारसँग गल्ने गरी पकाएर, सन्नम खुर्सानीको धुलो, लसुन र इमलीसँग दरदरो पिसिएको, अनि तड्का दिइएको। 65 मिनेटमा, 4 जनालाई।",
+   "back": "Andhra tomato pachadi: tomatoes cooked with turmeric so that they melt down, ground coarse with Sannam chilli powder, garlic and tamarind, and then given a tempering. In 65 minutes, for 4 people."
   },
   "seg.82e4bda34697": {
    "src": "Let the pressure drop on its own, about 10 minutes, and open the lid only then. Take out a few grains with a spoon and let them cool for a moment: the dal is done when a grain mashes completely between two fingers.",
@@ -11931,10 +11941,10 @@
    "t": "दाल र मेथी तेलमा भुट्नुहोस्, गोलभेडालाई बेसार र नुनसँग गलुन्जेल पकाउनुहोस्, सेलाउन दिनुहोस्, अनि सन्नम खुर्सानीको धुलो, लसुन र इमलीसँग मोटो पिँध्नुहोस्। अन्त्यमा रायो र करी पातको तड्का लगाउनुहोस्।",
    "back": "Fry the dal and fenugreek in oil, cook the tomatoes with turmeric and salt until they go soft, let them cool, then grind coarsely with Sannam chilli powder, garlic and tamarind. At the end put a tadka of mustard and curry leaves."
   },
-  "seg.c53aa799db92": {
-   "src": "Up to 4 days in the fridge in a clean, dry jar, as long as the tomatoes were cooked down well and you use a dry spoon.",
-   "t": "सफा, सुख्खा बट्टामा फ्रिजमा 4 दिनसम्म, गोलभेडा राम्ररी गलुन्जेल पकाइएको छ र सुख्खा चम्चा प्रयोग गर्नुहुन्छ भने।",
-   "back": "In a clean, dry container in the fridge for up to 4 days, if the tomatoes have been cooked until well softened and you use a dry spoon."
+  "seg.d68859aa192b": {
+   "src": "Up to 3 days in the fridge in a clean, dry jar, if it goes in within 2 hours of cooking, the tomatoes were cooked down well and you use a dry spoon.",
+   "t": "सफा, सुख्खा बट्टामा फ्रिजमा 3 दिनसम्म, यदि पच्चडि पकाएको 2 घण्टाभित्र फ्रिजमा राखिएको छ, गोलभेडा रस नसुकुन्जेल राम्ररी पकाइएको छ र सुख्खा चम्चा प्रयोग गर्नुहुन्छ भने।",
+   "back": "In a clean, dry jar in the fridge for up to 3 days, if the pachadi was put in the fridge within 2 hours of cooking it, the tomatoes were cooked well until the juice dried, and you use a dry spoon."
   },
   "seg.d352d334557f": {
    "src": "Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 2 days. The dal thickens when chilled; add a little hot water and reheat until steaming hot.",
@@ -12131,10 +12141,10 @@
    "t": "सकिन्छ। फ्रिजमै पगाल्नुहोस्, राम्ररी पानी तर्काउनुहोस् र बेसार र नुन दल्नुअघि थपथपाएर सुकाउनुहोस्। जमाएको (फ्रोजन) झिँगे माछाले बढी पानी छोड्छ, त्यसैले झिँगे माछा हाल्नुअघि मसला अलि बढी बेर पकाउनुहोस्।",
    "back": "It can be done. Thaw them in the fridge itself, drain the water off well, and pat them dry before rubbing on turmeric and salt. Frozen prawns release more water, so cook the masala for a little longer before adding the prawns."
   },
-  "seg.7b13a8c3c6d4": {
-   "src": "Grind the dals, garlic, tamarind, chilli powder and cooled tomatoes coarsely. In a mixer, add the garlic, chilli powder and the cooled tomatoes with the tamarind to the dal powder and pulse 4–5 times without water; stop while it still has texture. Stir in the coriander leaves, if using.",
-   "t": "दाल, लसुन, इमली, खुर्सानीको धुलो र सेलाएको गोलभेडा मोटो पिँध्नुहोस्। मिक्सरमा दालको धुलोमा लसुन, खुर्सानीको धुलो र इमलीसहित सेलाएको गोलभेडा हालेर पानी नहाली 4–5 पटक छोटो-छोटो घुमाउनुहोस्; पूरै मसिनो हुनुअघि नै, अझै अलि मोटो छँदै रोक्नुहोस्। प्रयोग गर्ने भए हरियो धनियाँ मिसाउनुहोस्।",
-   "back": "Grind the dal, garlic, tamarind, chilli powder and cooled tomato coarsely. In the mixer, add garlic, chilli powder and the cooled tomato along with the tamarind to the dal powder, and without adding water run it in short turns 4–5 times; stop before it becomes completely fine, while it is still a little coarse. If using it, mix in green coriander."
+  "seg.dbf66e424460": {
+   "src": "Grind the dals, garlic, tamarind, chilli powder and cooled tomatoes coarsely. In a mixer, add the garlic, chilli powder, tamarind and cooled tomatoes to the dal powder, fill the jar at most half and hold the lid. Pulse 4–5 times without water; stop while it still has texture. Switch off and wait for the blade to stop before you open the jar. Stir in the coriander leaves, if using.",
+   "t": "दाल, लसुन, इमली, खुर्सानीको धुलो र सेलाएको गोलभेडा मोटो पिँध्नुहोस्। मिक्सरमा दालको धुलोमा लसुन, खुर्सानीको धुलो, इमली र सेलाएको गोलभेडा हाल्नुहोस्, जार बढीमा आधा मात्र भर्नुहोस् र ढकनी हातले समातिराख्नुहोस्। पानी नहाली मिक्सर रोक्दै-रोक्दै 4–5 पटक चलाउनुहोस्; पूरै मसिनो हुनुअघि नै, अझै अलि मोटो छँदै रोक्नुहोस्। मिक्सर बन्द गर्नुहोस्, ब्लेड पूरै नरोकिउन्जेल पर्खनुहोस्, अनि मात्र जार खोल्नुहोस्। प्रयोग गर्ने भए हरियो धनियाँ मिसाउनुहोस्।",
+   "back": "Grind the dal, garlic, tamarind, chilli powder and cooled tomatoes coarsely. In the mixer, add garlic, chilli powder, tamarind and the cooled tomatoes to the dal powder, fill the jar only half at most, and keep holding the lid with your hand. Without adding water, run the mixer 4–5 times, stopping again and again in between; stop before it becomes completely fine, while it is still a little coarse. Switch off the mixer, wait until the blade has stopped completely, and only then open the jar. If you are using green coriander, mix it in."
   },
   "seg.b730caf99fca": {
    "src": "Spoon the pachadi into a bowl. Temper with mustard, red chillies and curry leaves; pour over. For this, heat 1 tbsp oil in a small pan and add the mustard seeds; when they splutter, add the urad dal and fry until golden.",

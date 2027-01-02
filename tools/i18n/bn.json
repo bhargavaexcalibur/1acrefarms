@@ -2621,10 +2621,10 @@
    "t": "রাগি জাভার রেসিপি কার্ড",
    "back": "Recipe card for Ragi Java"
   },
-  "seg.f151f27465de": {
-   "src": "With Sannam Chilli Powder · makes about 1½ cups",
-   "t": "সান্নাম লঙ্কা গুঁড়ো দিয়ে · প্রায় 1½ কাপ হয়",
-   "back": "With Sannam chilli powder · makes about 1½ cups"
+  "seg.2deb6d35b08c": {
+   "src": "With Sannam Chilli Powder · makes about 1¼ to 1½ cups",
+   "t": "সান্নাম লঙ্কা গুঁড়ো দিয়ে · প্রায় 1¼ থেকে 1½ কাপ হয়",
+   "back": "With Sannam chilli powder · about 1¼ to 1½ cups is made"
   },
   "seg.2aa376ceaeac": {
    "src": "Andhra home cooking with our kaaram, pasupu, bellam and jeedipappu, from Sunday kodi kura to festival paramannam. Each recipe links to the pack it uses.",
@@ -3250,6 +3250,11 @@
    "src": "⟦1⟧Total⟦/1⟧60 min",
    "t": "⟦1⟧মোট⟦/1⟧60 মিনিট",
    "back": "⟦1⟧Total⟦/1⟧60 minutes"
+  },
+  "seg.ef8d4d8b473c": {
+   "src": "⟦1⟧Total⟦/1⟧65 min",
+   "t": "⟦1⟧মোট⟦/1⟧65 মিনিট",
+   "back": "⟦1⟧Total⟦/1⟧65 minutes"
   },
   "seg.aed84f9a20f5": {
    "src": "Marinate fish with salt, turmeric and chilli powder, fry onions and spices, boil them in tamarind water, then simmer the fish gently in the gravy without stirring.",
@@ -6536,20 +6541,20 @@
    "t": "টমেটো পাচ্চাডি হল অন্ধ্রের রান্নাঘরের রোজকার চাটনি: পাকা টমেটো তেলে ভাজা ডালের সঙ্গে কষিয়ে, তারপর লঙ্কা, রসুন আর একটু তেঁতুল দিয়ে দানাদার করে বাটা। অনেক বাড়িতে এখনও শিলনোড়ায় (রোট্টি) বাটে, তাতে দানাদার, চামচে তোলার মতো হয়, যদিও মিক্সিতে অল্প অল্প ঘোরালেও কাজ হয়ে যায়। গরম ভাত আর ঘি, দোসা, ইডলি আর পেসারাট্টুর সঙ্গে চলে।",
    "back": "Tomato pachadi is the everyday chutney of the Andhra kitchen: ripe tomatoes sautéed in oil with roasted dal, then ground grainy with chilli, garlic and a little tamarind. In many homes they still grind on the grinding stone (rotti), which makes it grainy, scoopable with a spoon, although pulsing a little at a time in a mixer also does the job. It goes with hot rice and ghee, dosa, idli and pesarattu."
   },
-  "seg.7735dff0ccd2": {
-   "src": "Our Sannam chilli powder gives it a deep red colour and steady, medium heat, and a little turmeric powder goes in with the tomatoes. This recipe makes about 1½ cups.",
-   "t": "আমাদের সান্নাম লঙ্কা গুঁড়ো এতে দেয় গাঢ় লাল রং আর একটানা মাঝারি ঝাল, আর টমেটোর সঙ্গে যায় একটু হলুদ গুঁড়ো। এই রেসিপিতে প্রায় 1½ কাপ হয়।",
-   "back": "Our Sannam chilli powder gives it a deep red colour and a steady medium heat, and a little turmeric powder goes in with the tomatoes. This recipe makes about 1½ cups."
+  "seg.136823611ab2": {
+   "src": "Our Sannam chilli powder gives it a deep red colour and steady, medium heat, and a little turmeric powder goes in with the tomatoes. This recipe makes about 1¼ to 1½ cups.",
+   "t": "আমাদের সান্নাম লঙ্কা গুঁড়ো এতে দেয় গাঢ় লাল রং আর একটানা মাঝারি ঝাল, আর টমেটোর সঙ্গে যায় একটু হলুদ গুঁড়ো। এই রেসিপিতে প্রায় 1¼ থেকে 1½ কাপ হয়।",
+   "back": "Our Sannam chilli powder gives this a deep red colour and a non-stop medium heat, and a little turmeric powder goes with the tomato. This recipe makes about 1¼ to 1½ cups."
   },
-  "seg.b1c1b86f9804": {
-   "src": "⟦1⟧Makes⟦/1⟧about 1½ cups",
-   "t": "⟦1⟧পরিমাণ⟦/1⟧প্রায় 1½ কাপ",
-   "back": "⟦1⟧Quantity⟦/1⟧about 1½ cups"
+  "seg.6a66c7e587a0": {
+   "src": "⟦1⟧Makes⟦/1⟧about 1¼ to 1½ cups",
+   "t": "⟦1⟧পরিমাণ⟦/1⟧প্রায় 1¼ থেকে 1½ কাপ",
+   "back": "⟦1⟧Quantity⟦/1⟧about 1¼ to 1½ cups"
   },
-  "seg.009122dbb206": {
-   "src": "Ingredients ⟦1⟧makes about 1½ cups⟦/1⟧",
-   "t": "উপকরণ ⟦1⟧প্রায় 1½ কাপের জন্য⟦/1⟧",
-   "back": "Ingredients ⟦1⟧for about 1½ cups⟦/1⟧"
+  "seg.0a8ec3a1b9e0": {
+   "src": "Ingredients ⟦1⟧makes about 1¼ to 1½ cups⟦/1⟧",
+   "t": "উপকরণ ⟦1⟧প্রায় 1¼ থেকে 1½ কাপের জন্য⟦/1⟧",
+   "back": "Ingredients ⟦1⟧for about 1¼ to 1½ cups⟦/1⟧"
   },
   "seg.4171dd59d18a": {
    "src": "2 tbsp oil ⟦1⟧groundnut or sesame oil⟦/1⟧",
@@ -6561,10 +6566,10 @@
    "t": "1 টেবিল চামচ বিউলির ডাল",
    "back": "1 tablespoon urad dal"
   },
-  "seg.826b52ef9f19": {
-   "src": "¼ tsp methi seeds ⟦1⟧fenugreek seeds; no more, or the pachadi turns bitter⟦/1⟧",
-   "t": "¼ চা-চামচ মেথি ⟦1⟧এর বেশি নয়, নইলে পাচ্চাডি তেতো হয়ে যায়⟦/1⟧",
-   "back": "¼ teaspoon fenugreek ⟦1⟧not more than this, otherwise the pachadi turns bitter⟦/1⟧"
+  "seg.62aff7d600f3": {
+   "src": "¼ tsp methi seeds ⟦1⟧fenugreek seeds; lift them out when golden, burnt methi is bitter⟦/1⟧",
+   "t": "¼ চা-চামচ মেথি ⟦1⟧সোনালি হলেই তেল থেকে তুলে নিন, পোড়া মেথি তেতো হয়⟦/1⟧",
+   "back": "¼ teaspoon fenugreek ⟦1⟧lift out of the oil as soon as it is golden, burnt fenugreek is bitter⟦/1⟧"
   },
   "seg.6cd60f9cc4c2": {
    "src": "5 medium tomatoes ⟦1⟧about 500 g, ripe and red, chopped⟦/1⟧",
@@ -6576,10 +6581,10 @@
    "t": "2 চা-চামচ সান্নাম লঙ্কা গুঁড়ো ⟦1⟧আরও ঝাল পাচ্চাডির জন্য 1 টেবিল চামচ পর্যন্ত⟦/1⟧",
    "back": "2 teaspoons Sannam chilli powder ⟦1⟧up to 1 tablespoon for a hotter pachadi⟦/1⟧"
   },
-  "seg.f7c3bb463ff4": {
-   "src": "marble-sized tamarind ⟦1⟧about 5 g, seeds removed⟦/1⟧",
-   "t": "মার্বেলের মাপের তেঁতুল ⟦1⟧প্রায় 5 g, বিচি ছাড়ানো⟦/1⟧",
-   "back": "Marble-sized tamarind ⟦1⟧about 5 g, seeds removed⟦/1⟧"
+  "seg.fdbb70b14c33": {
+   "src": "marble-sized tamarind ⟦1⟧about 5 g, a ball about 2 cm across; seeds removed⟦/1⟧",
+   "t": "মার্বেলের মাপের তেঁতুল ⟦1⟧প্রায় 5 g, প্রায় 2 cm চওড়া একটা গোল ডেলা; বিচি ছাড়ানো⟦/1⟧",
+   "back": "Marble-size tamarind ⟦1⟧about 5 g, one round lump about 2 cm wide; seeds removed⟦/1⟧"
   },
   "seg.2f8f5bd3f25f": {
    "src": "¼ cup coriander leaves (optional) ⟦1⟧roughly chopped⟦/1⟧",
@@ -6611,10 +6616,10 @@
    "t": "সেই তেলেই কুচোনো টমেটো দিয়ে মাঝারি আঁচে এক মিনিট নাড়ুন।",
    "back": "In that same oil add the chopped tomatoes and stir one minute on medium heat."
   },
-  "seg.8032f2a2778c": {
-   "src": "Cook the tomatoes with turmeric and salt till soft and the juice dries up. Cover for the first 5 minutes, then cook uncovered, stirring now and then, about 12–15 minutes in all, until the tomatoes are pulpy and oil shows at the edges.",
-   "t": "হলুদ আর নুন দিয়ে টমেটো রান্না করুন যতক্ষণ না নরম হয় আর রস শুকিয়ে যায়। প্রথম 5 মিনিট ঢেকে রাখুন, তারপর ঢাকনা ছাড়া মাঝে মাঝে নেড়ে রান্না করুন, সব মিলিয়ে প্রায় 12–15 মিনিট, যতক্ষণ না টমেটো গলে যায় আর ধারে তেল দেখা যায়।",
-   "back": "Cook the tomatoes with turmeric and salt until soft and the juice dries up. Keep covered the first 5 minutes, then cook uncovered stirring now and then, about 12–15 minutes in all, until the tomatoes melt and oil shows at the edges."
+  "seg.975ced1070bd": {
+   "src": "Cook the tomatoes with turmeric and salt till soft and the juice dries up. Cover for the first 5 minutes, then cook uncovered, stirring now and then, about 12–15 minutes in all, until the tomatoes are pulpy and oil shows at the edges. Draw a line through the tomatoes with the spoon: if it stays open for a few seconds and no water runs in, they are done. Juicy tomatoes can take up to 20 minutes.",
+   "t": "হলুদ আর নুন দিয়ে টমেটো রান্না করুন যতক্ষণ না নরম হয় আর রস শুকিয়ে যায়। প্রথম 5 মিনিট ঢেকে রাখুন, তারপর ঢাকনা ছাড়া মাঝে মাঝে নেড়ে রান্না করুন, সব মিলিয়ে প্রায় 12–15 মিনিট, যতক্ষণ না টমেটো গলে যায় আর ধারে তেল দেখা যায়। কড়াইয়ে টমেটোর মাঝখান দিয়ে চামচ টেনে একটা দাগ কাটুন: দাগটা কয়েক সেকেন্ড ফাঁকা থাকলে আর তার মধ্যে জল গড়িয়ে না এলে বুঝবেন, টমেটো ঠিকমতো কষানো হয়ে গেছে। বেশি রসালো টমেটোয় সব মিলিয়ে 20 মিনিট পর্যন্ত লাগতে পারে।",
+   "back": "Cook the tomato with turmeric and salt until it is soft and the juice dries up. Keep covered for the first 5 minutes, then cook without the lid, stirring from time to time, about 12–15 minutes in all, until the tomato breaks down and oil is seen at the sides. Drag a spoon through the middle of the tomato in the pan to make a mark: if the mark stays open for a few seconds and no water runs into it, you will know the tomato is properly fried down. Very juicy tomatoes can take up to 20 minutes in all."
   },
   "seg.c1820dcae462": {
    "src": "In the stone roti or a mixer jar, first grind the fried dals and methi to a coarse powder.",
@@ -6646,6 +6651,11 @@
    "t": "সান্নাম লঙ্কা গুঁড়োয় মাঝারি ঝাল হয়। 2 চা-চামচ দিয়ে শুরু করুন আর চেখে আরও দিন; রেখে দিলে ঝাল একটু থিতিয়ে যায়।",
    "back": "Sannam chilli powder gives medium heat. Start with 2 teaspoons and taste and add more; on keeping the heat settles a little."
   },
+  "seg.e9ce630fb0cf": {
+   "src": "You can also stir the chilli powder into the hot tomatoes after switching off. Then do not add it again when you grind.",
+   "t": "চাইলে আঁচ বন্ধ করার পর গরম টমেটোতেই লঙ্কা গুঁড়ো মিশিয়ে দিতে পারেন। তাহলে বাটার সময় আবার লঙ্কা গুঁড়ো দেবেন না।",
+   "back": "If you want, after turning off the flame you can mix the chilli powder right into the hot tomato. In that case do not add chilli powder again when grinding."
+  },
   "seg.d7301a50c407": {
    "src": "Onion-tomato: fry 1 sliced onion until soft before the tomatoes go in.",
    "t": "পেঁয়াজ-টমেটো: টমেটো দেওয়ার আগে 1টি কাটা পেঁয়াজ নরম করে ভেজে নিন।",
@@ -6666,10 +6676,10 @@
    "t": "গরম ভাতে একটু ঘি দিয়ে এক চামচ মেখে নিন, বা দোসা, ইডলি, পেসারাট্টু বা উপমার পাশে পরিবেশন করুন।",
    "back": "Mix a spoonful into hot rice with a little ghee, or serve beside dosa, idli, pesarattu or upma."
   },
-  "seg.3f0b892d2728": {
-   "src": "Keep it in a clean, dry glass jar in the fridge and eat within 4 days. Always use a dry spoon.",
-   "t": "পরিষ্কার, শুকনো কাচের বয়ামে ফ্রিজে রাখুন আর 4 দিনের মধ্যে খেয়ে নিন। সবসময় শুকনো চামচ ব্যবহার করুন।",
-   "back": "Keep in the fridge in a clean, dry glass jar and eat within 4 days. Always use a dry spoon."
+  "seg.88614bdbb786": {
+   "src": "Put it in the fridge within 2 hours of cooking, in a clean, dry glass jar, and eat it within 3 days. Always use a dry spoon.",
+   "t": "রান্নার পর 2 ঘণ্টার মধ্যে পাচ্চাডি পরিষ্কার, শুকনো কাচের বয়ামে ভরে ফ্রিজে রাখুন আর 3 দিনের মধ্যে খেয়ে নিন। সবসময় শুকনো চামচ ব্যবহার করুন।",
+   "back": "Within 2 hours after cooking, fill the pachadi into a clean, dry glass jar and keep it in the fridge, and eat it within 3 days. Always use a dry spoon."
   },
   "seg.20425f76c6e2": {
    "src": "How do you make Andhra tomato pachadi?",
@@ -6681,10 +6691,10 @@
    "t": "আমার টমেটো পাচ্চাডি তেতো কেন?",
    "back": "Why is my tomato pachadi bitter?"
   },
-  "seg.b367557bedfc": {
-   "src": "Usually the methi seeds burnt or there were too many. Use only ¼ tsp for 500 g tomatoes and fry them on medium-low heat, lifting them out as soon as they turn golden.",
-   "t": "সাধারণত মেথি পুড়ে গেছে বা বেশি পড়েছে। 500 g টমেটোর জন্য মাত্র ¼ চা-চামচ নিন আর মাঝারি-কম আঁচে ভাজুন, সোনালি হতেই তুলে নিন।",
-   "back": "Usually the fenugreek burnt or too much went in. For 500 g tomatoes take only ¼ teaspoon and fry on medium-low heat, take it out as soon as golden."
+  "seg.e09147d0e3f0": {
+   "src": "Usually the methi burnt. Burnt dal or burnt red chillies can do it too. Fry the dals and methi on medium-low heat and lift them out as soon as they turn golden. Give the red chillies only a few seconds in the oil.",
+   "t": "সাধারণত মেথি পুড়ে গেলে এমন হয়। ডাল বা শুকনো লাল লঙ্কা পুড়ে গেলেও পাচ্চাডি তেতো হতে পারে। ডাল আর মেথি মাঝারি-কম আঁচে ভাজুন, সোনালি হতেই তেল থেকে তুলে নিন। শুকনো লাল লঙ্কা তেলে মাত্র কয়েক সেকেন্ড ভাজুন।",
+   "back": "Usually this happens when the fenugreek gets burnt. The pachadi can also become bitter if the dal or the dry red chilli gets burnt. Fry the dal and fenugreek on a medium-low flame, lift them out of the oil as soon as they turn golden. Fry the dry red chilli in the oil for only a few seconds."
   },
   "seg.acdf33e5cc6d": {
    "src": "Can I make tomato pachadi without tamarind?",
@@ -11741,20 +11751,20 @@
    "t": "মিশ্রণে গরম ঘি আরও একটু লাগবে, বা মিশ্রণ ঠান্ডা হয়ে গেছে। এক-দু চামচ ঘি গরম করে চামচ দিয়ে নেড়ে মিশিয়ে দিন। মিশ্রণ হাত দেওয়ার মতো ঠান্ডা হওয়া পর্যন্ত অপেক্ষা করুন, তারপর হালকা গরম থাকতেই লাড্ডু পাকান।",
    "back": "The mixture needs a little more hot ghee, or the mixture has gone cold. Heat one or two spoons of ghee and stir it in with a spoon. Wait until the mixture is cool enough to touch, then roll the laddus while it is still slightly warm."
   },
-  "seg.3a52ff142205": {
-   "src": "Total includes 10 minutes for the tomatoes to cool before grinding.",
-   "t": "মোট সময়ের মধ্যে বাটার আগে টমেটো ঠান্ডা হওয়ার 10 মিনিটও ধরা আছে।",
-   "back": "The total time also counts the 10 minutes for the tomatoes to cool before grinding."
+  "seg.0ef570346893": {
+   "src": "Total includes 30 minutes for the tomatoes to cool before grinding.",
+   "t": "মোট সময়ের মধ্যে বাটার আগে টমেটো ঠান্ডা হওয়ার 30 মিনিটও ধরা আছে।",
+   "back": "The total time also counts the 30 minutes for the tomato to cool before grinding."
   },
-  "seg.f6b37130ba42": {
-   "src": "Switch off and stir in the tamarind so it softens in the heat. Spread everything on a plate and let it cool completely, at least 10 minutes; hot tomatoes can blow the lid off a mixer jar.",
-   "t": "আঁচ বন্ধ করে তেঁতুল মিশিয়ে দিন, যাতে গরমে নরম হয়। সবটা একটা থালায় ছড়িয়ে পুরোপুরি ঠান্ডা হতে দিন, অন্তত 10 মিনিট; গরম টমেটো মিক্সিতে দিলে জারের ঢাকনা ছিটকে খুলে যেতে পারে।",
-   "back": "Turn off the heat and mix in the tamarind, so that it softens in the heat. Spread everything on a plate and let it cool completely, at least 10 minutes; if you put hot tomatoes in the mixer, the lid of the jar can fly open."
+  "seg.ac4f5ae83c72": {
+   "src": "Switch off and stir in the tamarind so it softens in the heat. Spread everything on a wide plate and let it cool for 20 to 30 minutes, until there is no steam and it feels cool to touch. Never grind it hot: steam can throw the lid off the mixer jar.",
+   "t": "আঁচ বন্ধ করে তেঁতুল মিশিয়ে দিন, যাতে গরমে নরম হয়। সবটা একটা চওড়া থালায় ছড়িয়ে 20 থেকে 30 মিনিট ঠান্ডা হতে দিন, যতক্ষণ না ভাপ ওঠা একেবারে বন্ধ হয় আর হাত দিলে ঠান্ডা লাগে। গরম অবস্থায় টমেটো কখনও বাটবেন না: ভাপে মিক্সির জারের ঢাকনা ছিটকে খুলে যেতে পারে।",
+   "back": "Turn off the flame and mix in the tamarind so that it softens in the heat. Spread it all on a wide plate and let it cool for 20 to 30 minutes, until the steam stops rising completely and it feels cool to the hand. Never grind the tomato while hot: the steam can make the mixer jar's lid fly open."
   },
-  "seg.bb3814514a20": {
-   "src": "Andhra tomato pachadi: tomatoes cooked down with turmeric, ground coarse with Sannam chilli powder, garlic and tamarind, then tempered. Serves 4 in 45 minutes.",
-   "t": "অন্ধ্রের টমেটো পাচ্চাডি: হলুদ দিয়ে কষানো টমেটো, সান্নাম লঙ্কা গুঁড়ো, রসুন আর তেঁতুলের সঙ্গে মোটা করে বাটা, তারপর ফোড়ন দেওয়া। 45 মিনিটে 4 জনের জন্য।",
-   "back": "Andhra's tomato pachadi: tomatoes cooked down with turmeric, ground coarse with Sannam chilli powder, garlic and tamarind, then given a tempering. In 45 minutes, for 4 people."
+  "seg.d2004618ef21": {
+   "src": "Andhra tomato pachadi: tomatoes cooked down with turmeric, ground coarse with Sannam chilli powder, garlic and tamarind, then tempered. Serves 4 in 65 minutes.",
+   "t": "অন্ধ্রের টমেটো পাচ্চাডি: হলুদ দিয়ে কষানো টমেটো, সান্নাম লঙ্কা গুঁড়ো, রসুন আর তেঁতুলের সঙ্গে মোটা করে বাটা, তারপর ফোড়ন দেওয়া। 65 মিনিটে 4 জনের জন্য।",
+   "back": "Andhra's tomato pachadi: tomato fried down with turmeric, ground coarsely with Sannam chilli powder, garlic and tamarind, then tempered. In 65 minutes, for 4 people."
   },
   "seg.82e4bda34697": {
    "src": "Let the pressure drop on its own, about 10 minutes, and open the lid only then. Take out a few grains with a spoon and let them cool for a moment: the dal is done when a grain mashes completely between two fingers.",
@@ -11931,10 +11941,10 @@
    "t": "তেলে ডাল আর মেথি ভাজুন, হলুদ আর নুন দিয়ে টমেটো কষান, ঠান্ডা হতে দিন, তারপর সান্নাম লঙ্কা গুঁড়ো, রসুন আর তেঁতুল দিয়ে দানাদার করে বেটে নিন। শেষে সর্ষে আর কারিপাতার ফোড়ন দিন।",
    "back": "Fry the dal and fenugreek in oil, cook down the tomatoes with turmeric and salt, let it cool, then grind coarsely with Sannam chilli powder, garlic and tamarind. At the end add the tempering of mustard and curry leaves."
   },
-  "seg.c53aa799db92": {
-   "src": "Up to 4 days in the fridge in a clean, dry jar, as long as the tomatoes were cooked down well and you use a dry spoon.",
-   "t": "পরিষ্কার, শুকনো বয়ামে ফ্রিজে 4 দিন পর্যন্ত, যদি টমেটো ভালো করে কষানো হয়ে থাকে আর শুকনো চামচ ব্যবহার করেন।",
-   "back": "In a clean, dry jar in the fridge up to 4 days, if the tomatoes were cooked down well and you use a dry spoon."
+  "seg.d68859aa192b": {
+   "src": "Up to 3 days in the fridge in a clean, dry jar, if it goes in within 2 hours of cooking, the tomatoes were cooked down well and you use a dry spoon.",
+   "t": "পরিষ্কার, শুকনো বয়ামে ফ্রিজে 3 দিন পর্যন্ত রাখা যায়, যদি রান্নার পর 2 ঘণ্টার মধ্যে পাচ্চাডি ফ্রিজে রাখা হয়ে থাকে, টমেটো ভালো করে কষানো হয়ে থাকে আর শুকনো চামচ ব্যবহার করেন।",
+   "back": "It can be kept up to 3 days in the fridge in a clean, dry jar, if the pachadi was put in the fridge within 2 hours after cooking, the tomato was fried down well, and you use a dry spoon."
   },
   "seg.d352d334557f": {
    "src": "Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 2 days. The dal thickens when chilled; add a little hot water and reheat until steaming hot.",
@@ -12131,10 +12141,10 @@
    "t": "হ্যাঁ। ফ্রিজে রেখে বরফ গলিয়ে নিন, ভালো করে জল ঝরিয়ে চেপে শুকিয়ে তারপর হলুদ আর নুন মাখান। ফ্রোজেন চিংড়ি থেকে বেশি জল বেরোয়, তাই চিংড়ি দেওয়ার আগে মশলা একটু বেশিক্ষণ রান্না করুন।",
    "back": "Yes. Thaw them by keeping them in the fridge, drain the water well, press dry and then coat with turmeric and salt. More water comes out of frozen prawns, so cook the spices a little longer before adding the prawns."
   },
-  "seg.7b13a8c3c6d4": {
-   "src": "Grind the dals, garlic, tamarind, chilli powder and cooled tomatoes coarsely. In a mixer, add the garlic, chilli powder and the cooled tomatoes with the tamarind to the dal powder and pulse 4–5 times without water; stop while it still has texture. Stir in the coriander leaves, if using.",
-   "t": "ডাল, রসুন, তেঁতুল, লঙ্কা গুঁড়ো আর ঠান্ডা হওয়া টমেটো দানাদার করে বেটে নিন। মিক্সিতে ডালের গুঁড়োয় রসুন, লঙ্কা গুঁড়ো আর তেঁতুল মেশানো ঠান্ডা হওয়া টমেটো দিয়ে জল ছাড়া 4–5 বার অল্প করে ঘোরান; দানা দানা থাকতেই থামুন। দিলে ধনেপাতা মিশিয়ে দিন।",
-   "back": "Grind the dal, garlic, tamarind, chilli powder and cooled tomatoes coarsely. In the mixer, to the dal powder add the garlic, the chilli powder and the cooled tomatoes mixed with tamarind, and without water spin briefly 4–5 times; stop while it is still grainy. If you are adding coriander leaves, mix them in."
+  "seg.dbf66e424460": {
+   "src": "Grind the dals, garlic, tamarind, chilli powder and cooled tomatoes coarsely. In a mixer, add the garlic, chilli powder, tamarind and cooled tomatoes to the dal powder, fill the jar at most half and hold the lid. Pulse 4–5 times without water; stop while it still has texture. Switch off and wait for the blade to stop before you open the jar. Stir in the coriander leaves, if using.",
+   "t": "ডাল, রসুন, তেঁতুল, লঙ্কা গুঁড়ো আর ঠান্ডা হওয়া টমেটো দানাদার করে বেটে নিন। মিক্সিতে করলে ডালের গুঁড়োর সঙ্গে রসুন, লঙ্কা গুঁড়ো, তেঁতুল আর ঠান্ডা হওয়া টমেটো দিন। জার অর্ধেকের বেশি ভরবেন না, আর ঘোরানোর সময় ঢাকনা হাত দিয়ে চেপে ধরে রাখুন। জল না দিয়ে থেমে থেমে 4–5 বার অল্পক্ষণ করে ঘোরান; দানা দানা থাকতেই থামুন। মিক্সি বন্ধ করে ব্লেড পুরোপুরি থামা পর্যন্ত অপেক্ষা করুন, তারপরেই জার খুলুন। ধনেপাতা দিলে শেষে মিশিয়ে দিন।",
+   "back": "Grind the dal, garlic, tamarind, chilli powder and cooled tomato so that it is grainy. If doing it in a mixer, put garlic, chilli powder, tamarind and cooled tomato with the dal powder. Do not fill the jar more than half, and while it is spinning keep the lid pressed down and held with the hand. Without adding water, spin 4–5 times with stops in between, for a short while each time; stop while it is still grainy. Switch off the mixer and wait until the blade stops completely, and only then open the jar. If adding coriander leaves, mix them in at the end."
   },
   "seg.b730caf99fca": {
    "src": "Spoon the pachadi into a bowl. Temper with mustard, red chillies and curry leaves; pour over. For this, heat 1 tbsp oil in a small pan and add the mustard seeds; when they splutter, add the urad dal and fry until golden.",

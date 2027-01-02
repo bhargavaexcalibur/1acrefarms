@@ -2621,10 +2621,10 @@
    "t": "రాగి జావ రెసిపీ కార్డు",
    "back": "Recipe card for Ragi Java"
   },
-  "seg.f151f27465de": {
-   "src": "With Sannam Chilli Powder · makes about 1½ cups",
-   "t": "సన్నం కారంతో · సుమారు 1½ కప్పులు వస్తాయి",
-   "back": "With Sannam chilli powder · makes about 1½ cups"
+  "seg.2deb6d35b08c": {
+   "src": "With Sannam Chilli Powder · makes about 1¼ to 1½ cups",
+   "t": "సన్నం కారంతో · సుమారు 1¼ నుంచి 1½ కప్పులు వస్తాయి",
+   "back": "With Sannam chilli powder · about 1¼ to 1½ cups come out of it (you get about 1¼ to 1½ cups)"
   },
   "seg.2aa376ceaeac": {
    "src": "Andhra home cooking with our kaaram, pasupu, bellam and jeedipappu, from Sunday kodi kura to festival paramannam. Each recipe links to the pack it uses.",
@@ -3250,6 +3250,11 @@
    "src": "⟦1⟧Total⟦/1⟧60 min",
    "t": "⟦1⟧మొత్తం⟦/1⟧60 నిమిషాలు",
    "back": "⟦1⟧Total⟦/1⟧60 minutes"
+  },
+  "seg.ef8d4d8b473c": {
+   "src": "⟦1⟧Total⟦/1⟧65 min",
+   "t": "⟦1⟧మొత్తం⟦/1⟧65 నిమిషాలు",
+   "back": "⟦1⟧Total⟦/1⟧65 minutes"
   },
   "seg.aed84f9a20f5": {
    "src": "Marinate fish with salt, turmeric and chilli powder, fry onions and spices, boil them in tamarind water, then simmer the fish gently in the gravy without stirring.",
@@ -6536,20 +6541,20 @@
    "t": "టమాటా పచ్చడి ఆంధ్రా వంటగదుల రోజువారీ పచ్చడి: పండిన టమాటాలను వేయించిన పప్పులతో నూనెలో మగ్గించి, కారం, వెల్లుల్లి, కొంచెం చింతపండుతో బరకగా రుబ్బుతారు. చాలా ఇళ్లలో ఇప్పటికీ రోటిలో రుబ్బుతారు, చెంచాతో తీసేంత బరకగా ఉంటుంది; అయితే మిక్సీలో ఆపి ఆపి తిప్పినా సరిపోతుంది. వేడి అన్నం, నెయ్యితో, దోసె, ఇడ్లీ, పెసరట్టుతో బాగుంటుంది.",
    "back": "Tomato pachadi is the everyday pachadi of Andhra kitchens: ripe tomatoes are cooked down in oil with roasted dals and ground coarse with chilli powder, garlic and a little tamarind. Many homes still grind it in a stone mortar, coarse enough to take with a spoon; but pulsing in a mixie is also enough. Good with hot rice and ghee, and with dosa, idli and pesarattu."
   },
-  "seg.7735dff0ccd2": {
-   "src": "Our Sannam chilli powder gives it a deep red colour and steady, medium heat, and a little turmeric powder goes in with the tomatoes. This recipe makes about 1½ cups.",
-   "t": "మా సన్నం కారం దీనికి ముదురు ఎర్రటి రంగు, స్థిరమైన మధ్యస్థ ఘాటు ఇస్తుంది; టమాటాలతో పాటు కొంచెం పసుపు కూడా వేస్తాం. ఈ వంటకంతో సుమారు 1½ కప్పుల పచ్చడి వస్తుంది.",
-   "back": "Our Sannam chilli powder gives it a deep red colour and a steady medium heat; we also add a little turmeric along with the tomatoes. This recipe makes about 1½ cups of pachadi."
+  "seg.136823611ab2": {
+   "src": "Our Sannam chilli powder gives it a deep red colour and steady, medium heat, and a little turmeric powder goes in with the tomatoes. This recipe makes about 1¼ to 1½ cups.",
+   "t": "మా సన్నం కారం దీనికి ముదురు ఎర్రటి రంగు, స్థిరమైన మధ్యస్థ ఘాటు ఇస్తుంది; టమాటాలతో పాటు కొంచెం పసుపు కూడా వేస్తాం. ఈ వంటకంతో సుమారు 1¼ నుంచి 1½ కప్పుల పచ్చడి వస్తుంది.",
+   "back": "Our Sannam chilli powder gives this a deep red colour and a steady medium heat; along with the tomatoes we also put in a little turmeric. With this dish you get about 1¼ to 1½ cups of pachadi."
   },
-  "seg.b1c1b86f9804": {
-   "src": "⟦1⟧Makes⟦/1⟧about 1½ cups",
-   "t": "⟦1⟧ఎంత వస్తుంది⟦/1⟧సుమారు 1½ కప్పులు",
-   "back": "⟦1⟧Makes⟦/1⟧about 1½ cups"
+  "seg.6a66c7e587a0": {
+   "src": "⟦1⟧Makes⟦/1⟧about 1¼ to 1½ cups",
+   "t": "⟦1⟧ఎంత వస్తుంది⟦/1⟧సుమారు 1¼ నుంచి 1½ కప్పులు",
+   "back": "⟦1⟧How much you get⟦/1⟧about 1¼ to 1½ cups"
   },
-  "seg.009122dbb206": {
-   "src": "Ingredients ⟦1⟧makes about 1½ cups⟦/1⟧",
-   "t": "కావలసినవి ⟦1⟧సుమారు 1½ కప్పులకు⟦/1⟧",
-   "back": "Ingredients ⟦1⟧for about 1½ cups⟦/1⟧"
+  "seg.0a8ec3a1b9e0": {
+   "src": "Ingredients ⟦1⟧makes about 1¼ to 1½ cups⟦/1⟧",
+   "t": "కావలసినవి ⟦1⟧సుమారు 1¼ నుంచి 1½ కప్పులకు⟦/1⟧",
+   "back": "What is needed ⟦1⟧for about 1¼ to 1½ cups⟦/1⟧"
   },
   "seg.4171dd59d18a": {
    "src": "2 tbsp oil ⟦1⟧groundnut or sesame oil⟦/1⟧",
@@ -6561,10 +6566,10 @@
    "t": "1 టేబుల్ స్పూన్ మినప్పప్పు",
    "back": "1 tablespoon urad dal"
   },
-  "seg.826b52ef9f19": {
-   "src": "¼ tsp methi seeds ⟦1⟧fenugreek seeds; no more, or the pachadi turns bitter⟦/1⟧",
-   "t": "¼ టీస్పూన్ మెంతులు ⟦1⟧ఇంతకంటే ఎక్కువ వద్దు, లేకపోతే పచ్చడి చేదెక్కుతుంది⟦/1⟧",
-   "back": "¼ teaspoon fenugreek seeds ⟦1⟧no more than this, otherwise the pachadi turns bitter⟦/1⟧"
+  "seg.62aff7d600f3": {
+   "src": "¼ tsp methi seeds ⟦1⟧fenugreek seeds; lift them out when golden, burnt methi is bitter⟦/1⟧",
+   "t": "¼ టీస్పూన్ మెంతులు ⟦1⟧బంగారు రంగు రాగానే బయటకు తీయండి; మాడితే చేదెక్కుతాయి⟦/1⟧",
+   "back": "¼ teaspoon fenugreek seeds ⟦1⟧take them out as soon as they turn golden; if they burn they turn bitter⟦/1⟧"
   },
   "seg.6cd60f9cc4c2": {
    "src": "5 medium tomatoes ⟦1⟧about 500 g, ripe and red, chopped⟦/1⟧",
@@ -6576,10 +6581,10 @@
    "t": "2 టీస్పూన్ల సన్నం కారం ⟦1⟧ఘాటైన పచ్చడికి 1 టేబుల్ స్పూన్ వరకు⟦/1⟧",
    "back": "2 teaspoons Sannam chilli powder ⟦1⟧up to 1 tablespoon for a hot pachadi⟦/1⟧"
   },
-  "seg.f7c3bb463ff4": {
-   "src": "marble-sized tamarind ⟦1⟧about 5 g, seeds removed⟦/1⟧",
-   "t": "గోలీ అంత చింతపండు ⟦1⟧సుమారు 5 g, గింజలు తీసినది⟦/1⟧",
-   "back": "A marble-sized piece of tamarind ⟦1⟧about 5 g, seeds removed⟦/1⟧"
+  "seg.fdbb70b14c33": {
+   "src": "marble-sized tamarind ⟦1⟧about 5 g, a ball about 2 cm across; seeds removed⟦/1⟧",
+   "t": "గోలీ అంత చింతపండు ⟦1⟧సుమారు 5 g, అంటే సుమారు 2 cm వెడల్పున్న ఉండ; గింజలు తీసినది⟦/1⟧",
+   "back": "Tamarind as big as a marble ⟦1⟧about 5 g, that is a ball about 2 cm wide; seeds removed⟦/1⟧"
   },
   "seg.2f8f5bd3f25f": {
    "src": "¼ cup coriander leaves (optional) ⟦1⟧roughly chopped⟦/1⟧",
@@ -6611,10 +6616,10 @@
    "t": "అదే నూనెలో తరిగిన టమాటాలు వేసి మీడియం మంట మీద ఒక నిమిషం కలపండి.",
    "back": "In the same oil add the chopped tomatoes and stir one minute on medium flame."
   },
-  "seg.8032f2a2778c": {
-   "src": "Cook the tomatoes with turmeric and salt till soft and the juice dries up. Cover for the first 5 minutes, then cook uncovered, stirring now and then, about 12–15 minutes in all, until the tomatoes are pulpy and oil shows at the edges.",
-   "t": "టమాటాలను పసుపు, ఉప్పుతో మెత్తబడి రసం ఇంకిపోయే వరకు మగ్గించండి. మొదటి 5 నిమిషాలు మూత పెట్టి, తర్వాత మూత తీసి మధ్య మధ్యలో కలుపుతూ, మొత్తం సుమారు 12–15 నిమిషాలు, టమాటాలు గుజ్జుగా అయి అంచుల్లో నూనె కనిపించే వరకు ఉడికించండి.",
-   "back": "Cook the tomatoes down with turmeric and salt until soft and the juice dries up. Cover the first 5 minutes, then uncover and cook stirring now and then, about 12–15 minutes in all, until the tomatoes are pulpy and oil shows at the edges."
+  "seg.975ced1070bd": {
+   "src": "Cook the tomatoes with turmeric and salt till soft and the juice dries up. Cover for the first 5 minutes, then cook uncovered, stirring now and then, about 12–15 minutes in all, until the tomatoes are pulpy and oil shows at the edges. Draw a line through the tomatoes with the spoon: if it stays open for a few seconds and no water runs in, they are done. Juicy tomatoes can take up to 20 minutes.",
+   "t": "టమాటాలను పసుపు, ఉప్పుతో మెత్తబడి రసం ఇంకిపోయే వరకు మగ్గించండి. మొదటి 5 నిమిషాలు మూత పెట్టి, తర్వాత మూత తీసి మధ్య మధ్యలో కలుపుతూ, మొత్తం సుమారు 12–15 నిమిషాలు, టమాటాలు గుజ్జుగా అయి అంచుల్లో నూనె కనిపించే వరకు ఉడికించండి. టమాటాల మధ్యలో అడుగు కనిపించేలా గరిటెతో గీత గీయండి: గీత కొన్ని సెకన్లు అలాగే ఉండి, అందులోకి నీళ్లు చేరకపోతే టమాటాలు ఉడికినట్టు. రసం ఎక్కువగా ఉన్న టమాటాలకు 20 నిమిషాల వరకు పట్టొచ్చు.",
+   "back": "Cook the tomatoes down with turmeric and salt until they soften and the juice dries up. Keep the lid on for the first 5 minutes, then take the lid off and, stirring now and then, cook for about 12–15 minutes in all, until the tomatoes become a pulp and oil is seen at the edges. Draw a line with the ladle through the middle of the tomatoes so that the bottom of the pan shows: if the line stays as it is for a few seconds and no water collects in it, the tomatoes are cooked. Tomatoes with a lot of juice may take up to 20 minutes."
   },
   "seg.c1820dcae462": {
    "src": "In the stone roti or a mixer jar, first grind the fried dals and methi to a coarse powder.",
@@ -6646,6 +6651,11 @@
    "t": "సన్నం కారం మధ్యస్థ ఘాటు ఇస్తుంది. 2 టీస్పూన్లతో మొదలుపెట్టి, రుచి చూశాక ఇంకా వేయండి; పచ్చడి ఉంచే కొద్దీ ఘాటు కొంచెం తగ్గుతుంది.",
    "back": "Sannam chilli powder gives medium heat. Start with 2 teaspoons and add more after tasting; the heat reduces a little as the pachadi sits."
   },
+  "seg.e9ce630fb0cf": {
+   "src": "You can also stir the chilli powder into the hot tomatoes after switching off. Then do not add it again when you grind.",
+   "t": "కావాలంటే స్టవ్ ఆపాక, వేడి టమాటాల్లోనే కారం కలపొచ్చు. అలా చేస్తే, రుబ్బేటప్పుడు మళ్లీ కారం వేయకండి.",
+   "back": "If you like, after turning off the stove you can mix the chilli powder straight into the hot tomatoes. If you do that, do not add chilli powder again when grinding."
+  },
   "seg.d7301a50c407": {
    "src": "Onion-tomato: fry 1 sliced onion until soft before the tomatoes go in.",
    "t": "ఉల్లి-టమాటా: టమాటాలు వేసే ముందు 1 ఉల్లిపాయ తరిగి మెత్తబడే వరకు వేయించండి.",
@@ -6666,10 +6676,10 @@
    "t": "వేడి అన్నంలో ఒక చెంచా పచ్చడి, కొంచెం నెయ్యి కలిపి తినండి, లేదా దోసె, ఇడ్లీ, పెసరట్టు, ఉప్మాతో వడ్డించండి.",
    "back": "Mix a spoon of pachadi and a little ghee into hot rice and eat, or serve with dosa, idli, pesarattu or upma."
   },
-  "seg.3f0b892d2728": {
-   "src": "Keep it in a clean, dry glass jar in the fridge and eat within 4 days. Always use a dry spoon.",
-   "t": "శుభ్రమైన, తడి లేని గాజు సీసాలో ఫ్రిజ్‌లో ఉంచి, 4 రోజుల్లో తినేయండి. ఎప్పుడూ తడి లేని చెంచానే వాడండి.",
-   "back": "Keep in a clean, dry glass jar in the fridge and eat within 4 days. Always use only a dry spoon."
+  "seg.88614bdbb786": {
+   "src": "Put it in the fridge within 2 hours of cooking, in a clean, dry glass jar, and eat it within 3 days. Always use a dry spoon.",
+   "t": "వండిన 2 గంటల లోపే, శుభ్రమైన, తడి లేని గాజు సీసాలో నింపి ఫ్రిజ్‌లో పెట్టండి; 3 రోజుల లోపే తినేయండి. ఎప్పుడూ తడి లేని చెంచానే వాడండి.",
+   "back": "Within 2 hours of cooking, fill it into a clean glass jar with no moisture and put it in the fridge; eat it up within 3 days. Always use only a spoon with no moisture on it."
   },
   "seg.20425f76c6e2": {
    "src": "How do you make Andhra tomato pachadi?",
@@ -6681,10 +6691,10 @@
    "t": "నా టమాటా పచ్చడి ఎందుకు చేదుగా ఉంది?",
    "back": "Why is my tomato pachadi bitter?"
   },
-  "seg.b367557bedfc": {
-   "src": "Usually the methi seeds burnt or there were too many. Use only ¼ tsp for 500 g tomatoes and fry them on medium-low heat, lifting them out as soon as they turn golden.",
-   "t": "సాధారణంగా మెంతులు మాడినా, ఎక్కువైనా అలా అవుతుంది. 500 g టమాటాలకు ¼ టీస్పూన్ మాత్రమే వాడి, మీడియం-సన్నని మంట మీద వేయించి, బంగారు రంగు రాగానే బయటకు తీయండి.",
-   "back": "Usually it happens if the fenugreek burns or there is too much. For 500 g tomatoes use only ¼ teaspoon, fry on medium-low flame, and take out as soon as golden."
+  "seg.e09147d0e3f0": {
+   "src": "Usually the methi burnt. Burnt dal or burnt red chillies can do it too. Fry the dals and methi on medium-low heat and lift them out as soon as they turn golden. Give the red chillies only a few seconds in the oil.",
+   "t": "సాధారణంగా మెంతులు మాడితే అలా అవుతుంది. పప్పులు గానీ, ఎండు మిరపకాయలు గానీ మాడినా చేదు వస్తుంది. పప్పులు, మెంతులను మీడియం-సన్నని మంట మీద వేయించి, బంగారు రంగు రాగానే బయటకు తీయండి. ఎండు మిరపకాయలను నూనెలో కొన్ని సెకన్లు మాత్రమే ఉంచండి.",
+   "back": "Usually that happens when the fenugreek seeds burn. Bitterness also comes if the dals or the dried red chillies burn. Roast the dals and fenugreek on a medium-low flame and take them out as soon as they turn golden. Keep the dried red chillies in the oil for only a few seconds."
   },
   "seg.acdf33e5cc6d": {
    "src": "Can I make tomato pachadi without tamarind?",
@@ -11741,20 +11751,20 @@
    "t": "మిశ్రమానికి ఇంకా వేడి నెయ్యి కావాలి, లేదా అది చల్లారిపోయింది. ఒకటి రెండు చెంచాల నెయ్యి వేడి చేసి, చెంచాతో కలపండి. మిశ్రమం చెయ్యి కాలకుండా ముట్టుకోగలిగేంత చల్లారే వరకు ఆగి, ఇంకా వెచ్చగా ఉండగానే లడ్డూలు చుట్టండి.",
    "back": "The mixture needs more hot ghee, or it has gone cold. Heat one or two spoons of ghee and mix it in with a spoon. Wait until the mixture has cooled enough to be touched without burning the hand, and roll the laddus while it is still warm."
   },
-  "seg.3a52ff142205": {
-   "src": "Total includes 10 minutes for the tomatoes to cool before grinding.",
-   "t": "రుబ్బే ముందు టమాటాలు చల్లారడానికి 10 నిమిషాలు మొత్తంలో కలిపే ఉంది.",
-   "back": "The total already includes 10 minutes for the tomatoes to cool before grinding."
+  "seg.0ef570346893": {
+   "src": "Total includes 30 minutes for the tomatoes to cool before grinding.",
+   "t": "మొత్తం సమయంలో, రుబ్బే ముందు టమాటాలు చల్లారడానికి పట్టే 30 నిమిషాలు కలిపే ఉన్నాయి.",
+   "back": "The total time already includes the 30 minutes the tomatoes take to cool down before grinding."
   },
-  "seg.f6b37130ba42": {
-   "src": "Switch off and stir in the tamarind so it softens in the heat. Spread everything on a plate and let it cool completely, at least 10 minutes; hot tomatoes can blow the lid off a mixer jar.",
-   "t": "స్టవ్ ఆపి, వేడికి మెత్తబడేలా చింతపండు వేసి కలపండి. అంతా ఒక పళ్లెంలో పరిచి, పూర్తిగా చల్లారనివ్వండి, కనీసం 10 నిమిషాలు; వేడి టమాటాలను మిక్సీ పడితే జార్ మూత ఎగిరిపడొచ్చు.",
-   "back": "Turn off the stove, add the tamarind and mix so that it softens in the heat. Spread everything on a plate and let it cool completely, at least 10 minutes; if you run hot tomatoes in the mixer, the lid of the jar can fly off."
+  "seg.ac4f5ae83c72": {
+   "src": "Switch off and stir in the tamarind so it softens in the heat. Spread everything on a wide plate and let it cool for 20 to 30 minutes, until there is no steam and it feels cool to touch. Never grind it hot: steam can throw the lid off the mixer jar.",
+   "t": "స్టవ్ ఆపి, వేడికి మెత్తబడేలా చింతపండు వేసి కలపండి. అంతా ఒక వెడల్పాటి పళ్లెంలో పరిచి, ఆవిరి రావడం ఆగి, ముట్టుకుంటే చల్లగా అనిపించే వరకు 20 నుంచి 30 నిమిషాలు చల్లారనివ్వండి. వేడిగా ఉండగా ఎప్పుడూ మిక్సీ పట్టకండి: ఆవిరికి జార్ మూత ఎగిరిపోవచ్చు.",
+   "back": "Turn off the stove, add the tamarind and mix so that it softens in the heat. Spread everything on a wide plate and let it cool for 20 to 30 minutes, until steam stops coming and it feels cool when touched. Never run it in the mixer while it is hot: the steam may make the jar lid fly off."
   },
-  "seg.bb3814514a20": {
-   "src": "Andhra tomato pachadi: tomatoes cooked down with turmeric, ground coarse with Sannam chilli powder, garlic and tamarind, then tempered. Serves 4 in 45 minutes.",
-   "t": "ఆంధ్రా టమాటా పచ్చడి: పసుపుతో మగ్గించిన టమాటాలను సన్నం కారం, వెల్లుల్లి, చింతపండుతో బరకగా రుబ్బి, పోపు పెడతాం. 45 నిమిషాల్లో 4 మందికి.",
-   "back": "Andhra tomato pachadi: we grind tomatoes softened with turmeric coarsely with Sannam chilli powder, garlic and tamarind, and add tempering. In 45 minutes for 4 people."
+  "seg.d2004618ef21": {
+   "src": "Andhra tomato pachadi: tomatoes cooked down with turmeric, ground coarse with Sannam chilli powder, garlic and tamarind, then tempered. Serves 4 in 65 minutes.",
+   "t": "ఆంధ్రా టమాటా పచ్చడి: పసుపుతో మగ్గించిన టమాటాలను సన్నం కారం, వెల్లుల్లి, చింతపండుతో బరకగా రుబ్బి, పోపు పెడతాం. 65 నిమిషాల్లో 4 మందికి.",
+   "back": "Andhra tomato pachadi: we coarsely grind tomatoes that were cooked down soft with turmeric, together with Sannam chilli powder, garlic and tamarind, and then add a tempering. In 65 minutes, for 4 people."
   },
   "seg.82e4bda34697": {
    "src": "Let the pressure drop on its own, about 10 minutes, and open the lid only then. Take out a few grains with a spoon and let them cool for a moment: the dal is done when a grain mashes completely between two fingers.",
@@ -11931,10 +11941,10 @@
    "t": "పప్పులు, మెంతులు నూనెలో వేయించి, టమాటాలను పసుపు, ఉప్పుతో మగ్గించి, చల్లారనిచ్చి, తర్వాత సన్నం కారం, వెల్లుల్లి, చింతపండుతో బరకగా రుబ్బండి. చివర్లో ఆవాలు, కరివేపాకు పోపు పెట్టండి.",
    "back": "Fry the dals and fenugreek seeds in oil, soften the tomatoes with turmeric and salt, let cool, then grind coarsely with Sannam chilli powder, garlic and tamarind. At the end put a tempering of mustard seeds and curry leaves."
   },
-  "seg.c53aa799db92": {
-   "src": "Up to 4 days in the fridge in a clean, dry jar, as long as the tomatoes were cooked down well and you use a dry spoon.",
-   "t": "టమాటాలు బాగా మగ్గించి, తడి లేని చెంచా వాడితే, శుభ్రమైన, తడి లేని సీసాలో ఫ్రిజ్‌లో 4 రోజుల వరకు ఉంచవచ్చు.",
-   "back": "If the tomatoes are cooked down well and a spoon with no wetness is used, it can be kept in the fridge in a clean jar with no wetness for up to 4 days."
+  "seg.d68859aa192b": {
+   "src": "Up to 3 days in the fridge in a clean, dry jar, if it goes in within 2 hours of cooking, the tomatoes were cooked down well and you use a dry spoon.",
+   "t": "టమాటాలు బాగా మగ్గించి, వండిన 2 గంటల లోపే ఫ్రిజ్‌లో పెట్టి, తడి లేని చెంచా వాడితే, శుభ్రమైన, తడి లేని సీసాలో ఫ్రిజ్‌లో 3 రోజుల వరకు ఉంచవచ్చు.",
+   "back": "If the tomatoes are cooked down well, it is put in the fridge within 2 hours of cooking, and a dry spoon is used, it can be kept in a clean, dry jar in the fridge for up to 3 days."
   },
   "seg.d352d334557f": {
    "src": "Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 2 days. The dal thickens when chilled; add a little hot water and reheat until steaming hot.",
@@ -12131,10 +12141,10 @@
    "t": "వాడొచ్చు. ఫ్రిజ్‌లోనే కరగనిచ్చి, నీళ్లు బాగా వడకట్టి, పసుపు, ఉప్పు పట్టించే ముందు తడి లేకుండా అద్దండి. ఫ్రోజెన్ రొయ్యలు ఎక్కువ నీళ్లు వదులుతాయి, కాబట్టి రొయ్యలు వేసే ముందు మసాలాను ఇంకొంచెం సేపు ఉడికించండి.",
    "back": "You can use them. Let them thaw in the fridge itself, drain the water well, and pat them dry before coating with turmeric and salt. Frozen prawns release more water, so cook the masala a little longer before adding the prawns."
   },
-  "seg.7b13a8c3c6d4": {
-   "src": "Grind the dals, garlic, tamarind, chilli powder and cooled tomatoes coarsely. In a mixer, add the garlic, chilli powder and the cooled tomatoes with the tamarind to the dal powder and pulse 4–5 times without water; stop while it still has texture. Stir in the coriander leaves, if using.",
-   "t": "పప్పులు, వెల్లుల్లి, చింతపండు, కారం, చల్లారిన టమాటాలను బరకగా రుబ్బండి. మిక్సీలో అయితే పప్పు పొడికి వెల్లుల్లి, కారం, చింతపండు కలిపిన చల్లారిన టమాటాలు వేసి నీళ్లు లేకుండా 4–5 సార్లు ఆపి ఆపి తిప్పండి; ఇంకా బరకగా ఉండగానే ఆపండి. వాడుతుంటే కొత్తిమీర కలపండి.",
-   "back": "Grind the dals, garlic, tamarind, chilli powder and cooled tomatoes coarsely. In a mixie, add to the dal powder the cooled tomatoes mixed with garlic, chilli powder and tamarind, and run 4–5 times with stops, without water; stop while it is still coarse. If you are using it, mix in coriander leaves."
+  "seg.dbf66e424460": {
+   "src": "Grind the dals, garlic, tamarind, chilli powder and cooled tomatoes coarsely. In a mixer, add the garlic, chilli powder, tamarind and cooled tomatoes to the dal powder, fill the jar at most half and hold the lid. Pulse 4–5 times without water; stop while it still has texture. Switch off and wait for the blade to stop before you open the jar. Stir in the coriander leaves, if using.",
+   "t": "పప్పులు, వెల్లుల్లి, చింతపండు, కారం, చల్లారిన టమాటాలను బరకగా రుబ్బండి. మిక్సీలో అయితే పప్పుల పొడిలో వెల్లుల్లి, కారం, చింతపండు కలిపిన చల్లారిన టమాటాలు వేయండి; జార్‌ను సగానికి మించి నింపకండి, మూతను చేత్తో గట్టిగా పట్టుకోండి. నీళ్లు లేకుండా 4–5 సార్లు ఆపి ఆపి తిప్పండి; ఇంకా బరకగా ఉండగానే ఆపండి. మిక్సీ స్విచ్ ఆపి, బ్లేడ్ పూర్తిగా ఆగాకే జార్ మూత తీయండి. వాడుతుంటే కొత్తిమీర కలపండి.",
+   "back": "Coarsely grind the dals, garlic, tamarind, chilli powder and the cooled tomatoes. If using a mixer, put into the dal powder the garlic, the chilli powder and the cooled tomatoes that have the tamarind mixed in; do not fill the jar more than half, and hold the lid firmly with your hand. Without water, run it 4–5 times, stopping in between; stop while it is still coarse. Switch off the mixer, and take off the jar lid only after the blade has stopped completely. If you are using coriander leaves, mix them in."
   },
   "seg.b730caf99fca": {
    "src": "Spoon the pachadi into a bowl. Temper with mustard, red chillies and curry leaves; pour over. For this, heat 1 tbsp oil in a small pan and add the mustard seeds; when they splutter, add the urad dal and fry until golden.",

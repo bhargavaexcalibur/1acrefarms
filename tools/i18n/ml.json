@@ -2621,10 +2621,10 @@
    "t": "റാഗി ജാവ പാചകക്കുറിപ്പ് കാർഡ്",
    "back": "Recipe card for Ragi Java"
   },
-  "seg.f151f27465de": {
-   "src": "With Sannam Chilli Powder · makes about 1½ cups",
-   "t": "സന്നം മുളകുപൊടി കൊണ്ട് · ഏകദേശം 1½ കപ്പ്",
-   "back": "With Sannam chilli powder · about 1½ cups"
+  "seg.2deb6d35b08c": {
+   "src": "With Sannam Chilli Powder · makes about 1¼ to 1½ cups",
+   "t": "സന്നം മുളകുപൊടി കൊണ്ട് · ഏകദേശം 1¼ മുതൽ 1½ കപ്പ് വരെ കിട്ടും",
+   "back": "With Sannam chilli powder · you get about 1¼ to 1½ cups"
   },
   "seg.2aa376ceaeac": {
    "src": "Andhra home cooking with our kaaram, pasupu, bellam and jeedipappu, from Sunday kodi kura to festival paramannam. Each recipe links to the pack it uses.",
@@ -3250,6 +3250,11 @@
    "src": "⟦1⟧Total⟦/1⟧60 min",
    "t": "⟦1⟧ആകെ⟦/1⟧60 മിനിറ്റ്",
    "back": "⟦1⟧Total⟦/1⟧60 minutes"
+  },
+  "seg.ef8d4d8b473c": {
+   "src": "⟦1⟧Total⟦/1⟧65 min",
+   "t": "⟦1⟧ആകെ⟦/1⟧65 മിനിറ്റ്",
+   "back": "⟦1⟧Total⟦/1⟧65 minutes"
   },
   "seg.aed84f9a20f5": {
    "src": "Marinate fish with salt, turmeric and chilli powder, fry onions and spices, boil them in tamarind water, then simmer the fish gently in the gravy without stirring.",
@@ -6536,20 +6541,20 @@
    "t": "ആന്ധ്ര അടുക്കളകളിലെ ദിവസേനയുള്ള ചമ്മന്തിയാണ് ടൊമാറ്റോ പച്ചടി: പഴുത്ത തക്കാളി വറുത്ത പരിപ്പുകളോടൊപ്പം എണ്ണയിൽ വറ്റിച്ച്, മുളക്, വെളുത്തുള്ളി, അല്പം പുളി എന്നിവയോടൊപ്പം തരുതരുപ്പായി അരയ്ക്കുന്നത്. പല വീടുകളിലും ഇന്നും തരുതരുപ്പുള്ള, സ്പൂൺ കൊണ്ട് എടുക്കാവുന്ന പരുവത്തിനായി അമ്മിക്കല്ലിൽ അരയ്ക്കുന്നു; ഇടവിട്ട് കറക്കുന്ന മിക്സിയും ആ ജോലി ചെയ്യും. ചൂടുചോറും നെയ്യും, ദോശ, ഇഡ്ഡലി, പെസരട്ട് എന്നിവയോടൊപ്പം കഴിക്കാം.",
    "back": "Tomato pachadi is the everyday chutney of Andhra kitchens: ripe tomatoes reduced in oil with roasted dals and ground coarse with chillies, garlic and a little tamarind. Many homes even today grind it on a grinding stone for a coarse, spoonable texture; a mixer spun in intervals also does the job. It can be eaten with hot rice and ghee, dosa, idli and pesarattu."
   },
-  "seg.7735dff0ccd2": {
-   "src": "Our Sannam chilli powder gives it a deep red colour and steady, medium heat, and a little turmeric powder goes in with the tomatoes. This recipe makes about 1½ cups.",
-   "t": "ഞങ്ങളുടെ സന്നം മുളകുപൊടി ഇതിന് കടുംചുവപ്പുനിറവും സ്ഥിരമായ ഇടത്തരം എരിവും നൽകുന്നു; തക്കാളിയോടൊപ്പം അല്പം മഞ്ഞൾപ്പൊടിയും ചേരുന്നു. ഈ പാചകക്കുറിപ്പിൽ ഏകദേശം 1½ കപ്പ് കിട്ടും.",
-   "back": "Our Sannam chilli powder gives it a deep red colour and a steady medium heat; a little turmeric powder also goes in with the tomatoes. This recipe makes about 1½ cups."
+  "seg.136823611ab2": {
+   "src": "Our Sannam chilli powder gives it a deep red colour and steady, medium heat, and a little turmeric powder goes in with the tomatoes. This recipe makes about 1¼ to 1½ cups.",
+   "t": "ഞങ്ങളുടെ സന്നം മുളകുപൊടി ഇതിന് കടുംചുവപ്പുനിറവും സ്ഥിരമായ ഇടത്തരം എരിവും നൽകുന്നു; തക്കാളിയോടൊപ്പം അല്പം മഞ്ഞൾപ്പൊടിയും ചേരുന്നു. ഈ പാചകക്കുറിപ്പിൽ ഏകദേശം 1¼ മുതൽ 1½ കപ്പ് വരെ കിട്ടും.",
+   "back": "Our Sannam chilli powder gives this a deep red colour and a steady medium heat; a little turmeric powder also joins the tomato. This recipe gives about 1¼ to 1½ cups."
   },
-  "seg.b1c1b86f9804": {
-   "src": "⟦1⟧Makes⟦/1⟧about 1½ cups",
-   "t": "⟦1⟧അളവ്⟦/1⟧ഏകദേശം 1½ കപ്പ്",
-   "back": "⟦1⟧Quantity⟦/1⟧about 1½ cups"
+  "seg.6a66c7e587a0": {
+   "src": "⟦1⟧Makes⟦/1⟧about 1¼ to 1½ cups",
+   "t": "⟦1⟧അളവ്⟦/1⟧ഏകദേശം 1¼ മുതൽ 1½ കപ്പ് വരെ",
+   "back": "⟦1⟧Quantity⟦/1⟧about 1¼ to 1½ cups"
   },
-  "seg.009122dbb206": {
-   "src": "Ingredients ⟦1⟧makes about 1½ cups⟦/1⟧",
-   "t": "ചേരുവകൾ ⟦1⟧ഏകദേശം 1½ കപ്പ്⟦/1⟧",
-   "back": "Ingredients ⟦1⟧about 1½ cups⟦/1⟧"
+  "seg.0a8ec3a1b9e0": {
+   "src": "Ingredients ⟦1⟧makes about 1¼ to 1½ cups⟦/1⟧",
+   "t": "ചേരുവകൾ ⟦1⟧ഏകദേശം 1¼ മുതൽ 1½ കപ്പ് വരെ⟦/1⟧",
+   "back": "Ingredients ⟦1⟧about 1¼ to 1½ cups⟦/1⟧"
   },
   "seg.4171dd59d18a": {
    "src": "2 tbsp oil ⟦1⟧groundnut or sesame oil⟦/1⟧",
@@ -6561,10 +6566,10 @@
    "t": "1 ടേബിൾസ്പൂൺ ഉഴുന്നുപരിപ്പ്",
    "back": "1 tbsp urad dal"
   },
-  "seg.826b52ef9f19": {
-   "src": "¼ tsp methi seeds ⟦1⟧fenugreek seeds; no more, or the pachadi turns bitter⟦/1⟧",
-   "t": "¼ ടീസ്പൂൺ ഉലുവ ⟦1⟧മേത്തി; ഇതിൽ കൂടരുത്, ഇല്ലെങ്കിൽ പച്ചടി കയ്ക്കും⟦/1⟧",
-   "back": "¼ tsp fenugreek ⟦1⟧methi; do not exceed this, otherwise the pachadi will be bitter⟦/1⟧"
+  "seg.62aff7d600f3": {
+   "src": "¼ tsp methi seeds ⟦1⟧fenugreek seeds; lift them out when golden, burnt methi is bitter⟦/1⟧",
+   "t": "¼ ടീസ്പൂൺ ഉലുവ ⟦1⟧സ്വർണ്ണനിറമായാലുടൻ എണ്ണയിൽ നിന്ന് കോരിയെടുക്കൂ, കരിഞ്ഞ ഉലുവ കയ്ക്കും⟦/1⟧",
+   "back": "¼ teaspoon fenugreek seeds ⟦1⟧scoop them out of the oil as soon as they turn golden, burnt fenugreek will be bitter⟦/1⟧"
   },
   "seg.6cd60f9cc4c2": {
    "src": "5 medium tomatoes ⟦1⟧about 500 g, ripe and red, chopped⟦/1⟧",
@@ -6576,10 +6581,10 @@
    "t": "2 ടീസ്പൂൺ സന്നം മുളകുപൊടി ⟦1⟧കൂടുതൽ എരിവുള്ള പച്ചടിക്ക് 1 ടേബിൾസ്പൂൺ വരെ⟦/1⟧",
    "back": "2 tsp Sannam chilli powder ⟦1⟧up to 1 tbsp for a hotter pachadi⟦/1⟧"
   },
-  "seg.f7c3bb463ff4": {
-   "src": "marble-sized tamarind ⟦1⟧about 5 g, seeds removed⟦/1⟧",
-   "t": "ഗോലി വലുപ്പമുള്ള പുളി ⟦1⟧ഏകദേശം 5 g, കുരു കളഞ്ഞത്⟦/1⟧",
-   "back": "Marble-sized tamarind ⟦1⟧about 5 g, seeds removed⟦/1⟧"
+  "seg.fdbb70b14c33": {
+   "src": "marble-sized tamarind ⟦1⟧about 5 g, a ball about 2 cm across; seeds removed⟦/1⟧",
+   "t": "ഗോലി വലുപ്പമുള്ള പുളി ⟦1⟧ഏകദേശം 5 g, ഏകദേശം 2 cm വീതിയുള്ള ഒരു ഉരുള; കുരു കളഞ്ഞത്⟦/1⟧",
+   "back": "Marble-size tamarind ⟦1⟧about 5 g, one ball about 2 cm wide; seeds removed⟦/1⟧"
   },
   "seg.2f8f5bd3f25f": {
    "src": "¼ cup coriander leaves (optional) ⟦1⟧roughly chopped⟦/1⟧",
@@ -6611,10 +6616,10 @@
    "t": "അതേ എണ്ണയിൽ അരിഞ്ഞ തക്കാളി ഇട്ട് ഇടത്തരം തീയിൽ ഒരു മിനിറ്റ് ഇളക്കൂ.",
    "back": "Put the chopped tomatoes in the same oil and stir a minute on medium flame."
   },
-  "seg.8032f2a2778c": {
-   "src": "Cook the tomatoes with turmeric and salt till soft and the juice dries up. Cover for the first 5 minutes, then cook uncovered, stirring now and then, about 12–15 minutes in all, until the tomatoes are pulpy and oil shows at the edges.",
-   "t": "തക്കാളി മഞ്ഞളും ഉപ്പും ചേർത്ത് മൃദുവായി നീര് വറ്റുന്നതുവരെ വേവിക്കൂ. ആദ്യ 5 മിനിറ്റ് മൂടിവച്ച്, പിന്നെ മൂടാതെ ഇടയ്ക്കിടെ ഇളക്കി, തക്കാളി കുഴഞ്ഞ് അരികുകളിൽ എണ്ണ തെളിയുന്നതുവരെ ആകെ ഏകദേശം 12–15 മിനിറ്റ് വേവിക്കൂ.",
-   "back": "Cook the tomatoes with turmeric and salt until soft and the juice dries up. Covered for the first 5 minutes, then uncovered, stirring now and then, cook about 12–15 minutes in all until the tomatoes are mushy and oil shows at the edges."
+  "seg.975ced1070bd": {
+   "src": "Cook the tomatoes with turmeric and salt till soft and the juice dries up. Cover for the first 5 minutes, then cook uncovered, stirring now and then, about 12–15 minutes in all, until the tomatoes are pulpy and oil shows at the edges. Draw a line through the tomatoes with the spoon: if it stays open for a few seconds and no water runs in, they are done. Juicy tomatoes can take up to 20 minutes.",
+   "t": "തക്കാളി മഞ്ഞളും ഉപ്പും ചേർത്ത് മൃദുവായി നീര് വറ്റുന്നതുവരെ വേവിക്കൂ. ആദ്യ 5 മിനിറ്റ് മൂടിവച്ച്, പിന്നെ മൂടാതെ ഇടയ്ക്കിടെ ഇളക്കി, തക്കാളി കുഴഞ്ഞ് അരികുകളിൽ എണ്ണ തെളിയുന്നതുവരെ ആകെ ഏകദേശം 12–15 മിനിറ്റ് വേവിക്കൂ. പാനിലെ തക്കാളിയുടെ നടുവിലൂടെ സ്പൂൺ കൊണ്ട് ഒരു വര വരയ്ക്കൂ: ആ വര ഏതാനും സെക്കൻഡ് മൂടിപ്പോകാതെ അങ്ങനെതന്നെ നിൽക്കുകയും അതിലേക്ക് വെള്ളം ഒഴുകിവരാതിരിക്കുകയും ചെയ്താൽ, തക്കാളി പാകമായി. നീര് കൂടുതലുള്ള തക്കാളിക്ക് ആകെ 20 മിനിറ്റ് വരെ വേണ്ടിവരാം.",
+   "back": "Cook the tomato with turmeric and salt until it is soft and the juice dries up. Covered for the first 5 minutes, then uncovered, stirring from time to time, cook about 12–15 minutes in total until the tomato is mushy and oil appears at the edges. Draw a line with a spoon through the middle of the tomato in the pan: if that line stays just so for a few seconds without closing over and no water flows into it, the tomato is done. Tomatoes with more juice may need up to 20 minutes in total."
   },
   "seg.c1820dcae462": {
    "src": "In the stone roti or a mixer jar, first grind the fried dals and methi to a coarse powder.",
@@ -6646,6 +6651,11 @@
    "t": "സന്നം മുളകുപൊടി ഇടത്തരം എരിവ് നൽകും. 2 ടീസ്പൂണിൽ തുടങ്ങി, രുചിച്ചശേഷം കൂട്ടൂ; പച്ചടി വച്ചിരിക്കുമ്പോൾ എരിവ് അല്പം അടങ്ങും.",
    "back": "Sannam chilli powder gives medium heat. Start with 2 tsp and increase after tasting; the heat settles a little as the pachadi sits."
   },
+  "seg.e9ce630fb0cf": {
+   "src": "You can also stir the chilli powder into the hot tomatoes after switching off. Then do not add it again when you grind.",
+   "t": "വേണമെങ്കിൽ, തീ ഓഫ് ചെയ്തശേഷം മുളകുപൊടി ചൂടുള്ള തക്കാളിയിൽത്തന്നെ ഇളക്കിച്ചേർക്കാം. അങ്ങനെ ചെയ്താൽ, അരയ്ക്കുമ്പോൾ വീണ്ടും മുളകുപൊടി ചേർക്കരുത്.",
+   "back": "If you want, after turning off the flame you can stir the chilli powder right into the hot tomato. If you do so, do not add chilli powder again when grinding."
+  },
   "seg.d7301a50c407": {
    "src": "Onion-tomato: fry 1 sliced onion until soft before the tomatoes go in.",
    "t": "സവാള-തക്കാളി: തക്കാളി ചേർക്കുന്നതിന് മുമ്പ് 1 അരിഞ്ഞ സവാള മൃദുവാകുന്നതുവരെ വഴറ്റൂ.",
@@ -6666,10 +6676,10 @@
    "t": "ചൂടുചോറിൽ ഒരു സ്പൂൺ ഇട്ട് അല്പം നെയ്യോടൊപ്പം കുഴയ്ക്കൂ, അല്ലെങ്കിൽ ദോശ, ഇഡ്ഡലി, പെസരട്ട്, ഉപ്മ എന്നിവയോടൊപ്പം വിളമ്പൂ.",
    "back": "Put a spoonful on hot rice and mix with a little ghee, or serve with dosa, idli, pesarattu and upma."
   },
-  "seg.3f0b892d2728": {
-   "src": "Keep it in a clean, dry glass jar in the fridge and eat within 4 days. Always use a dry spoon.",
-   "t": "വൃത്തിയുള്ള, ഉണങ്ങിയ ഗ്ലാസ് ഭരണിയിൽ ഫ്രിഡ്ജിൽ വച്ച് 4 ദിവസത്തിനുള്ളിൽ കഴിക്കൂ. എപ്പോഴും ഉണങ്ങിയ സ്പൂൺ ഉപയോഗിക്കൂ.",
-   "back": "Keep in the fridge in a clean, dry glass jar and eat within 4 days. Always use a dry spoon."
+  "seg.88614bdbb786": {
+   "src": "Put it in the fridge within 2 hours of cooking, in a clean, dry glass jar, and eat it within 3 days. Always use a dry spoon.",
+   "t": "പാകം ചെയ്തുകഴിഞ്ഞ് 2 മണിക്കൂറിനുള്ളിൽ പച്ചടി വൃത്തിയുള്ള, ഉണങ്ങിയ ഗ്ലാസ് ഭരണിയിലാക്കി ഫ്രിഡ്ജിൽ വയ്ക്കൂ; 3 ദിവസത്തിനുള്ളിൽ കഴിക്കൂ. എപ്പോഴും ഉണങ്ങിയ സ്പൂൺ ഉപയോഗിക്കൂ.",
+   "back": "Within 2 hours after cooking is finished, put the pachadi in a clean, dry glass jar and keep it in the fridge; eat within 3 days. Always use a dry spoon."
   },
   "seg.20425f76c6e2": {
    "src": "How do you make Andhra tomato pachadi?",
@@ -6681,10 +6691,10 @@
    "t": "എന്റെ ടൊമാറ്റോ പച്ചടിക്ക് എന്തുകൊണ്ടാണ് കയ്പ്പ്?",
    "back": "Why is my tomato pachadi bitter?"
   },
-  "seg.b367557bedfc": {
-   "src": "Usually the methi seeds burnt or there were too many. Use only ¼ tsp for 500 g tomatoes and fry them on medium-low heat, lifting them out as soon as they turn golden.",
-   "t": "മിക്കപ്പോഴും ഉലുവ കരിഞ്ഞതുകൊണ്ടോ കൂടിപ്പോയതുകൊണ്ടോ. 500 g തക്കാളിക്ക് ¼ ടീസ്പൂൺ മാത്രം ഉപയോഗിച്ച്, ഇടത്തരം-ചെറുതീയിൽ വറുത്ത്, സ്വർണ്ണനിറമായാലുടൻ കോരിയെടുക്കൂ.",
-   "back": "Usually because the fenugreek burnt or was too much. Use only ¼ tsp for 500 g tomatoes, fry on medium-low flame, and scoop out as soon as it turns golden."
+  "seg.e09147d0e3f0": {
+   "src": "Usually the methi burnt. Burnt dal or burnt red chillies can do it too. Fry the dals and methi on medium-low heat and lift them out as soon as they turn golden. Give the red chillies only a few seconds in the oil.",
+   "t": "മിക്കപ്പോഴും ഉലുവ കരിഞ്ഞതുകൊണ്ടാണ്. പരിപ്പോ ഉണക്കമുളകോ കരിഞ്ഞാലും പച്ചടി കയ്ക്കാം. പരിപ്പുകളും ഉലുവയും ഇടത്തരം-ചെറുതീയിൽ വറുത്ത്, സ്വർണ്ണനിറമായാലുടൻ എണ്ണയിൽ നിന്ന് കോരിയെടുക്കൂ. ഉണക്കമുളക് എണ്ണയിൽ ഏതാനും സെക്കൻഡ് മാത്രം വറുക്കൂ.",
+   "back": "Most often it is because the fenugreek burnt. The pachadi can also be bitter if the dal or the dried chilli burns. Fry the dals and the fenugreek on a medium-low flame, and scoop them out of the oil as soon as they turn golden. Fry the dried chilli in the oil for only a few seconds."
   },
   "seg.acdf33e5cc6d": {
    "src": "Can I make tomato pachadi without tamarind?",
@@ -11741,20 +11751,20 @@
    "t": "കൂട്ടിന് കൂടുതൽ ചൂടുനെയ്യ് വേണം, അല്ലെങ്കിൽ അത് തണുത്തുപോയി. ഒന്നുരണ്ട് സ്പൂൺ നെയ്യ് ചൂടാക്കി, സ്പൂൺ കൊണ്ട് ഇളക്കിച്ചേർക്കൂ. കൈ പൊള്ളാതെ തൊടാവുന്നത്ര കൂട്ട് തണുക്കുന്നതുവരെ കാത്തിരിക്കൂ, പിന്നെ ഇളംചൂടുള്ളപ്പോൾതന്നെ ലഡു ഉരുട്ടൂ.",
    "back": "The mixture needs more hot ghee, or it has gone cold. Heat one or two spoons of ghee and stir it in with a spoon. Wait until the mixture has cooled enough to be touched without burning the hand, then roll the laddus while it is still lukewarm."
   },
-  "seg.3a52ff142205": {
-   "src": "Total includes 10 minutes for the tomatoes to cool before grinding.",
-   "t": "അരയ്ക്കുന്നതിന് മുമ്പ് തക്കാളി തണുക്കാനുള്ള 10 മിനിറ്റും ആകെ സമയത്തിൽ ഉൾപ്പെടുന്നു.",
-   "back": "The 10 minutes for the tomatoes to cool before grinding are also included in the total time."
+  "seg.0ef570346893": {
+   "src": "Total includes 30 minutes for the tomatoes to cool before grinding.",
+   "t": "അരയ്ക്കുന്നതിന് മുമ്പ് തക്കാളി തണുക്കാനുള്ള 30 മിനിറ്റും ആകെ സമയത്തിൽ ഉൾപ്പെടുന്നു.",
+   "back": "The 30 minutes for the tomato to cool before grinding are also included in the total time."
   },
-  "seg.f6b37130ba42": {
-   "src": "Switch off and stir in the tamarind so it softens in the heat. Spread everything on a plate and let it cool completely, at least 10 minutes; hot tomatoes can blow the lid off a mixer jar.",
-   "t": "തീ ഓഫ് ചെയ്ത്, ചൂടിൽ മൃദുവാകാൻ പുളി ഇളക്കിച്ചേർക്കൂ. എല്ലാം ഒരു പ്ലേറ്റിൽ നിരത്തി, പൂർണ്ണമായി തണുക്കാൻ വയ്ക്കൂ, കുറഞ്ഞത് 10 മിനിറ്റ്; ചൂടുള്ള തക്കാളി അരച്ചാൽ മിക്സി ജാറിന്റെ അടപ്പ് തെറിച്ചുപോകാം.",
-   "back": "Turn off the flame and stir in the tamarind so that it softens in the heat. Spread everything on a plate and leave it to cool completely, at least 10 minutes; if you grind hot tomatoes, the lid of the mixer jar can fly off."
+  "seg.ac4f5ae83c72": {
+   "src": "Switch off and stir in the tamarind so it softens in the heat. Spread everything on a wide plate and let it cool for 20 to 30 minutes, until there is no steam and it feels cool to touch. Never grind it hot: steam can throw the lid off the mixer jar.",
+   "t": "തീ ഓഫ് ചെയ്ത്, ചൂടിൽ മൃദുവാകാൻ പുളി ഇളക്കിച്ചേർക്കൂ. എല്ലാം വീതിയുള്ള ഒരു പ്ലേറ്റിൽ നിരത്തി, 20 മുതൽ 30 മിനിറ്റ് വരെ തണുക്കാൻ വയ്ക്കൂ; ആവി വരുന്നത് പൂർണ്ണമായി നിന്നിരിക്കണം, കൈകൊണ്ട് തൊട്ടാൽ തണുത്തിരിക്കണം. തക്കാളി ചൂടോടെ ഒരിക്കലും അരയ്ക്കരുത്: ആവി കാരണം മിക്സി ജാറിന്റെ അടപ്പ് തെറിച്ചുപോകാം.",
+   "back": "Turn off the flame and stir in the tamarind so it softens in the heat. Spread everything on a wide plate and leave it to cool for 20 to 30 minutes; the steam must have stopped completely, and it must be cool when touched with the hand. Never grind the tomato hot: the steam can make the mixer jar's lid fly off."
   },
-  "seg.bb3814514a20": {
-   "src": "Andhra tomato pachadi: tomatoes cooked down with turmeric, ground coarse with Sannam chilli powder, garlic and tamarind, then tempered. Serves 4 in 45 minutes.",
-   "t": "ആന്ധ്ര ടൊമാറ്റോ പച്ചടി: മഞ്ഞൾ ചേർത്ത് വറ്റിച്ച തക്കാളി, സന്നം മുളകുപൊടി, വെളുത്തുള്ളി, പുളി എന്നിവയോടൊപ്പം തരുതരുപ്പായി അരച്ച്, താളിക്കുന്നു. 45 മിനിറ്റിൽ 4 പേർക്ക്.",
-   "back": "Andhra tomato pachadi: tomatoes cooked down with turmeric are coarsely ground with Sannam chilli powder, garlic and tamarind, and tempered. In 45 minutes for 4 people."
+  "seg.d2004618ef21": {
+   "src": "Andhra tomato pachadi: tomatoes cooked down with turmeric, ground coarse with Sannam chilli powder, garlic and tamarind, then tempered. Serves 4 in 65 minutes.",
+   "t": "ആന്ധ്ര ടൊമാറ്റോ പച്ചടി: മഞ്ഞൾ ചേർത്ത് വറ്റിച്ച തക്കാളി, സന്നം മുളകുപൊടി, വെളുത്തുള്ളി, പുളി എന്നിവയോടൊപ്പം തരുതരുപ്പായി അരച്ച്, താളിക്കുന്നു. 65 മിനിറ്റിൽ 4 പേർക്ക്.",
+   "back": "Andhra tomato pachadi: ground coarsely together with tomato cooked dry with turmeric, Sannam chilli powder, garlic and tamarind, and tempered. In 65 minutes, for 4 people."
   },
   "seg.82e4bda34697": {
    "src": "Let the pressure drop on its own, about 10 minutes, and open the lid only then. Take out a few grains with a spoon and let them cool for a moment: the dal is done when a grain mashes completely between two fingers.",
@@ -11931,10 +11941,10 @@
    "t": "പരിപ്പുകളും ഉലുവയും എണ്ണയിൽ വറുത്ത്, തക്കാളി മഞ്ഞളും ഉപ്പും ചേർത്ത് വറ്റിച്ച്, തണുക്കാൻ വച്ച്, പിന്നെ സന്നം മുളകുപൊടി, വെളുത്തുള്ളി, പുളി എന്നിവയോടൊപ്പം തരുതരുപ്പായി അരയ്ക്കൂ. കടുകും കറിവേപ്പിലയും താളിച്ച് പൂർത്തിയാക്കൂ.",
    "back": "Fry the dals and fenugreek in oil, cook the tomatoes down with turmeric and salt added, leave them to cool, then grind coarsely with Sannam chilli powder, garlic and tamarind. Finish by tempering mustard seeds and curry leaves."
   },
-  "seg.c53aa799db92": {
-   "src": "Up to 4 days in the fridge in a clean, dry jar, as long as the tomatoes were cooked down well and you use a dry spoon.",
-   "t": "തക്കാളി നന്നായി വറ്റിക്കുകയും ഉണങ്ങിയ സ്പൂൺ ഉപയോഗിക്കുകയും ചെയ്താൽ, വൃത്തിയുള്ള, ഉണങ്ങിയ ഭരണിയിൽ ഫ്രിഡ്ജിൽ 4 ദിവസം വരെ സൂക്ഷിക്കാം.",
-   "back": "If you cook the tomatoes down well and use a dry spoon, it can be kept in a clean, dry jar in the fridge for up to 4 days."
+  "seg.d68859aa192b": {
+   "src": "Up to 3 days in the fridge in a clean, dry jar, if it goes in within 2 hours of cooking, the tomatoes were cooked down well and you use a dry spoon.",
+   "t": "വൃത്തിയുള്ള, ഉണങ്ങിയ ഭരണിയിൽ ഫ്രിഡ്ജിൽ 3 ദിവസം വരെ സൂക്ഷിക്കാം. പക്ഷേ, പാകം ചെയ്തുകഴിഞ്ഞ് 2 മണിക്കൂറിനുള്ളിൽ പച്ചടി ഫ്രിഡ്ജിൽ വച്ചിരിക്കണം, തക്കാളി നന്നായി വറ്റിച്ചിരിക്കണം, ഉണങ്ങിയ സ്പൂൺ തന്നെ ഉപയോഗിക്കണം.",
+   "back": "It can be kept up to 3 days in the fridge in a clean, dry jar. But the pachadi must have been put in the fridge within 2 hours after cooking is finished, the tomato must have been cooked down well, and only a dry spoon must be used."
   },
   "seg.d352d334557f": {
    "src": "Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 2 days. The dal thickens when chilled; add a little hot water and reheat until steaming hot.",
@@ -12131,10 +12141,10 @@
    "t": "അതെ. അവ ഫ്രിഡ്ജിൽത്തന്നെ വച്ച്, ഐസ് മുഴുവൻ അലിഞ്ഞശേഷം, നന്നായി വെള്ളം വാർത്ത്, മഞ്ഞളും ഉപ്പും പുരട്ടുന്നതിന് മുമ്പ് ഒപ്പി ഉണക്കൂ. ഫ്രോസൺ ചെമ്മീൻ കൂടുതൽ വെള്ളം വിടും എന്നതിനാൽ, ചെമ്മീൻ ചേർക്കുന്നതിന് മുമ്പ് മസാല അല്പം കൂടുതൽ നേരം വേവിക്കൂ.",
    "back": "Yes. Keep them in the fridge itself, and after all the ice has melted, drain the water well and pat them dry before rubbing on turmeric and salt. Because frozen prawns let out more water, cook the masala for a little longer before adding the prawns."
   },
-  "seg.7b13a8c3c6d4": {
-   "src": "Grind the dals, garlic, tamarind, chilli powder and cooled tomatoes coarsely. In a mixer, add the garlic, chilli powder and the cooled tomatoes with the tamarind to the dal powder and pulse 4–5 times without water; stop while it still has texture. Stir in the coriander leaves, if using.",
-   "t": "പരിപ്പുകൾ, വെളുത്തുള്ളി, പുളി, മുളകുപൊടി, ചൂടാറിയ തക്കാളി എന്നിവ തരുതരുപ്പായി അരയ്ക്കൂ. മിക്സിയിൽ, പരിപ്പുപൊടിയിലേക്ക് വെളുത്തുള്ളി, മുളകുപൊടി, പുളി ചേർത്ത ചൂടാറിയ തക്കാളി എന്നിവ ചേർത്ത്, വെള്ളമില്ലാതെ 4–5 തവണ കറക്കൂ; തരുതരുപ്പ് ബാക്കിയിരിക്കെ നിർത്തൂ. വേണമെങ്കിൽ മല്ലിയില ഇളക്കിച്ചേർക്കൂ.",
-   "back": "Grind the dals, garlic, tamarind, chilli powder and cooled tomatoes coarsely. In the mixer, to the dal powder add the garlic, the chilli powder and the cooled tomatoes with tamarind added, and run it 4–5 times without water; stop while some coarseness remains. If you want, stir in coriander leaves."
+  "seg.dbf66e424460": {
+   "src": "Grind the dals, garlic, tamarind, chilli powder and cooled tomatoes coarsely. In a mixer, add the garlic, chilli powder, tamarind and cooled tomatoes to the dal powder, fill the jar at most half and hold the lid. Pulse 4–5 times without water; stop while it still has texture. Switch off and wait for the blade to stop before you open the jar. Stir in the coriander leaves, if using.",
+   "t": "പരിപ്പുകൾ, വെളുത്തുള്ളി, പുളി, മുളകുപൊടി, ചൂടാറിയ തക്കാളി എന്നിവ തരുതരുപ്പായി അരയ്ക്കൂ. മിക്സിയിൽ, പരിപ്പുപൊടിയിലേക്ക് വെളുത്തുള്ളി, മുളകുപൊടി, പുളി, ചൂടാറിയ തക്കാളി എന്നിവ ചേർക്കൂ. ജാർ പകുതിയിൽ കൂടുതൽ നിറയ്ക്കരുത്; അരയ്ക്കുമ്പോൾ അടപ്പ് കൈകൊണ്ട് അമർത്തിപ്പിടിക്കൂ. വെള്ളമില്ലാതെ, നിർത്തിനിർത്തി 4–5 തവണ കറക്കൂ; തരുതരുപ്പ് ബാക്കിയിരിക്കെ നിർത്തൂ. മിക്സി ഓഫ് ചെയ്ത്, ബ്ലേഡ് പൂർണ്ണമായി നിൽക്കുന്നതുവരെ കാത്തിരിക്കൂ; അതിനുശേഷം മാത്രം ജാർ തുറക്കൂ. വേണമെങ്കിൽ അവസാനം മല്ലിയില ഇളക്കിച്ചേർക്കൂ.",
+   "back": "Grind the dals, garlic, tamarind, chilli powder and cooled tomato coarsely. In the mixer, add garlic, chilli powder, tamarind and the cooled tomato to the dal powder. Do not fill the jar more than half; press the lid down and hold it with your hand while grinding. Without water, spin it 4–5 times, stopping in between; stop while some coarseness is left. Switch the mixer off and wait until the blade stops completely; only after that open the jar. If you want, stir in coriander leaves at the end."
   },
   "seg.b730caf99fca": {
    "src": "Spoon the pachadi into a bowl. Temper with mustard, red chillies and curry leaves; pour over. For this, heat 1 tbsp oil in a small pan and add the mustard seeds; when they splutter, add the urad dal and fry until golden.",

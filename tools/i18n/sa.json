@@ -2621,10 +2621,10 @@
    "t": "रागि जावा पाकविधिपत्रम्",
    "back": "Recipe card for Ragi Java"
   },
-  "seg.f151f27465de": {
-   "src": "With Sannam Chilli Powder · makes about 1½ cups",
-   "t": "सन्नम-रक्तमरिचचूर्णेन सह · प्रायः 1½ चषकाः भवन्ति",
-   "back": "With Sannam chilli powder · makes about 1½ cups (chashaka)"
+  "seg.2deb6d35b08c": {
+   "src": "With Sannam Chilli Powder · makes about 1¼ to 1½ cups",
+   "t": "सन्नम-रक्तमरिचचूर्णेन सह · प्रायः 1¼ तः 1½ चषकमिता पच्चडि भवति",
+   "back": "Together with Sannam red-chilli powder · roughly from 1¼, 1½ cup-measures of pachadi results"
   },
   "seg.2aa376ceaeac": {
    "src": "Andhra home cooking with our kaaram, pasupu, bellam and jeedipappu, from Sunday kodi kura to festival paramannam. Each recipe links to the pack it uses.",
@@ -3250,6 +3250,11 @@
    "src": "⟦1⟧Total⟦/1⟧60 min",
    "t": "⟦1⟧आहत्य⟦/1⟧60 निमेषाः",
    "back": "⟦1⟧Total⟦/1⟧60 minutes"
+  },
+  "seg.ef8d4d8b473c": {
+   "src": "⟦1⟧Total⟦/1⟧65 min",
+   "t": "⟦1⟧आहत्य⟦/1⟧65 निमेषाः",
+   "back": "⟦1⟧Total⟦/1⟧65 minutes"
   },
   "seg.aed84f9a20f5": {
    "src": "Marinate fish with salt, turmeric and chilli powder, fry onions and spices, boil them in tamarind water, then simmer the fish gently in the gravy without stirring.",
@@ -6536,20 +6541,20 @@
    "t": "टमाटा पच्चडि आन्ध्रपाकशालानां दैनिकः अवलेहः: पक्वाः टमाटाः भृष्टदालैः सह तैले विलाप्य, ततः रक्तमरिचेन, लशुनेन, स्वल्पया चिञ्चया च सह स्थूलं पिष्यन्ते। बहुषु गृहेषु अद्यापि स्थूलस्य चमसग्राह्यस्य रूपस्य कृते शिलापेषण्यां (रोलु) पिष्यते, यद्यपि अल्पावर्तनैः मिश्रकयन्त्रम् अपि कार्यं करोति। उष्णौदनेन घृतेन, दोसया, इड्ल्या, पेसरट्टुना च सह भक्ष्यते।",
    "back": "Tomato pachadi is the everyday chutney of Andhra kitchens: ripe tomatoes are melted down in oil with roasted dals, then ground coarse with red chilli, garlic and a little tamarind. In many homes it is still ground on a grinding stone (rolu) for a coarse, spoonable texture, though a mixer with short pulses also works. It is eaten with hot rice and ghee, dosa, idli and pesarattu."
   },
-  "seg.7735dff0ccd2": {
-   "src": "Our Sannam chilli powder gives it a deep red colour and steady, medium heat, and a little turmeric powder goes in with the tomatoes. This recipe makes about 1½ cups.",
-   "t": "अस्माकं सन्नम-रक्तमरिचचूर्णम् अस्मै गाढरक्तवर्णं स्थिरां मध्यमतीक्ष्णतां च ददाति, टमाटाभिः सह स्वल्पं हरिद्राचूर्णं च योज्यते। अनेन विधिना प्रायः 1½ चषकौ भवतः।",
-   "back": "Our Sannam red chilli powder gives it a deep red colour and steady medium heat, and a little turmeric powder is added with the tomatoes. By this method about 1½ cups are made."
+  "seg.136823611ab2": {
+   "src": "Our Sannam chilli powder gives it a deep red colour and steady, medium heat, and a little turmeric powder goes in with the tomatoes. This recipe makes about 1¼ to 1½ cups.",
+   "t": "अस्माकं सन्नम-रक्तमरिचचूर्णम् अस्मै गाढरक्तवर्णं स्थिरां मध्यमतीक्ष्णतां च ददाति, टमाटाभिः सह स्वल्पं हरिद्राचूर्णं च योज्यते। अनेन विधिना प्रायः 1¼ तः 1½ चषकमिता पच्चडि भवति।",
+   "back": "Our Sannam red chilli powder gives this a deep red colour and a steady medium sharpness, and a little turmeric powder is added with the tomatoes. By this method about 1¼ to 1½ cups of pachadi come out."
   },
-  "seg.b1c1b86f9804": {
-   "src": "⟦1⟧Makes⟦/1⟧about 1½ cups",
-   "t": "⟦1⟧परिमाणम्⟦/1⟧प्रायः 1½ चषकौ",
-   "back": "⟦1⟧Quantity⟦/1⟧about 1½ cups"
+  "seg.6a66c7e587a0": {
+   "src": "⟦1⟧Makes⟦/1⟧about 1¼ to 1½ cups",
+   "t": "⟦1⟧परिमाणम्⟦/1⟧प्रायः 1¼ तः 1½ चषकमितम्",
+   "back": "⟦1⟧Quantity⟦/1⟧about 1¼ to 1½ cups"
   },
-  "seg.009122dbb206": {
-   "src": "Ingredients ⟦1⟧makes about 1½ cups⟦/1⟧",
-   "t": "सामग्री ⟦1⟧प्रायः 1½ चषकौ भवतः⟦/1⟧",
-   "back": "Ingredients ⟦1⟧makes about 1½ cups⟦/1⟧"
+  "seg.0a8ec3a1b9e0": {
+   "src": "Ingredients ⟦1⟧makes about 1¼ to 1½ cups⟦/1⟧",
+   "t": "सामग्री ⟦1⟧प्रायः 1¼ तः 1½ चषकमिता पच्चडि भवति⟦/1⟧",
+   "back": "Ingredients ⟦1⟧about 1¼ to 1½ cups of pachadi come out⟦/1⟧"
   },
   "seg.4171dd59d18a": {
    "src": "2 tbsp oil ⟦1⟧groundnut or sesame oil⟦/1⟧",
@@ -6561,10 +6566,10 @@
    "t": "1 महाचमसः माषदालम्",
    "back": "1 tablespoon urad dal"
   },
-  "seg.826b52ef9f19": {
-   "src": "¼ tsp methi seeds ⟦1⟧fenugreek seeds; no more, or the pachadi turns bitter⟦/1⟧",
-   "t": "¼ लघुचमसः मेथिकाबीजानि ⟦1⟧न अधिकम्, अन्यथा पच्चडि तिक्ता भवति⟦/1⟧",
-   "back": "¼ teaspoon fenugreek seeds ⟦1⟧not more, otherwise the pachadi becomes bitter⟦/1⟧"
+  "seg.62aff7d600f3": {
+   "src": "¼ tsp methi seeds ⟦1⟧fenugreek seeds; lift them out when golden, burnt methi is bitter⟦/1⟧",
+   "t": "¼ लघुचमसः मेथिकाबीजानि ⟦1⟧यदा सुवर्णवर्णानि भवन्ति तदा एव उद्धरतु; दग्धा मेथिका तिक्ता भवति⟦/1⟧",
+   "back": "¼ small spoon fenugreek seeds ⟦1⟧take them out just when they become golden; burnt fenugreek is bitter⟦/1⟧"
   },
   "seg.6cd60f9cc4c2": {
    "src": "5 medium tomatoes ⟦1⟧about 500 g, ripe and red, chopped⟦/1⟧",
@@ -6576,10 +6581,10 @@
    "t": "2 लघुचमसौ सन्नम-रक्तमरिचचूर्णम् ⟦1⟧अधिकतीक्ष्णायै पच्चड्यै 1 महाचमसं यावत्⟦/1⟧",
    "back": "2 teaspoons Sannam red chilli powder ⟦1⟧up to 1 tablespoon for a hotter pachadi⟦/1⟧"
   },
-  "seg.f7c3bb463ff4": {
-   "src": "marble-sized tamarind ⟦1⟧about 5 g, seeds removed⟦/1⟧",
-   "t": "गुलिकाप्रमाणा चिञ्चा ⟦1⟧प्रायः 5 g, बीजरहिता⟦/1⟧",
-   "back": "Marble-sized tamarind ⟦1⟧about 5 g, seedless⟦/1⟧"
+  "seg.fdbb70b14c33": {
+   "src": "marble-sized tamarind ⟦1⟧about 5 g, a ball about 2 cm across; seeds removed⟦/1⟧",
+   "t": "गुलिकाप्रमाणा चिञ्चा ⟦1⟧प्रायः 5 g, प्रायः 2 cm विस्तृतः गोलकः; बीजरहिता⟦/1⟧",
+   "back": "Tamarind the size of a small ball ⟦1⟧about 5 g, a ball about 2 cm wide; without seeds⟦/1⟧"
   },
   "seg.2f8f5bd3f25f": {
    "src": "¼ cup coriander leaves (optional) ⟦1⟧roughly chopped⟦/1⟧",
@@ -6611,10 +6616,10 @@
    "t": "तस्मिन्नेव तैले कर्तिताः टमाटाः योजयित्वा मध्यमाग्नौ एकं निमेषं चालयतु।",
    "back": "In the same oil add the cut tomatoes and stir one minute on medium fire."
   },
-  "seg.8032f2a2778c": {
-   "src": "Cook the tomatoes with turmeric and salt till soft and the juice dries up. Cover for the first 5 minutes, then cook uncovered, stirring now and then, about 12–15 minutes in all, until the tomatoes are pulpy and oil shows at the edges.",
-   "t": "टमाटाः हरिद्रया लवणेन च सह मृदुत्वपर्यन्तं रसः यावत् शुष्यति तावत् पचतु। प्रथमान् 5 निमेषान् आच्छादयतु, ततः अनाच्छाद्य मध्ये मध्ये चालयन् पचतु, आहत्य प्रायः 12–15 निमेषाः, यावत् टमाटाः मर्दिताः पार्श्वेषु तैलं च दृश्यते।",
-   "back": "Cook the tomatoes with turmeric and salt until soft, until the juice dries up. Cover for the first 5 minutes, then cook uncovered stirring now and then, about 12–15 minutes in all, until the tomatoes are mashed and oil is seen at the sides."
+  "seg.975ced1070bd": {
+   "src": "Cook the tomatoes with turmeric and salt till soft and the juice dries up. Cover for the first 5 minutes, then cook uncovered, stirring now and then, about 12–15 minutes in all, until the tomatoes are pulpy and oil shows at the edges. Draw a line through the tomatoes with the spoon: if it stays open for a few seconds and no water runs in, they are done. Juicy tomatoes can take up to 20 minutes.",
+   "t": "टमाटाः हरिद्रया लवणेन च सह मृदुत्वपर्यन्तं रसः यावत् शुष्यति तावत् पचतु। प्रथमान् 5 निमेषान् आच्छादयतु, ततः अनाच्छाद्य मध्ये मध्ये चालयन् पचतु, आहत्य प्रायः 12–15 निमेषान्, यावत् टमाटाः मर्दिताः इव भवन्ति पार्श्वेषु तैलं च दृश्यते। टमाटानां मध्ये चमसेन रेखां करोतु यथा स्थाल्याः तलं दृश्येत। यदि रेखा कतिपयक्षणान् यावत् तथा एव तिष्ठति, जलं च तस्यां न प्रविशति, तर्हि टमाटाः पक्वाः। बहुरसानां टमाटानां पाकः 20 निमेषान् यावत् अपि भवेत्।",
+   "back": "Cook the tomatoes with turmeric and salt until soft, for as long as it takes the juice to dry. Cover for the first 5 minutes, then uncover and cook, stirring now and then, about 12–15 minutes altogether, until the tomatoes become as if crushed and oil is seen at the sides. Make a line with a spoon in the middle of the tomatoes so that the bottom of the pan is seen. If the line stays just so for a few moments, and water does not enter it, then the tomatoes are cooked. The cooking of very juicy tomatoes may take even up to 20 minutes."
   },
   "seg.c1820dcae462": {
    "src": "In the stone roti or a mixer jar, first grind the fried dals and methi to a coarse powder.",
@@ -6646,6 +6651,11 @@
    "t": "सन्नम-रक्तमरिचचूर्णं मध्यमां तीक्ष्णतां ददाति। 2 लघुचमसाभ्याम् आरभ्य आस्वादनानन्तरम् अधिकं योजयतु; स्थितायां पच्चड्यां तीक्ष्णता किञ्चित् शाम्यति।",
    "back": "Sannam red chilli powder gives medium heat. Start with 2 teaspoons and add more after tasting; in a pachadi that has stood the heat calms a little."
   },
+  "seg.e9ce630fb0cf": {
+   "src": "You can also stir the chilli powder into the hot tomatoes after switching off. Then do not add it again when you grind.",
+   "t": "अग्निं निर्वाप्य उष्णासु टमाटासु एव रक्तमरिचचूर्णं मिश्रयितुम् अपि शक्यते। तथा कृते पेषणकाले तत् पुनः मा योजयतु।",
+   "back": "After putting out the fire, the red chilli powder can also be mixed straight into the hot tomatoes. If that is done, do not add it again at the time of grinding."
+  },
   "seg.d7301a50c407": {
    "src": "Onion-tomato: fry 1 sliced onion until soft before the tomatoes go in.",
    "t": "पलाण्डु-टमाटा: टमाटायोजनात् पूर्वं 1 कर्तितं पलाण्डुं मृदुत्वपर्यन्तं भर्जयतु।",
@@ -6666,10 +6676,10 @@
    "t": "उष्णौदने स्वल्पेन घृतेन सह चमसमात्रं मिश्रयतु, अथवा दोसया, इड्ल्या, पेसरट्टुना, उप्मया वा सह परिवेषयतु।",
    "back": "Mix a spoonful into hot rice with a little ghee, or serve with dosa, idli, pesarattu or upma."
   },
-  "seg.3f0b892d2728": {
-   "src": "Keep it in a clean, dry glass jar in the fridge and eat within 4 days. Always use a dry spoon.",
-   "t": "स्वच्छे शुष्के काचपात्रे शीतकपेटिकायां रक्षतु 4 दिनेषु च भक्षयतु। सर्वदा शुष्कं चमसं प्रयुङ्क्ताम्।",
-   "back": "Keep in a clean dry glass jar in the refrigerator and eat within 4 days. Always use a dry spoon."
+  "seg.88614bdbb786": {
+   "src": "Put it in the fridge within 2 hours of cooking, in a clean, dry glass jar, and eat it within 3 days. Always use a dry spoon.",
+   "t": "पाकात् परं 2 होरयोः अन्तः स्वच्छे शुष्के काचपात्रे शीतकपेटिकायां स्थापयतु, 3 दिनानाम् अन्तः च भक्षयतु। सर्वदा शुष्कं चमसं प्रयुङ्क्ताम्।",
+   "back": "Within 2 hours after cooking, put it in a clean, dry glass vessel in the fridge, and eat it within 3 days. Always use a dry spoon."
   },
   "seg.20425f76c6e2": {
    "src": "How do you make Andhra tomato pachadi?",
@@ -6681,10 +6691,10 @@
    "t": "मम टमाटा पच्चडि किमर्थं तिक्ता?",
    "back": "Why is my tomato pachadi bitter?"
   },
-  "seg.b367557bedfc": {
-   "src": "Usually the methi seeds burnt or there were too many. Use only ¼ tsp for 500 g tomatoes and fry them on medium-low heat, lifting them out as soon as they turn golden.",
-   "t": "प्रायः मेथिकाबीजानि दग्धानि अतिमात्राणि वा आसन्। 500 g टमाटाभ्यः केवलं ¼ लघुचमसं प्रयुङ्क्ताम्, मध्यम-मन्दाग्नौ भर्जयित्वा सुवर्णवर्णानि भवन्ति एव उद्धरतु।",
-   "back": "Usually the fenugreek seeds were burnt or too much. For 500 g tomatoes use only ¼ teaspoon, roast on medium-low fire and take them out as soon as they become golden."
+  "seg.e09147d0e3f0": {
+   "src": "Usually the methi burnt. Burnt dal or burnt red chillies can do it too. Fry the dals and methi on medium-low heat and lift them out as soon as they turn golden. Give the red chillies only a few seconds in the oil.",
+   "t": "प्रायः मेथिकाबीजानां दाहेन एवं भवति। दग्धैः दालैः दग्धैः शुष्करक्तमरिचैः वा अपि तिक्तता जायते। दालानि मेथिकाबीजानि च मध्यम-मन्दाग्नौ भर्जयतु, यदा सुवर्णवर्णानि भवन्ति तदा एव उद्धरतु। शुष्करक्तमरिचान् तैले कतिपयक्षणान् एव स्थापयतु।",
+   "back": "Mostly this happens through the burning of the fenugreek seeds. Bitterness also arises from burnt dals or from burnt dried red chillies. Roast the dals and the fenugreek seeds on a medium-low fire, and take them out just when they become golden. Keep the dried red chillies in the oil for only a few moments."
   },
   "seg.acdf33e5cc6d": {
    "src": "Can I make tomato pachadi without tamarind?",
@@ -11741,20 +11751,20 @@
    "t": "मिश्रणे अधिकम् उष्णघृतम् आवश्यकम्, अथवा तत् शीतलं जातम्। एकं द्वौ वा चमसौ घृतं तापयित्वा चमसेन मिश्रयतु। यावत् मिश्रणं हस्तेन स्पर्शयोग्यं शीतलं न भवति तावत् प्रतीक्षतां, ततः तस्मिन् कोष्णे सति एव लड्डुकान् रचयतु।",
    "back": "More hot ghee is needed in the mixture, or it has gone cold. Heat one or two spoons of ghee and mix it in with a spoon. Wait until the mixture is cool enough to touch by hand, then form the laddus while it is still lukewarm."
   },
-  "seg.3a52ff142205": {
-   "src": "Total includes 10 minutes for the tomatoes to cool before grinding.",
-   "t": "पेषणात् पूर्वं टमाटानां शीतलीभवनाय 10 निमेषाः अपि समग्रकाले गणिताः।",
-   "back": "The 10 minutes for the tomatoes to cool before grinding are also counted in the total time."
+  "seg.0ef570346893": {
+   "src": "Total includes 30 minutes for the tomatoes to cool before grinding.",
+   "t": "पेषणात् पूर्वं टमाटानां शीतलीभवनाय 30 निमेषाः अपि समग्रकाले गणिताः।",
+   "back": "The 30 minutes for the tomatoes to become cool before grinding are also counted in the total time."
   },
-  "seg.f6b37130ba42": {
-   "src": "Switch off and stir in the tamarind so it softens in the heat. Spread everything on a plate and let it cool completely, at least 10 minutes; hot tomatoes can blow the lid off a mixer jar.",
-   "t": "अग्निं निर्वाप्य चिञ्चां मिश्रयतु येन सा उष्णतया मृदूभवति। सर्वं स्थाल्यां प्रसार्य पूर्णतया शीतलीभवितुं ददातु, न्यूनातिन्यूनं 10 निमेषान्; टमाटाः उष्णाः चेत् मिश्रकयन्त्रस्य (मिक्सर) पात्रस्य पिधानं सहसा उत्पतेत्।",
-   "back": "Put out the fire and mix in the tamarind so that it softens with the heat. Spread everything on a plate and let it cool completely, at least 10 minutes; if the tomatoes are hot, the lid of the mixer jar may suddenly fly up."
+  "seg.ac4f5ae83c72": {
+   "src": "Switch off and stir in the tamarind so it softens in the heat. Spread everything on a wide plate and let it cool for 20 to 30 minutes, until there is no steam and it feels cool to touch. Never grind it hot: steam can throw the lid off the mixer jar.",
+   "t": "अग्निं निर्वाप्य चिञ्चां मिश्रयतु येन सा उष्णतया मृदूभवति। सर्वं विशाले भोजनपात्रे (प्लेट) प्रसार्य 20 तः 30 निमेषान् यावत् शीतलीभवितुं ददातु, यावत् बाष्पस्य निर्गमनं विरमति, सर्वं च स्पर्शे शीतलं भवति। उष्णं कदापि मा पिनष्टु; बाष्पेण मिश्रकयन्त्रस्य (मिक्सर) पात्रस्य पिधानं सहसा उत्पतेत्।",
+   "back": "Put out the fire and mix in the tamarind so that it becomes soft from the heat. Spread everything on a wide dish (plate) and let it cool for 20 to 30 minutes, until the steam stops coming out and everything is cool to the touch. Never grind it hot; steam may make the lid of the mixer jar suddenly fly up."
   },
-  "seg.bb3814514a20": {
-   "src": "Andhra tomato pachadi: tomatoes cooked down with turmeric, ground coarse with Sannam chilli powder, garlic and tamarind, then tempered. Serves 4 in 45 minutes.",
-   "t": "आन्ध्र टमाटा पच्चडि: टमाटाः हरिद्रया सह सङ्कोचपर्यन्तं पक्वाः, सन्नम-रक्तमरिचचूर्णेन लशुनेन चिञ्चया च सह स्थूलं पिष्टाः, ततः संस्कारेण (पोपु) युक्ताः। 45 निमेषेषु, 4 जनेभ्यः।",
-   "back": "Andhra tomato pachadi: tomatoes cooked with turmeric until they shrink, ground coarse with Sannam red chilli powder, garlic and tamarind, then given a tempering (popu). In 45 minutes, for 4 people."
+  "seg.d2004618ef21": {
+   "src": "Andhra tomato pachadi: tomatoes cooked down with turmeric, ground coarse with Sannam chilli powder, garlic and tamarind, then tempered. Serves 4 in 65 minutes.",
+   "t": "आन्ध्र टमाटा पच्चडि: टमाटाः हरिद्रया सह सङ्कोचपर्यन्तं पक्वाः, सन्नम-रक्तमरिचचूर्णेन लशुनेन चिञ्चया च सह स्थूलं पिष्टाः, ततः संस्कारेण (पोपु) युक्ताः। 65 निमेषेषु, 4 जनेभ्यः।",
+   "back": "Andhra tomato pachadi: tomatoes cooked with turmeric until they shrink, ground coarsely with Sannam red chilli powder, garlic and tamarind, then joined with a seasoning (popu). In 65 minutes, for 4 people."
   },
   "seg.82e4bda34697": {
    "src": "Let the pressure drop on its own, about 10 minutes, and open the lid only then. Take out a few grains with a spoon and let them cool for a moment: the dal is done when a grain mashes completely between two fingers.",
@@ -11931,10 +11941,10 @@
    "t": "दालानि मेथिकाबीजानि च तैले भर्जयतु, टमाटाः हरिद्रया लवणेन च सह तावत् पचतु यावत् ताः कोमलाः घनाः च भवन्ति, तत् सर्वं शीतलीभवितुं ददातु, ततः तत् सर्वं सन्नम-रक्तमरिचचूर्णेन, लशुनेन, चिञ्चया च सह स्थूलं पिनष्टु। अन्ते सर्षप-कृष्णनिम्बपत्र-संस्कारं ददातु।",
    "back": "Fry the dals and the fenugreek seeds in oil, cook the tomatoes with turmeric and salt until they become soft and thick, let all of that become cool, then grind all of that coarsely with Sannam red chilli powder, garlic and tamarind. At the end give a tempering of mustard seeds and curry leaves."
   },
-  "seg.c53aa799db92": {
-   "src": "Up to 4 days in the fridge in a clean, dry jar, as long as the tomatoes were cooked down well and you use a dry spoon.",
-   "t": "यदि टमाटाः सम्यक् पक्वाः कोमलाः घनाः च जाताः, शुष्कः चमसः च प्रयुज्यते, तर्हि स्वच्छे शुष्के पात्रे शीतकपेटिकायां 4 दिनानि यावत्।",
-   "back": "If the tomatoes are well cooked and have become soft and thick, and a dry spoon is used, then in a clean dry vessel in the fridge up to 4 days."
+  "seg.d68859aa192b": {
+   "src": "Up to 3 days in the fridge in a clean, dry jar, if it goes in within 2 hours of cooking, the tomatoes were cooked down well and you use a dry spoon.",
+   "t": "यदि टमाटाः रसस्य शोषणपर्यन्तं सम्यक् पाचिताः, पच्चडि पाकात् परं 2 होरयोः अन्तः शीतकपेटिकायां स्थापिता, शुष्कः चमसः च प्रयुज्यते, तर्हि सा स्वच्छे शुष्के पात्रे शीतकपेटिकायां 3 दिनानि यावत् तिष्ठति।",
+   "back": "If the tomatoes have been cooked well until their juice dried up, the pachadi has been put in the refrigerator within 2 hours after cooking, and a dry spoon is used, then it keeps in a clean dry vessel in the refrigerator for up to 3 days."
   },
   "seg.d352d334557f": {
    "src": "Put leftovers in the fridge, covered, within 2 hours of cooking and eat them within 2 days. The dal thickens when chilled; add a little hot water and reheat until steaming hot.",
@@ -12131,10 +12141,10 @@
    "t": "आम्। चिङ्गटान् शीतकपेटिकायाम् एव स्थापयित्वा तेषां हिमं द्रावयतु, सम्यक् जलं निःसारयतु, हरिद्रा-लवण-मर्दनात् पूर्वं च तान् मृदु प्रमृज्य शुष्कान् करोतु। हिमीकृताः चिङ्गटाः अधिकं जलं मुञ्चन्ति, अतः चिङ्गटानां योजनात् पूर्वं मसालां किञ्चित् अधिककालं पचतु।",
    "back": "Yes. Keeping the prawns in the fridge itself, thaw their ice, drain off the water well, and before rubbing with turmeric and salt wipe them gently dry. Frozen prawns release more water, so before adding the prawns cook the masala for a somewhat longer time."
   },
-  "seg.7b13a8c3c6d4": {
-   "src": "Grind the dals, garlic, tamarind, chilli powder and cooled tomatoes coarsely. In a mixer, add the garlic, chilli powder and the cooled tomatoes with the tamarind to the dal powder and pulse 4–5 times without water; stop while it still has texture. Stir in the coriander leaves, if using.",
-   "t": "दालानि, लशुनं, चिञ्चां, रक्तमरिचचूर्णं, शीतलीभूताः टमाटाः च स्थूलं पिनष्टु। मिश्रकयन्त्रे दालचूर्णे लशुनं, रक्तमरिचचूर्णं, चिञ्चया सह शीतलीभूताः टमाटाः च योजयित्वा जलं विना 4–5 वारम् अल्पावर्तनैः पिनष्टु; यावत् मिश्रणं किञ्चित् स्थूलम् एव अस्ति, सूक्ष्मं न जातं, तावत् एव स्थगयतु। प्रयुज्यन्ते चेत् धान्यकपत्राणि मिश्रयतु।",
-   "back": "Grind the dals, garlic, tamarind, red chilli powder and cooled tomatoes coarsely. In the mixer, add garlic, red chilli powder and the cooled tomatoes together with the tamarind to the dal powder and grind without water in short turns 4–5 times; stop while the mixture is still somewhat coarse and has not become fine. If they are used, mix in coriander leaves."
+  "seg.dbf66e424460": {
+   "src": "Grind the dals, garlic, tamarind, chilli powder and cooled tomatoes coarsely. In a mixer, add the garlic, chilli powder, tamarind and cooled tomatoes to the dal powder, fill the jar at most half and hold the lid. Pulse 4–5 times without water; stop while it still has texture. Switch off and wait for the blade to stop before you open the jar. Stir in the coriander leaves, if using.",
+   "t": "दालानि, लशुनं, चिञ्चां, रक्तमरिचचूर्णं, शीतलीभूताः टमाटाः च स्थूलं पिनष्टु। मिश्रकयन्त्रे दालचूर्णे लशुनं, रक्तमरिचचूर्णं, चिञ्चया सह शीतलीभूताः टमाटाः च योजयतु, पात्रम् अर्धात् अधिकं मा पूरयतु, पिधानं च पात्रस्य उपरि हस्तेन दृढं निपीड्य धारयतु। जलं विना 4–5 वारम् अल्पावर्तनैः पिनष्टु; यावत् मिश्रणं किञ्चित् स्थूलम् एव अस्ति, सूक्ष्मं न जातं, तावत् एव स्थगयतु। यन्त्रं स्थगयित्वा, यदा तस्य छुरिका (ब्लेड) पूर्णतया स्थिरा भवति तदा एव पात्रम् उद्घाटयतु। प्रयुज्यन्ते चेत् धान्यकपत्राणि मिश्रयतु।",
+   "back": "Grind the dals, garlic, tamarind, red chilli powder and the cooled tomatoes coarsely. In the mixer, add to the dal powder the garlic, the red chilli powder and the cooled tomatoes together with the tamarind; do not fill the jar more than half, and hold the lid pressed down firmly on the jar with the hand. Without water, grind 4–5 times with short turns; while the mixture is still a little coarse and has not become fine, stop right then. After stopping the machine, open the jar only when its blade has become completely still. If coriander leaves are being used, mix them in."
   },
   "seg.b730caf99fca": {
    "src": "Spoon the pachadi into a bowl. Temper with mustard, red chillies and curry leaves; pour over. For this, heat 1 tbsp oil in a small pan and add the mustard seeds; when they splutter, add the urad dal and fry until golden.",
