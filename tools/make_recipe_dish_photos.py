@@ -83,6 +83,14 @@ PHOTOS = {
                     {"16x9": (0.5, 0.5), "4x3": (0.5, 0.5), "1x1": (0.5, 0.5)}),
     "vellulli-kaaram": ("A_12befcd7-6303-46f9-afed-57fcd759bd7d.jpg",  # red garlic-chilli podi in a clay pot with garlic
                        {"16x9": (0.5, 0.45), "4x3": (0.5, 0.45), "1x1": (0.5, 0.45)}),
+    # 02-01-2027: recipes with the coming 270 g packs (Envato picks by Narada)
+    "avise-ginjala-karam-podi": ("A_70a84c6d.jpg",  # red-brown podi in a clay bowl, flax seeds, garlic and chillies around
+                                 {"16x9": (0.5, 0.45), "4x3": (0.47, 0.5), "1x1": (0.47, 0.5)}),
+    "chia-milk-palm-jaggery": ("A_1f23b70e.jpg",  # two glasses of chia milk with mango, wooden board
+                               {"16x9": (0.53, 0.5), "4x3": (0.52, 0.5), "1x1": (0.52, 0.5)}),
+    # part of the photo only: the rest shows almonds, which the recipe does not have
+    "semiya-payasam": ("A_a9a4132a_no_almond.jpg",  # vermicelli in milk with a fried cashew and raisins, close
+                       {"16x9": (0.5, 0.4), "4x3": (0.5, 0.5), "1x1": (0.5, 0.5)}),
 }
 # Two over-sharpened stock photos: a slight blur takes the grain out, so the files stay small enough for WhatsApp's
 # share picture (under 300 KB) and for a slow phone. Pixels of blur at 1200 px width.

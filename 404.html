@@ -28,7 +28,7 @@
   <script>(function () {
     var m = location.pathname.match(/^\/cook(?:\/(.*))?$/i), k = function (t) { return t.toLowerCase().replace(/[^a-z]/g, ""); };
     if (!m) return;
-    var COOK = ["andhra-kodi-kura", "ariselu", "bellam-atukulu", "bellam-pongali", "chakralu", "chepala-pulusu", "chimmili", "gongura-mamsam", "gongura-pachadi", "guddu-pulusu", "gutti-vankaya-kura", "jeedipappu-pakodi", "kajjikayalu", "kaju-upma", "kobbari-undalu", "kodi-vepudu", "munakkaya-pappu", "nimmakaya-pulihora", "nuvvula-undalu", "palm-jaggery-coffee", "paramannam", "pasupu-annam", "pasupu-paalu", "poornam-boorelu", "ragi-java", "royyala-iguru", "sankranti", "sunnundalu", "tomato-pachadi", "tomato-pappu", "vellulli-kaaram"];
+    var COOK = ["andhra-kodi-kura", "ariselu", "avise-ginjala-karam-podi", "bellam-atukulu", "bellam-pongali", "chakralu", "chepala-pulusu", "chimmili", "gongura-mamsam", "gongura-pachadi", "guddu-pulusu", "gutti-vankaya-kura", "jeedipappu-pakodi", "kajjikayalu", "kaju-upma", "kobbari-undalu", "kodi-vepudu", "munakkaya-pappu", "nimmakaya-pulihora", "nuvvula-undalu", "palm-jaggery-coffee", "paramannam", "pasupu-annam", "pasupu-paalu", "poornam-boorelu", "ragi-java", "royyala-iguru", "sankranti", "sunnundalu", "tomato-pachadi", "tomato-pappu", "vellulli-kaaram"];
     var typed = m[1] || "", to = "/recipes/";
     try { typed = decodeURIComponent(typed); } catch (e) {}
     COOK.forEach(function (c) { if (k(c) === k(typed)) to = "/cook/" + c + "/"; });

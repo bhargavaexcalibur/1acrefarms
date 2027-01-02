@@ -306,6 +306,23 @@ def sources(page, where):
     return out
 
 
+# "In short" on a recipe page: the page's own words, then the Telugu and the Hindi line.
+QUICK = re.compile(r'(<section class="rcp-quick"[^>]*>\s*<p class="eyebrow">[^<]*</p>\s*<p>)([^<]*)(</p>)(.*?)(\s*</section>)', re.S)
+
+
+def once(m):
+    """On the Telugu and Hindi page the same words would stand twice: keep only what the second line adds."""
+    own = m.group(2).strip()
+
+    def line(p):
+        rest = p.group(3).strip()
+        if not own or not rest.startswith(own):
+            return p.group(0)
+        rest = rest[len(own):].strip()
+        return f"{p.group(1)}{p.group(2)}{rest}</p>" if rest else ""
+    return m.group(1) + m.group(2) + m.group(3) + re.sub(r'(\s*)(<p class="pdp-lang"[^>]*>)(.*?)</p>', line, m.group(4), flags=re.S) + m.group(5)
+
+
 def translate(page, tr, esc):
     """page with every piece replaced; tr(english) -> translation; esc(text) escapes body text
     (build_i18n.x, which also keeps numbers left-to-right on rtl pages)."""
@@ -314,6 +331,7 @@ def translate(page, tr, esc):
         t = tr(s.src)
         body = "".join(s.parts[p] if MARK.fullmatch(p) else esc(p) for p in re.split(r"(⟦/?#?\d+⟧)", t))
         page = page[:s.start] + body + page[s.end:]
+    page = QUICK.sub(once, page)
 
     def head_attr(m):
         return m.group(1) + html.escape(tr(html.unescape(m.group(2))), quote=True) + '"'

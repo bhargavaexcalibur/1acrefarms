@@ -2,6 +2,7 @@
  "_readme": "THE ONE LIST of packs per recipe, for the box near the top of each recipe page and its short cart link /cook/<recipe>/ (24-12-2026, Bhargava: 'for each recipe have users buy multiple items'; amounts checked against each page by Narada). needs = in the button that takes them all to the checkout; optional = its own Add to cart row; later = packs not on sale yet (the pack's address, e.g. seedless-tamarind): they join by themselves on the first build after the pack goes on sale.",
  "andhra-kodi-kura": {"needs": ["TEJA", "TURM"], "optional": []},
  "ariselu": {"needs": ["CBEL"], "optional": []},
+ "avise-ginjala-karam-podi": {"needs": ["SANN"], "optional": [], "later_needs": ["raw-flax-seeds", "seedless-tamarind"]},
  "bellam-atukulu": {"needs": ["TBEL"], "optional": ["CASH"]},
  "bellam-pongali": {"needs": ["CBEL", "CASH"], "optional": [], "later_needs": ["green-long-raisins"]},
  "chakralu": {"needs": ["SANN"], "optional": []},
