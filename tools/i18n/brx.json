@@ -16300,8 +16300,8 @@
   },
   "seg.659f284e9173": {
    "src": "The water helps to keep the milk from sticking. Use a medium flame, and stir and scrape the bottom. Stay beside it: milk rises suddenly. Turn the flame low as soon as the milk starts to rise.",
-   "t": "दै दोनोब्ला गाइखेरआ हाण्डिनि गाहायाव खम नांथायो. माजारि अर बाहाय, लोरसोर आरो हाण्डिनि गाहायखौ खुरुन. अरनि खाथियावनो था: गाइखेरआ हरखाब गोजौ उदोङो. गाइखेरआ गोजौ उदोंनो जागायनाय समावनो अरखौ गुरै खालाम.",
-   "back": "If water is put in, the milk sticks less to the bottom of the pan. Use a medium fire, stir and scrape the bottom of the pan. Stay right near the fire: milk suddenly boils up high. The moment the milk begins to boil up high, make the fire gentle."
+   "t": "दै दोनोब्ला गाइखेरआ हाण्डिनि गाहायाव खम नांथायो. माजारि अर बाहाय, लोरसोर आरो हाण्डिनि गाहायखौ खुरुन. अरनि खाथियावनो था: गाइखेरआ हरखाब गोजौ उदोंयो. गाइखेरआ गोजौ उदोंनो जागायनाय समावनो अरखौ गुरै खालाम.",
+   "back": "If you put water, the milk sticks less at the bottom of the pot. Use a medium fire, stir and scrape the bottom of the pot. Stay right near the fire: the milk suddenly swells up high. Right at the moment the milk begins to swell up high, make the fire soft."
   },
   "seg.bc3068c69373": {
    "src": "Simmer the semiya in the boiling milk on a low flame till soft, 8–10 minutes.",
@@ -16485,8 +16485,8 @@
   },
   "seg.7e7a32ceee10": {
    "src": "Pour in the water first, then the milk, and bring it to a boil. The water helps to keep the milk from sticking. Use a medium flame, and stir and scrape the bottom. Stay beside it: milk rises suddenly. Turn the flame low as soon as the milk starts to rise.",
-   "t": "हाण्डिआव सिगां दै दोन, बेनि उनाव गाइखेर दोन, आरो बुरबुरि ओंखारनो सिम फुदुं. दै दोनोब्ला गाइखेरआ हाण्डिनि गाहायाव खम नांथायो. माजारि अर बाहाय, लोरसोर आरो हाण्डिनि गाहायखौ खुरुन. अरनि खाथियावनो था: गाइखेरआ हरखाब गोजौ उदोङो. गाइखेरआ गोजौ उदोंनो जागायनाय समावनो अरखौ गुरै खालाम.",
-   "back": "Put water in the pot first, after that put the milk, and heat until bubbles come out. If water is put in, the milk sticks less to the bottom of the pan. Use a medium fire, stir and scrape the bottom of the pan. Stay right near the fire: milk suddenly boils up high. The moment the milk begins to boil up high, make the fire gentle."
+   "t": "हाण्डिआव सिगां दै दोन, बेनि उनाव गाइखेर दोन, आरो बुरबुरि ओंखारनो सिम फुदुं. दै दोनोब्ला गाइखेरआ हाण्डिनि गाहायाव खम नांथायो. माजारि अर बाहाय, लोरसोर आरो हाण्डिनि गाहायखौ खुरुन. अरनि खाथियावनो था: गाइखेरआ हरखाब गोजौ उदोंयो. गाइखेरआ गोजौ उदोंनो जागायनाय समावनो अरखौ गुरै खालाम.",
+   "back": "Put water in the pot first, after that put the milk, and heat until bubbles come out. If you put water, the milk sticks less at the bottom of the pot. Use a medium fire, stir and scrape the bottom of the pot. Stay right near the fire: the milk suddenly swells up high. Right at the moment the milk begins to swell up high, make the fire soft."
   },
   "seg.f35fdd15ecf7": {
    "src": "Simmer the semiya in the boiling milk on a low flame till soft, 8–10 minutes. Sprinkle it in a little at a time while you stir, so that it does not clump. Stir every minute or two. Start testing after 5 minutes, because some semiya softens sooner. Lift out a strand, let it cool and press it: it should squash, with no hard centre. If not, give it a few minutes more.",
@@ -16517,6 +16517,361 @@
    "src": "With Cashew Kernels · 40 minutes",
    "t": "खाजुजों · 40 मिनिट",
    "back": "With cashew nuts · 40 minutes"
+  },
+  "seg.f3b193bcd7f1": {
+   "src": "Carrot Halwa with Black Raisins and Cashews",
+   "t": "गोसोम किसमिस आरो खाजु होनाय गाजरनि हालवा",
+   "back": "Carrot halwa with black raisins and cashews put in"
+  },
+  "seg.dc6196f8fb82": {
+   "src": "Carrot Halwa with Black Raisins and Cashews ⟦1⟧(Gajar Ka Halwa without Khoya)⟦/1⟧",
+   "t": "गोसोम किसमिस आरो खाजु होनाय गाजरनि हालवा ⟦1⟧(खोवा गैयि गाजर का हलवा)⟦/1⟧",
+   "back": "Carrot halwa with black raisins and cashews put in ⟦1⟧(gajar ka halwa without khoya)⟦/1⟧"
+  },
+  "seg.bbf96ca90136": {
+   "src": "⟦#1⟧ · ⟦#2⟧ · Carrot Halwa · Gajar Ka Halwa",
+   "t": "⟦#1⟧ · ⟦#2⟧ · गाजरनि हालवा · गाजर का हलवा",
+   "back": "⟦#1⟧ · ⟦#2⟧ · Carrot halwa · Gajar ka halwa"
+  },
+  "seg.b7ac8bf32468": {
+   "src": "Carrot halwa is grated carrot cooked slowly in milk, then finished with sugar, ghee and cardamom. In Hindi it is gajar ka halwa, a North Indian sweet that Telugu homes make too. You need no khoya: the milk boils down and clings to the carrot.",
+   "t": "गाजरनि हालवा बानायनो थाखाय रुखुनाय गाजरखौ गाइखेराव लासै लासै संयो, आरो जोबनायाव चिनि, घि आरो एलाची दोनो. हिन्दीआव बेखौ गाजर का हलवा होनना बुङो; बेयो सा भारतनि मिथाय, जायखौ तेलुगु न'फोरावबो बानायो. बेयाव खोवा नाङा: गाइखेरआ फुदुंबाय फुदुंबाय गाढा जायो आरो गाजराव नांथायो.",
+   "back": "To make carrot halwa, grated carrot is cooked slowly, slowly in milk, and at the end sugar, ghee and cardamom are put in. In Hindi this is called gajar ka halwa; it is a North Indian sweet, which is made in Telugu homes too. Khoya is not needed in this: the milk boils and boils, becomes thick and sticks to the carrot."
+  },
+  "seg.f599adf5d708": {
+   "src": "Our cashew kernels go into the ghee first and turn golden. The black raisins follow on the lowest flame, because they puff in seconds. Any seedless raisin works here; black ones simply look darker in the orange halwa. This recipe makes 4 bowls in about 1 hour 15 minutes.",
+   "t": "घिआव बयनिख्रुइ सिगां जोंनि खाजुखौ दोनो, आरो खाजुआ सोनानि गाब जायो. बेनि उनाव गोसोम किसमिसखौ बयनिख्रुइ गुरै अराव दोनो, मानोना गोसोम किसमिसआ सेकेन्ड खायसेआवनो फुलियो. बेयाव बेगर गैयि जायखिजाय किसमिस बाहायनो हागौ; गोसोम किसमिसआ कमला रंनि हालवायाव बांसिन खोमसिल' नुयो. बे संनाय आदबआव मोटामुटि 1 घन्टा 15 मिनिटआव 4 बाटि जायो.",
+   "back": "First of all we put our cashews in ghee, and the cashews become golden in colour. After that we put in the black raisins on the gentlest fire of all, because the black raisins puff up within just a few seconds. Any seedless raisin can be used in this; the black raisins only look darker in the orange-coloured halwa. By this cooking method, in about 1 hour 15 minutes it becomes 4 bowls."
+  },
+  "seg.2ee389bc9485": {
+   "src": "⟦1⟧Cook⟦/1⟧55 min",
+   "t": "⟦1⟧संनाय⟦/1⟧55 मिनिट",
+   "back": "⟦1⟧Cooking⟦/1⟧55 minutes"
+  },
+  "seg.f41de3bd56df": {
+   "src": "⟦1⟧Total⟦/1⟧75 min",
+   "t": "⟦1⟧गासै⟦/1⟧75 मिनिट",
+   "back": "⟦1⟧All together⟦/1⟧75 minutes"
+  },
+  "seg.98738c34211e": {
+   "src": "Total includes 5 minutes for the halwa to stand. It needs longer to cool until it is just warm.",
+   "t": "गासैआव हालवाखौ थादनो होनायनि थाखाय 5 मिनिट लाफाबाय. हालवाआ गुसुनानै इसेल' गुदुं जानो बेनिख्रुइबो बांसिन सम नांगौ.",
+   "back": "In the total, 5 minutes for letting the halwa rest have been included. For the halwa to cool and become only slightly warm, more time than that is needed."
+  },
+  "seg.ba56781bfc1a": {
+   "src": "Fry the cashews, then the raisins in ghee, and lift them out. Cook 500 g grated carrot in the same ghee for 5 minutes. Add 500 ml milk and simmer about 30 minutes, until no milk is left. Only then add ½ cup sugar and cook about 10 minutes more, until the halwa leaves the sides.",
+   "t": "सिगां खाजुखौ, बेनि उनाव किसमिसखौ घिआव साव आरो बेखार ला. बे घिआवनो 500 g रुखुनाय गाजरखौ 5 मिनिट सं. 500 ml गाइखेर दोन आरो एसेबो गाइखेर थायै जानो सिम माजारि-गुरै अराव मोटामुटि 30 मिनिट सं. बेनि उनावसो ½ कप चिनि दोन आरो हालवाआ कराइनि सेरफोरनिफ्राय आलादा जानो सिम गुबुन मोटामुटि 10 मिनिट सं.",
+   "back": "First fry the cashews, and after that the raisins, in ghee and take them out. In this same ghee cook 500 g grated carrot for 5 minutes. Put in 500 ml milk and cook on a medium-gentle fire for about 30 minutes, until no milk at all is left. Only after that put in ½ cup sugar and cook for about another 10 minutes, until the halwa comes apart from the sides of the kadai."
+  },
+  "seg.a9eef3ff5d38": {
+   "src": "For the halwa",
+   "t": "हालवानि थाखाय",
+   "back": "For the halwa"
+  },
+  "seg.217889ab3c7f": {
+   "src": "500 g carrots ⟦1⟧5 or 6 medium before peeling, orange or red; about 4 cups when grated and loosely filled⟦/1⟧",
+   "t": "500 g गाजर ⟦1⟧बिगुर एखेरनायनि सिगां, 5 एबा 6 माजारि गाजर, कमला एबा गोजा रंनि; रुखुनाय गाजरखौ नेसेयालासे कपआव दोनोब्ला मोटामुटि 4 कप⟦/1⟧",
+   "back": "500 g carrot ⟦1⟧before peeling off the skin, 5 or 6 medium carrots, orange or red in colour; if the grated carrot is put in a cup without pressing, about 4 cups⟦/1⟧"
+  },
+  "seg.c7327642b1e1": {
+   "src": "500 ml full-cream milk ⟦1⟧one half-litre packet, a little over 2 cups⟦/1⟧",
+   "t": "500 ml फुल क्रिम गाइखेर ⟦1⟧खावसे लिटारनि पेकेट मोनसे, 2 कपनिख्रुइ इसे बांसिन⟦/1⟧",
+   "back": "500 ml full cream milk ⟦1⟧one half-litre packet, a little more than 2 cups⟦/1⟧"
+  },
+  "seg.b45593a1bf2a": {
+   "src": "½ cup sugar ⟦1⟧100 g; up to 2 tbsp more if you like it sweeter⟦/1⟧",
+   "t": "½ कप चिनि ⟦1⟧100 g; बांसिन गोदै मोजां मोनोब्ला 2 गेदेर सामुस सिम बांसिन दोन⟦/1⟧",
+   "back": "½ cup sugar ⟦1⟧100 g; if you like it sweeter, put in up to 2 big spoons more⟦/1⟧"
+  },
+  "seg.2240b0a5f6b5": {
+   "src": "1 tbsp ghee ⟦1⟧neyyi, 14 g, for the end⟦/1⟧",
+   "t": "1 गेदेर सामुस घि ⟦1⟧नेय्यि, 14 g, जोबनायाव दोननो⟦/1⟧",
+   "back": "1 big spoon ghee ⟦1⟧neyyi, 14 g, to put in at the end⟦/1⟧"
+  },
+  "seg.0a5247086a3d": {
+   "src": "For the cashews and raisins",
+   "t": "खाजु आरो किसमिसनि थाखाय",
+   "back": "For the cashews and raisins"
+  },
+  "seg.f4de8cff474c": {
+   "src": "2 tbsp ghee ⟦1⟧28 g; the carrot cooks in it too⟦/1⟧",
+   "t": "2 गेदेर सामुस घि ⟦1⟧28 g; गाजरखौबो बे घिआवनो संयो⟦/1⟧",
+   "back": "2 big spoons ghee ⟦1⟧28 g; the carrot too is cooked in this same ghee⟦/1⟧"
+  },
+  "seg.094a5b13cfde": {
+   "src": "2 tbsp black raisins ⟦1⟧nalla endu draksha, seedless, about 20 g, stalks picked off⟦/1⟧",
+   "t": "2 गेदेर सामुस गोसोम किसमिस ⟦1⟧नल्ल एन्डु द्राक्ष, बेगर गैयि, मोटामुटि 20 g, फिसा दालाइखौ बोखारनाय⟦/1⟧",
+   "back": "2 big spoons black raisins ⟦1⟧nalla endu draksha, without seeds, about 20 g, the small twigs pulled off⟦/1⟧"
+  },
+  "seg.71d5dcfcc9d4": {
+   "src": "Care with hot ghee and sugar",
+   "t": "गुदुं घि आरो चिनिनिफ्राय सांग्रां था",
+   "back": "Stay careful of hot ghee and sugar"
+  },
+  "seg.92fdf2cf7fa0": {
+   "src": "Grated carrot and milk are wet, and hot ghee spits. Add them slowly and stand back a little.",
+   "t": "रुखुनाय गाजर आरो गाइखेराव दै थायो, बेनिखायनो बेफोरखौ दोनोब्ला गुदुं घिनि थोपाफोरा बारनानै बाहेराव ओंखारो. गाजर आरो गाइखेरखौ लासै लासै दोन, आरो कराइनिफ्राय इसे गोजानाव था.",
+   "back": "There is water in grated carrot and in milk, so when you put them in, drops of hot ghee burst and come out. Put in the carrot and milk slowly, slowly, and stay a little far from the kadai."
+  },
+  "seg.33d4ee2788e4": {
+   "src": "Hot sugar sticks to the skin and burns. Use a long spoon, and never touch or taste the halwa in the pan.",
+   "t": "गुदुं चिनिआ मोदोमनि बिगुराव गोबाखांयो आरो खामहोयो. गोलाव सामुस बाहाय, आरो कराइआव थानाय हालवाखौ माब्लाबाबो आखायजों दा दां आरो बेनि सोवाद दा नाय.",
+   "back": "Hot sugar clings to the skin of the body and burns it. Use a long spoon, and never touch the halwa in the kadai with your hand and do not try its taste."
+  },
+  "seg.ac27b6e450b8": {
+   "src": "Wash and peel the carrots and cut off both ends.",
+   "t": "गाजरखौ सु, बिगुर एखेर आरो मोननैबो फारसेनि जोबथा बाहागोखौ दाननानै गार.",
+   "back": "Wash the carrot, peel off the skin, and cut off the end part on both sides and throw it away."
+  },
+  "seg.d156b019b1c9": {
+   "src": "Grate them on the large holes; very fine shreds turn mushy. Split the cashews. If you rinse the raisins, dry them completely, because water spits in hot ghee. Keep a plate and a slotted spoon ready.",
+   "t": "गाजरखौ रुखुग्रानि गेदेर खोरफोरजों रुखु; जोबोद मिहि रुखुनाय गाजरआ संयोब्ला जोबोद गुदुर आरो लेबेलेबे जायो. खाजुखौ खावसे खावसे खालाम. किसमिसखौ सुयोब्ला आबुङै गोरान खालाम, मानोना गुदुं घिआव दै गोग्लैयोब्ला थोपाफोरा बारनानै बाहेराव ओंखारो. थोरसि मोनसे आरो खोर गोनां सामुस मोनसे थियारि लाखि.",
+   "back": "Grate the carrot with the big holes of the grater; very finely grated carrot becomes very soft and mushy when cooked. Make the cashews into halves. If you wash the raisins, dry them completely, because if water falls into hot ghee, drops burst and come out. Keep ready one plate and one spoon with holes."
+  },
+  "seg.af21beae8d22": {
+   "src": "Fry the cashews in 2 tbsp ghee on a low flame till golden, then lift them out.",
+   "t": "खाजुखौ 2 गेदेर सामुस घिआव गुरै अराव सोनानि गाब जानो सिम साव, बेनि उनाव बेखार ला.",
+   "back": "Fry the cashews in 2 big spoons of ghee on a gentle fire until they become golden in colour, after that take them out."
+  },
+  "seg.4fa1e6882de3": {
+   "src": "Use a wide, heavy kadai, where the milk will boil off sooner. Keep stirring; they take about 2 minutes. Leave the ghee in the pan.",
+   "t": "गुवार, गिलिर कराइ बाहाय; बेयाव गाइखेरआ बांसिन गोख्रै गोरान जायो. सारासे लोरसोर; खाजुआ मोटामुटि 2 मिनिट लायो. घिखौ कराइआवनो लाखि.",
+   "back": "Use a wide, heavy kadai; in it the milk dries faster. Stir all the time; the cashews take about 2 minutes. Keep the ghee in the kadai itself."
+  },
+  "seg.68c7431f6ab4": {
+   "src": "Black raisins do not turn golden, so watch the shape, not the colour. They burn fast.",
+   "t": "गोसोम किसमिसआ सोनानि गाब जाया, बेनिखायनो किसमिसनि रंखौ दा नाय, फुलिनाय महरखौ नाय. किसमिसआ जोबोद गोख्रै खामो.",
+   "back": "Black raisins do not turn golden, so do not look at the colour of the raisins, look at the swollen shape. Raisins burn very quickly."
+  },
+  "seg.e2551a2cf51e": {
+   "src": "Cook the carrot in the same ghee on a medium flame for 5 minutes, then add the milk and bring it to the boil.",
+   "t": "गाजरखौ बे घिआवनो माजारि अराव 5 मिनिट सं, बेनि उनाव गाइखेर दोन आरो फुदुंनो हो.",
+   "back": "Cook the carrot in this same ghee on a medium fire for 5 minutes, after that put in the milk and let it boil."
+  },
+  "seg.a8c402cb6129": {
+   "src": "Keep stirring, until the raw smell is gone. Pour the milk in slowly from the side and stir until it boils.",
+   "t": "गाजरनि संजायि मोनामनाया थांनो सिम सारासे लोरसोर. गाइखेरखौ कराइनि सेरनिफ्राय लासै लासै दोन, आरो गाइखेरनिफ्राय बुरबुरि ओंखारनो सिम लोरसोर.",
+   "back": "Stir continuously until the uncooked smell of the carrot goes. Put the milk in slowly, slowly from the edge of the pan, and stir until bubbles come out of the milk."
+  },
+  "seg.18468ddbaa20": {
+   "src": "Simmer on a medium-low flame for about 30 minutes, stirring often, until no milk is left.",
+   "t": "एसेबो गाइखेर थायै जानो सिम माजारि-गुरै अराव मोटामुटि 30 मिनिट सं, आरो गोबां खेब लोरसोर.",
+   "back": "Cook on a medium-gentle fire for about 30 minutes, until no milk at all is left, and stir many times."
+  },
+  "seg.8344dd4eb3d2": {
+   "src": "Scrape the bottom, and push the milk that dries on the sides back in. It can take 25 to 35 minutes; a small, deep pan is slower. The milk may look grainy; that is fine.",
+   "t": "कराइनि गाहायखौ खुरुन, आरो कराइनि सेरफोराव गोरान जानाय गाइखेरखौ खुरुननानै फिन हालवायाव दोन. बेयो 25 निफ्राय 35 मिनिट लानो हागौ; फिसा, गोथौ कराइआव बांसिन सम लायो. गाइखेराव फिसा फिसा दानाय नुजानो हागौ; बेयाव जेबो जेंना गैया.",
+   "back": "Scrape the underneath of the kadai, and scrape the milk that has dried on the sides of the kadai and put it back into the halwa. This can take 25 to 35 minutes; in a small, deep kadai it takes more time. Small small set lumps may be seen in the milk; there is no problem in that."
+  },
+  "seg.9de107e9ea67": {
+   "src": "Do not leave the pan in the last few minutes, when it sticks and burns.",
+   "t": "जोबथा मिनिट खायसेआव कराइखौ नागारनानै दा थां, मानोना बे समावनो हालवाआ कराइनि गाहायाव गोबाखांयो आरो खामो.",
+   "back": "In the last few minutes do not go away leaving the kadai, because at this very time the halwa clings to the bottom of the kadai and burns."
+  },
+  "seg.90e15fcf0284": {
+   "src": "Pull the spoon across the bottom: no milk should run into the gap. A shred of carrot should crush easily under the spoon. If it is still hard, add a splash of milk, cover and cook a little longer on a low flame.",
+   "t": "सामुसजों कराइनि गाहायखौ मोनसे फारसेनिफ्राय गुबुन फारसेसिम खुरुन: गेजेरनि लांदां जायगायाव गाइखेर बोहैनानै फैनांगौ नङा. सामुसजों नेसेयोब्ला रुखुनाय गाजरआ गोरलैयै निसिजानांगौ. गाजरआ दासिमबो गोरा थायोब्ला, इसे गाइखेर दोन, खुबुम आरो गुरै अराव आरोबाव इसे सम सं.",
+   "back": "With a spoon scrape the bottom of the kadai from one side to the other side: milk should not come flowing into the empty gap in the middle. When pressed with the spoon, the grated carrot should be crushed easily. If the carrot is still hard, put in a little milk, cover and cook a little more time on a gentle fire."
+  },
+  "seg.04b46384b167": {
+   "src": "Add the sugar only now and cook about 10 minutes more, until the halwa leaves the sides of the pan.",
+   "t": "बे समावसो चिनि दोन, बेनि सिगां नङा, आरो हालवाआ कराइनि सेरफोरनिफ्राय आलादा जानो सिम गुबुन मोटामुटि 10 मिनिट सं.",
+   "back": "Put in the sugar only at this time, not before it, and cook for about another 10 minutes, until the halwa comes apart from the sides of the kadai."
+  },
+  "seg.e8070593f698": {
+   "src": "Keep the flame medium-low. The halwa turns loose and wet again; that is how it should be. Stir all the time, and lower the flame if it catches at the bottom. Go on to step 8 while it is thick but still moist, because it gets firmer as it stands.",
+   "t": "अरखौ माजारि-गुरै लाखि. हालवाआ फिन पातला आरो गिसि जायो; बेयो एरैनो जानांगौ. सारासे लोरसोर, आरो हालवाआ कराइनि गाहायाव गोबाखांयोब्ला अरखौ गुरै खालाम. हालवाआ गाढा, नाथाय दासिमबो इसे गिसि थानाय समावनो आगान 8 जागाय, मानोना थायोब्ला हालवाआ बांसिन गोरा जायो.",
+   "back": "Keep the fire medium-gentle. The halwa becomes thin and wet again; it should be just like that. Stir all the time, and if the halwa clings to the bottom of the kadai make the fire gentle. Start step 8 when the halwa is thick but still a little wet, because when it stands the halwa becomes harder."
+  },
+  "seg.e542b2ad5f48": {
+   "src": "Finish with 1 tbsp ghee and the cardamom: stir for 2 minutes on a low flame, turn it off, and mix in the cashews and raisins.",
+   "t": "जोबनायाव 1 गेदेर सामुस घि आरो एलाची दोन: गुरै अराव 2 मिनिट लोरसोर, अरखौ बन्द खालाम, आरो खाजु आरो किसमिस दोननानै गलाय.",
+   "back": "At the end put in 1 big spoon of ghee and cardamom: stir on a gentle fire for 2 minutes, turn off the fire, and put in the cashews and raisins and mix."
+  },
+  "seg.89b340eaa393": {
+   "src": "After the 2 minutes a little ghee should shine at the edge. Keep a few cashews and raisins for the top.",
+   "t": "बे 2 मिनिटनि उनाव हालवानि सेराव इसे घि जोंजों नुनांगौ. सायाव दोननो थाखाय खायसे खाजु आरो किसमिस लाखि.",
+   "back": "After these 2 minutes a little ghee should be seen shining at the edge of the halwa. Keep some cashews and raisins to put on top."
+  },
+  "seg.95bf3b575647": {
+   "src": "Let it stand 5 minutes, then spoon it into bowls.",
+   "t": "हालवाखौ 5 मिनिट थादनो हो, बेनि उनाव सामुसजों बाटिफोराव दोन.",
+   "back": "Let the halwa rest for 5 minutes, after that put it in bowls with a spoon."
+  },
+  "seg.dd0f619dbe4f": {
+   "src": "There is enough for 4. Put the last cashews and raisins on top. It stays very hot inside: eat it when it is just warm.",
+   "t": "बे हालवाआ 4 मानसिनि थाखाय थोजासे. लाखिनाय खाजु आरो किसमिसखौ सायाव दोन. हालवानि सिंआ गोबां समसिम जोबोद गुदुं थायो: हालवाआ इसेल' गुदुं थानो सिम नेथ', बेनि उनावसो जा.",
+   "back": "This halwa is enough for 4 people. Put the cashews and raisins you kept on top. The inside of the halwa stays very hot for a long time: wait until the halwa is only slightly warm, and eat only after that."
+  },
+  "seg.89ab9ae2a0b4": {
+   "src": "Sugar pulls water out of the carrot. Add it early and you cannot tell when the milk is gone.",
+   "t": "चिनिआ गाजरनिफ्राय दै बेखार लायो. समनि सिगां चिनि दोनोब्ला, गाइखेरआ माब्ला आबुङै गोरान जाबाय बेखौ नों मिथिनो हाया.",
+   "back": "Sugar brings water out of the carrot. If you put in the sugar before its time, you cannot know when the milk has completely dried."
+  },
+  "seg.78cbe31768a8": {
+   "src": "No grater? Cut the carrots into small pieces and pulse them in the mixer, a little at a time, to coarse shreds, not a paste. Fill the jar at most half, and switch the mixer off before you scrape it.",
+   "t": "रुखुग्रा गैया? गाजरखौ फिसा फिसा दुकुरा खाव, इसे इसेयै मिक्सिआव दोन आरो मिक्सिखौ थाद'नानै थाद'नानै गिदिं, गाजरआ खरखरै फिसा फिसा दुकुरा जानो सिम; पेस्ट दा खालाम. मिक्सिनि जारखौ खावसेनिख्रुइ बांसिन दा फोबुं, आरो जारनि सेराव गोबाखांनाय गाजरखौ बोखारनायनि सिगां मिक्सिखौ बन्द खालाम.",
+   "back": "No grater? Cut the carrot into small small pieces, put it into the mixie a little at a time and turn the mixie, stopping and stopping, until the carrot becomes coarse small small pieces; do not make a paste. Do not fill the mixie jar more than half, and switch off the mixie before taking out the carrot that is clinging to the side of the jar."
+  },
+  "seg.8def5ed2b933": {
+   "src": "If the halwa has turned dry, stir in a splash of hot milk on a low flame.",
+   "t": "हालवाआ गोरान जायोब्ला, गुरै अराव इसे गुदुं गाइखेर दोननानै लोरसोर.",
+   "back": "If the halwa becomes dry, put in a little hot milk on a gentle fire and stir."
+  },
+  "seg.0d82d2635a94": {
+   "src": "With cane jaggery: leave out the sugar. When no milk is left, turn off the flame and wait until the bubbling stops. Stir in ½ cup grated or pounded Cane Jaggery (90 g; up to ¾ cup, 135 g, if you like it sweeter) until it melts. Light the flame again, cook on low for about 10 minutes, stirring, until thick, and go on with step 8. Our jaggery is dark, so this halwa is brown.",
+   "t": "खुसेरनि गुरजों: चिनि दा दोन. एसेबो गाइखेर थायै जायोब्ला अरखौ बन्द खालाम आरो बुदबुद ओंखारनाया बन्द जानो सिम नेथ'. ½ कप रुखुनाय एबा सुंनाय खुसेरनि गुर (90 g; बांसिन गोदै मोजां मोनोब्ला ¾ कप, 135 g सिम) दोन आरो गुरआ गलिनो सिम लोरसोर. अरखौ फिन सोजो, लोरसोर लोरसोर गुरै अराव मोटामुटि 10 मिनिट, गाढा जानो सिम सं, आरो आगान 8 निफ्राय मावबाय था. जोंनि गुरआ खोमसि, बेनिखायनो बे हालवाआ बादामि जायो.",
+   "back": "With sugarcane jaggery: do not put in sugar. When no milk at all is left, turn off the fire and wait until the coming out of bubbles stops. Put in ½ cup grated or pounded sugarcane jaggery (90 g; if you like it sweeter, up to ¾ cup, 135 g) and stir until the jaggery melts. Light the fire again, cook on a gentle fire, stirring and stirring, for about 10 minutes, until thick, and carry on from step 8. Our jaggery is dark, so this halwa becomes brown."
+  },
+  "seg.16fdfe3029fb": {
+   "src": "In the pressure cooker: after the 5 minutes in ghee, add the milk and cook for 2 whistles on a medium flame, then turn off the flame. Use a cooker of 3 litres or more. Milk froths up, so keep it less than half full. Let the pressure fall by itself and open the lid only then. Boil off the milk that is left and go on with step 7.",
+   "t": "प्रेसार कुकारआव: गाजरखौ घिआव 5 मिनिट संनायनि उनाव गाइखेर दोन आरो माजारि अराव 2 सिटि जानो सिम सं, बेनि उनाव अरखौ बन्द खालाम. 3 लिटार एबा बेनिख्रुइ गेदेर कुकार बाहाय. गाइखेराव फेनस' जानानै गोजौ उदोंयो, बेनिखायनो कुकारखौ खावसेनिख्रुइ खम फोबुं. प्रेसारआ गावनो गावनो आबुङै जोबनायनि उनावसो कुकारखौ खेव. बेनि उनाव बाकि थानाय गाइखेरखौ फुदुंनानै गोरान खालाम आरो आगान 7 निफ्राय मावबाय था.",
+   "back": "In a pressure cooker: after cooking the carrot in ghee for 5 minutes, put the milk and cook on a medium fire until 2 whistles happen, after that turn the fire off. Use a cooker of 3 litres or bigger than that. Foam forms in the milk and it swells up high, for that reason fill the cooker less than half. Open the cooker only after the pressure has completely finished all by itself. After that heat the milk that remains and make it dry, and keep on working from step 7."
+  },
+  "seg.63a1317cd7df": {
+   "src": "Softer raisins: do not fry them. Stir them in with the sugar, and they plump up in the halwa.",
+   "t": "बांसिन गुदुर किसमिस: किसमिसखौ दा साव. चिनिजों लोगोसे किसमिस दोननानै लोरसोर, अब्ला किसमिसआ हालवायाव फुलियो.",
+   "back": "Softer raisins: do not fry the raisins. Put in the raisins together with the sugar and stir, then the raisins puff up in the halwa."
+  },
+  "seg.8e88d905189b": {
+   "src": "Serve it warm or chilled in small bowls. Vanilla ice cream goes well with warm halwa.",
+   "t": "हालवाखौ फिसा बाटिफोराव इसेल' गुदुंयै एबा गुसुयै जानो हो. इसेल' गुदुं हालवाजों भेनिला आइसक्रिमआ मोजां जायो.",
+   "back": "Give the halwa to eat in small bowls, only slightly warm or cold. Vanilla ice cream goes well with only slightly warm halwa."
+  },
+  "seg.7c02e9ea3862": {
+   "src": "Put leftovers in the fridge within 2 hours of cooking (1 hour if the kitchen is above 32°C), in a shallow covered box, and eat them within 2 days. Have it chilled, or add a splash of milk and heat only what you will eat, once, until it is steaming hot. Throw it away if it smells sour.",
+   "t": "बांसिन हालवाखौ संनायनि उनाव 2 घन्टानि सिङाव (संनाय न'आ 32°C निख्रुइ गुदुं जायोब्ला 1 घन्टानि सिङाव) गोथौ नङि, खुबुमनाय बाक्सुआव दोननानै फ्रिजआव लाखि, आरो 2 साननि सिङाव जा. हालवाखौ गुसुयै जा, एबा जेसेबां जागोन एसेबांल' लानानै इसे गाइखेर दोन आरो खेबसेल' गुदुं खालाम, गेजेर सिमबो गुदुं जानानै भाप ओंखारनो सिम. हालवाआ गोखै मोनामोब्ला बेखौ गारहर.",
+   "back": "Within 2 hours after cooking (within 1 hour if the cooking room is hotter than 32°C) put the extra halwa in a box that is not deep and is covered, and keep it in the fridge, and eat it within 2 days. Eat the halwa cold, or take only as much as you will eat, put in a little milk and heat it only one time, until it is hot right to the middle and steam comes out. If the halwa smells sour, throw it away."
+  },
+  "seg.eeb1644c9df3": {
+   "src": "Milk (milk and ghee) and cashew (a tree nut). Some packed raisins contain sulphites, so read the label. Whole nuts and big pieces are not for children under 5, who can choke on them: crush the cashews finely. Chop the raisins small for young children too.",
+   "t": "गाइखेर (गाइखेर आरो घि) आरो खाजु (बिफांनि बादाम). खायसे पेकेटनि किसमिसआव सल्फाइट थायो, बेनिखायनो लेबेलखौ फराय. 5 बोसोरनिख्रुइ खम बैसोनि गथ'फोरनो आबुं खाजु-बादाम आरो गेदेर दुकुरा दा हो; बेफोरा नांथानानै बिसोरनि हां लानायखौ बन्द खालामनो हागौ. बेनिखायनो खाजुखौ जोबोद मिहियै गुन्दै खालाम. उन्दै गथ'फोरनि थाखाय किसमिसखौबो फिसा फिसा खाव.",
+   "back": "Milk (milk and ghee) and cashew (a nut of trees). The raisins of some packets have sulphite in them, so read the label. Do not give whole cashew nuts and big pieces to children under 5 years of age; they can get stuck and stop their breathing. So make the cashews into a very fine powder. For small children cut the raisins too into small, small pieces."
+  },
+  "seg.f4f12820ecec": {
+   "src": "When do I add sugar to carrot halwa?",
+   "t": "गाजरनि हालवायाव चिनि माब्ला दोननांगौ?",
+   "back": "When should sugar be put in carrot halwa?"
+  },
+  "seg.c48d1ad67a24": {
+   "src": "After the milk is gone. The sugar makes the halwa wet again, so cook it about 10 minutes more.",
+   "t": "गाइखेरआ आबुङै गोरान जानायनि उनाव. चिनिआ हालवाखौ फिन गिसि खालामो, बेनिखायनो हालवाखौ गुबुन मोटामुटि 10 मिनिट सं.",
+   "back": "After the milk has completely dried. Sugar makes the halwa wet again, so cook the halwa for about another 10 minutes."
+  },
+  "seg.f82ab1604df5": {
+   "src": "Can I make carrot halwa without khoya?",
+   "t": "खोवा गैयै गाजरनि हालवा बानायनो हागोन नामा?",
+   "back": "Can carrot halwa be made without khoya?"
+  },
+  "seg.4f5ff4efa9db": {
+   "src": "Yes. Use 500 ml full-cream milk for 500 g carrots and let it boil down completely.",
+   "t": "औ. 500 g गाजरनि थाखाय 500 ml फुल क्रिम गाइखेर बाहाय, आरो गाइखेरआ आबुङै गोरान जानो सिम फुदुंनो हो.",
+   "back": "Yes. For 500 g carrot use 500 ml full cream milk, and let the milk boil until it has completely dried."
+  },
+  "seg.2b1465c378aa": {
+   "src": "Can I use black raisins in carrot halwa?",
+   "t": "गाजरनि हालवायाव गोसोम किसमिस बाहायनो हागोमा?",
+   "back": "Can black raisins be used in carrot halwa?"
+  },
+  "seg.ace828ebb62d": {
+   "src": "Yes. Any seedless raisin works: black, green or golden. Black ones are darker. Lift them out as soon as they puff.",
+   "t": "औ. बेगर गैयि जायखिजाय किसमिस बाहायनो हागौ: गोसोम, सोमखोर एबा सोनानि गाबनि. गोसोम किसमिसनि रंआ बांसिन खोमसि. किसमिसआ फुलिनाय समावनो बेखौ घिनिफ्राय बेखार ला.",
+   "back": "Yes. Any seedless raisin can be used: black, green or golden in colour. The colour of black raisins is darker. Take the raisins out of the ghee at the very time they puff up."
+  },
+  "seg.3fa16a0dbc86": {
+   "src": "How do I know that carrot halwa is done?",
+   "t": "गाजरनि हालवाआ थियारि जाबाय होन्नानै माबोरै मिथिनो?",
+   "back": "How to know that the carrot halwa has become ready?"
+  },
+  "seg.7d1dfcd46dcc": {
+   "src": "It moves in one soft mass, leaves the sides of the pan and shines with ghee, but is still moist.",
+   "t": "लोरसोरोब्ला गासै हालवाआ मोनसे गुदुर गुटि बादि लोगोसे गिदिङो, कराइनि सेरफोरनिफ्राय आलादा जायो आरो घिजों जोंजों नुयो, नाथाय दासिमबो इसे गिसि थायो.",
+   "back": "When you stir, the whole halwa turns together like one soft lump, comes apart from the sides of the kadai and looks shiny with ghee, but is still a little wet."
+  },
+  "seg.da7ee9e1854e": {
+   "src": "Carrot halwa for 4 with 500 g carrots and 500 ml milk, no khoya. When to add the sugar, how to puff black raisins in ghee, and when it is done.",
+   "t": "4 मानसिनि थाखाय गाजरनि हालवा: 500 g गाजर आरो 500 ml गाइखेरजों, खोवा गैयै. चिनि माब्ला दोननांगौ, गोसोम किसमिसखौ घिआव माबोरै फुलिनो होनो, आरो हालवाआ माब्ला थियारि जायो.",
+   "back": "Carrot halwa for 4 people: with 500 g carrot and 500 ml milk, without khoya. When the sugar should be put in, how to let black raisins puff up in ghee, and when the halwa becomes ready."
+  },
+  "seg.0f1338164c31": {
+   "src": "Carrot Halwa with Black Raisins and Cashews (Gajar Ka Halwa without Khoya) · 1acrefarms",
+   "t": "गोसोम किसमिस आरो खाजु होनाय गाजरनि हालवा (खोवा गैयि गाजर का हलवा) · 1acrefarms",
+   "back": "Carrot halwa with black raisins and cashews put in (gajar ka halwa without khoya) · 1acrefarms"
+  },
+  "seg.db572766504c": {
+   "src": "Carrot Halwa with Black Raisins and Cashews: the recipe card from 1acrefarms, with ingredients and method",
+   "t": "गोसोम किसमिस आरो खाजु होनाय गाजरनि हालवा: 1acrefarmsनि संनाय आदबनि कार्ड, मुवा आरो आदबजों",
+   "back": "Carrot halwa with black raisins and cashews put in: the cooking method card of 1acrefarms, with the things and the method"
+  },
+  "seg.d0ca6eba423b": {
+   "src": "500 g carrots",
+   "t": "500 g गाजर",
+   "back": "500 g carrot"
+  },
+  "seg.509a94bc6dff": {
+   "src": "500 ml full-cream milk",
+   "t": "500 ml फुल क्रिम गाइखेर",
+   "back": "500 ml full cream milk"
+  },
+  "seg.0f8a7143bbb2": {
+   "src": "2 tbsp black raisins",
+   "t": "2 गेदेर सामुस गोसोम किसमिस",
+   "back": "2 big spoons black raisins"
+  },
+  "seg.5254617bb46d": {
+   "src": "Wash and peel the carrots and cut off both ends. Grate them on the large holes; very fine shreds turn mushy. Split the cashews. If you rinse the raisins, dry them completely, because water spits in hot ghee. Keep a plate and a slotted spoon ready.",
+   "t": "गाजरखौ सु, बिगुर एखेर आरो मोननैबो फारसेनि जोबथा बाहागोखौ दाननानै गार. गाजरखौ रुखुग्रानि गेदेर खोरफोरजों रुखु; जोबोद मिहि रुखुनाय गाजरआ संयोब्ला जोबोद गुदुर आरो लेबेलेबे जायो. खाजुखौ खावसे खावसे खालाम. किसमिसखौ सुयोब्ला आबुङै गोरान खालाम, मानोना गुदुं घिआव दै गोग्लैयोब्ला थोपाफोरा बारनानै बाहेराव ओंखारो. थोरसि मोनसे आरो खोर गोनां सामुस मोनसे थियारि लाखि.",
+   "back": "Wash the carrot, peel off the skin, and cut off the end part on both sides and throw it away. Grate the carrot with the big holes of the grater; very finely grated carrot becomes very soft and mushy when cooked. Make the cashews into halves. If you wash the raisins, dry them completely, because if water falls into hot ghee, drops burst and come out. Keep ready one plate and one spoon with holes."
+  },
+  "seg.b8c2688fbcc8": {
+   "src": "Fry the cashews in 2 tbsp ghee on a low flame till golden, then lift them out. Use a wide, heavy kadai, where the milk will boil off sooner. Keep stirring; they take about 2 minutes. Leave the ghee in the pan.",
+   "t": "खाजुखौ 2 गेदेर सामुस घिआव गुरै अराव सोनानि गाब जानो सिम साव, बेनि उनाव बेखार ला. गुवार, गिलिर कराइ बाहाय; बेयाव गाइखेरआ बांसिन गोख्रै गोरान जायो. सारासे लोरसोर; खाजुआ मोटामुटि 2 मिनिट लायो. घिखौ कराइआवनो लाखि.",
+   "back": "Fry the cashews in 2 big spoons of ghee on a gentle fire until they become golden in colour, after that take them out. Use a wide, heavy kadai; in it the milk dries faster. Stir all the time; the cashews take about 2 minutes. Keep the ghee in the kadai itself."
+  },
+  "seg.a3afca771504": {
+   "src": "Turn the flame to its lowest, add the raisins and lift them out as soon as they puff, 20–30 seconds. Black raisins do not turn golden, so watch the shape, not the colour. They burn fast.",
+   "t": "अरखौ बयनिख्रुइ गुरै खालाम, किसमिस दोन आरो बेयो फुलिनाय समावनो बेखार ला; बेयो 20–30 सेकेन्ड लायो. गोसोम किसमिसआ सोनानि गाब जाया, बेनिखायनो किसमिसनि रंखौ दा नाय, फुलिनाय महरखौ नाय. किसमिसआ जोबोद गोख्रै खामो.",
+   "back": "Make the fire the very gentlest, put in the raisins and take them out the moment they puff up; it takes 20–30 seconds. Black raisins do not turn golden, so do not look at the colour of the raisins, look at the swollen shape. Raisins burn very quickly."
+  },
+  "seg.bdb9dc4847f2": {
+   "src": "Cook the carrot in the same ghee on a medium flame for 5 minutes, then add the milk and bring it to the boil. Keep stirring, until the raw smell is gone. Pour the milk in slowly from the side and stir until it boils.",
+   "t": "गाजरखौ बे घिआवनो माजारि अराव 5 मिनिट सं, बेनि उनाव गाइखेर दोन आरो फुदुंनो हो. गाजरनि संजायि मोनामनाया थांनो सिम सारासे लोरसोर. गाइखेरखौ कराइनि सेरनिफ्राय लासै लासै दोन, आरो गाइखेरनिफ्राय बुरबुरि ओंखारनो सिम लोरसोर.",
+   "back": "Cook the carrot in this same ghee on a medium fire for 5 minutes, after that put in the milk and let it boil. Stir continuously until the uncooked smell of the carrot goes. Put the milk in slowly, slowly from the edge of the pan, and stir until bubbles come out of the milk."
+  },
+  "seg.b20e8a7b6527": {
+   "src": "Simmer on a medium-low flame for about 30 minutes, stirring often, until no milk is left. Scrape the bottom, and push the milk that dries on the sides back in. It can take 25 to 35 minutes; a small, deep pan is slower. The milk may look grainy; that is fine.",
+   "t": "एसेबो गाइखेर थायै जानो सिम माजारि-गुरै अराव मोटामुटि 30 मिनिट सं, आरो गोबां खेब लोरसोर. कराइनि गाहायखौ खुरुन, आरो कराइनि सेरफोराव गोरान जानाय गाइखेरखौ खुरुननानै फिन हालवायाव दोन. बेयो 25 निफ्राय 35 मिनिट लानो हागौ; फिसा, गोथौ कराइआव बांसिन सम लायो. गाइखेराव फिसा फिसा दानाय नुजानो हागौ; बेयाव जेबो जेंना गैया.",
+   "back": "Cook on a medium-gentle fire for about 30 minutes, until no milk at all is left, and stir many times. Scrape the underneath of the kadai, and scrape the milk that has dried on the sides of the kadai and put it back into the halwa. This can take 25 to 35 minutes; in a small, deep kadai it takes more time. Small small set lumps may be seen in the milk; there is no problem in that."
+  },
+  "seg.f552fccf0cc7": {
+   "src": "Do not leave the pan in the last few minutes, when it sticks and burns. Pull the spoon across the bottom: no milk should run into the gap. A shred of carrot should crush easily under the spoon. If it is still hard, add a splash of milk, cover and cook a little longer on a low flame.",
+   "t": "जोबथा मिनिट खायसेआव कराइखौ नागारनानै दा थां, मानोना बे समावनो हालवाआ कराइनि गाहायाव गोबाखांयो आरो खामो. सामुसजों कराइनि गाहायखौ मोनसे फारसेनिफ्राय गुबुन फारसेसिम खुरुन: गेजेरनि लांदां जायगायाव गाइखेर बोहैनानै फैनांगौ नङा. सामुसजों नेसेयोब्ला रुखुनाय गाजरआ गोरलैयै निसिजानांगौ. गाजरआ दासिमबो गोरा थायोब्ला, इसे गाइखेर दोन, खुबुम आरो गुरै अराव आरोबाव इसे सम सं.",
+   "back": "In the last few minutes do not go away leaving the kadai, because at this very time the halwa clings to the bottom of the kadai and burns. With a spoon scrape the bottom of the kadai from one side to the other side: milk should not come flowing into the empty gap in the middle. When pressed with the spoon, the grated carrot should be crushed easily. If the carrot is still hard, put in a little milk, cover and cook a little more time on a gentle fire."
+  },
+  "seg.d5ab1c2fc688": {
+   "src": "Add the sugar only now and cook about 10 minutes more, until the halwa leaves the sides of the pan. Keep the flame medium-low. The halwa turns loose and wet again; that is how it should be. Stir all the time, and lower the flame if it catches at the bottom. Go on to step 8 while it is thick but still moist, because it gets firmer as it stands.",
+   "t": "बे समावसो चिनि दोन, बेनि सिगां नङा, आरो हालवाआ कराइनि सेरफोरनिफ्राय आलादा जानो सिम गुबुन मोटामुटि 10 मिनिट सं. अरखौ माजारि-गुरै लाखि. हालवाआ फिन पातला आरो गिसि जायो; बेयो एरैनो जानांगौ. सारासे लोरसोर, आरो हालवाआ कराइनि गाहायाव गोबाखांयोब्ला अरखौ गुरै खालाम. हालवाआ गाढा, नाथाय दासिमबो इसे गिसि थानाय समावनो आगान 8 जागाय, मानोना थायोब्ला हालवाआ बांसिन गोरा जायो.",
+   "back": "Put in the sugar only at this time, not before it, and cook for about another 10 minutes, until the halwa comes apart from the sides of the kadai. Keep the fire medium-gentle. The halwa becomes thin and wet again; it should be just like that. Stir all the time, and if the halwa clings to the bottom of the kadai make the fire gentle. Start step 8 when the halwa is thick but still a little wet, because when it stands the halwa becomes harder."
+  },
+  "seg.efc5a89ae2e6": {
+   "src": "Finish with 1 tbsp ghee and the cardamom: stir for 2 minutes on a low flame, turn it off, and mix in the cashews and raisins. After the 2 minutes a little ghee should shine at the edge. Keep a few cashews and raisins for the top.",
+   "t": "जोबनायाव 1 गेदेर सामुस घि आरो एलाची दोन: गुरै अराव 2 मिनिट लोरसोर, अरखौ बन्द खालाम, आरो खाजु आरो किसमिस दोननानै गलाय. बे 2 मिनिटनि उनाव हालवानि सेराव इसे घि जोंजों नुनांगौ. सायाव दोननो थाखाय खायसे खाजु आरो किसमिस लाखि.",
+   "back": "At the end put in 1 big spoon of ghee and cardamom: stir on a gentle fire for 2 minutes, turn off the fire, and put in the cashews and raisins and mix. After these 2 minutes a little ghee should be seen shining at the edge of the halwa. Keep some cashews and raisins to put on top."
+  },
+  "seg.a160ba2cfff6": {
+   "src": "Let it stand 5 minutes, then spoon it into bowls. There is enough for 4. Put the last cashews and raisins on top. It stays very hot inside: eat it when it is just warm.",
+   "t": "हालवाखौ 5 मिनिट थादनो हो, बेनि उनाव सामुसजों बाटिफोराव दोन. बे हालवाआ 4 मानसिनि थाखाय थोजासे. लाखिनाय खाजु आरो किसमिसखौ सायाव दोन. हालवानि सिंआ गोबां समसिम जोबोद गुदुं थायो: हालवाआ इसेल' गुदुं थानो सिम नेथ', बेनि उनावसो जा.",
+   "back": "Let the halwa rest for 5 minutes, after that put it in bowls with a spoon. This halwa is enough for 4 people. Put the cashews and raisins you kept on top. The inside of the halwa stays very hot for a long time: wait until the halwa is only slightly warm, and eat only after that."
+  },
+  "seg.bebfaca30553": {
+   "src": "With Cashew Kernels · 75 minutes",
+   "t": "खाजुजों · 75 मिनिट",
+   "back": "With cashew nuts · 75 minutes"
+  },
+  "seg.bde6b86d4627": {
+   "src": "Carrot Halwa with Black Raisins and Cashews recipe card",
+   "t": "गोसोम किसमिस आरो खाजु होनाय गाजरनि हालवानि संनाय आदबनि कार्ड",
+   "back": "Carrot halwa with black raisins and cashews put in recipe card"
   }
  }
 }

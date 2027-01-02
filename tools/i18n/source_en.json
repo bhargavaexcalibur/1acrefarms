@@ -12682,5 +12682,289 @@
  "seg.ef54356f1c22": {
   "en": "With Cashew Kernels · 40 minutes",
   "note": "line on the recipe tile of /recipes/semiya-payasam/"
+ },
+ "seg.f3b193bcd7f1": {
+  "en": "Carrot Halwa with Black Raisins and Cashews",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.dc6196f8fb82": {
+  "en": "Carrot Halwa with Black Raisins and Cashews ⟦1⟧(Gajar Ka Halwa without Khoya)⟦/1⟧",
+  "note": "text on /recipes/carrot-halwa-black-raisins/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.bbf96ca90136": {
+  "en": "⟦#1⟧ · ⟦#2⟧ · Carrot Halwa · Gajar Ka Halwa",
+  "note": "text on /recipes/carrot-halwa-black-raisins/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.b7ac8bf32468": {
+  "en": "Carrot halwa is grated carrot cooked slowly in milk, then finished with sugar, ghee and cardamom. In Hindi it is gajar ka halwa, a North Indian sweet that Telugu homes make too. You need no khoya: the milk boils down and clings to the carrot.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.f599adf5d708": {
+  "en": "Our cashew kernels go into the ghee first and turn golden. The black raisins follow on the lowest flame, because they puff in seconds. Any seedless raisin works here; black ones simply look darker in the orange halwa. This recipe makes 4 bowls in about 1 hour 15 minutes.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.2ee389bc9485": {
+  "en": "⟦1⟧Cook⟦/1⟧55 min",
+  "note": "text on /recipes/carrot-halwa-black-raisins/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.f41de3bd56df": {
+  "en": "⟦1⟧Total⟦/1⟧75 min",
+  "note": "text on /recipes/carrot-halwa-black-raisins/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.98738c34211e": {
+  "en": "Total includes 5 minutes for the halwa to stand. It needs longer to cool until it is just warm.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.ba56781bfc1a": {
+  "en": "Fry the cashews, then the raisins in ghee, and lift them out. Cook 500 g grated carrot in the same ghee for 5 minutes. Add 500 ml milk and simmer about 30 minutes, until no milk is left. Only then add ½ cup sugar and cook about 10 minutes more, until the halwa leaves the sides.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.a9eef3ff5d38": {
+  "en": "For the halwa",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.217889ab3c7f": {
+  "en": "500 g carrots ⟦1⟧5 or 6 medium before peeling, orange or red; about 4 cups when grated and loosely filled⟦/1⟧",
+  "note": "text on /recipes/carrot-halwa-black-raisins/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.c7327642b1e1": {
+  "en": "500 ml full-cream milk ⟦1⟧one half-litre packet, a little over 2 cups⟦/1⟧",
+  "note": "text on /recipes/carrot-halwa-black-raisins/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.b45593a1bf2a": {
+  "en": "½ cup sugar ⟦1⟧100 g; up to 2 tbsp more if you like it sweeter⟦/1⟧",
+  "note": "text on /recipes/carrot-halwa-black-raisins/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.2240b0a5f6b5": {
+  "en": "1 tbsp ghee ⟦1⟧neyyi, 14 g, for the end⟦/1⟧",
+  "note": "text on /recipes/carrot-halwa-black-raisins/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.0a5247086a3d": {
+  "en": "For the cashews and raisins",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.f4de8cff474c": {
+  "en": "2 tbsp ghee ⟦1⟧28 g; the carrot cooks in it too⟦/1⟧",
+  "note": "text on /recipes/carrot-halwa-black-raisins/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.094a5b13cfde": {
+  "en": "2 tbsp black raisins ⟦1⟧nalla endu draksha, seedless, about 20 g, stalks picked off⟦/1⟧",
+  "note": "text on /recipes/carrot-halwa-black-raisins/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.71d5dcfcc9d4": {
+  "en": "Care with hot ghee and sugar",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.92fdf2cf7fa0": {
+  "en": "Grated carrot and milk are wet, and hot ghee spits. Add them slowly and stand back a little.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.33d4ee2788e4": {
+  "en": "Hot sugar sticks to the skin and burns. Use a long spoon, and never touch or taste the halwa in the pan.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.ac27b6e450b8": {
+  "en": "Wash and peel the carrots and cut off both ends.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.d156b019b1c9": {
+  "en": "Grate them on the large holes; very fine shreds turn mushy. Split the cashews. If you rinse the raisins, dry them completely, because water spits in hot ghee. Keep a plate and a slotted spoon ready.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.af21beae8d22": {
+  "en": "Fry the cashews in 2 tbsp ghee on a low flame till golden, then lift them out.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.4fa1e6882de3": {
+  "en": "Use a wide, heavy kadai, where the milk will boil off sooner. Keep stirring; they take about 2 minutes. Leave the ghee in the pan.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.68c7431f6ab4": {
+  "en": "Black raisins do not turn golden, so watch the shape, not the colour. They burn fast.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.e2551a2cf51e": {
+  "en": "Cook the carrot in the same ghee on a medium flame for 5 minutes, then add the milk and bring it to the boil.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.a8c402cb6129": {
+  "en": "Keep stirring, until the raw smell is gone. Pour the milk in slowly from the side and stir until it boils.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.18468ddbaa20": {
+  "en": "Simmer on a medium-low flame for about 30 minutes, stirring often, until no milk is left.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.8344dd4eb3d2": {
+  "en": "Scrape the bottom, and push the milk that dries on the sides back in. It can take 25 to 35 minutes; a small, deep pan is slower. The milk may look grainy; that is fine.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.9de107e9ea67": {
+  "en": "Do not leave the pan in the last few minutes, when it sticks and burns.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.90e15fcf0284": {
+  "en": "Pull the spoon across the bottom: no milk should run into the gap. A shred of carrot should crush easily under the spoon. If it is still hard, add a splash of milk, cover and cook a little longer on a low flame.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.04b46384b167": {
+  "en": "Add the sugar only now and cook about 10 minutes more, until the halwa leaves the sides of the pan.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.e8070593f698": {
+  "en": "Keep the flame medium-low. The halwa turns loose and wet again; that is how it should be. Stir all the time, and lower the flame if it catches at the bottom. Go on to step 8 while it is thick but still moist, because it gets firmer as it stands.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.e542b2ad5f48": {
+  "en": "Finish with 1 tbsp ghee and the cardamom: stir for 2 minutes on a low flame, turn it off, and mix in the cashews and raisins.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.89b340eaa393": {
+  "en": "After the 2 minutes a little ghee should shine at the edge. Keep a few cashews and raisins for the top.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.95bf3b575647": {
+  "en": "Let it stand 5 minutes, then spoon it into bowls.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.dd0f619dbe4f": {
+  "en": "There is enough for 4. Put the last cashews and raisins on top. It stays very hot inside: eat it when it is just warm.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.89ab9ae2a0b4": {
+  "en": "Sugar pulls water out of the carrot. Add it early and you cannot tell when the milk is gone.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.78cbe31768a8": {
+  "en": "No grater? Cut the carrots into small pieces and pulse them in the mixer, a little at a time, to coarse shreds, not a paste. Fill the jar at most half, and switch the mixer off before you scrape it.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.8def5ed2b933": {
+  "en": "If the halwa has turned dry, stir in a splash of hot milk on a low flame.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.0d82d2635a94": {
+  "en": "With cane jaggery: leave out the sugar. When no milk is left, turn off the flame and wait until the bubbling stops. Stir in ½ cup grated or pounded Cane Jaggery (90 g; up to ¾ cup, 135 g, if you like it sweeter) until it melts. Light the flame again, cook on low for about 10 minutes, stirring, until thick, and go on with step 8. Our jaggery is dark, so this halwa is brown.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.16fdfe3029fb": {
+  "en": "In the pressure cooker: after the 5 minutes in ghee, add the milk and cook for 2 whistles on a medium flame, then turn off the flame. Use a cooker of 3 litres or more. Milk froths up, so keep it less than half full. Let the pressure fall by itself and open the lid only then. Boil off the milk that is left and go on with step 7.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.63a1317cd7df": {
+  "en": "Softer raisins: do not fry them. Stir them in with the sugar, and they plump up in the halwa.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.8e88d905189b": {
+  "en": "Serve it warm or chilled in small bowls. Vanilla ice cream goes well with warm halwa.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.7c02e9ea3862": {
+  "en": "Put leftovers in the fridge within 2 hours of cooking (1 hour if the kitchen is above 32°C), in a shallow covered box, and eat them within 2 days. Have it chilled, or add a splash of milk and heat only what you will eat, once, until it is steaming hot. Throw it away if it smells sour.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.eeb1644c9df3": {
+  "en": "Milk (milk and ghee) and cashew (a tree nut). Some packed raisins contain sulphites, so read the label. Whole nuts and big pieces are not for children under 5, who can choke on them: crush the cashews finely. Chop the raisins small for young children too.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.f4f12820ecec": {
+  "en": "When do I add sugar to carrot halwa?",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.c48d1ad67a24": {
+  "en": "After the milk is gone. The sugar makes the halwa wet again, so cook it about 10 minutes more.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.f82ab1604df5": {
+  "en": "Can I make carrot halwa without khoya?",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.4f5ff4efa9db": {
+  "en": "Yes. Use 500 ml full-cream milk for 500 g carrots and let it boil down completely.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.2b1465c378aa": {
+  "en": "Can I use black raisins in carrot halwa?",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.ace828ebb62d": {
+  "en": "Yes. Any seedless raisin works: black, green or golden. Black ones are darker. Lift them out as soon as they puff.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.3fa16a0dbc86": {
+  "en": "How do I know that carrot halwa is done?",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.7d1dfcd46dcc": {
+  "en": "It moves in one soft mass, leaves the sides of the pan and shines with ghee, but is still moist.",
+  "note": "text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.da7ee9e1854e": {
+  "en": "Carrot halwa for 4 with 500 g carrots and 500 ml milk, no khoya. When to add the sugar, how to puff black raisins in ghee, and when it is done.",
+  "note": "Google description on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.0f1338164c31": {
+  "en": "Carrot Halwa with Black Raisins and Cashews (Gajar Ka Halwa without Khoya) · 1acrefarms",
+  "note": "share preview text on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.db572766504c": {
+  "en": "Carrot Halwa with Black Raisins and Cashews: the recipe card from 1acrefarms, with ingredients and method",
+  "note": "image description / label on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.d0ca6eba423b": {
+  "en": "500 g carrots",
+  "note": "search-engine data on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.509a94bc6dff": {
+  "en": "500 ml full-cream milk",
+  "note": "search-engine data on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.0f8a7143bbb2": {
+  "en": "2 tbsp black raisins",
+  "note": "search-engine data on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.5254617bb46d": {
+  "en": "Wash and peel the carrots and cut off both ends. Grate them on the large holes; very fine shreds turn mushy. Split the cashews. If you rinse the raisins, dry them completely, because water spits in hot ghee. Keep a plate and a slotted spoon ready.",
+  "note": "search-engine data on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.b8c2688fbcc8": {
+  "en": "Fry the cashews in 2 tbsp ghee on a low flame till golden, then lift them out. Use a wide, heavy kadai, where the milk will boil off sooner. Keep stirring; they take about 2 minutes. Leave the ghee in the pan.",
+  "note": "search-engine data on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.a3afca771504": {
+  "en": "Turn the flame to its lowest, add the raisins and lift them out as soon as they puff, 20–30 seconds. Black raisins do not turn golden, so watch the shape, not the colour. They burn fast.",
+  "note": "search-engine data on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.bdb9dc4847f2": {
+  "en": "Cook the carrot in the same ghee on a medium flame for 5 minutes, then add the milk and bring it to the boil. Keep stirring, until the raw smell is gone. Pour the milk in slowly from the side and stir until it boils.",
+  "note": "search-engine data on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.b20e8a7b6527": {
+  "en": "Simmer on a medium-low flame for about 30 minutes, stirring often, until no milk is left. Scrape the bottom, and push the milk that dries on the sides back in. It can take 25 to 35 minutes; a small, deep pan is slower. The milk may look grainy; that is fine.",
+  "note": "search-engine data on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.f552fccf0cc7": {
+  "en": "Do not leave the pan in the last few minutes, when it sticks and burns. Pull the spoon across the bottom: no milk should run into the gap. A shred of carrot should crush easily under the spoon. If it is still hard, add a splash of milk, cover and cook a little longer on a low flame.",
+  "note": "search-engine data on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.d5ab1c2fc688": {
+  "en": "Add the sugar only now and cook about 10 minutes more, until the halwa leaves the sides of the pan. Keep the flame medium-low. The halwa turns loose and wet again; that is how it should be. Stir all the time, and lower the flame if it catches at the bottom. Go on to step 8 while it is thick but still moist, because it gets firmer as it stands.",
+  "note": "search-engine data on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.efc5a89ae2e6": {
+  "en": "Finish with 1 tbsp ghee and the cardamom: stir for 2 minutes on a low flame, turn it off, and mix in the cashews and raisins. After the 2 minutes a little ghee should shine at the edge. Keep a few cashews and raisins for the top.",
+  "note": "search-engine data on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.a160ba2cfff6": {
+  "en": "Let it stand 5 minutes, then spoon it into bowls. There is enough for 4. Put the last cashews and raisins on top. It stays very hot inside: eat it when it is just warm.",
+  "note": "search-engine data on /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.bebfaca30553": {
+  "en": "With Cashew Kernels · 75 minutes",
+  "note": "line on the recipe tile of /recipes/carrot-halwa-black-raisins/"
+ },
+ "seg.bde6b86d4627": {
+  "en": "Carrot Halwa with Black Raisins and Cashews recipe card",
+  "note": "image description / label on /recipes/carrot-halwa-black-raisins/"
  }
 }
