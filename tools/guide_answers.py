@@ -1,5 +1,6 @@
 """Three buyer answer pages (Bhargava's idea, 02-01-2027): people search "organic turmeric", "jaggery adulteration test" and
-"original thati bellam". We answer the question and say plainly what our packs are not. Built by tools/build_guides.py.
+"original thati bellam". We answer the question; above the packs on page 1 stands the one line that our packs carry no organic
+logo (Bhargava, 02-01-2027: true, but no more about our packs than that). Built by tools/build_guides.py.
 
 Facts: every source was opened and read on 02-01-2027. What is easy to get wrong:
 - FSSAI's logo: news stories of June 2024 said one new logo would replace "Jaivik Bharat". FSSAI's labelling rules as updated
@@ -95,11 +96,8 @@ ANSWERS = [
         intro=[
             "Organic is a word with a law behind it. In India a packet of certified organic food has to carry the green Jaivik "
             "Bharat logo of FSSAI, the government's food safety authority.",
-            "Our turmeric and jaggery are not certified organic and we do not sell them as organic, so our packs carry no organic "
-            "logo. What we do tell you is where each one comes from. The ring with a small plant on our packs and our website is "
-            "our brand sign, none of the logos below.",
+            "Below: what each logo looks like, where it stands on a packet, and how to look a company up.",
         ],
-        near=("See where our turmeric comes from", "/turmeric-powder/"),
         quick="On a packet, find three things: FSSAI's green Jaivik Bharat logo; the India Organic or PGS-India Organic mark; and the "
               "certifier's name and number, or for PGS-India a code. Then look the company up on FSSAI's Jaivik Bharat website. The "
               "word organic alone is not enough. One exception: small farmers' food needs no certificate if they, or someone who "
@@ -109,22 +107,19 @@ ANSWERS = [
                 "పేరు, నంబర్‌కు బదులు ఒక కోడ్). తర్వాత FSSAI వారి Jaivik Bharat వెబ్‌సైట్‌లో, ఆ ఆహారాన్ని తయారు చేసిన "
                 "లేదా ప్యాక్ చేసిన కంపెనీ పేరు వెతికి చూడండి. organic అనే పదం ఒక్కటే సరిపోదు. ఒక మినహాయింపు ఉంది: "
                 "చిన్న రైతులు పండించిన ఆహారాన్ని వాళ్లు గానీ, వాళ్ల దగ్గర నుంచి సేకరించినవాళ్లు గానీ నేరుగా మీకు "
-                "అమ్మితే, దానికి సర్టిఫికెట్ అవసరం లేదు. మా పసుపుకు గానీ, మా బెల్లానికి గానీ organic సర్టిఫికెట్ "
-                "లేదు; వాటిని organic పేరుతో మేము అమ్మడం లేదు.",
+                "అమ్మితే, దానికి సర్టిఫికెట్ అవసరం లేదు.",
         hi_line="पैकेट पर तीन चीज़ें देखें: FSSAI का हरा Jaivik Bharat लोगो, India Organic या PGS-India Organic का "
                 "निशान, और सर्टिफ़िकेट देने वाली संस्था का नाम और उसका मान्यता नंबर (PGS-India हो तो इस नाम और नंबर "
                 "की जगह एक कोड)। फिर FSSAI की Jaivik Bharat वेबसाइट पर उस कंपनी का नाम खोजें जिसने यह सामान बनाया या "
-                "पैक किया है। हमारी हल्दी और हमारा गुड़ certified organic नहीं हैं, और हम उन्हें organic कहकर नहीं "
-                "बेचते।",
+                "पैक किया है।",
         figure=dict(
             svg=LABEL_SVG,
             label="Look in three places",
             caption="1: FSSAI's green logo. 2: the India Organic or PGS-India Organic mark. 3: the certifier's name and number, or "
-                    "the PGS-India code. We drew this ourselves and show no logos, because our packs do not carry them. The links "
-                    "below open the official ones."),
+                    "the PGS-India code. We drew this ourselves. The links below open the official logos."),
         packs=["turmeric-powder", "hill-turmeric-powder", "cane-jaggery", "palm-jaggery"],
         packs_label="Our turmeric and jaggery",
-        packs_first="These four are not certified organic.",
+        packs_first="Our packs carry no organic logo. Each one names the place it comes from.",
         packs_note="Each pack page says where the food comes from and shows the printed label.",
         sections=[
             ("logos", "The logos, one by one", """            <dl class="gd-dl">
@@ -155,7 +150,6 @@ ANSWERS = [
             ("limits", "What the logo does not tell you", """            <ul class="rcp-bullets">
               <li>Organic food may still have a trace of insecticide in it. FSSAI's limit for organic food is one twentieth of the usual one, or the smallest amount a lab can measure if that is higher.</li>
               <li>The logo is about how the crop was grown and handled. It does not speak about colour, taste or curcumin, the yellow part of turmeric.</li>
-              <li>“Desi” and “village” are not certificates. Our own packs use these words, and there they do not mean certified.</li>
             </ul>"""),
             ("without", "If a packet has no logo", """            <p>No logo does not mean that something is wrong with the food. It means the packet does not show that it is organic. If it says organic all the same, ask for the certified farm or packer, or for the small farmer it came from.</p>
             <p>With any packet you can ask where the crop was grown, who packed it and when. To look for added colour in turmeric, use <a href="/learn/turmeric-adulteration-test/">the water check for turmeric powder</a>.</p>"""),
@@ -196,13 +190,10 @@ ANSWERS = [
             'The word organic alone is not enough.',
             'ప్యాకెట్ మీద మూడు విషయాలు వెతకండి: FSSAI వారి ఆకుపచ్చ Jaivik Bharat లోగో; India Organic లేదా PGS-India Organic గుర్తు; సర్టిఫికెట్ ఇచ్చిన సంస్థ పేరు, దాని గుర్తింపు నంబర్ (PGS-India అయితే ఈ పేరు, నంబర్\u200cకు బదులు ఒక కోడ్).',
             'organic అనే పదం ఒక్కటే సరిపోదు.',
-            'మా పసుపుకు గానీ, మా బెల్లానికి గానీ organic సర్టిఫికెట్ లేదు; వాటిని organic పేరుతో మేము అమ్మడం లేదు.',
             'पैकेट पर तीन चीज़ें देखें: FSSAI का हरा Jaivik Bharat लोगो, India Organic या PGS-India Organic का निशान, और सर्टिफ़िकेट देने वाली संस्था का नाम और उसका मान्यता नंबर (PGS-India हो तो इस नाम और नंबर की जगह एक कोड)।',
-            'हमारी हल्दी और हमारा गुड़ certified organic नहीं हैं, और हम उन्हें organic कहकर नहीं बेचते।',
             'Organic is a word with a law behind it.',
             "In India a packet of certified organic food has to carry the green Jaivik Bharat logo of FSSAI, the government's food safety authority.",
-            'Our turmeric and jaggery are not certified organic and we do not sell them as organic, so our packs carry no organic logo.',
-            'These four are not certified organic.',
+            'Our packs carry no organic logo.',
             '2: the India Organic or PGS-India Organic mark.',
             'Packets of certified organic food have to carry it; only very small ones may leave it out.',
             'India Organic, from APEDA',
@@ -220,7 +211,6 @@ ANSWERS = [
             "It may carry neither FSSAI's organic logo nor the India Organic logo.",
             'Organic food may still have a trace of insecticide in it.',
             "FSSAI's limit for organic food is one twentieth of the usual one, or the smallest amount a lab can measure if that is higher.",
-            'Our own packs use these words, and there they do not mean certified.',
             'It means the packet does not show that it is organic.',
             'If it says organic all the same, ask for the certified farm or packer, or for the small farmer it came from.',
             'I want organic turmeric powder for puja.',
@@ -344,7 +334,7 @@ ANSWERS = [
         names='<span lang="te">తాటి బెల్లం</span> · <span lang="hi">ताड़ का गुड़</span> · <span lang="sa">तालगुडः</span> · Karupatti · Taad ka gud',
         eyebrow="Guide · palm jaggery",
         title="Original Thati Bellam: Can You Tell It From Mixed Jaggery?",
-        desc="Colour, hardness and the water glass do not settle whether palm jaggery has sugar in it. What a lab can measure, and 4 "
+        desc="Colour, hardness and the water glass do not settle whether palm jaggery has sugar in it. What a lab can measure, and 3 "
              "questions to ask before you buy.",
         published="2027-01-04",
         image="/assets/learn/thati-bellam-and-sugar.jpg",
@@ -353,26 +343,26 @@ ANSWERS = [
         intro=[
             "Thati bellam is palm jaggery: the sap of the palmyra palm, boiled down until it sets. White sugar costs less than palm "
             "jaggery, so people ask how to tell original thati bellam from jaggery with sugar in it.",
-            "We looked for a home test that gives a sure answer and found none. What helps is a lab figure and four plain questions to "
-            "the seller. Both are below, with our own answers to the questions.",
+            "We looked for a home test that gives a sure answer and found none. What helps is a lab figure and three plain questions to "
+            "the seller. Both are below, and so are our own answers to the three questions.",
         ],
         near=("See where our thati bellam comes from", "/palm-jaggery/"),
         quick="At home you cannot be sure. Sugar dissolves just as palm jaggery does, and colour, hardness and taste are hints at most. A "
               "lab can measure the ash. In a Sri Lankan study it was near 3% in palm jaggery from cooperatives and below 1% in market "
-              "batches that the team suspected. A low figure is a reason to ask, not a proof. So ask the seller which palm, where it was boiled and "
+              "batches that the team suspected. A low figure is a reason to ask, not a proof. So ask the seller which palm, where it is from and "
               "whether sugar went in.",
         te_line="ఇంట్లో ఖచ్చితంగా చెప్పలేం. చక్కెర కూడా తాటి బెల్లం లాగానే కరిగిపోతుంది; రంగు, గట్టిదనం, రుచి మహా "
                 "అయితే సూచనలు మాత్రమే. బెల్లాన్ని కాల్చితే మిగిలే మొత్తం బూడిదను (total ash) ల్యాబ్ కొలవగలదు. "
                 "శ్రీలంకలో జరిగిన ఒక అధ్యయనంలో, సహకార సంఘాల తాటి బెల్లంలో అది 3% దగ్గర ఉంది; వేరేవి కలిపారని "
                 "పరిశోధకుల బృందం అనుమానించిన మార్కెట్ బ్యాచ్‌లలో 1% కంటే తక్కువ ఉంది. అంకె తక్కువగా ఉంటే, అది "
-                "అడగడానికి ఒక కారణం మాత్రమే, రుజువు కాదు. కాబట్టి అమ్మేవారిని అడగండి: ఏ చెట్టు నీరా, ఎక్కడ "
-                "మరిగించారు, చక్కెర కలిపారా.",
+                "అడగడానికి ఒక కారణం మాత్రమే, రుజువు కాదు. కాబట్టి అమ్మేవారిని అడగండి: ఏ చెట్టు నీరా, ఎక్కడి "
+                "నుంచి వస్తుంది, చక్కెర కలిపారా.",
         hi_line="ताड़ के गुड़ में चीनी मिलाई गई है या नहीं, यह घर की जाँच से पक्का नहीं कहा जा सकता। चीनी भी ताड़ के "
                 "गुड़ की तरह पानी में घुल जाती है; रंग, कड़ापन और स्वाद से सिर्फ़ इशारा मिलता है। लैब में नापा जा "
                 "सकता है कि गुड़ जलाने पर कितनी राख बचती है (total ash)। श्रीलंका के एक अध्ययन में सहकारी समितियों के "
                 "ताड़ के गुड़ में यह लगभग 3% थी; बाज़ार के जिस गुड़ पर शोध टीम को मिलावट का शक था, उसमें 1% से कम। "
-                "राख कम निकले तो यह सबूत नहीं, पूछने की वजह है। बेचने वाले से पूछें: रस किस पेड़ का है, उसे कहाँ "
-                "पकाया गया और उसमें चीनी मिलाई गई या नहीं।",
+                "राख कम निकले तो यह सबूत नहीं, पूछने की वजह है। बेचने वाले से पूछें: रस किस पेड़ का है, गुड़ कहाँ "
+                "का है और उसमें चीनी मिलाई गई या नहीं।",
         figure=dict(
             svg=PALM_PHOTO,
             label="Where it starts",
@@ -414,21 +404,18 @@ ANSWERS = [
             <p><strong>A figure near 3% does not rule out sugar.</strong> With 10 g it hardly moved. That is not a small share: the sugar went into the raw sap, and most of the sap boils away.</p>
             <p><strong>Ask for three figures together:</strong> total ash, sucrose and reducing sugars. White sugar pushes the sucrose up and the other two down. In the 2022 study, jaggery made without sugar had about 77 to 84% sucrose and 2 to 4% reducing sugars. The suspected market batches had 93.2% and 0.83%. Neither study mixed in cane jaggery, so we have no figure for that.</p>
             <p>FSSAI publishes """ + LAB_LIST + """, with addresses in Visakhapatnam and Hyderabad among them. Call first and ask for the price and how much to send.</p>"""),
-            ("ask", "Four questions for the seller", """            <ol class="rcp-steps">
+            ("ask", "Three questions for the seller", """            <ol class="rcp-steps">
               <li id="ask-1">Which palm is the sap from? FSSAI has one standard for jaggery from palmyra, date palm and coconut palm, so “palm jaggery” can be any of the three. Thati means palmyra.</li>
-              <li id="ask-2">Where was it boiled, and when? A good answer names a place and a month.</li>
+              <li id="ask-2">Where is it from? A good answer names a place.</li>
               <li id="ask-3">Did any sugar or cane jaggery go into the pan? On a packet, read the ingredients: a food made from more than one ingredient has to list them all.</li>
-              <li id="ask-4">Is there a lab report for this batch, with total ash, sucrose and reducing sugars?</li>
             </ol>"""),
             ("ours", "Our own answers", """            <dl class="gd-dl">
               <dt>Which palm</dt>
               <dd>Palmyra.</dd>
-              <dt>Where and when</dt>
-              <dd>Konaseema, in the Godavari delta. Our pouch shows the packing month and the batch number. It does not show the month of boiling.</dd>
+              <dt>Where it is from</dt>
+              <dd>Konaseema, in the Godavari delta. Our pouch shows the packing month and the batch number.</dd>
               <dt>Sugar or cane jaggery in the pan</dt>
-              <dd>Our ingredient list has one entry: palmyra palm jaggery. It names no sugar and no cane jaggery.</dd>
-              <dt>Lab report</dt>
-              <dd>We do not have a lab report with these three figures. What you read here is our word and our label, not a test result.</dd>
+              <dd>Our ingredient list has one entry: palmyra palm jaggery.</dd>
             </dl>"""),
             ("standard", "Why FSSAI's figures do not settle it", """            <p>All jaggery is mostly sugar, because the sap is sweet. FSSAI's standards for palm jaggery and for cane jaggery both set a minimum for total sugars. That figure does not show where the sugar came from, so jaggery with some white sugar in it can still reach it.</p>"""),
         ],
