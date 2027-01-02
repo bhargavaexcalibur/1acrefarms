@@ -105,16 +105,17 @@ ANSWERS = [
               "word organic alone is not enough. One exception: small farmers' food needs no certificate if they, or someone who "
               "collected it from them, sell it straight to you.",
         te_line="ప్యాకెట్ మీద మూడు విషయాలు వెతకండి: FSSAI వారి ఆకుపచ్చ Jaivik Bharat లోగో; India Organic లేదా "
-                "PGS-India Organic గుర్తు; సర్టిఫికెట్ ఇచ్చిన సంస్థ పేరు, దాని గుర్తింపు నంబర్ (PGS-India అయితే "
-                "వీటికి బదులు ఒక కోడ్). తర్వాత FSSAI వారి Jaivik Bharat వెబ్‌సైట్‌లో, ఆ ఆహారాన్ని తయారు చేసిన లేదా "
-                "ప్యాక్ చేసిన కంపెనీ పేరు వెతికి చూడండి. organic అనే పదం ఒక్కటే సరిపోదు. ఒక మినహాయింపు ఉంది: చిన్న "
-                "రైతులు పండించిన ఆహారాన్ని వాళ్లు గానీ, వాళ్ల దగ్గర నుంచి సేకరించినవాళ్లు గానీ నేరుగా మీకు అమ్మితే, "
-                "దానికి సర్టిఫికెట్ అవసరం లేదు. మా పసుపు, బెల్లం certified organic కావు; వాటిని organic అని చెప్పి "
-                "మేము అమ్మడం లేదు.",
+                "PGS-India Organic గుర్తు; సర్టిఫికెట్ ఇచ్చిన సంస్థ పేరు, దాని గుర్తింపు నంబర్ (PGS-India అయితే ఈ "
+                "పేరు, నంబర్‌కు బదులు ఒక కోడ్). తర్వాత FSSAI వారి Jaivik Bharat వెబ్‌సైట్‌లో, ఆ ఆహారాన్ని తయారు చేసిన "
+                "లేదా ప్యాక్ చేసిన కంపెనీ పేరు వెతికి చూడండి. organic అనే పదం ఒక్కటే సరిపోదు. ఒక మినహాయింపు ఉంది: "
+                "చిన్న రైతులు పండించిన ఆహారాన్ని వాళ్లు గానీ, వాళ్ల దగ్గర నుంచి సేకరించినవాళ్లు గానీ నేరుగా మీకు "
+                "అమ్మితే, దానికి సర్టిఫికెట్ అవసరం లేదు. మా పసుపుకు గానీ, మా బెల్లానికి గానీ organic సర్టిఫికెట్ "
+                "లేదు; వాటిని organic పేరుతో మేము అమ్మడం లేదు.",
         hi_line="पैकेट पर तीन चीज़ें देखें: FSSAI का हरा Jaivik Bharat लोगो, India Organic या PGS-India Organic का "
-                "निशान, और सर्टिफ़िकेट देने वाली संस्था का नाम और उसका मान्यता नंबर (PGS-India हो तो इनकी जगह एक "
-                "कोड)। फिर FSSAI की Jaivik Bharat वेबसाइट पर उस कंपनी का नाम खोजें जिसने यह सामान बनाया या पैक किया "
-                "है। हमारी हल्दी और हमारा गुड़ certified organic नहीं हैं, और हम उन्हें organic कहकर नहीं बेचते।",
+                "निशान, और सर्टिफ़िकेट देने वाली संस्था का नाम और उसका मान्यता नंबर (PGS-India हो तो इस नाम और नंबर "
+                "की जगह एक कोड)। फिर FSSAI की Jaivik Bharat वेबसाइट पर उस कंपनी का नाम खोजें जिसने यह सामान बनाया या "
+                "पैक किया है। हमारी हल्दी और हमारा गुड़ certified organic नहीं हैं, और हम उन्हें organic कहकर नहीं "
+                "बेचते।",
         figure=dict(
             svg=LABEL_SVG,
             label="Look in three places",
@@ -142,7 +143,7 @@ ANSWERS = [
               <li id="step-5">Read the result: under which system the company is certified (NPOP is the one behind India Organic), for which products, and until what date. Your product should be on the list, and the date should not have passed.</li>
             </ol>
             <p>If one of the three is missing on a shop packet, ask before you pay more for the word organic.</p>
-            <p class="gd-note">To check further: APEDA has <a href="https://npop.apeda.gov.in/Certification-Body-Operator-Details" target="_blank" rel="noopener">a page with the certifiers</a> and their lists of active and withdrawn members. PGS-India has <a href="https://pgsindia-ncof.gov.in/consumer-verification" target="_blank" rel="noopener">a page where you enter the code from the packet</a>. We last opened these pages on 2 January 2027.</p>"""),
+            <p class="gd-note">To check further: APEDA has <a href="https://npop.apeda.gov.in/Certification-Body-Operator-Details" target="_blank" rel="noopener">a page with the certifiers</a>, each with two lists: the farms and companies it certifies now, and those it no longer certifies. PGS-India has <a href="https://pgsindia-ncof.gov.in/consumer-verification" target="_blank" rel="noopener">a page where you enter the code from the packet</a>. We last opened these pages on 2 January 2027.</p>"""),
             ("law", "What the law says", """            <dl class="gd-dl">
               <dt>Two systems, both accepted</dt>
               <dd>Behind India Organic stands the National Programme for Organic Production (NPOP): an accredited certifier checks the farm and the packer. Behind PGS-India stand groups of farmers who check one another, and a regional council that approves the result. FSSAI accepts both.</dd>
@@ -193,10 +194,10 @@ ANSWERS = [
             'How to check an organic label in India in 5 steps.',
             "On a packet, find three things: FSSAI's green Jaivik Bharat logo; the India Organic or PGS-India Organic mark; and the certifier's name and number, or for PGS-India a code.",
             'The word organic alone is not enough.',
-            'ప్యాకెట్ మీద మూడు విషయాలు వెతకండి: FSSAI వారి ఆకుపచ్చ Jaivik Bharat లోగో; India Organic లేదా PGS-India Organic గుర్తు; సర్టిఫికెట్ ఇచ్చిన సంస్థ పేరు, దాని గుర్తింపు నంబర్ (PGS-India అయితే వీటికి బదులు ఒక కోడ్).',
+            'ప్యాకెట్ మీద మూడు విషయాలు వెతకండి: FSSAI వారి ఆకుపచ్చ Jaivik Bharat లోగో; India Organic లేదా PGS-India Organic గుర్తు; సర్టిఫికెట్ ఇచ్చిన సంస్థ పేరు, దాని గుర్తింపు నంబర్ (PGS-India అయితే ఈ పేరు, నంబర్\u200cకు బదులు ఒక కోడ్).',
             'organic అనే పదం ఒక్కటే సరిపోదు.',
-            'మా పసుపు, బెల్లం certified organic కావు; వాటిని organic అని చెప్పి మేము అమ్మడం లేదు.',
-            'पैकेट पर तीन चीज़ें देखें: FSSAI का हरा Jaivik Bharat लोगो, India Organic या PGS-India Organic का निशान, और सर्टिफ़िकेट देने वाली संस्था का नाम और उसका मान्यता नंबर (PGS-India हो तो इनकी जगह एक कोड)।',
+            'మా పసుపుకు గానీ, మా బెల్లానికి గానీ organic సర్టిఫికెట్ లేదు; వాటిని organic పేరుతో మేము అమ్మడం లేదు.',
+            'पैकेट पर तीन चीज़ें देखें: FSSAI का हरा Jaivik Bharat लोगो, India Organic या PGS-India Organic का निशान, और सर्टिफ़िकेट देने वाली संस्था का नाम और उसका मान्यता नंबर (PGS-India हो तो इस नाम और नंबर की जगह एक कोड)।',
             'हमारी हल्दी और हमारा गुड़ certified organic नहीं हैं, और हम उन्हें organic कहकर नहीं बेचते।',
             'Organic is a word with a law behind it.',
             "In India a packet of certified organic food has to carry the green Jaivik Bharat logo of FSSAI, the government's food safety authority.",
@@ -260,15 +261,16 @@ ANSWERS = [
         quick="Dissolve 10 g of jaggery, about one level tablespoon when grated, in a clear glass of water. After half an hour look at the "
               "bottom from the side. A few small specks mean little. A white layer is a reason to get the jaggery tested. Added sugar, "
               "washing soda and dyes do not show in the glass, and dark or light colour proves nothing.",
-        te_line="లోపల కనిపించే గాజు గ్లాసులో నీళ్లు పోసి, అందులో 10 g బెల్లం కరిగించండి; తురిమిన బెల్లం అయితే అది "
-                "సుమారు ఒక టేబుల్ స్పూన్, స్పూన్ అంచుకు సమానంగా. అరగంట తర్వాత, పక్క నుంచి గ్లాసు అడుగు భాగాన్ని "
-                "చూడండి. కొన్ని చిన్న నలకలు ఉంటే పెద్ద విషయం కాదు. తెల్లని పొర ఉంటే, ఆ బెల్లానికి పరీక్ష చేయించడానికి "
-                "అది ఒక కారణం. కలిపిన చక్కెర, వాషింగ్ సోడా, రంగులు గ్లాసులో కనిపించవు; బెల్లం రంగు ముదురుగా ఉన్నా, "
-                "లేతగా ఉన్నా, అది దేనికీ రుజువు కాదు.",
-        hi_line="काँच के गिलास में पानी लें और उसमें 10 ग्राम कद्दूकस किया गुड़ (लगभग एक टेबलस्पून) घोलें। आधे घंटे "
-                "तक बिना हिलाए रखें, फिर गिलास की तली को बगल से देखें। थोड़े-से छोटे कण हों तो कोई बात नहीं। तली में "
-                "सफ़ेद परत जमी हो तो उस गुड़ की जाँच लैब में कराएँ। मिलाई गई चीनी, वॉशिंग सोडा या ऊपर से मिलाए गए रंग "
-                "का पता इस जाँच से नहीं चलता। गुड़ का गहरा या हल्का रंग किसी बात का सबूत नहीं है।",
+        te_line="లోపల కనిపించే గాజు గ్లాసులో నీళ్లు పోసి, అందులో 10 g బెల్లం కరిగించండి; తురిమిన బెల్లం అయితే, స్పూన్ "
+                "అంచుకు సమానంగా తీసిన సుమారు ఒక టేబుల్ స్పూన్. అరగంట తర్వాత, పక్క నుంచి గ్లాసు అడుగు భాగాన్ని చూడండి. "
+                "కొన్ని చిన్న నలకలు ఉంటే పెద్ద విషయం కాదు. తెల్లని పొర ఉంటే, ఆ బెల్లానికి పరీక్ష చేయించడం మంచిది. "
+                "కలిపిన చక్కెర, వాషింగ్ సోడా, రంగులు గ్లాసులో కనిపించవు; బెల్లం రంగు ముదురుగా ఉన్నా, లేతగా ఉన్నా, అది "
+                "దేనికీ రుజువు కాదు.",
+        hi_line="काँच के पारदर्शी गिलास में पानी लें और उसमें 10 ग्राम कद्दूकस किया गुड़ (लगभग एक समतल बड़ा चम्मच) "
+                "घोलें। आधे घंटे तक बिना हिलाए रखें, फिर गिलास की तली को बगल से देखें। कुछ छोटे कण दिखें तो यह कोई "
+                "बड़ी बात नहीं है। तली में सफ़ेद परत जमी हो तो उस गुड़ की जाँच लैब में कराएँ। मिलाई गई चीनी, वॉशिंग "
+                "सोडा या ऊपर से मिलाए गए रंग का पता इस जाँच से नहीं चलता। गुड़ का गहरा या हल्का रंग किसी बात का सबूत "
+                "नहीं है।",
         figure=dict(
             svg=JAGGERY_GLASS_SVG,
             label="The water test",
@@ -360,10 +362,11 @@ ANSWERS = [
               "batches that the team suspected. A low figure is a reason to ask, not a proof. So ask the seller which palm, where it was boiled and "
               "whether sugar went in.",
         te_line="ఇంట్లో ఖచ్చితంగా చెప్పలేం. చక్కెర కూడా తాటి బెల్లం లాగానే కరిగిపోతుంది; రంగు, గట్టిదనం, రుచి మహా "
-                "అయితే సూచనలు మాత్రమే. బెల్లంలోని మొత్తం బూడిదను (total ash) ల్యాబ్ కొలవగలదు. శ్రీలంకలో జరిగిన ఒక "
-                "అధ్యయనంలో, సహకార సంఘాల తాటి బెల్లంలో అది 3% దగ్గర ఉంది; వేరేవి కలిపారని పరిశోధకుల బృందం అనుమానించిన "
-                "మార్కెట్ బ్యాచ్‌లలో 1% కంటే తక్కువ ఉంది. అంకె తక్కువగా ఉంటే, అది అడగడానికి ఒక కారణం మాత్రమే, రుజువు "
-                "కాదు. కాబట్టి అమ్మేవారిని అడగండి: ఏ చెట్టు నీరా, ఎక్కడ మరిగించారు, చక్కెర కలిపారా.",
+                "అయితే సూచనలు మాత్రమే. బెల్లాన్ని కాల్చితే మిగిలే మొత్తం బూడిదను (total ash) ల్యాబ్ కొలవగలదు. "
+                "శ్రీలంకలో జరిగిన ఒక అధ్యయనంలో, సహకార సంఘాల తాటి బెల్లంలో అది 3% దగ్గర ఉంది; వేరేవి కలిపారని "
+                "పరిశోధకుల బృందం అనుమానించిన మార్కెట్ బ్యాచ్‌లలో 1% కంటే తక్కువ ఉంది. అంకె తక్కువగా ఉంటే, అది "
+                "అడగడానికి ఒక కారణం మాత్రమే, రుజువు కాదు. కాబట్టి అమ్మేవారిని అడగండి: ఏ చెట్టు నీరా, ఎక్కడ "
+                "మరిగించారు, చక్కెర కలిపారా.",
         hi_line="ताड़ के गुड़ में चीनी मिलाई गई है या नहीं, यह घर की जाँच से पक्का नहीं कहा जा सकता। चीनी भी ताड़ के "
                 "गुड़ की तरह पानी में घुल जाती है; रंग, कड़ापन और स्वाद से सिर्फ़ इशारा मिलता है। लैब में नापा जा "
                 "सकता है कि गुड़ जलाने पर कितनी राख बचती है (total ash)। श्रीलंका के एक अध्ययन में सहकारी समितियों के "
