@@ -15640,6 +15640,101 @@
    "src": "Our 5 packs for Sankranti cooking",
    "t": "संक्रान्तिमा पकाउनका लागि हाम्रा 5 प्याक",
    "back": "Our 5 packs for cooking at Sankranti"
+  },
+  "seg.e4115be258db": {
+   "src": "Coming soon",
+   "t": "छिट्टै आउँदैछ",
+   "back": "Coming soon"
+  },
+  "ui.soon_head": {
+   "src": "Coming soon",
+   "t": "छिट्टै आउँदैछ",
+   "back": "Coming soon"
+  },
+  "seg.2f0f3d07339e": {
+   "src": "Tell me when it is here",
+   "t": "आएपछि मलाई खबर गर्नुहोस्",
+   "back": "Let me know after it comes"
+  },
+  "seg.96c9d9a48375": {
+   "src": "We keep your number only to tell you once when this pack is on sale.",
+   "t": "यस प्याकको बिक्री सुरु भएपछि तपाईंलाई एक पटक खबर गर्नका लागि मात्र हामी तपाईंको नम्बर राख्छौं।",
+   "back": "We keep your number only to inform you one time after sale of this pack starts."
+  },
+  "ui.soon_ask": {
+   "src": "Please tell me when {pack} 270 g is on sale.",
+   "t": "{pack} 270 g प्याकको बिक्री सुरु भएपछि कृपया मलाई खबर गर्नुहोला।",
+   "back": "After sale of the {pack} 270 g pack starts, please kindly inform me."
+  },
+  "seg.4f9fbaba524e": {
+   "src": "Black Chia Seeds",
+   "t": "चिया सिड (कालो)",
+   "back": "Black chia seed (the first two words on their own mean 'black tea', so it can be read as 'black tea seed')"
+  },
+  "seg.00612aece0d2": {
+   "src": "Raw Flax Seeds",
+   "t": "काँचो आलसको बीउ",
+   "back": "Raw (also: unripe) flax seed"
+  },
+  "seg.cdf15534c3a5": {
+   "src": "Sunflower Kernels",
+   "t": "बोक्रा हटाएको सूर्यमुखीको बीउ",
+   "back": "Sunflower seed with the husk removed"
+  },
+  "seg.fc905376039e": {
+   "src": "Sabja Seeds",
+   "t": "सब्जा (बाबरीको बीउ)",
+   "back": "Sabja (seed of babari, a basil)"
+  },
+  "seg.e7f76bc20697": {
+   "src": "Black Seedless Raisins",
+   "t": "बीउ नभएको कालो किसमिस",
+   "back": "Black raisins that have no seeds"
+  },
+  "seg.a694b47152ac": {
+   "src": "Green Long Raisins",
+   "t": "लामो हरियो किसमिस",
+   "back": "Long green raisins"
+  },
+  "seg.893e62d13f72": {
+   "src": "Seedless Tamarind",
+   "t": "बीउ निकालेको इमली",
+   "back": "Tamarind with the seeds taken out"
+  },
+  "seg.908331e275e2": {
+   "src": "Black Chia Seeds 270 g pack",
+   "t": "चिया सिड (कालो) 270 g प्याक",
+   "back": "Black chia seed (the first two words on their own mean 'black tea', so it can be read as 'black tea seed') 270 g pack"
+  },
+  "seg.d6c43f215b47": {
+   "src": "Raw Flax Seeds 270 g pack",
+   "t": "काँचो आलसको बीउ 270 g प्याक",
+   "back": "Raw (also: unripe) flax seed 270 g pack"
+  },
+  "seg.573f341a29d2": {
+   "src": "Sunflower Kernels 270 g pack",
+   "t": "बोक्रा हटाएको सूर्यमुखीको बीउ 270 g प्याक",
+   "back": "Sunflower seed with the husk removed 270 g pack"
+  },
+  "seg.bd3d2f5b506a": {
+   "src": "Sabja Seeds 270 g pack",
+   "t": "सब्जा (बाबरीको बीउ) 270 g प्याक",
+   "back": "Sabja (seed of babari, a basil) 270 g pack"
+  },
+  "seg.c35ddfddece9": {
+   "src": "Black Seedless Raisins 270 g pack",
+   "t": "बीउ नभएको कालो किसमिस 270 g प्याक",
+   "back": "Black raisins that have no seeds 270 g pack"
+  },
+  "seg.a9e6170c8afc": {
+   "src": "Green Long Raisins 270 g pack",
+   "t": "लामो हरियो किसमिस 270 g प्याक",
+   "back": "Long green raisins 270 g pack"
+  },
+  "seg.a5ae364a1f99": {
+   "src": "Seedless Tamarind 270 g pack",
+   "t": "बीउ निकालेको इमली 270 g प्याक",
+   "back": "Tamarind with the seeds taken out 270 g pack"
   }
  }
 }

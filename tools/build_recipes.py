@@ -993,6 +993,8 @@ def made_top(r):
             </p>""")
     # "Optional" beside the name: a guest with a nut allergy must see that the dish is made without this pack too
     rows += [row(p, "rmt-opt rmt-add", add(p), '\n              <span class="rmt-tag">Optional</span>') for p in optional]
+    import build_soon  # packs of this dish that are not on sale yet: picture and name, no button, never in the cart link
+    rows += build_soon.recipe_rows(r)
     return f"""
           <div class="gd-top rcp-made-top">
             <p class="eyebrow">Made with</p>

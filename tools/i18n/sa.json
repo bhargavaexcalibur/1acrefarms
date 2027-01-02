@@ -15640,6 +15640,101 @@
    "src": "Our 5 packs for Sankranti cooking",
    "t": "सङ्क्रान्ति-पाकाय अस्माकं 5 पुटकानि",
    "back": "Our 5 packets for Sankranti cooking"
+  },
+  "seg.e4115be258db": {
+   "src": "Coming soon",
+   "t": "शीघ्रम् आगमिष्यति",
+   "back": "It will come soon"
+  },
+  "ui.soon_head": {
+   "src": "Coming soon",
+   "t": "आगामीनि पुटकानि",
+   "back": "Coming packets"
+  },
+  "seg.2f0f3d07339e": {
+   "src": "Tell me when it is here",
+   "t": "आगते मां सूचयतु",
+   "back": "When it has come, inform me"
+  },
+  "seg.96c9d9a48375": {
+   "src": "We keep your number only to tell you once when this pack is on sale.",
+   "t": "यदा इदं पुटकं विक्रयाय सिद्धं भवति, तदा एकवारं सूचयितुम् एव वयं भवतः दूरवाणीसङ्ख्यां रक्षामः।",
+   "back": "When this packet becomes ready for sale, only to inform you one time do we keep your telephone number."
+  },
+  "ui.soon_ask": {
+   "src": "Please tell me when {pack} 270 g is on sale.",
+   "t": "{pack} 270 g: यदा इदं पुटकं विक्रयाय सिद्धं भवति, तदा मां सूचयतु।",
+   "back": "{pack} 270 g: when this packet becomes ready for sale, inform me."
+  },
+  "seg.4f9fbaba524e": {
+   "src": "Black Chia Seeds",
+   "t": "कृष्ण-चियाबीजानि",
+   "back": "Black chia seeds"
+  },
+  "seg.00612aece0d2": {
+   "src": "Raw Flax Seeds",
+   "t": "अतसीबीजानि (अभृष्टानि)",
+   "back": "Flax seeds (not roasted)"
+  },
+  "seg.cdf15534c3a5": {
+   "src": "Sunflower Kernels",
+   "t": "सूर्यमुखीबीजानि (त्वग्रहितानि)",
+   "back": "Sunflower seeds (without the husk)"
+  },
+  "seg.fc905376039e": {
+   "src": "Sabja Seeds",
+   "t": "सब्जाबीजानि",
+   "back": "Sabja seeds"
+  },
+  "seg.e7f76bc20697": {
+   "src": "Black Seedless Raisins",
+   "t": "कृष्ण-शुष्कद्राक्षाः (बीजरहिताः)",
+   "back": "Black dried grapes (without seeds)"
+  },
+  "seg.a694b47152ac": {
+   "src": "Green Long Raisins",
+   "t": "दीर्घ-हरित-शुष्कद्राक्षाः",
+   "back": "Long green dried grapes"
+  },
+  "seg.893e62d13f72": {
+   "src": "Seedless Tamarind",
+   "t": "चिञ्चा (बीजरहिता)",
+   "back": "Tamarind (without seeds)"
+  },
+  "seg.908331e275e2": {
+   "src": "Black Chia Seeds 270 g pack",
+   "t": "कृष्ण-चियाबीजानि, 270 g पुटकम्",
+   "back": "Black chia seeds 270 g pack"
+  },
+  "seg.d6c43f215b47": {
+   "src": "Raw Flax Seeds 270 g pack",
+   "t": "अतसीबीजानि (अभृष्टानि), 270 g पुटकम्",
+   "back": "Flax seeds (not roasted) 270 g pack"
+  },
+  "seg.573f341a29d2": {
+   "src": "Sunflower Kernels 270 g pack",
+   "t": "सूर्यमुखीबीजानि (त्वग्रहितानि), 270 g पुटकम्",
+   "back": "Sunflower seeds (without the husk) 270 g pack"
+  },
+  "seg.bd3d2f5b506a": {
+   "src": "Sabja Seeds 270 g pack",
+   "t": "सब्जाबीजानि, 270 g पुटकम्",
+   "back": "Sabja seeds 270 g pack"
+  },
+  "seg.c35ddfddece9": {
+   "src": "Black Seedless Raisins 270 g pack",
+   "t": "कृष्ण-शुष्कद्राक्षाः (बीजरहिताः), 270 g पुटकम्",
+   "back": "Black dried grapes (without seeds) 270 g pack"
+  },
+  "seg.a9e6170c8afc": {
+   "src": "Green Long Raisins 270 g pack",
+   "t": "दीर्घ-हरित-शुष्कद्राक्षाः, 270 g पुटकम्",
+   "back": "Long green dried grapes 270 g pack"
+  },
+  "seg.a5ae364a1f99": {
+   "src": "Seedless Tamarind 270 g pack",
+   "t": "चिञ्चा (बीजरहिता), 270 g पुटकम्",
+   "back": "Tamarind (without seeds) 270 g pack"
   }
  }
 }

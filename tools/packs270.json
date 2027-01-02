@@ -1,0 +1,584 @@
+{
+ "_readme": "The seven 270 g packs, word for word as printed on the pouches (read from the print PDFs, 02-01-2027). No price here on purpose: until a pack is on sale no page may show one (tools/build_soon.py). When a pack goes on sale it moves to the catalogue and leaves the coming-soon pages by itself.",
+ "packs": [
+  {
+   "code": "CHIA",
+   "tag": "CHIA",
+   "slug": "black-chia-seeds",
+   "image": "chia-270g.jpg",
+   "name": "Black Chia Seeds",
+   "te": "నల్ల చియా గింజలు",
+   "tr": "Nalla Chia Ginjalu",
+   "front": "Whole · Raw · Black chia",
+   "origin": "Grown in Neemuch-Mandsaur, Madhya Pradesh",
+   "ingredients": "Black chia seeds (Salvia hispanica).",
+   "use": "Stir 1 tbsp into curd, milk or lemon water; rest 15 minutes to gel. Do not swallow dry seeds; they swell with liquid.",
+   "storage": "Store cool and dry; reseal after use.",
+   "story": [
+    "Neemuch · Old arches, new crop",
+    "The Navtoran temple at Khor, in Neemuch district, is a protected monument with ten carved stone arches in two rows. Chia is a new crop in India: by 2021 it was grown in Neemuch and Mandsaur, and it is traded at the Neemuch mandi."
+   ],
+   "nutr": {
+    "serve": 15,
+    "hh": "1½ tbsp",
+    "per_pack": 18,
+    "rows": [
+     [
+      "Energy",
+      "381 kcal",
+      "57 kcal",
+      "2.9%"
+     ],
+     [
+      "Protein",
+      "11.4 g",
+      "1.7 g",
+      "–"
+     ],
+     [
+      "Carbohydrate",
+      "0.7 g",
+      "0.1 g",
+      "–"
+     ],
+     [
+      "Total sugars",
+      "0.7 g",
+      "0.1 g",
+      "–"
+     ],
+     [
+      "Added sugars",
+      "0 g",
+      "0 g",
+      "0%"
+     ],
+     [
+      "Total fat",
+      "29.6 g",
+      "4.4 g",
+      "6.6%"
+     ],
+     [
+      "Saturated fat",
+      "2.9 g",
+      "0.4 g",
+      "2.0%"
+     ],
+     [
+      "Trans fat",
+      "0 g",
+      "0 g",
+      "0%"
+     ],
+     [
+      "Sodium",
+      "0 mg",
+      "0 mg",
+      "0%"
+     ],
+     [
+      "Dietary fibre",
+      "33.2 g",
+      "5.0 g",
+      "–"
+     ]
+    ],
+    "note": "%RDA = share of the Recommended Dietary Allowance per serve, on a 2000 kcal adult diet. Values: lowest of USDA FDC 2710819 & 170554, FSANZ AFCD F008209, MEXT 05046, rounded down."
+   }
+  },
+  {
+   "code": "FLAX",
+   "tag": "FLAX",
+   "slug": "raw-flax-seeds",
+   "image": "flax-270g.jpg",
+   "name": "Raw Flax Seeds",
+   "te": "అవిసె గింజలు",
+   "tr": "Avise Ginjalu",
+   "front": "Whole · Raw · Destoned",
+   "origin": "Grown in Mandsaur-Neemuch, Madhya Pradesh",
+   "ingredients": "Flax seeds / linseed (Linum usitatissimum).",
+   "use": "Dry-roast till they crackle, then grind into karam podi.",
+   "storage": "Store cool and dry; reseal after use.",
+   "story": [
+    "Mandsaur · By the Shivna",
+    "Mandsaur's Pashupatinath temple stands on the bank of the Shivna. Mandsaur and Neemuch sit on the Malwa plateau. On their black cotton soil, alsi (flax) is a winter crop, sown after the monsoon, from October."
+   ],
+   "nutr": {
+    "serve": 15,
+    "hh": "1½ tbsp",
+    "per_pack": 18,
+    "rows": [
+     [
+      "Energy",
+      "418 kcal",
+      "63 kcal",
+      "3.1%"
+     ],
+     [
+      "Protein",
+      "16.9 g",
+      "2.5 g",
+      "–"
+     ],
+     [
+      "Carbohydrate",
+      "1.5 g",
+      "0.2 g",
+      "–"
+     ],
+     [
+      "Total sugars",
+      "0.5 g",
+      "0.1 g",
+      "–"
+     ],
+     [
+      "Added sugars",
+      "0 g",
+      "0 g",
+      "0%"
+     ],
+     [
+      "Total fat",
+      "32.6 g",
+      "4.9 g",
+      "7.3%"
+     ],
+     [
+      "Saturated fat",
+      "2.9 g",
+      "0.4 g",
+      "2.0%"
+     ],
+     [
+      "Trans fat",
+      "0 g",
+      "0 g",
+      "0%"
+     ],
+     [
+      "Sodium",
+      "29 mg",
+      "4.3 mg",
+      "0.2%"
+     ],
+     [
+      "Dietary fibre",
+      "25.3 g",
+      "3.8 g",
+      "–"
+     ],
+     [
+      "Iron",
+      "3.6 mg",
+      "0.5 mg",
+      "–"
+     ]
+    ],
+    "note": "%RDA = share of the Recommended Dietary Allowance per serve, on a 2000 kcal adult diet. Values: lowest of IFCT 2017 H014, USDA FDC 169414, AFCD F008210, rounded down. Energy per FSS."
+   }
+  },
+  {
+   "code": "SUNF",
+   "tag": "SUNF",
+   "slug": "sunflower-kernels",
+   "image": "sunflower-270g.jpg",
+   "name": "Sunflower Kernels",
+   "te": "పొద్దుతిరుగుడు గింజలు",
+   "tr": "Poddu Tirugudu Ginjalu",
+   "front": "Hulled · Raw · Whole",
+   "origin": "Grown in Raichur, Karnataka",
+   "ingredients": "Sunflower seed kernels (Helianthus annuus).",
+   "use": "Eat as is, or sprinkle over poha, upma, salads and curd rice.",
+   "storage": "Store cool and dry; reseal after use.",
+   "story": [
+    "Mudgal Fort · The Raichur Doab",
+    "Mudgal Fort stands in the Raichur Doab, between the Krishna and the Tungabhadra. Vijayanagara and the Bahmanis fought at least ten wars from 1350 to 1500, most of them over this doab. Today Raichur sows sunflower in kharif and rabi."
+   ],
+   "nutr": {
+    "serve": 30,
+    "hh": "a handful",
+    "per_pack": 9,
+    "rows": [
+     [
+      "Energy",
+      "521 kcal",
+      "156 kcal",
+      "7.8%"
+     ],
+     [
+      "Protein",
+      "16.5 g",
+      "5.0 g",
+      "–"
+     ],
+     [
+      "Carbohydrate",
+      "5.8 g",
+      "1.7 g",
+      "–"
+     ],
+     [
+      "Total sugars",
+      "2.5 g",
+      "0.8 g",
+      "–"
+     ],
+     [
+      "Added sugars",
+      "0 g",
+      "0 g",
+      "0%"
+     ],
+     [
+      "Total fat",
+      "46.6 g",
+      "14.0 g",
+      "21%"
+     ],
+     [
+      "Saturated fat",
+      "5.5 g",
+      "1.6 g",
+      "7.5%"
+     ],
+     [
+      "Trans fat",
+      "0 g",
+      "0 g",
+      "0%"
+     ],
+     [
+      "Sodium",
+      "1.7 mg",
+      "0.5 mg",
+      "0%"
+     ],
+     [
+      "Dietary fibre",
+      "6.1 g",
+      "1.8 g",
+      "–"
+     ],
+     [
+      "Iron",
+      "3.7 mg",
+      "1.1 mg",
+      "–"
+     ]
+    ],
+    "note": "%RDA = share of the Recommended Dietary Allowance per serve, on a 2000 kcal adult diet. Values: lowest of IFCT 2017 (H020), USDA FDC 2515381/170562, AFCD F008215. Energy per FSS L&D."
+   }
+  },
+  {
+   "code": "SABJ",
+   "tag": "SABJ",
+   "slug": "sabja-seeds",
+   "image": "sabja-270g.jpg",
+   "name": "Sabja Seeds",
+   "te": "సబ్జా గింజలు",
+   "tr": "Sabja Ginjalu",
+   "front": "Sweet basil · Whole · For soaking",
+   "origin": "Grown in Neemuch, Madhya Pradesh",
+   "ingredients": "Sweet basil seeds / sabja (Ocimum basilicum).",
+   "use": "Stir the soaked seeds into lemon water, sugandhi or maredu sharbat, falooda or lassi. Always soak before eating: 1 tsp in a glass of water for 15 minutes. Do not eat the seeds dry; they swell and can cause choking.",
+   "storage": "Store cool and dry; reseal after use.",
+   "story": [
+    "Neemuch · On the Malwa plateau",
+    "The Navtoran temple at Khor, in Neemuch district, is a protected monument with ten carved stone arches in two rows. Neemuch sits on the Malwa plateau, on black cotton soil."
+   ],
+   "nutr": {
+    "serve": 10,
+    "hh": "2 tsp",
+    "per_pack": 27,
+    "rows": [
+     [
+      "Energy",
+      "347 kcal",
+      "35 kcal",
+      "1.7%"
+     ],
+     [
+      "Protein",
+      "8.5 g",
+      "0.8 g",
+      "–"
+     ],
+     [
+      "Carbohydrate",
+      "9.8 g",
+      "1.0 g",
+      "–"
+     ],
+     [
+      "Total sugars",
+      "0.1 g",
+      "0 g",
+      "–"
+     ],
+     [
+      "Added sugars",
+      "0 g",
+      "0 g",
+      "0%"
+     ],
+     [
+      "Total fat",
+      "19.6 g",
+      "2.0 g",
+      "2.9%"
+     ],
+     [
+      "Saturated fat*",
+      "2.5 g",
+      "0.3 g",
+      "1.1%"
+     ],
+     [
+      "Trans fat",
+      "0 g",
+      "0 g",
+      "0%"
+     ],
+     [
+      "Sodium",
+      "3.0 mg",
+      "0.3 mg",
+      "0%"
+     ],
+     [
+      "Dietary fibre",
+      "48.0 g",
+      "4.8 g",
+      "–"
+     ]
+    ],
+    "note": "%RDA = share of the Recommended Dietary Allowance per serve, on a 2000 kcal adult diet. *Not more than. Values: Kadapa (AP) lab study 2023, FSSAI energy factors; carbohydrate excl. fibre."
+   }
+  },
+  {
+   "code": "RSBK",
+   "tag": "RSBK",
+   "slug": "black-seedless-raisins",
+   "image": "black-raisins-270g.jpg",
+   "name": "Black Seedless Raisins",
+   "te": "నల్ల ఎండు ద్రాక్ష",
+   "tr": "Nalla Endu Draksha",
+   "front": "Seedless · Black · Whole",
+   "origin": "Dried in Vijayapura, Karnataka",
+   "ingredients": "Black seedless raisins (dried grapes, Vitis vinifera).",
+   "use": "Eat as is, stir into payasam, or soak in water until plump and fold into plum cake batter.",
+   "storage": "Store cool and dry; reseal after use.",
+   "story": [
+    "Vijayapura · Between Krishna and Bhima",
+    "Vijayapura lies on the Deccan plateau, mostly on basalt, between the Krishna to the south and the Bhima to the north: dry land, much of it black soil. As Krishna canal water reached more farms, the area under grapes grew."
+   ],
+   "nutr": {
+    "serve": 30,
+    "hh": "a small handful",
+    "per_pack": 9,
+    "rows": [
+     [
+      "Energy",
+      "299 kcal",
+      "90 kcal",
+      "4.5%"
+     ],
+     [
+      "Protein",
+      "2.1 g",
+      "0.6 g",
+      "–"
+     ],
+     [
+      "Carbohydrate",
+      "70.8 g",
+      "21.2 g",
+      "–"
+     ],
+     [
+      "Total sugars",
+      "59.4 g",
+      "17.8 g",
+      "–"
+     ],
+     [
+      "Added sugars",
+      "0 g",
+      "0 g",
+      "0%"
+     ],
+     [
+      "Total fat",
+      "0.3 g",
+      "0.1 g",
+      "0.1%"
+     ],
+     [
+      "Sodium",
+      "9.8 mg",
+      "2.9 mg",
+      "0.1%"
+     ],
+     [
+      "Dietary fibre",
+      "2.2 g",
+      "0.7 g",
+      "–"
+     ]
+    ],
+    "note": "%RDA = share of the Recommended Dietary Allowance per serve, on a 2000 kcal adult diet. Values: lower bounds of IFCT 2017 (E057), USDA FDC 168165/2758980, AFCD F007610, rounded down."
+   }
+  },
+  {
+   "code": "RSGR",
+   "tag": "RSGR",
+   "slug": "green-long-raisins",
+   "image": "green-raisins-270g.jpg",
+   "name": "Green Long Raisins",
+   "te": "పచ్చ ఎండు ద్రాక్ష",
+   "tr": "Pacha Endu Draksha",
+   "front": "Seedless · Long · Whole",
+   "origin": "Dried in Vijayapura, Karnataka",
+   "ingredients": "Green seedless raisins (dried grapes, Vitis vinifera).",
+   "use": "Eat as is, or fry in ghee after the cashews until plump, then stir into payasam, kesari or chakkera pongali.",
+   "storage": "Store cool and dry; reseal after use.",
+   "story": [
+    "Vijayapura · Where grapes come to dry",
+    "Vijayapura grows more grapes than any other Karnataka district and dries most of them into raisins. Its air is less humid than its neighbours', so growers from Bagalkot, Belagavi and Solapur have brought grapes here to dry."
+   ],
+   "nutr": {
+    "serve": 30,
+    "hh": "a small handful",
+    "per_pack": 9,
+    "rows": [
+     [
+      "Energy",
+      "289 kcal",
+      "87 kcal",
+      "4.3%"
+     ],
+     [
+      "Protein",
+      "2.5 g",
+      "0.8 g",
+      "–"
+     ],
+     [
+      "Carbohydrate",
+      "67.7 g",
+      "20.3 g",
+      "–"
+     ],
+     [
+      "Total sugars",
+      "55.1 g",
+      "16.5 g",
+      "–"
+     ],
+     [
+      "Added sugars",
+      "0 g",
+      "0 g",
+      "0%"
+     ],
+     [
+      "Total fat",
+      "0.3 g",
+      "0.1 g",
+      "0.1%"
+     ],
+     [
+      "Sodium",
+      "9.1 mg",
+      "2.7 mg",
+      "0.1%"
+     ],
+     [
+      "Dietary fibre",
+      "2.6 g",
+      "0.8 g",
+      "–"
+     ]
+    ],
+    "note": "%RDA = share of the Recommended Dietary Allowance per serve, on a 2000 kcal adult diet. Values: lowest of IFCT 2017 (E058), USDA FDC 168164 & 2758979, AFCD F008983; rounded down."
+   }
+  },
+  {
+   "code": "TAMR",
+   "tag": "TAMR",
+   "slug": "seedless-tamarind",
+   "image": "tamarind-270g.jpg",
+   "name": "Seedless Tamarind",
+   "te": "గింజ తీసిన చింతపండు",
+   "tr": "Ginja Teesina Chintapandu",
+   "front": "Deseeded · For pulusu & rasam",
+   "origin": "Grown in Sri Sathya Sai district, Andhra Pradesh",
+   "ingredients": "Seedless tamarind (Tamarindus indica).",
+   "use": "Soak in warm water, squeeze and strain into pulusu.",
+   "storage": "Store in a cool, dry place away from direct sunlight. Reseal tightly after opening or keep in an airtight container.",
+   "story": [
+    "Hindupur · A tamarind market town",
+    "Hindupur, 14 km from Lepakshi's huge stone Nandi, trades the tamarind of this border country at its market yard."
+   ],
+   "nutr": {
+    "serve": 10,
+    "hh": "an amla-sized ball",
+    "per_pack": 27,
+    "rows": [
+     [
+      "Energy",
+      "250 kcal",
+      "25 kcal",
+      "1.2%"
+     ],
+     [
+      "Protein",
+      "2.3 g",
+      "0.2 g",
+      "–"
+     ],
+     [
+      "Carbohydrate",
+      "57.4 g",
+      "5.7 g",
+      "–"
+     ],
+     [
+      "Total sugars",
+      "47.5 g",
+      "4.8 g",
+      "–"
+     ],
+     [
+      "Added sugars",
+      "0 g",
+      "0 g",
+      "0%"
+     ],
+     [
+      "Total fat",
+      "0.1 g",
+      "0 g",
+      "0%"
+     ],
+     [
+      "Sodium",
+      "22 mg",
+      "2.2 mg",
+      "0.1%"
+     ],
+     [
+      "Dietary fibre",
+      "4.9 g",
+      "0.5 g",
+      "–"
+     ]
+    ],
+    "note": "%RDA = share of the Recommended Dietary Allowance per serve, on a 2000 kcal adult diet. Lower bounds: IFCT 2017 E064, USDA FDC 167763, CoFID 14-265, WAFCT 05_021. Energy per FSS L&D."
+   },
+   "note": "An occasional seed or bit of shell may remain."
+  }
+ ]
+}

@@ -11978,5 +11978,81 @@
  "seg.9d366408c2e4": {
   "en": "Our 5 packs for Sankranti cooking",
   "note": "Small heading of the Sankranti block on the home page: our 5 packs (one each) that the Sankranti dishes use; it says that packs are sold here, not cooked food"
+ },
+ "seg.e4115be258db": {
+  "en": "Coming soon",
+  "note": "small label for a pack that is not on sale yet; also the heading of that shelf. Never a date, never \"launched\""
+ },
+ "ui.soon_head": {
+  "en": "Coming soon",
+  "note": "heading of the shelf with the packs that are not on sale yet (home page)"
+ },
+ "seg.2f0f3d07339e": {
+  "en": "Tell me when it is here",
+  "note": "button: opens WhatsApp so that we can tell the buyer once when this pack is on sale. It is not an order"
+ },
+ "seg.96c9d9a48375": {
+  "en": "We keep your number only to tell you once when this pack is on sale.",
+  "note": "line under the button: the only thing we use the number for"
+ },
+ "ui.soon_ask": {
+  "en": "Please tell me when {pack} 270 g is on sale.",
+  "note": "the ready WhatsApp sentence; the buyer only asks to be told. {pack} = the name of the pack. Never \"I want to order\" or \"book\""
+ },
+ "seg.4f9fbaba524e": {
+  "en": "Black Chia Seeds",
+  "note": "the seven 270 g packs that are not on sale yet: shelf on the home page; black chia seeds (Salvia hispanica)"
+ },
+ "seg.00612aece0d2": {
+  "en": "Raw Flax Seeds",
+  "note": "the seven 270 g packs that are not on sale yet: shelf on the home page; flax seeds, not roasted (raw)"
+ },
+ "seg.cdf15534c3a5": {
+  "en": "Sunflower Kernels",
+  "note": "the seven 270 g packs that are not on sale yet: shelf on the home page; sunflower seeds without their shells"
+ },
+ "seg.fc905376039e": {
+  "en": "Sabja Seeds",
+  "note": "the seven 270 g packs that are not on sale yet: shelf on the home page; sweet basil seeds for soaking, not tulsi"
+ },
+ "seg.e7f76bc20697": {
+  "en": "Black Seedless Raisins",
+  "note": "the seven 270 g packs that are not on sale yet: shelf on the home page; black raisins (dried grapes) without seeds"
+ },
+ "seg.a694b47152ac": {
+  "en": "Green Long Raisins",
+  "note": "the seven 270 g packs that are not on sale yet: shelf on the home page; long green raisins (dried grapes)"
+ },
+ "seg.893e62d13f72": {
+  "en": "Seedless Tamarind",
+  "note": "the seven 270 g packs that are not on sale yet: shelf on the home page; tamarind with the seeds taken out; an occasional seed may remain, so \"seeds taken out\", not \"no seeds\""
+ },
+ "seg.908331e275e2": {
+  "en": "Black Chia Seeds 270 g pack",
+  "note": "image description / label; the pack is not on sale yet"
+ },
+ "seg.d6c43f215b47": {
+  "en": "Raw Flax Seeds 270 g pack",
+  "note": "image description / label; the pack is not on sale yet"
+ },
+ "seg.573f341a29d2": {
+  "en": "Sunflower Kernels 270 g pack",
+  "note": "image description / label; the pack is not on sale yet"
+ },
+ "seg.bd3d2f5b506a": {
+  "en": "Sabja Seeds 270 g pack",
+  "note": "image description / label; the pack is not on sale yet"
+ },
+ "seg.c35ddfddece9": {
+  "en": "Black Seedless Raisins 270 g pack",
+  "note": "image description / label; the pack is not on sale yet"
+ },
+ "seg.a9e6170c8afc": {
+  "en": "Green Long Raisins 270 g pack",
+  "note": "image description / label; the pack is not on sale yet"
+ },
+ "seg.a5ae364a1f99": {
+  "en": "Seedless Tamarind 270 g pack",
+  "note": "image description / label; the pack is not on sale yet"
  }
 }

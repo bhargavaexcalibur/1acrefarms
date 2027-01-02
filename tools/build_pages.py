@@ -2134,6 +2134,7 @@ def main():
     import build_home
     import build_history
     import build_sankranti
+    import build_soon
     facts = pack_facts()
     live = [p for p in PACKS if is_live(p)]
     check_mrps(live)
@@ -2190,12 +2191,13 @@ def main():
     build_history.build(live)  # /history/ and its stories, English only (24-12-2026)
     build_i18n.build(live)  # adds the language menu + hreflang to every page above
     build_sankranti.build(live)  # /sankranti/ and /sankranti/te/, from the finished recipe lists (02-01-2027)
+    build_soon.build(live)  # the seven 270 g packs "coming soon": their pages, and the WhatsApp sentence on the language homes (02-01-2027)
     build_home.check()  # claim words, MRPs = catalogue.json, slugs, licence, dark jaggery only, ids, files
     build_checkout.build(live)  # /checkout/: the page, its modules (lib/) and its strings (i18n/), hidden until live
     merchant_feed(live)  # /merchant-feed.xml for Google Merchant Center (free listings)
     llms_txt(live)  # /llms.txt: the plain-fact site map for AI assistants (same data, same claim filters)
     # sitemap last: each URL's lastmod comes from its finished page (see lastmod())
-    extra = build_recipes.sitemap_rows() + build_sankranti.sitemap_rows() + build_guides.sitemap_rows() + build_i18n.sitemap_rows(live)
+    extra = build_recipes.sitemap_rows() + build_sankranti.sitemap_rows() + build_soon.sitemap_rows() + build_guides.sitemap_rows() + build_i18n.sitemap_rows(live)
     (ROOT / "sitemap.xml").write_text(sitemap(live, extra), encoding="utf-8")
     save_lastmod()
     print("wrote sitemap.xml with", len(live) + 2 + len(extra), "urls")

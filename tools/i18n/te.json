@@ -1278,8 +1278,8 @@
   },
   "seg.65c3b64a0c69": {
    "src": "1 tbsp raisins (optional)",
-   "t": "1 టేబుల్ స్పూన్ కిస్మిస్ (కావాలంటే)",
-   "back": "1 tablespoon raisins (if wanted)"
+   "t": "1 టేబుల్ స్పూన్ కిస్మిస్ (ఎండు ద్రాక్ష; కావాలంటే)",
+   "back": "1 tablespoon raisins (dried grapes; if wanted)"
   },
   "seg.fa014766d2bf": {
    "src": "½ tsp cardamom powder ⟦1⟧or the crushed seeds of 4–5 pods⟦/1⟧",
@@ -3063,8 +3063,8 @@
   },
   "seg.bf377ce2db80": {
    "src": "1 tbsp raisins",
-   "t": "1 టేబుల్ స్పూన్ కిస్మిస్",
-   "back": "1 tablespoon raisins"
+   "t": "1 టేబుల్ స్పూన్ కిస్మిస్ (ఎండు ద్రాక్ష)",
+   "back": "1 tablespoon raisins (dried grapes)"
   },
   "seg.7ed2104c9bc1": {
    "src": "Cashew Kernels",
@@ -15640,6 +15640,101 @@
    "src": "Our 5 packs for Sankranti cooking",
    "t": "సంక్రాంతి వంటలకు మా 5 ప్యాక్‌లు",
    "back": "Our 5 packs for Sankranti dishes"
+  },
+  "seg.e4115be258db": {
+   "src": "Coming soon",
+   "t": "త్వరలో",
+   "back": "Soon"
+  },
+  "ui.soon_head": {
+   "src": "Coming soon",
+   "t": "త్వరలో వచ్చే ప్యాక్‌లు",
+   "back": "Packs coming soon"
+  },
+  "seg.2f0f3d07339e": {
+   "src": "Tell me when it is here",
+   "t": "వచ్చాక నాకు చెప్పండి",
+   "back": "Tell me after it comes"
+  },
+  "seg.96c9d9a48375": {
+   "src": "We keep your number only to tell you once when this pack is on sale.",
+   "t": "ఈ ప్యాక్ అమ్మకానికి వచ్చాక మీకు ఒక్కసారి చెప్పడానికే మీ నంబర్ ఉంచుకుంటాం.",
+   "back": "We keep your number only to tell you one time after this pack comes on sale."
+  },
+  "ui.soon_ask": {
+   "src": "Please tell me when {pack} 270 g is on sale.",
+   "t": "{pack} 270 g అమ్మకానికి వచ్చాక నాకు చెప్పండి.",
+   "back": "{pack} 270 g: tell me after it comes on sale."
+  },
+  "seg.4f9fbaba524e": {
+   "src": "Black Chia Seeds",
+   "t": "నల్ల చియా గింజలు",
+   "back": "Black chia seeds"
+  },
+  "seg.00612aece0d2": {
+   "src": "Raw Flax Seeds",
+   "t": "అవిసె గింజలు",
+   "back": "Flax seeds"
+  },
+  "seg.cdf15534c3a5": {
+   "src": "Sunflower Kernels",
+   "t": "పొద్దుతిరుగుడు గింజలు",
+   "back": "Sunflower seeds"
+  },
+  "seg.fc905376039e": {
+   "src": "Sabja Seeds",
+   "t": "సబ్జా గింజలు",
+   "back": "Sabja seeds"
+  },
+  "seg.e7f76bc20697": {
+   "src": "Black Seedless Raisins",
+   "t": "నల్ల ఎండు ద్రాక్ష",
+   "back": "Black dried grapes"
+  },
+  "seg.a694b47152ac": {
+   "src": "Green Long Raisins",
+   "t": "పచ్చ ఎండు ద్రాక్ష",
+   "back": "Green dried grapes"
+  },
+  "seg.893e62d13f72": {
+   "src": "Seedless Tamarind",
+   "t": "గింజ తీసిన చింతపండు",
+   "back": "Tamarind with the seeds taken out"
+  },
+  "seg.908331e275e2": {
+   "src": "Black Chia Seeds 270 g pack",
+   "t": "నల్ల చియా గింజలు 270 g ప్యాక్",
+   "back": "Black chia seeds 270 g pack"
+  },
+  "seg.d6c43f215b47": {
+   "src": "Raw Flax Seeds 270 g pack",
+   "t": "అవిసె గింజలు 270 g ప్యాక్",
+   "back": "Flax seeds 270 g pack"
+  },
+  "seg.573f341a29d2": {
+   "src": "Sunflower Kernels 270 g pack",
+   "t": "పొద్దుతిరుగుడు గింజలు 270 g ప్యాక్",
+   "back": "Sunflower seeds 270 g pack"
+  },
+  "seg.bd3d2f5b506a": {
+   "src": "Sabja Seeds 270 g pack",
+   "t": "సబ్జా గింజలు 270 g ప్యాక్",
+   "back": "Sabja seeds 270 g pack"
+  },
+  "seg.c35ddfddece9": {
+   "src": "Black Seedless Raisins 270 g pack",
+   "t": "నల్ల ఎండు ద్రాక్ష 270 g ప్యాక్",
+   "back": "Black dried grapes 270 g pack"
+  },
+  "seg.a9e6170c8afc": {
+   "src": "Green Long Raisins 270 g pack",
+   "t": "పచ్చ ఎండు ద్రాక్ష 270 g ప్యాక్",
+   "back": "Green dried grapes 270 g pack"
+  },
+  "seg.a5ae364a1f99": {
+   "src": "Seedless Tamarind 270 g pack",
+   "t": "గింజ తీసిన చింతపండు 270 g ప్యాక్",
+   "back": "Tamarind with the seeds taken out 270 g pack"
   }
  }
 }

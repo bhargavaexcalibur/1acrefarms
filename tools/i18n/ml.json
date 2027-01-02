@@ -15640,6 +15640,101 @@
    "src": "Our 5 packs for Sankranti cooking",
    "t": "സംക്രാന്തി പാചകത്തിന് ഞങ്ങളുടെ 5 പാക്കറ്റുകൾ",
    "back": "Our 5 packets for Sankranti cooking"
+  },
+  "seg.e4115be258db": {
+   "src": "Coming soon",
+   "t": "ഉടൻ വരും",
+   "back": "Will come soon"
+  },
+  "ui.soon_head": {
+   "src": "Coming soon",
+   "t": "ഉടൻ വരും",
+   "back": "Will come soon"
+  },
+  "seg.2f0f3d07339e": {
+   "src": "Tell me when it is here",
+   "t": "വരുമ്പോൾ എന്നെ അറിയിക്കൂ",
+   "back": "Let me know when (it) comes"
+  },
+  "seg.96c9d9a48375": {
+   "src": "We keep your number only to tell you once when this pack is on sale.",
+   "t": "ഈ പാക്കറ്റ് വിൽപ്പനയ്ക്ക് എത്തുമ്പോൾ ഒരേയൊരു തവണ നിങ്ങളെ അറിയിക്കാൻ മാത്രമാണ് ഞങ്ങൾ നിങ്ങളുടെ നമ്പർ സൂക്ഷിക്കുന്നത്.",
+   "back": "We keep your number only to inform you one single time when this packet arrives for sale."
+  },
+  "ui.soon_ask": {
+   "src": "Please tell me when {pack} 270 g is on sale.",
+   "t": "{pack} 270 g വിൽപ്പനയ്ക്ക് എത്തുമ്പോൾ ദയവായി എന്നെ അറിയിക്കുക.",
+   "back": "Please inform me when {pack} 270 g arrives for sale."
+  },
+  "seg.4f9fbaba524e": {
+   "src": "Black Chia Seeds",
+   "t": "കറുത്ത ചിയ വിത്ത്",
+   "back": "Black chia seed"
+  },
+  "seg.00612aece0d2": {
+   "src": "Raw Flax Seeds",
+   "t": "വറുക്കാത്ത ഫ്ലാക്സ് സീഡ്",
+   "back": "Unroasted flax seed ('flax seed' is the English word in Malayalam letters)"
+  },
+  "seg.cdf15534c3a5": {
+   "src": "Sunflower Kernels",
+   "t": "തോട് കളഞ്ഞ സൂര്യകാന്തി വിത്ത്",
+   "back": "Sunflower seed with the shell removed"
+  },
+  "seg.fc905376039e": {
+   "src": "Sabja Seeds",
+   "t": "സബ്ജ വിത്ത് (കസ്കസ്)",
+   "back": "Sabja seed (kaskas)"
+  },
+  "seg.e7f76bc20697": {
+   "src": "Black Seedless Raisins",
+   "t": "കുരുവില്ലാത്ത കറുത്ത ഉണക്കമുന്തിരി",
+   "back": "Seedless black raisins"
+  },
+  "seg.a694b47152ac": {
+   "src": "Green Long Raisins",
+   "t": "നീളമുള്ള പച്ച ഉണക്കമുന്തിരി",
+   "back": "Long green raisins"
+  },
+  "seg.893e62d13f72": {
+   "src": "Seedless Tamarind",
+   "t": "കുരു കളഞ്ഞ വാളൻപുളി",
+   "back": "Tamarind (literally 'sour thing') with the seeds removed"
+  },
+  "seg.908331e275e2": {
+   "src": "Black Chia Seeds 270 g pack",
+   "t": "കറുത്ത ചിയ വിത്ത് 270 g പാക്കറ്റ്",
+   "back": "Black chia seed 270 g pack"
+  },
+  "seg.d6c43f215b47": {
+   "src": "Raw Flax Seeds 270 g pack",
+   "t": "വറുക്കാത്ത ഫ്ലാക്സ് സീഡ് 270 g പാക്കറ്റ്",
+   "back": "Unroasted flax seed ('flax seed' is the English word in Malayalam letters) 270 g pack"
+  },
+  "seg.573f341a29d2": {
+   "src": "Sunflower Kernels 270 g pack",
+   "t": "തോട് കളഞ്ഞ സൂര്യകാന്തി വിത്ത് 270 g പാക്കറ്റ്",
+   "back": "Sunflower seed with the shell removed 270 g pack"
+  },
+  "seg.bd3d2f5b506a": {
+   "src": "Sabja Seeds 270 g pack",
+   "t": "സബ്ജ വിത്ത് (കസ്കസ്) 270 g പാക്കറ്റ്",
+   "back": "Sabja seed (kaskas) 270 g pack"
+  },
+  "seg.c35ddfddece9": {
+   "src": "Black Seedless Raisins 270 g pack",
+   "t": "കുരുവില്ലാത്ത കറുത്ത ഉണക്കമുന്തിരി 270 g പാക്കറ്റ്",
+   "back": "Seedless black raisins 270 g pack"
+  },
+  "seg.a9e6170c8afc": {
+   "src": "Green Long Raisins 270 g pack",
+   "t": "നീളമുള്ള പച്ച ഉണക്കമുന്തിരി 270 g പാക്കറ്റ്",
+   "back": "Long green raisins 270 g pack"
+  },
+  "seg.a5ae364a1f99": {
+   "src": "Seedless Tamarind 270 g pack",
+   "t": "കുരു കളഞ്ഞ വാളൻപുളി 270 g പാക്കറ്റ്",
+   "back": "Tamarind (literally 'sour thing') with the seeds removed 270 g pack"
   }
  }
 }

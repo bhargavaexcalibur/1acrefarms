@@ -676,3 +676,15 @@ html:not([lang^="en"]) .m-home .yt-more { display: none; }  /* until the History
 
 /* sections focused by in-page links (home.js 7): no focus ring for a mouse click */
 .m-home [tabindex="-1"]:focus:not(:focus-visible) { outline: none; }
+
+/* "Coming soon": the 270 g packs under the shelf (tools/build_soon.py). No price and no cart button before a pack is on sale. */
+.shelf.soon { margin: 0; padding-top: 6px; border-radius: 0; box-shadow: none; }  /* the first shelf slides over the film; this one just follows it */
+.soon .pk-pic { display: block; line-height: 0; background: #ece5d3; }
+.soon .pk-pic img { width: 100%; height: auto; }
+.soon .pk-te { white-space: normal; }
+.soon .pk-tell { display: flex; align-items: center; justify-content: center; margin-top: auto; min-height: 44px; padding: 6px 8px; border: 1.5px solid var(--green, #2d3b24); border-radius: 10px; font: 600 13px/1.25 var(--sans); color: var(--ink); text-align: center; text-decoration: none; text-wrap: balance; }
+.soon .pk-tell::before { content: ""; flex: none; width: 16px; height: 16px; margin-inline-end: 7px; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 11.5a8.4 8.4 0 0 1-12.2 7.5L3 21l2-5.6A8.4 8.4 0 1 1 21 11.5z'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 11.5a8.4 8.4 0 0 1-12.2 7.5L3 21l2-5.6A8.4 8.4 0 1 1 21 11.5z'/%3E%3C/svg%3E") center / contain no-repeat; }  /* a speech bubble: the button opens a chat */
+.soon .pk-body { gap: 2px; }
+.soon .pk-body .pk-te { margin-bottom: 8px; }
+.soon-note { margin: 8px 18px 0; font-size: 12.5px; line-height: 1.45; color: var(--ink-soft); }
+@media (min-width: 760px) { .soon-note { margin-inline: 24px; } .shelf.soon { margin: 0 auto; padding-top: 10px; border-radius: 0 0 22px 22px; } .shelf:has(+ .soon) { border-end-start-radius: 0; border-end-end-radius: 0; } }

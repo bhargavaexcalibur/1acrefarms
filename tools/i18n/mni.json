@@ -15640,6 +15640,101 @@
    "src": "Our 5 packs for Sankranti cooking",
    "t": "ꯁꯪꯛꯔꯥꯟꯇꯤꯒꯤ ꯆꯤꯟꯖꯥꯛ ꯊꯣꯡꯅꯕꯥ ꯑꯩꯈꯣꯌꯒꯤ ꯄꯦꯛ 5",
    "back": "Our 5 packs for cooking Sankranti food (word order is 'our pack 5')"
+  },
+  "seg.e4115be258db": {
+   "src": "Coming soon",
+   "t": "ꯊꯨꯅꯥ ꯂꯥꯛꯀꯅꯤ",
+   "back": "Will come soon"
+  },
+  "ui.soon_head": {
+   "src": "Coming soon",
+   "t": "ꯊꯨꯅꯥ ꯂꯥꯛꯀꯅꯤ",
+   "back": "Will come soon"
+  },
+  "seg.2f0f3d07339e": {
+   "src": "Tell me when it is here",
+   "t": "ꯂꯥꯛꯂꯕꯗꯥ ꯑꯩꯉꯣꯟꯗꯥ ꯈꯪꯍꯟꯕꯤꯌꯨ",
+   "back": "When it comes, please let me know"
+  },
+  "seg.96c9d9a48375": {
+   "src": "We keep your number only to tell you once when this pack is on sale.",
+   "t": "ꯄꯦꯛ ꯑꯁꯤ ꯌꯣꯟꯕꯥ ꯍꯧꯔꯛꯄꯥ ꯃꯇꯃꯗꯥ ꯅꯍꯥꯛꯄꯨ ꯑꯃꯨꯛꯇꯪ ꯈꯪꯍꯟꯅꯕꯥ ꯈꯛꯇꯃꯛ ꯑꯩꯈꯣꯌꯅꯥ ꯅꯍꯥꯛꯀꯤ ꯅꯝꯕꯔ ꯊꯝꯃꯤ꯫",
+   "back": "We keep your number only to let you know just once at the time this pack starts selling."
+  },
+  "ui.soon_ask": {
+   "src": "Please tell me when {pack} 270 g is on sale.",
+   "t": "{pack} 270 g-ꯒꯤ ꯄꯦꯛ ꯌꯣꯟꯕꯥ ꯍꯧꯔꯛꯄꯥ ꯃꯇꯃꯗꯥ ꯆꯥꯅꯕꯤꯗꯨꯅꯥ ꯑꯩꯕꯨ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "back": "At the time the {pack} 270 g pack starts selling, kindly let me know."
+  },
+  "seg.4f9fbaba524e": {
+   "src": "Black Chia Seeds",
+   "t": "ꯑꯃꯨꯕ ꯆꯤꯌꯥ ꯃꯔꯨ",
+   "back": "Black chia seeds"
+  },
+  "seg.00612aece0d2": {
+   "src": "Raw Flax Seeds",
+   "t": "ꯊꯣꯡꯗ꯭ꯔꯤꯕ ꯐ꯭ꯂꯦꯛꯁ ꯃꯔꯨ (ꯇꯤꯁꯤ)",
+   "back": "Not-yet-cooked flax seeds (tisi)"
+  },
+  "seg.cdf15534c3a5": {
+   "src": "Sunflower Kernels",
+   "t": "ꯃꯀꯨ ꯂꯧꯊꯣꯛꯂꯕ ꯅꯨꯃꯤꯠ ꯂꯩ ꯃꯔꯨ",
+   "back": "Sunflower seeds with the husk taken off"
+  },
+  "seg.fc905376039e": {
+   "src": "Sabja Seeds",
+   "t": "ꯁꯕꯖꯥ ꯃꯔꯨ",
+   "back": "Sabja seeds"
+  },
+  "seg.e7f76bc20697": {
+   "src": "Black Seedless Raisins",
+   "t": "ꯃꯔꯨ ꯌꯥꯎꯗꯕ ꯑꯃꯨꯕ ꯀꯤꯁꯃꯤꯁ",
+   "back": "Black raisins that have no seeds in them"
+  },
+  "seg.a694b47152ac": {
+   "src": "Green Long Raisins",
+   "t": "ꯑꯁꯪꯕ ꯀꯤꯁꯃꯤꯁ ꯑꯁꯥꯡꯕ",
+   "back": "Green raisins, long"
+  },
+  "seg.893e62d13f72": {
+   "src": "Seedless Tamarind",
+   "t": "ꯃꯔꯨ ꯂꯧꯊꯣꯛꯂꯕ ꯏꯃꯂꯤ",
+   "back": "Imli (tamarind) with the seeds taken out"
+  },
+  "seg.908331e275e2": {
+   "src": "Black Chia Seeds 270 g pack",
+   "t": "ꯑꯃꯨꯕ ꯆꯤꯌꯥ ꯃꯔꯨ 270 g-ꯒꯤ ꯄꯦꯛ",
+   "back": "Black chia seeds 270 g pack"
+  },
+  "seg.d6c43f215b47": {
+   "src": "Raw Flax Seeds 270 g pack",
+   "t": "ꯊꯣꯡꯗ꯭ꯔꯤꯕ ꯐ꯭ꯂꯦꯛꯁ ꯃꯔꯨ (ꯇꯤꯁꯤ) 270 g-ꯒꯤ ꯄꯦꯛ",
+   "back": "Not-yet-cooked flax seeds (tisi) 270 g pack"
+  },
+  "seg.573f341a29d2": {
+   "src": "Sunflower Kernels 270 g pack",
+   "t": "ꯃꯀꯨ ꯂꯧꯊꯣꯛꯂꯕ ꯅꯨꯃꯤꯠ ꯂꯩ ꯃꯔꯨ 270 g-ꯒꯤ ꯄꯦꯛ",
+   "back": "Sunflower seeds with the husk taken off 270 g pack"
+  },
+  "seg.bd3d2f5b506a": {
+   "src": "Sabja Seeds 270 g pack",
+   "t": "ꯁꯕꯖꯥ ꯃꯔꯨ 270 g-ꯒꯤ ꯄꯦꯛ",
+   "back": "Sabja seeds 270 g pack"
+  },
+  "seg.c35ddfddece9": {
+   "src": "Black Seedless Raisins 270 g pack",
+   "t": "ꯃꯔꯨ ꯌꯥꯎꯗꯕ ꯑꯃꯨꯕ ꯀꯤꯁꯃꯤꯁ 270 g-ꯒꯤ ꯄꯦꯛ",
+   "back": "Black raisins that have no seeds in them 270 g pack"
+  },
+  "seg.a9e6170c8afc": {
+   "src": "Green Long Raisins 270 g pack",
+   "t": "ꯑꯁꯪꯕ ꯀꯤꯁꯃꯤꯁ ꯑꯁꯥꯡꯕ 270 g-ꯒꯤ ꯄꯦꯛ",
+   "back": "Green raisins, long 270 g pack"
+  },
+  "seg.a5ae364a1f99": {
+   "src": "Seedless Tamarind 270 g pack",
+   "t": "ꯃꯔꯨ ꯂꯧꯊꯣꯛꯂꯕ ꯏꯃꯂꯤ 270 g-ꯒꯤ ꯄꯦꯛ",
+   "back": "Imli (tamarind) with the seeds taken out 270 g pack"
   }
  }
 }

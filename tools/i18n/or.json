@@ -15640,6 +15640,101 @@
    "src": "Our 5 packs for Sankranti cooking",
    "t": "ସଂକ୍ରାନ୍ତି ରୋଷେଇ ପାଇଁ ଆମର 5ଟି ପ୍ୟାକେଟ",
    "back": "Our 5 packets for Sankranti cooking"
+  },
+  "seg.e4115be258db": {
+   "src": "Coming soon",
+   "t": "ଶୀଘ୍ର ଆସୁଛି",
+   "back": "Coming soon"
+  },
+  "ui.soon_head": {
+   "src": "Coming soon",
+   "t": "ଶୀଘ୍ର ଆସୁଛି",
+   "back": "Coming soon"
+  },
+  "seg.2f0f3d07339e": {
+   "src": "Tell me when it is here",
+   "t": "ଆସିଲେ ମୋତେ ଜଣାନ୍ତୁ",
+   "back": "Let me know when it comes"
+  },
+  "seg.96c9d9a48375": {
+   "src": "We keep your number only to tell you once when this pack is on sale.",
+   "t": "ଏହି ପ୍ୟାକେଟର ବିକ୍ରି ଆରମ୍ଭ ହେଲେ ଆପଣଙ୍କୁ କେବଳ ଥରେ ଜଣାଇବା ପାଇଁ ହିଁ ଆମେ ଆପଣଙ୍କ ନମ୍ବର ରଖୁ।",
+   "back": "We keep your number only for informing you just once when sale of this packet starts."
+  },
+  "ui.soon_ask": {
+   "src": "Please tell me when {pack} 270 g is on sale.",
+   "t": "{pack} 270 g ପ୍ୟାକେଟର ବିକ୍ରି ଆରମ୍ଭ ହେଲେ ଦୟାକରି ମୋତେ ଜଣାଇବେ।",
+   "back": "When sale of the {pack} 270 g packet starts, kindly let me know."
+  },
+  "seg.4f9fbaba524e": {
+   "src": "Black Chia Seeds",
+   "t": "କଳା ଚିଆ ମଞ୍ଜି",
+   "back": "Black chia seeds"
+  },
+  "seg.00612aece0d2": {
+   "src": "Raw Flax Seeds",
+   "t": "କଞ୍ଚା ତିସି ମଞ୍ଜି",
+   "back": "Raw (also: unripe) flax seeds"
+  },
+  "seg.cdf15534c3a5": {
+   "src": "Sunflower Kernels",
+   "t": "ଚୋପା ଛଡ଼ା ସୂର୍ଯ୍ୟମୁଖୀ ମଞ୍ଜି",
+   "back": "Sunflower seeds with the husk removed"
+  },
+  "seg.fc905376039e": {
+   "src": "Sabja Seeds",
+   "t": "ସବଜା ମଞ୍ଜି",
+   "back": "Sabja seeds"
+  },
+  "seg.e7f76bc20697": {
+   "src": "Black Seedless Raisins",
+   "t": "ମଞ୍ଜି ନଥିବା କଳା କିସମିସ",
+   "back": "Black raisins that have no seeds"
+  },
+  "seg.a694b47152ac": {
+   "src": "Green Long Raisins",
+   "t": "ଲମ୍ବା ସବୁଜ କିସମିସ",
+   "back": "Long green raisins"
+  },
+  "seg.893e62d13f72": {
+   "src": "Seedless Tamarind",
+   "t": "ମଞ୍ଜି କଢ଼ା ତେନ୍ତୁଳି",
+   "back": "Tamarind with the seeds taken out"
+  },
+  "seg.908331e275e2": {
+   "src": "Black Chia Seeds 270 g pack",
+   "t": "କଳା ଚିଆ ମଞ୍ଜି 270 g ପ୍ୟାକେଟ",
+   "back": "Black chia seeds 270 g pack"
+  },
+  "seg.d6c43f215b47": {
+   "src": "Raw Flax Seeds 270 g pack",
+   "t": "କଞ୍ଚା ତିସି ମଞ୍ଜି 270 g ପ୍ୟାକେଟ",
+   "back": "Raw (also: unripe) flax seeds 270 g pack"
+  },
+  "seg.573f341a29d2": {
+   "src": "Sunflower Kernels 270 g pack",
+   "t": "ଚୋପା ଛଡ଼ା ସୂର୍ଯ୍ୟମୁଖୀ ମଞ୍ଜି 270 g ପ୍ୟାକେଟ",
+   "back": "Sunflower seeds with the husk removed 270 g pack"
+  },
+  "seg.bd3d2f5b506a": {
+   "src": "Sabja Seeds 270 g pack",
+   "t": "ସବଜା ମଞ୍ଜି 270 g ପ୍ୟାକେଟ",
+   "back": "Sabja seeds 270 g pack"
+  },
+  "seg.c35ddfddece9": {
+   "src": "Black Seedless Raisins 270 g pack",
+   "t": "ମଞ୍ଜି ନଥିବା କଳା କିସମିସ 270 g ପ୍ୟାକେଟ",
+   "back": "Black raisins that have no seeds 270 g pack"
+  },
+  "seg.a9e6170c8afc": {
+   "src": "Green Long Raisins 270 g pack",
+   "t": "ଲମ୍ବା ସବୁଜ କିସମିସ 270 g ପ୍ୟାକେଟ",
+   "back": "Long green raisins 270 g pack"
+  },
+  "seg.a5ae364a1f99": {
+   "src": "Seedless Tamarind 270 g pack",
+   "t": "ମଞ୍ଜି କଢ଼ା ତେନ୍ତୁଳି 270 g ପ୍ୟାକେଟ",
+   "back": "Tamarind with the seeds taken out 270 g pack"
   }
  }
 }

@@ -343,6 +343,8 @@ def render():
     import build_sankranti  # the festival block above the shelf, gone by itself when the Sankranti prices end (02-01-2027)
     check_offer()
     festival = build_sankranti.home_block()
+    import build_soon  # the seven 270 g packs that are not on sale yet (02-01-2027); each tile leaves when its pack goes on sale
+    soon = build_soon.shelf()
     shelf = "\n".join(shelf_card(i, c) for i, c in enumerate(ORDER))
     chapters = "\n".join(chapter(c) for c in CHAPTERS)
     recipes = "\n".join(recipe(r) for r in RECIPES)
@@ -413,7 +415,7 @@ def render():
 {shelf}
       </ul>
     </section>
-
+{soon}
     <div class="ticker" role="region" aria-label="Facts about ordering from 1acrefarms">
       <div class="ticker-track">
         <ul class="ticker-set" role="list">{ticker}</ul>
