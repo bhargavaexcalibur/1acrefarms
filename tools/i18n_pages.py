@@ -310,6 +310,10 @@ def sources(page, where):
 QUICK = re.compile(r'(<section class="rcp-quick"[^>]*>\s*<p class="eyebrow">[^<]*</p>\s*<p>)([^<]*)(</p>)(.*?)(\s*</section>)', re.S)
 
 
+# The line above our packs on an answer page, then the same line in Telugu and in Hindi.
+FIRST = re.compile(r'(<p class="gd-first">)([^<]*)(</p>)(.*?)(\s*<div class="rcp-pack">)', re.S)
+
+
 def once(m):
     """On the Telugu and Hindi page the same words would stand twice: keep only what the second line adds."""
     own = m.group(2).strip()
@@ -331,7 +335,7 @@ def translate(page, tr, esc):
         t = tr(s.src)
         body = "".join(s.parts[p] if MARK.fullmatch(p) else esc(p) for p in re.split(r"(⟦/?#?\d+⟧)", t))
         page = page[:s.start] + body + page[s.end:]
-    page = QUICK.sub(once, page)
+    page = FIRST.sub(once, QUICK.sub(once, page))
 
     def head_attr(m):
         return m.group(1) + html.escape(tr(html.unescape(m.group(2))), quote=True) + '"'

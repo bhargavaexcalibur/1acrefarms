@@ -1453,6 +1453,7 @@ def our_packs(g):
           </div>""")
     note = f"""\n          <p class="rcp-also">{g['packs_note'].format(wa=wa)}</p>""" if g["packs_note"] else ""
     first = f"""\n          <p class="gd-first">{e(g['packs_first'])}</p>""" if g.get("packs_first") else ""
+    first += "".join(f"""\n          <p class="pdp-lang" lang="{lang}">{line}</p>""" for lang, line in first_lines(g))
     return f"""        <div class="rcp-made">
           <p class="eyebrow">{e(g['packs_label'])}</p>{first}
 {chr(10).join(cards)}
@@ -1467,6 +1468,12 @@ def tile(g):
           <span class="gd-tile-line">{e(g['tile_line'])}</span>
           <span class="gd-tile-go">Read the guide</span>
         </a>"""
+
+
+def first_lines(g):
+    """"packs_first" once more in Telugu and in Hindi, for an answer page. On the Telugu and the Hindi page the line that
+    would stand twice goes away (i18n_pages.FIRST)."""
+    return [(lang, g[f"packs_first_{lang}"]) for lang in ("te", "hi") if g.get("packs_first") and g.get(f"packs_first_{lang}")]
 
 
 def packs_last(g):
@@ -1626,6 +1633,13 @@ def check_answer(name, g, page):
     rest = ca.without(page, g)
     for _, u in g["sources"]:
         rest = rest.replace(u, "")
+    fams = ca.families(g.get("packs_first", ""), ca.sentences([g]))  # the same rule as for a translation of this line
+    for lang, line in first_lines(g):
+        for rx in (br.CLAIMS, RISKY, ASKED):
+            hit = [m.group(0) for m in rx.finditer(line) if not ca.excused(m.group(0), fams)]
+            if hit:
+                sys.exit(f"{name}: {hit[0]!r} in packs_first_{lang}")
+        rest = rest.replace(line, " ")
     check_copy(name, rest)
     packs = our_packs({**g, "packs_first": ""})
     for part, where in ((rest, "outside the listed sentences"), (packs, "in the pack block")):

@@ -120,6 +120,9 @@ ANSWERS = [
         packs=["turmeric-powder", "hill-turmeric-powder", "cane-jaggery", "palm-jaggery"],
         packs_label="Our turmeric and jaggery",
         packs_first="Our packs carry no organic logo. Each one names the place it comes from.",
+        packs_first_te="మా ప్యాక్‌ల మీద ఆర్గానిక్ లోగో ఏదీ లేదు. లోపల ఉన్న సరుకు ఏ ప్రాంతం నుంచి వస్తుందో ప్రతి ప్యాక్ మీద రాసి "
+                       "ఉంటుంది.",
+        packs_first_hi="हमारे पैक पर कोई ऑर्गेनिक लोगो नहीं है। अंदर का सामान किस जगह से आता है, यह हर पैक पर लिखा है।",
         packs_note="Each pack page says where the food comes from and shows the printed label.",
         sections=[
             ("logos", "The logos, one by one", """            <dl class="gd-dl">
@@ -343,8 +346,8 @@ ANSWERS = [
         intro=[
             "Thati bellam is palm jaggery: the sap of the palmyra palm, boiled down until it sets. White sugar costs less than palm "
             "jaggery, so people ask how to tell original thati bellam from jaggery with sugar in it.",
-            "We looked for a home test that gives a sure answer and found none. What helps is a lab figure and three plain questions to "
-            "the seller. Both are below, and so are our own answers to the three questions.",
+            "We looked for a home test that gives a sure answer and found none. What helps is knowing what a lab can measure, and three "
+            "plain questions to the seller. Both are below, and so are our own answers to the three questions.",
         ],
         near=("See where our thati bellam comes from", "/palm-jaggery/"),
         quick="At home you cannot be sure. Sugar dissolves just as palm jaggery does, and colour, hardness and taste are hints at most. A "
@@ -355,8 +358,8 @@ ANSWERS = [
                 "అయితే సూచనలు మాత్రమే. బెల్లాన్ని కాల్చితే మిగిలే మొత్తం బూడిదను (total ash) ల్యాబ్ కొలవగలదు. "
                 "శ్రీలంకలో జరిగిన ఒక అధ్యయనంలో, సహకార సంఘాల తాటి బెల్లంలో అది 3% దగ్గర ఉంది; వేరేవి కలిపారని "
                 "పరిశోధకుల బృందం అనుమానించిన మార్కెట్ బ్యాచ్‌లలో 1% కంటే తక్కువ ఉంది. అంకె తక్కువగా ఉంటే, అది "
-                "అడగడానికి ఒక కారణం మాత్రమే, రుజువు కాదు. కాబట్టి అమ్మేవారిని అడగండి: ఏ చెట్టు నీరా, ఎక్కడి "
-                "నుంచి వస్తుంది, చక్కెర కలిపారా.",
+                "అడగడానికి ఒక కారణం మాత్రమే, రుజువు కాదు. కాబట్టి అమ్మేవారిని అడగండి: ఏ చెట్టు "
+                "నీరాతో చేశారు, బెల్లం ఎక్కడి నుంచి వస్తుంది, చక్కెర కలిపారా?",
         hi_line="ताड़ के गुड़ में चीनी मिलाई गई है या नहीं, यह घर की जाँच से पक्का नहीं कहा जा सकता। चीनी भी ताड़ के "
                 "गुड़ की तरह पानी में घुल जाती है; रंग, कड़ापन और स्वाद से सिर्फ़ इशारा मिलता है। लैब में नापा जा "
                 "सकता है कि गुड़ जलाने पर कितनी राख बचती है (total ash)। श्रीलंका के एक अध्ययन में सहकारी समितियों के "
@@ -365,7 +368,7 @@ ANSWERS = [
                 "का है और उसमें चीनी मिलाई गई या नहीं।",
         figure=dict(
             svg=PALM_PHOTO,
-            label="Where it starts",
+            label="The palmyra palm",
             caption="Palmyra palms, thati chettu in Telugu. Thati bellam is made from their sap."),
         packs=["palm-jaggery"],
         packs_label="Our palm jaggery",
@@ -402,7 +405,7 @@ ANSWERS = [
             </div>
             <p><strong>How to read a report.</strong> If the total ash is nearer to 1% than to 3%, ask the seller why. It is a reason to ask, not a proof: these were Sri Lankan batches, and sap from other places can differ.</p>
             <p><strong>A figure near 3% does not rule out sugar.</strong> With 10 g it hardly moved. That is not a small share: the sugar went into the raw sap, and most of the sap boils away.</p>
-            <p><strong>Ask for three figures together:</strong> total ash, sucrose and reducing sugars. White sugar pushes the sucrose up and the other two down. In the 2022 study, jaggery made without sugar had about 77 to 84% sucrose and 2 to 4% reducing sugars. The suspected market batches had 93.2% and 0.83%. Neither study mixed in cane jaggery, so we have no figure for that.</p>
+            <p><strong>Ask the lab for three figures together:</strong> total ash, sucrose and reducing sugars. White sugar pushes the sucrose up and the other two down. In the 2022 study, jaggery made without sugar had about 77 to 84% sucrose and 2 to 4% reducing sugars. The suspected market batches had 93.2% and 0.83%. Neither study mixed in cane jaggery, so we have no figure for that.</p>
             <p>FSSAI publishes """ + LAB_LIST + """, with addresses in Visakhapatnam and Hyderabad among them. Call first and ask for the price and how much to send.</p>"""),
             ("ask", "Three questions for the seller", """            <ol class="rcp-steps">
               <li id="ask-1">Which palm is the sap from? FSSAI has one standard for jaggery from palmyra, date palm and coconut palm, so “palm jaggery” can be any of the three. Thati means palmyra.</li>
