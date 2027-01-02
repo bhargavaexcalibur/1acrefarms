@@ -23,7 +23,7 @@ import io
 import sys
 from pathlib import Path
 
-from PIL import Image, ImageOps
+from PIL import Image, ImageFilter, ImageOps
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = Path("/Users/bhargava/1acrefarms/docs/marketing/stills/recipe-dish-candidates")
@@ -59,8 +59,9 @@ PHOTOS = {
                          {"16x9": (0.5, 0.5), "4x3": (0.55, 0.5), "1x1": (0.56, 0.52)}),
     "kaju-upma": ("A_29553cf8-1669-4544-8544-4c0aac64a366.jpg",  # rava upma on a green plate
                  {"16x9": (0.5, 0.45), "4x3": (0.42, 0.45), "1x1": (0.4, 0.45)}),
-    "kodi-vepudu": ("A_41eb7c4a-d044-4794-9da3-232ad268d058.jpg",  # chicken fry with curry leaves, white plate
-                   {"16x9": (0.5, 0.48), "4x3": (0.45, 0.48), "1x1": (0.43, 0.48)}),
+    # 01-01-2027 (Narada): small repairs in Narada's crop; never cut wider from the original (loose string, lime, chutney)
+    "kodi-vepudu": ("E_61cc3f03_cleaned.jpg",  # bone-in chicken fry with curry leaves and green chillies, wooden board
+                   {"16x9": (0.5, 0.5), "4x3": (0.46, 0.5), "1x1": (0.51, 0.5)}),
     "nimmakaya-pulihora": ("A_110de375-2f2c-480e-b1fc-7056949f7121.jpg",  # yellow rice with peanuts and curry leaf, clay bowl
                           {"16x9": (0.5, 0.45), "4x3": (0.45, 0.45), "1x1": (0.45, 0.45)}),
     "pasupu-annam": ("A_1b719dee-2b78-49ae-a73a-8716b7f8380b.jpg",  # plain yellow turmeric rice, white bowl
@@ -68,8 +69,8 @@ PHOTOS = {
     "ragi-java": ("A_a34aecc5-b043-4070-b179-7a2e8f8fdff8.jpg",  # ragi dish with ragi flour and grains around (portrait)
                  {"16x9": (0.5, 0.55), "4x3": (0.5, 0.5), "1x1": (0.5, 0.5)}),
     # 01-01-2027: two better photos (Narada). The sources are Narada's 16:9 boxes, cut from the originals at full size;
-    # do not cut wider: in the prawn original some rice at the lower left is smeared. One thread over the rim removed.
-    "royyala-iguru": ("E_774b0b17_narada-crop_thread-removed.jpg",  # prawns in red-brown masala with curry leaves, on rice
+    # do not cut wider: in the prawn original some rice at the lower left is smeared. Two thin lines removed.
+    "royyala-iguru": ("E_774b0b17_cleaned2.jpg",  # prawns in red-brown masala with curry leaves, on rice
                      {"16x9": (0.5, 0.5), "4x3": (0.46, 0.5), "1x1": (0.44, 0.5)}),
     "sunnundalu": ("A_3e2fa6a3-6853-4307-b164-3f8194bcf21a.jpg",  # golden laddus on a silver tray
                   {"16x9": (0.5, 0.5), "4x3": (0.53, 0.52), "1x1": (0.55, 0.55)}),
@@ -80,6 +81,9 @@ PHOTOS = {
     "vellulli-kaaram": ("A_12befcd7-6303-46f9-afed-57fcd759bd7d.jpg",  # red garlic-chilli podi in a clay pot with garlic
                        {"16x9": (0.5, 0.45), "4x3": (0.5, 0.45), "1x1": (0.5, 0.45)}),
 }
+# Two over-sharpened stock photos: a slight blur takes the grain out, so the files stay small enough for WhatsApp's
+# share picture (under 300 KB) and for a slow phone. Pixels of blur at 1200 px width.
+SOFT = {"kodi-vepudu": 0.8, "royyala-iguru": 0.5}
 SIZES = {"16x9": (1600, 900), "4x3": (1200, 900), "1x1": (1200, 1200), "hero": (960, 720)}
 
 
@@ -117,6 +121,8 @@ def make(slug):
         fx, fy = centres["4x3" if tag == "hero" else tag]
         part, box = crop(clean, w, h, fx, fy)
         part = part.resize((w, h), Image.LANCZOS)
+        if slug in SOFT:
+            part = part.filter(ImageFilter.GaussianBlur(SOFT[slug] * w / 1200))
         for fmt, ext in (("JPEG", "jpg"),) + ((("WEBP", "webp"),) if tag == "hero" else ()):
             path = OUT / f"{slug}-dish-{tag}.{ext}"
             q, size = save(part, path, fmt)
