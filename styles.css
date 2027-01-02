@@ -7,13 +7,13 @@
   --surface: #ffffff;
   --ink: #1f2419;
   --ink-soft: #6c7060;
-  --ink-faint: #9a9c8d;
+  --ink-faint: #6b6e60;   /* 02-01-2027: small print readable on phones, 4.7:1 on ivory (was #9a9c8d, 2.5:1) */
   --green: #45573a;
   --green-dark: #2f3d27;
   --green-deep: #2b3d25;  /* pack front green */
   --green-soft: #eaeee0;
   --orange: #d9772f;      /* brand accent — the "1" */
-  --gold: #a9803f;        /* muted, editorial */
+  --gold: #85591b;        /* text gold, 5.5:1 on ivory (was #a9803f, 3.3:1; 02-01-2027) */
   --gold-light: #dfae55;  /* pack gold */
   --cream: #f7f4ec;
   --cream-muted: #c9cfba;
@@ -773,7 +773,9 @@ html[lang="ur"] body, html[lang="ks"] body { line-height: 2.1; }
 .yt-more { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; max-width: 420px; margin: 16px auto 0; }
 .rcp-page .yt-more { margin-left: 0; }
 .yt-more-h { grid-column: 1 / -1; margin: 0; font-size: .78rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); }
-.yt-more a { display: block; border-radius: 8px; overflow: hidden; background: var(--green-deep); }
+/* pictures only: text links in the block (.reel-t a, .hs-see) keep their own look (02-01-2027: they were dark on dark) */
+.yt-more > a:not(.hs-see, .more), .yt-more a.hr-reel { display: block; border-radius: 8px; overflow: hidden; background: var(--green-deep); }
+.yt-more .reel-t a { display: inline-block; padding: 9px 0; }
 .yt-more img { display: block; width: 100%; height: auto; aspect-ratio: 9/16; object-fit: cover; transition: opacity .2s; }
 .yt-more a:hover img { opacity: .85; }
 
@@ -973,6 +975,7 @@ html[lang="ur"] .rcp-hero h1, html[lang="ks"] .rcp-hero h1 { line-height: 1.8; }
 }
 .yt-more:has(.reels) { display: block; max-width: none; padding: 0; background: none; border: 0; }
 .yt-more:has(.reels) .reels { margin-top: 12px; margin-bottom: 10px; }
+.yt-more:has(.reels) .reel-card .reel-t { text-align: left; }
 
 /* PHONE (24-12-2026): menu, Buy bar of recipe and history pages, thumb-sized targets, readable text. Phones first. */
 .menu { display: none; }
