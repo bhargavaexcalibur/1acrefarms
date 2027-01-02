@@ -758,6 +758,10 @@ svg.veg-mark { display: inline-block; vertical-align: middle; margin: -2px 4px 0
 .i18n-note { margin: 26px 0 64px; font-size: 0.82rem; color: var(--ink-faint); }
 .i18n-note a { color: var(--green); text-decoration: underline; text-underline-offset: 2px; }
 html[lang="ur"] body, html[lang="ks"] body { line-height: 2.1; }
+/* Headings on guide and recipe pages: 1.12 is made for Latin letters; signs above and below touch the next line in our scripts. */
+html:not([lang^="en"]) body.rcp-page :is(h1, h2, h3) { line-height: 1.36; }
+html[lang="sd"] body.rcp-page :is(h1, h2, h3) { line-height: 1.6; }
+html:is([lang="ur"], [lang="ks"]) body.rcp-page :is(h1, h2, h3) { line-height: 1.9; }
 [dir="rtl"] .pdp-more ul { padding-left: 0; padding-right: 18px; }
 [dir="rtl"] .pdp-dl, [dir="rtl"] .nutri { text-align: left; }
 @media (max-width: 560px) {
