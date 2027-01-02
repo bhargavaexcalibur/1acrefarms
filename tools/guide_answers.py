@@ -89,7 +89,7 @@ ANSWERS = [
         title="Organic Turmeric and Jaggery: Which Logo to Look For",
         desc="The green Jaivik Bharat logo, the India Organic or PGS-India mark, and a name you can look up. "
              "How to check an organic label in India in 5 steps.",
-        published="2027-01-04",
+        published="2027-01-02",
         image="/assets/learn/which-logo-to-look-for.png",
         image_alt="A plain drawing of the back of a label with three numbered places to look at",
         tile_line="Three things to find on the packet, and where to look up the company.",
@@ -241,7 +241,7 @@ ANSWERS = [
         title="Jaggery Adulteration Test at Home: Chalk in Bellam and Gud",
         desc="How to check jaggery (bellam, gud) at home: FSSAI's water test for chalk in 4 steps, what the glass cannot show, and "
              "when you need a lab.",
-        published="2027-01-04",
+        published="2027-01-02",
         packs_after_quick=True,
         tile_line="The water test for chalk, what it misses, and when you need a lab.",
         intro=[
@@ -339,7 +339,7 @@ ANSWERS = [
         title="Original Thati Bellam: Can You Tell It From Mixed Jaggery?",
         desc="Colour, hardness and the water glass do not settle whether palm jaggery has sugar in it. What a lab can measure, and 3 "
              "questions to ask before you buy.",
-        published="2027-01-04",
+        published="2027-01-02",
         image="/assets/learn/thati-bellam-and-sugar.jpg",
         image_alt="Palmyra palms reflected in a village pond at dawn",
         tile_line="Why colour and hardness do not settle it, what a lab can measure, and what to ask.",
