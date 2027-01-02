@@ -430,7 +430,7 @@ def render():
           <div class="map-sticky">
             <p class="kicker">Where it comes from</p>
             <h2 id="places-h">Every pack has a&nbsp;place.</h2>
-            <p class="lede">Seven packs. Five places. <em>One state.</em> All seven are packed in Narasaraopet, Palnadu.</p>
+            <p class="lede">Our seven 540 g packs. Five places. <em>One state.</em> All seven are packed in Narasaraopet, Palnadu.</p>
             <figure class="apmap" translate="no" dir="ltr">
 {MAP}
             </figure>

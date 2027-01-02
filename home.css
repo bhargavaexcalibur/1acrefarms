@@ -686,5 +686,6 @@ html:not([lang^="en"]) .m-home .yt-more { display: none; }  /* until the History
 .soon .pk-tell::before { content: ""; flex: none; width: 16px; height: 16px; margin-inline-end: 7px; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 11.5a8.4 8.4 0 0 1-12.2 7.5L3 21l2-5.6A8.4 8.4 0 1 1 21 11.5z'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 11.5a8.4 8.4 0 0 1-12.2 7.5L3 21l2-5.6A8.4 8.4 0 1 1 21 11.5z'/%3E%3C/svg%3E") center / contain no-repeat; }  /* a speech bubble: the button opens a chat */
 .soon .pk-body { gap: 2px; }
 .soon .pk-body .pk-te { margin-bottom: 8px; }
+.soon-note + .soon-note { margin-top: 2px; }
 .soon-note { margin: 8px 18px 0; font-size: 12.5px; line-height: 1.45; color: var(--ink-soft); }
 @media (min-width: 760px) { .soon-note { margin-inline: 24px; } .shelf.soon { margin: 0 auto; padding-top: 10px; border-radius: 0 0 22px 22px; } .shelf:has(+ .soon) { border-end-start-radius: 0; border-end-end-radius: 0; } }

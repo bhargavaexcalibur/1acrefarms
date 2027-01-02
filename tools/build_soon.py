@@ -7,7 +7,11 @@ Three places, all from tools/packs270.json (the words printed on the pouches):
 
 Until a pack is on sale NO page may show a price, a date or a month, a cart button, "order", "pre-order" or "in stock", and the
 page data has no Product and no Offer. No filling is bought yet, so nobody knows a date. A pack leaves this list by itself on
-the first build after it is in catalogue.json's packs (see packs()).
+the first build in which it is a pack of ours (bp.PACKS) and its live_from day has come; from then on build_pages writes its
+page, and it does not come back here when it is sold out. To put a 270 g pack on sale these must be opened first: the 540 g
+rule for catalogue rows in build_pages.py, and ORDER and META in build_home.py. Recipes name a later pack by its address
+(tools/recipe_packs.json), so black and green raisins are never mixed up. A recipe text that still says "is coming soon" about
+a pack on sale stops the build (see build()).
 
 "Tell me when it is here" opens WhatsApp with a ready sentence that only asks to be told. It ends with a fixed tag in Latin
 letters, the same in every language, for example (270-CHIA): the WhatsApp sweep lists these for Shani, who sends each person
@@ -27,19 +31,26 @@ WA = bp.WA
 SOON = "Coming soon"
 TELL = "Tell me when it is here"
 KEEP = "We keep your number only to tell you once when this pack is on sale."
+OPENS = "The button opens WhatsApp with the message ready. Press Send."
 ASK = "Please tell me when {pack} 270 g is on sale."  # ui.soon_ask in the language files
 TAGS = {"CHIA", "FLAX", "SUNF", "SABJ", "RSBK", "RSGR", "TAMR"}
 if {p["tag"] for p in DATA} != TAGS:
     sys.exit("build_soon: tools/packs270.json does not hold exactly the seven packs")
 # what must never stand on these pages before the sale; the claim words are checked with br.check_copy
-NOT_YET = re.compile(r"₹|\bMRP\b|pre-?order|in stock|add to cart|buy now|\blaunch|\"offers\"|\"Product\"|january|february|march|april|\bmay 20", re.I)
-# the later words of recipe_packs.json -> the pack that stands for it in a recipe box
-LATER = {"tamarind": "TAMR", "raisins": "RSGR"}
+NOT_YET = re.compile(r"₹|\bMRP\b|pre-?order|in stock|add to cart|buy now|\blaunch|\"offers\"|\"Product\"|next (?:week|month)", re.I)
+MONTH = re.compile(r"\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\b")
+SLUGS = {p["slug"] for p in DATA}
+# a caution beside the name, above the button: two kinds of seed must be soaked first (English, and the same in Telugu)
+CARE = {t: ("Soak before eating. Never eat the seeds dry: they swell and can cause choking.",
+            "నానబెట్టాకే తినండి. నానబెట్టని గింజలను ఎప్పుడూ తినకండి: అవి గొంతులో ఉబ్బి, అడ్డం పడి, ఊపిరి ఆడకపోవచ్చు.") for t in ("CHIA", "SABJ")}
+# the last words of the search description, one true thing per pack, from the printed "how to use"
+FOR = {"CHIA": "To soak in curd, milk or lemon water.", "FLAX": "To roast and grind into karam podi.", "SUNF": "For poha, upma, salads and curd rice.",
+       "SABJ": "To soak for sharbat, falooda and lassi.", "RSBK": "For payasam and plum cake.", "RSGR": "For payasam, kesari and pongali.", "TAMR": "Deseeded, for pulusu and rasam."}
 
 
 def packs():
     """Those not on sale yet."""
-    selling = {p["slug"] for p in bp.PACKS if bp.direct(p)}
+    selling = {p["slug"] for p in bp.PACKS if bp.is_live(p)}  # the same test as for the pack's own page
     return [p for p in DATA if p["slug"] not in selling]
 
 
@@ -71,25 +82,29 @@ def shelf():
       <ul class="rail" role="list">
 {cards}
       </ul>
+      <p class="soon-note">{OPENS}</p>
       <p class="soon-note">{KEEP}</p>
     </section>
 """
 
 
 def recipe_rows(r):
-    """In the recipe's "Made with" box: picture, name, size and "Coming soon". No button, no price; not in the cart link."""
+    """In the recipe's "Made with" box: picture, name, size and "Coming soon". No button, no price; not in the cart link, and
+    not .rmt-need: phone.js counts those rows as what the Buy bar takes."""
     x = br.COOK[r["slug"]]
-    by = {p["tag"]: p for p in packs()}
+    by = {p["slug"]: p for p in packs()}
     rows = []
-    for key, cls in (("later_needs", "rmt-need"), ("later_optional", "rmt-opt")):
+    for key, opt in (("later_needs", ""), ("later_optional", '\n              <span class="rmt-tag">Optional</span>')):
         for w in x.get(key, []):
-            p = by.get(LATER[w])
+            if w not in SLUGS:
+                sys.exit(f"build_soon: recipe_packs.json {r['slug']}: {w!r} is not the address of a 270 g pack")
+            p = by.get(w)
             if p:
-                rows.append(f"""            <p class="gd-line {cls} rmt-soon">
+                rows.append(f"""            <p class="gd-line rmt-soon">
               <a class="gd-img" href="/{p['slug']}/"><img src="/assets/packs/{p['image']}" alt="{e(p['name'])} 270 g pack" width="800" height="1122" decoding="async" /></a>
-              <a class="po-name" href="/{p['slug']}/">{e(p['name'])}</a>
+              <a class="po-name" href="/{p['slug']}/">{e(p['name'])}</a>{opt}
               <span class="gd-g"><span>270 g</span></span>
-              <span class="rmt-tag">{SOON}</span>
+              <span class="rmt-tag rmt-when">{SOON}</span>
             </p>""")
     return rows
 
@@ -97,10 +112,12 @@ def recipe_rows(r):
 CSS = """  <style>
     .soon-page .pdp-te { margin: 0 0 4px; font: 600 clamp(1.5rem, 6.4vw, 2.1rem)/1.35 "Noto Sans Telugu", sans-serif; color: var(--ink); }
     .soon-page h1 { margin-bottom: 6px; }
-    .soon-page .soon-tag { display: inline-block; align-self: flex-start; margin: 0 0 12px; padding: 5px 12px; border-radius: 999px; background: var(--green); color: #fff; font-weight: 600; font-size: .95rem; }
+    .soon-page .soon-tag { display: inline-block; align-self: flex-start; margin: 6px 0 12px; padding: 5px 12px; border-radius: 999px; background: var(--green); color: #fff; font-weight: 600; font-size: .95rem; }
     .soon-page .soon-box { margin: 16px 0 6px; padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--radius-lg); background: #fff; max-width: 460px; }
     .soon-page .soon-box .btn { display: flex; justify-content: center; background: var(--green-deep); color: #fff; min-height: 50px; align-items: center; }
     .soon-page .soon-box p { margin: 10px 0 0; font-size: .92rem; line-height: 1.5; color: var(--ink-soft); }
+    .soon-page .soon-care { margin: 10px 0 0; font-weight: 600; line-height: 1.5; color: var(--ink); }
+    .soon-page .soon-box a:not(.btn) { text-decoration: underline; text-underline-offset: 3px; }
     .soon-page .pdp-media { display: block; grid-column: auto; }
     .soon-page .pdp-media .pack-media { max-width: 360px; margin: 0 auto; }
     .soon-page .soon-small { margin: 12px 0 26px; font-size: .86rem; line-height: 1.5; color: var(--ink-soft); }
@@ -110,14 +127,9 @@ CSS = """  <style>
 
 
 def recipes_for(p):
-    """Recipes of ours that use it: by the later words, and by the recipe's own list once the 270 g recipes are live."""
-    words = [w for w, t in LATER.items() if t == p["tag"]]
-    out = []
-    for r in br.RECIPES:
-        x = br.COOK[r["slug"]]
-        if any(w in x.get("later_needs", []) + x.get("later_optional", []) for w in words) or p["code"] in x.get("later_packs", []):
-            out.append(r)
-    return out
+    """Recipes of ours that use it (tools/recipe_packs.json)."""
+    later = lambda r: br.COOK[r["slug"]].get("later_needs", []) + br.COOK[r["slug"]].get("later_optional", [])
+    return [r for r in br.RECIPES if p["slug"] in later(r)]
 
 
 def page(p, shell):
@@ -132,12 +144,14 @@ def page(p, shell):
             sys.exit(f"build_soon: {pattern[:50]!r} found {k} times in the shell page")
         return out
     title = f"{p['name']} ({p['tr']}), 270 g · Coming soon · 1acrefarms"
-    desc = f"{p['name']} ({p['tr']}) in a 270 g pack: coming soon from 1acrefarms. {p['origin']}. What is printed on the pack, how to use it, and one tap to be told when it is here."
+    desc = f"{p['name']} ({p['tr']}), 270 g, coming soon from 1acrefarms. {p['origin']}. {FOR[p['tag']]}"
+    if len(desc) > 165:
+        sys.exit(f"build_soon: the description of {p['tag']} has {len(desc)} characters")
     img = f"{SITE}/assets/packs/{p['image']}"
     ld = json.dumps({"@context": "https://schema.org", "@graph": [
         {"@type": "WebPage", "@id": url + "#page", "name": f"{p['name']}, 270 g", "url": url, "inLanguage": "en-IN",
          "description": desc, "primaryImageOfPage": {"@type": "ImageObject", "url": img}, "publisher": {"@id": f"{SITE}/#business"}},
-        br.crumbs_ld(("Home", SITE + "/"), (p["name"], url))]}, ensure_ascii=False, indent=2)
+        br.crumbs_ld(("Home", SITE + "/"), (SOON, SITE + "/#coming-soon"), (p["name"], url))]}, ensure_ascii=False, indent=2)
     head = sub(r"<title>.*?</title>", f"<title>{e(title, quote=False)}</title>", head)
     for attr, key, val in (("name", "description", desc), ("property", "og:url", url), ("property", "og:title", title), ("property", "og:description", desc)):
         head = sub(rf'<meta {attr}="{key}" content="[^"]*" />', f'<meta {attr}="{key}" content="{e(val)}" />', head)
@@ -154,6 +168,7 @@ def page(p, shell):
     rec_html = ("" if not rec else '\n        <p class="pdp-guide"><span>Recipes</span>' +
                 " · ".join(f'<a href="/recipes/{r["slug"]}/">{e(r["name"])}</a>' for r in rec) + "</p>")
     story_h, story = p["story"]
+    care = "".join(f'\n        <p class="soon-care"{a}>{t}</p>' for a, t in zip(("", ' lang="te"'), CARE.get(p["tag"], ())))
     note = f'\n          <dt>Note</dt><dd>{e(p["note"])}</dd>' if p.get("note") else ""
     main = f"""<main class="container soon-page">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <a href="/#coming-soon">{SOON}</a> <span aria-hidden="true">›</span> <span aria-current="page">{e(p['name'])}</span></nav>
@@ -167,10 +182,10 @@ def page(p, shell):
         <p class="pdp-te" lang="te">{p['te']}</p>
         <h1>{e(p['name'])} <span class="pdp-local">({p['tr']})</span></h1>
         <p class="soon-tag">{SOON} · 270 g</p>
-        <p class="pdp-lede">{e(p['front'])}.{" " + e(p["note"]) if p.get("note") else ""}</p>
+        <p class="pdp-lede">{e(p['front'])}.{" " + e(p["note"]) if p.get("note") else ""}</p>{care}
         <div class="soon-box">
           {tell(p, "btn btn-wa")}
-          <p>It opens WhatsApp with a ready message. {KEEP}</p>
+          <p>{OPENS} {KEEP} <a href="/policies.html#privacy">Privacy</a></p>
         </div>
       </div>
     </section>
@@ -209,7 +224,8 @@ def page(p, shell):
   """
     out = head + CSS + mid + main + foot
     text = re.sub(r"<[^>]+>", " ", main)
-    for what, where in ((NOT_YET, main + ld), (br.CLAIMS, re.sub(r"Nutritional|Nutrient", "", text))):
+    own = (main + ld).replace(e(story), "").replace(e(story_h), "")  # the pouch tells of a sowing month; the page names none
+    for what, where in ((NOT_YET, main + ld), (MONTH, own), (br.CLAIMS, re.sub(r"Nutritional|Nutrient", "", text))):
         hit = what.search(where)
         if hit:
             sys.exit(f"build_soon: {p['tag']} page says {hit[0]!r}, which it may not before the pack is on sale")
@@ -224,6 +240,16 @@ def homes():
 def build(live):
     """After every other page: the pack pages, and on the language pages the WhatsApp sentence in that language."""
     shell = (ROOT / "recipes" / "index.html").read_text(encoding="utf-8")
+    later = {p["name"] for p in packs()}
+    for r in br.RECIPES:  # texts that were true before the sale
+        sold = [w for k in ("later_needs", "later_optional") for w in br.COOK[r["slug"]].get(k, []) if w not in {p["slug"] for p in packs()}]
+        if sold and "coming soon" in json.dumps(r, ensure_ascii=False, default=str):
+            sys.exit(f"build_soon: {sold} on sale, but the text in tools/recipes/{r['slug']}.json still says coming soon")
+    words = {f.parent.name: json.loads((ROOT / "tools" / "i18n" / f"{f.parent.name}.json").read_text(encoding="utf-8"))["strings"] for f in homes()}
+    for lang, st in words.items():  # before the first file is written
+        gone = later - {v.get("src") for v in st.values()} | {k for k in ("ui.soon_ask", "ui.soon_head") if k not in st}
+        if later and gone:
+            sys.exit(f"build_soon: {lang} has no words for {sorted(gone)}")
     for p in packs():
         f = ROOT / p["slug"] / "index.html"
         f.parent.mkdir(exist_ok=True)
@@ -234,7 +260,7 @@ def build(live):
         if 'data-tell="' not in s:
             print(f"NOTE build_soon: no coming-soon shelf on the {lang} home page")
             continue
-        st = json.loads((ROOT / "tools" / "i18n" / f"{lang}.json").read_text(encoding="utf-8"))["strings"]
+        st = words[lang]
         ask = st["ui.soon_ask"]["t"]
         if "{pack}" not in ask or "270 g" not in ask:
             sys.exit(f"build_soon: ui.soon_ask in {lang} has lost {{pack}} or 270 g")

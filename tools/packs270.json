@@ -1,5 +1,5 @@
 {
- "_readme": "The seven 270 g packs, word for word as printed on the pouches (read from the print PDFs, 02-01-2027). No price here on purpose: until a pack is on sale no page may show one (tools/build_soon.py). When a pack goes on sale it moves to the catalogue and leaves the coming-soon pages by itself.",
+ "_readme": "The seven 270 g packs, word for word as printed on the pouches (read from the print PDFs, 02-01-2027). No price here on purpose: until a pack is on sale no page may show one (tools/build_soon.py). When a pack goes on sale: see the first lines of tools/build_soon.py.",
  "packs": [
   {
    "code": "CHIA",

@@ -932,12 +932,12 @@ PACK_BY_CODE = {p["code"]: p for p in bp.PACKS}
 
 def cook_packs(r):
     """(needs, optional): the packs on sale today that this dish uses, from tools/recipe_packs.json, the ONE list for the box
-    on the page and the short cart link /cook/<recipe>/. A pack that is not on sale is left out; a "later" word (tamarind)
-    joins on the first build after a pack with that word in its address goes on sale."""
+    on the page and the short cart link /cook/<recipe>/. A pack that is not on sale is left out; a "later" pack
+    (seedless-tamarind) joins on the first build after the pack with that address goes on sale."""
     x = COOK[r["slug"]]
 
     def pick(codes, words):
-        packs = [PACK_BY_CODE[c] for c in codes] + [p for w in words for p in bp.PACKS if w in p["slug"].split("-")]
+        packs = [PACK_BY_CODE[c] for c in codes] + [p for w in words for p in bp.PACKS if w == p["slug"]]
         return [p for p in packs if bp.direct(p) and bp.shows_price(p)]
     needs = pick(x["needs"], x.get("later_needs", []))
     return needs, [p for p in pick(x["optional"], x.get("later_optional", [])) if p not in needs]

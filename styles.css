@@ -583,7 +583,8 @@ svg.veg-mark { display: inline-block; vertical-align: middle; margin: -2px 4px 0
 .rcp-made-top .rmt-add .gd-buy { grid-column: 3; grid-row: 2; justify-self: end; margin: 0; padding: 8px 14px; font-size: .9rem; }
 .gd-line .gd-g > span:first-child { direction: ltr; unicode-bidi: isolate; }
 .rcp-made-top .rmt-all + .rmt-opt { border-top: 0; padding-top: 14px; }
-.rcp-made-top .rmt-soon .rmt-tag { grid-row: 1 / 3; padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; font-weight: 600; white-space: nowrap; }  /* a pack not on sale yet: no button */
+.rcp-made-top .rmt-soon .rmt-when { grid-row: 1 / 3; padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; font-weight: 600; white-space: nowrap; }  /* a pack not on sale yet: no button */
+.rcp-made-top .rmt-soon .rmt-tag:not(.rmt-when) ~ .rmt-when { grid-row: 2; }
 .rcp-made-top .rmt-all + .rmt-soon { border-top: 0; padding-top: 14px; }
 .rcp-made { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 20px 22px; box-shadow: var(--shadow); }
 .rcp-made .eyebrow { margin-bottom: 6px; }
