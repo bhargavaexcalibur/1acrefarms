@@ -234,7 +234,7 @@ function renderPacks() {
       : h("packMeta", { grams: PACK_GRAMS, price: esc(inr(p.mrp * 100)), unit: esc(inr2(unitPaisePerGram(p.mrp, PACK_GRAMS))), details });
     const priorLine = prior ? `<div class="co-pack-meta co-prior">${h("packPrior", { prior: esc(inr(prior * 100)) })}</div>` : "";
     return `<li class="co-pack">
-      <img src="../assets/packs/${esc(p.image)}" alt="" width="56" height="56" loading="lazy" />
+      <img src="../assets/packs/thumb/${esc(p.image.replace(/\.\w+$/, ".webp"))}" data-full="../assets/packs/${esc(p.image)}" alt="" width="56" height="56" />
       <div class="co-pack-info">
         <div class="co-pack-name">${packNameHtml(code)}</div>
         <div class="co-pack-meta">${meta}</div>${priorLine}
@@ -628,6 +628,11 @@ function gcrOptIn(orderId, w, cartCodes) {
 // ---------------------------------------------------------------------------------------------
 // Events
 // ---------------------------------------------------------------------------------------------
+// The list shows small pictures (tools/make_pack_thumbs.py, about 4 KB each); if one is missing, show the full pack picture.
+$("packList").addEventListener("error", (e) => {
+  const full = e.target.dataset?.full;
+  if (full) { delete e.target.dataset.full; e.target.src = full; }
+}, true);
 $("packList").addEventListener("click", (e) => {
   if (ready && e.target.closest("#morePacks")) {
     const first = hiddenPacks()[0];

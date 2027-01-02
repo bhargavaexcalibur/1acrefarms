@@ -2,92 +2,6 @@
  "_readme": "The seven 270 g packs, word for word as printed on the pouches (read from the print PDFs, 02-01-2027). No price here on purpose: until a pack is on sale no page may show one (tools/build_soon.py). When a pack goes on sale: see the first lines of tools/build_soon.py.",
  "packs": [
   {
-   "code": "CHIA",
-   "tag": "CHIA",
-   "slug": "black-chia-seeds",
-   "image": "chia-270g.jpg",
-   "name": "Black Chia Seeds",
-   "te": "నల్ల చియా గింజలు",
-   "tr": "Nalla Chia Ginjalu",
-   "front": "Whole · Raw · Black chia",
-   "origin": "Grown in Neemuch-Mandsaur, Madhya Pradesh",
-   "ingredients": "Black chia seeds (Salvia hispanica).",
-   "use": "Stir 1 tbsp into curd, milk or lemon water; rest 15 minutes to gel. Do not swallow dry seeds; they swell with liquid.",
-   "storage": "Store cool and dry; reseal after use.",
-   "story": [
-    "Neemuch · Old arches, new crop",
-    "The Navtoran temple at Khor, in Neemuch district, is a protected monument with ten carved stone arches in two rows. Chia is a new crop in India: by 2021 it was grown in Neemuch and Mandsaur, and it is traded at the Neemuch mandi."
-   ],
-   "nutr": {
-    "serve": 15,
-    "hh": "1½ tbsp",
-    "per_pack": 18,
-    "rows": [
-     [
-      "Energy",
-      "381 kcal",
-      "57 kcal",
-      "2.9%"
-     ],
-     [
-      "Protein",
-      "11.4 g",
-      "1.7 g",
-      "–"
-     ],
-     [
-      "Carbohydrate",
-      "0.7 g",
-      "0.1 g",
-      "–"
-     ],
-     [
-      "Total sugars",
-      "0.7 g",
-      "0.1 g",
-      "–"
-     ],
-     [
-      "Added sugars",
-      "0 g",
-      "0 g",
-      "0%"
-     ],
-     [
-      "Total fat",
-      "29.6 g",
-      "4.4 g",
-      "6.6%"
-     ],
-     [
-      "Saturated fat",
-      "2.9 g",
-      "0.4 g",
-      "2.0%"
-     ],
-     [
-      "Trans fat",
-      "0 g",
-      "0 g",
-      "0%"
-     ],
-     [
-      "Sodium",
-      "0 mg",
-      "0 mg",
-      "0%"
-     ],
-     [
-      "Dietary fibre",
-      "33.2 g",
-      "5.0 g",
-      "–"
-     ]
-    ],
-    "note": "%RDA = share of the Recommended Dietary Allowance per serve, on a 2000 kcal adult diet. Values: lowest of USDA FDC 2710819 & 170554, FSANZ AFCD F008209, MEXT 05046, rounded down."
-   }
-  },
-  {
    "code": "FLAX",
    "tag": "FLAX",
    "slug": "raw-flax-seeds",
@@ -177,6 +91,92 @@
      ]
     ],
     "note": "%RDA = share of the Recommended Dietary Allowance per serve, on a 2000 kcal adult diet. Values: lowest of IFCT 2017 H014, USDA FDC 169414, AFCD F008210, rounded down. Energy per FSS."
+   }
+  },
+  {
+   "code": "CHIA",
+   "tag": "CHIA",
+   "slug": "black-chia-seeds",
+   "image": "chia-270g.jpg",
+   "name": "Black Chia Seeds",
+   "te": "నల్ల చియా గింజలు",
+   "tr": "Nalla Chia Ginjalu",
+   "front": "Whole · Raw · Black chia",
+   "origin": "Grown in Neemuch-Mandsaur, Madhya Pradesh",
+   "ingredients": "Black chia seeds (Salvia hispanica).",
+   "use": "Stir 1 tbsp into curd, milk or lemon water; rest 15 minutes to gel. Do not swallow dry seeds; they swell with liquid.",
+   "storage": "Store cool and dry; reseal after use.",
+   "story": [
+    "Neemuch · Old arches, new crop",
+    "The Navtoran temple at Khor, in Neemuch district, is a protected monument with ten carved stone arches in two rows. Chia is a new crop in India: by 2021 it was grown in Neemuch and Mandsaur, and it is traded at the Neemuch mandi."
+   ],
+   "nutr": {
+    "serve": 15,
+    "hh": "1½ tbsp",
+    "per_pack": 18,
+    "rows": [
+     [
+      "Energy",
+      "381 kcal",
+      "57 kcal",
+      "2.9%"
+     ],
+     [
+      "Protein",
+      "11.4 g",
+      "1.7 g",
+      "–"
+     ],
+     [
+      "Carbohydrate",
+      "0.7 g",
+      "0.1 g",
+      "–"
+     ],
+     [
+      "Total sugars",
+      "0.7 g",
+      "0.1 g",
+      "–"
+     ],
+     [
+      "Added sugars",
+      "0 g",
+      "0 g",
+      "0%"
+     ],
+     [
+      "Total fat",
+      "29.6 g",
+      "4.4 g",
+      "6.6%"
+     ],
+     [
+      "Saturated fat",
+      "2.9 g",
+      "0.4 g",
+      "2.0%"
+     ],
+     [
+      "Trans fat",
+      "0 g",
+      "0 g",
+      "0%"
+     ],
+     [
+      "Sodium",
+      "0 mg",
+      "0 mg",
+      "0%"
+     ],
+     [
+      "Dietary fibre",
+      "33.2 g",
+      "5.0 g",
+      "–"
+     ]
+    ],
+    "note": "%RDA = share of the Recommended Dietary Allowance per serve, on a 2000 kcal adult diet. Values: lowest of USDA FDC 2710819 & 170554, FSANZ AFCD F008209, MEXT 05046, rounded down."
    }
   },
   {

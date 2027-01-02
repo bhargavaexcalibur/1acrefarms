@@ -42,7 +42,7 @@ MONTH = re.compile(r"\b(?:January|February|March|April|May|June|July|August|Sept
 SLUGS = {p["slug"] for p in DATA}
 # a caution beside the name, above the button: two kinds of seed must be soaked first (English, and the same in Telugu)
 CARE = {t: ("Soak before eating. Never eat the seeds dry: they swell and can cause choking.",
-            "నానబెట్టాకే తినండి. నానబెట్టని గింజలను ఎప్పుడూ తినకండి: అవి గొంతులో ఉబ్బి, అడ్డం పడి, ఊపిరి ఆడకపోవచ్చు.") for t in ("CHIA", "SABJ")}
+            "నానబెట్టాకే తినండి. నానబెట్టని గింజలను ఎప్పుడూ తినకండి: అవి తడికి ఉబ్బి, మింగేటప్పుడు అడ్డం పడి, ఊపిరి ఆడకపోవచ్చు.") for t in ("CHIA", "SABJ")}
 # the last words of the search description, one true thing per pack, from the printed "how to use"
 FOR = {"CHIA": "To soak in curd, milk or lemon water.", "FLAX": "To roast and grind into karam podi.", "SUNF": "For poha, upma, salads and curd rice.",
        "SABJ": "To soak for sharbat, falooda and lassi.", "RSBK": "For payasam and plum cake.", "RSGR": "For payasam, kesari and pongali.", "TAMR": "Deseeded, for pulusu and rasam."}
@@ -257,6 +257,10 @@ def build(live):
         print("wrote", f.relative_to(ROOT))
     for f in homes():
         lang, s = f.parent.name, f.read_text(encoding="utf-8")
+        if lang == "te":  # the card title is already the Telugu name: do not print it a second time under the title
+            s, n = re.subn(r'(<h3 class="pk-name"><a [^>]*>)([^<]*)(</a></h3>\s*<p class="pk-te">)<span lang="te">\2</span> <span aria-hidden="true">·</span> ', r"\1\2\3", s)
+            if n:
+                f.write_text(s, encoding="utf-8")
         if 'data-tell="' not in s:
             print(f"NOTE build_soon: no coming-soon shelf on the {lang} home page")
             continue
