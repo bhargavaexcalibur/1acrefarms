@@ -81,7 +81,7 @@ LAB_LIST = ('<a href="' + LABS[1] + '" target="_blank" rel="noopener">a list of 
 ANSWERS = [
     dict(
         slug="which-logo-to-look-for",
-        draft=True,
+        early=("te",),
         name="Organic turmeric and jaggery: which logo to look for",
         short="Which logo to look for",
         names='<span lang="te">పసుపు, బెల్లం</span> · <span lang="hi">हल्दी, गुड़</span> · <span lang="sa">हरिद्रा, गुडः</span> · Pasupu, bellam · Haldi, gud',
@@ -233,7 +233,7 @@ ANSWERS = [
     ),
     dict(
         slug="check-jaggery-at-home",
-        draft=True,
+        early=("te",),
         name="How to check jaggery at home",
         short="How to check jaggery at home",
         names='<span lang="te">బెల్లం</span> · <span lang="hi">गुड़</span> · <span lang="sa">गुडः</span> · Bellam · Gud',
@@ -331,7 +331,7 @@ ANSWERS = [
     ),
     dict(
         slug="thati-bellam-and-sugar",
-        draft=True,
+        early=("te",),
         name="Original thati bellam: can you tell it from jaggery with sugar?",
         short="Thati bellam and sugar",
         names='<span lang="te">తాటి బెల్లం</span> · <span lang="hi">ताड़ का गुड़</span> · <span lang="sa">तालगुडः</span> · Karupatti · Taad ka gud',

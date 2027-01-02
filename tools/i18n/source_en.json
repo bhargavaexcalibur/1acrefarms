@@ -14162,5 +14162,633 @@
  "seg.cd28b48b8bf0": {
   "en": "Cover the bowl and chill the pudding for at least 4 hours, until it is thick enough to hold on a spoon. Overnight in the fridge gives a firmer set. Put it into the fridge within 2 hours of boiling the milk, and within 1 hour if your kitchen is above 32°C.",
   "note": "search-engine data on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.1f233d4501c3": {
+  "en": "Which logo to look for",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.6e1185efbbed": {
+  "en": "Guide · reading a label",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.93b1fea5adf2": {
+  "en": "Organic turmeric and jaggery: which logo to look for",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.63b1f5d205f1": {
+  "en": "⟦#1⟧ · ⟦#2⟧ · Pasupu, bellam · Haldi, gud",
+  "note": "text on learn/which-logo-to-look-for/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.4f079501ce51": {
+  "en": "Organic is a word with a law behind it. In India a packet of certified organic food has to carry the green Jaivik Bharat logo of FSSAI, the government's food safety authority.",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.c3c451c6d0f4": {
+  "en": "Below: what each logo looks like, where it stands on a packet, and how to look a company up.",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.e3a43b088547": {
+  "en": "A plain drawing of the back of a label with three numbered places: 1 and 2 are round marks, 3 is a line of text with a number.",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.508ac0c4b246": {
+  "en": "⟦1⟧Look in three places⟦/1⟧1: FSSAI's green logo. 2: the India Organic or PGS-India Organic mark. 3: the certifier's name and number, or the PGS-India code. We drew this ourselves. The links below open the official logos.",
+  "note": "text on learn/which-logo-to-look-for/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.5e7079a06423": {
+  "en": "On a packet, find three things: FSSAI's green Jaivik Bharat logo; the India Organic or PGS-India Organic mark; and the certifier's name and number, or for PGS-India a code. Then look the company up on FSSAI's Jaivik Bharat website. The word organic alone is not enough. One exception: small farmers' food needs no certificate if they, or someone who collected it from them, sell it straight to you.",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.11f7f1f7726d": {
+  "en": "The logos, one by one",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.907b138789c9": {
+  "en": "Jaivik Bharat, from FSSAI",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.9e97e5b81da8": {
+  "en": "A green ring with a leaf shaped like a tick, and the words Jaivik Bharat below. Packets of certified organic food have to carry it; only very small ones may leave it out. ⟦1⟧See it on FSSAI's page⟦/1⟧.",
+  "note": "text on learn/which-logo-to-look-for/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.b7307e0e2953": {
+  "en": "India Organic, from APEDA",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.12b9adca9b34": {
+  "en": "A blue circle with a green plant in it and the words India Organic on the right. It also has the words Jaivik Bharat at the bottom, so do not take it for FSSAI's green logo. ⟦1⟧See it on APEDA's page⟦/1⟧.",
+  "note": "text on learn/which-logo-to-look-for/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.dc5e6f866d74": {
+  "en": "PGS-India Organic, from farmers' groups",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.548ee4bb3507": {
+  "en": "Two green leaves, like a pair of hands, holding up a blue ball. A red ball is the sign of PGS-India Green: that farm is still changing over, and its food is not organic yet. ⟦1⟧See both on the PGS-India page⟦/1⟧.",
+  "note": "text on learn/which-logo-to-look-for/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.6f843295a932": {
+  "en": "How to check a packet",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.92d0da01cd64": {
+  "en": "Find FSSAI's green Jaivik Bharat logo.",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.f5a7121ab1af": {
+  "en": "Find the second mark: India Organic or PGS-India Organic.",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.ac8f471cfe99": {
+  "en": "Read who gave the certificate. With India Organic it is the certifier's name and accreditation number. With PGS-India it is the unique ID code printed with the logo. That logo is not allowed without the code.",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.21010c7ca47a": {
+  "en": "Open ⟦1⟧FSSAI's Jaivik Bharat website⟦/1⟧, tap Company and type the name of the maker or packer from the packet, not the certifier's. You can also search by product or by licence number. If nothing comes up, ask the seller before you pay more.",
+  "note": "text on learn/which-logo-to-look-for/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.98564f118620": {
+  "en": "Read the result: under which system the company is certified (NPOP is the one behind India Organic), for which products, and until what date. Your product should be on the list, and the date should not have passed.",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.d1a7bd552455": {
+  "en": "If one of the three is missing on a shop packet, ask before you pay more for the word organic.",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.03aa01107e1f": {
+  "en": "To check further: APEDA has ⟦1⟧a page with the certifiers⟦/1⟧, each with two lists: the farms and companies it certifies now, and those it no longer certifies. PGS-India has ⟦2⟧a page where you enter the code from the packet⟦/2⟧ (choose Certificate Number). We last opened these pages on 2 January 2027.",
+  "note": "text on learn/which-logo-to-look-for/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.f14d4bbc3b54": {
+  "en": "What the law says",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.006d94053f9a": {
+  "en": "Two systems, both accepted",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.05e96aa4962a": {
+  "en": "Behind India Organic stands the National Programme for Organic Production (NPOP): an accredited certifier checks the farm and the packer. Behind PGS-India stand groups of farmers who check one another, and a regional council that approves the result. FSSAI accepts both.",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.73a261d31061": {
+  "en": "Small farmers",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.eb01975565b9": {
+  "en": "A small farmer or a farmers' group, as FSSAI defines them, may sell their own organic food straight to you without a certificate. So may someone who collects it from them and sells it straight to you. That person has to keep records that trace the food back, and may not use FSSAI's organic logo.",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.39cfa998ecb6": {
+  "en": "Farms still changing over",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.1dd8436adb8e": {
+  "en": "Their food may be labelled “In-conversion to organic” or “PGS-Green”. It may carry neither FSSAI's organic logo nor the India Organic logo.",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.6003bc231eb1": {
+  "en": "What the logo does not tell you",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.d9de7b74a242": {
+  "en": "Organic food may still have a trace of insecticide in it. FSSAI's limit for organic food is one twentieth of the usual one, or the smallest amount a lab can measure if that is higher.",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.2122e752b959": {
+  "en": "The logo is about how the crop was grown and handled. It does not speak about colour, taste or curcumin, the yellow part of turmeric.",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.ed557d94818b": {
+  "en": "If a packet has no logo",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.a80fc45ba9bd": {
+  "en": "No logo does not mean that something is wrong with the food. It means the packet does not show that it is organic. If it says organic all the same, ask for the certified farm or packer, or for the small farmer it came from.",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.c5f7f07caf66": {
+  "en": "With any packet you can ask where the crop was grown, who packed it and when. To look for added colour in turmeric, use ⟦1⟧the water check for turmeric powder⟦/1⟧.",
+  "note": "text on learn/which-logo-to-look-for/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.78c7178958bf": {
+  "en": "I want organic turmeric powder for puja. Which logo do I need?",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.732c9634b987": {
+  "en": "If you could also eat it, the same ones: there is no separate organic mark for puja. FSSAI's green logo is only for food. If the turmeric is sold for puja only, ask the seller who certified it as organic. A black cross in a square on the packet means that it is not meant for eating.",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.6b4540629e3e": {
+  "en": "Which logo is right for organic jaggery or palm jaggery?",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.b0450c376fbc": {
+  "en": "The same logos as for any other food. In FSSAI's search, type jaggery and read which kind the company is certified for.",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.b9e9d56b3d3c": {
+  "en": "Does an organic logo mean that no sugar was added to the jaggery?",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.4b4607de38a1": {
+  "en": "Do not read it that way. The logo speaks about how the food was grown and handled. For sugar, read the ingredients and ask the seller.",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.78199b042f16": {
+  "en": "The shop says its loose turmeric roots are organic. How do I know?",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.8bd92ea73fdd": {
+  "en": "Ask who grew them. A shop that collected them from small farmers needs no certificate, but has to keep records that trace them back. Ask to see the record. Any other shop should be able to name the certified farm or packer, and you can look that name up. If you get no answer, do not pay more for the word organic.",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.a7cc80267517": {
+  "en": "Our turmeric and jaggery",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.797da3b003c2": {
+  "en": "Our packs carry no organic logo. Each one names the place it comes from.",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.f120b0909f88": {
+  "en": "Each pack page says where the food comes from and shows the printed label.",
+  "note": "text on learn/which-logo-to-look-for/"
+ },
+ "seg.006fb0315b7a": {
+  "en": "Organic Turmeric and Jaggery: Which Logo to Look For",
+  "note": "browser tab / Google title; keep ' | 1acrefarms' at the end on learn/which-logo-to-look-for/"
+ },
+ "seg.303d19c3a1e0": {
+  "en": "The green Jaivik Bharat logo, the India Organic or PGS-India mark, and a name you can look up. How to check an organic label in India in 5 steps.",
+  "note": "Google description on learn/which-logo-to-look-for/"
+ },
+ "seg.9b76d72b45ac": {
+  "en": "How to check jaggery at home",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.b94cf2a6426a": {
+  "en": "⟦#1⟧ · ⟦#2⟧ · Bellam · Gud",
+  "note": "text on learn/check-jaggery-at-home/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.8d32fecaaf05": {
+  "en": "Put a little jaggery in a glass of water and wait. If chalk was mixed in, it settles at the bottom. This is the one home test for jaggery that FSSAI, the government's food safety authority, has in its list. Try it on any jaggery you buy, ours included.",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.2dbb374fff5f": {
+  "en": "The glass shows only what does not dissolve, such as chalk, bran or flour. Added sugar, washing soda and dyes dissolve, so you will not see them.",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.9cdbbc57cfb6": {
+  "en": "Two glasses of jaggery water. Left: brown water with hardly anything at the bottom. Right: brown water with a white layer at the bottom.",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.51f7b1c297d7": {
+  "en": "A few specks",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.cf481c04c510": {
+  "en": "White layer",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.409f6d076f9e": {
+  "en": "⟦1⟧The water test⟦/1⟧Left: the jaggery has dissolved and only a few specks lie at the bottom. Right: a white layer has settled. That one is worth a lab test.",
+  "note": "text on learn/check-jaggery-at-home/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.a0ef9fd77dff": {
+  "en": "Dissolve 10 g of jaggery, about one level tablespoon when grated, in a clear glass of water. After half an hour look at the bottom from the side. A few small specks mean little. A white layer is a reason to get the jaggery tested. Added sugar, washing soda and dyes do not show in the glass, and dark or light colour proves nothing.",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.3c322affe60e": {
+  "en": "The water test",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.2465bd40b0f1": {
+  "en": "Take 10 g of jaggery. Without a scale, grate it and take about one level tablespoon.",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.88fb12a068c6": {
+  "en": "Stir it into a clear glass of water until no lump is left. Warm water works faster. A steel tumbler will not do, because you have to see the bottom.",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.4cce38e0dcb4": {
+  "en": "Now let the glass stand by a window for half an hour. Do not move it.",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.904591d61f8b": {
+  "en": "Look at the bottom from the side, without lifting the glass.",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.1d7795dcd3df": {
+  "en": "Yellow or brown water, a few specks at most",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.89399fd2900f": {
+  "en": "No sign of chalk. It does not tell you about sugar, washing soda or dyes.",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.049d83f4c763": {
+  "en": "A white layer at the bottom",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.6b785c8ca308": {
+  "en": "Possible chalk, lime or flour. Keep the rest of that jaggery aside, tell the seller and get it tested.",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.a1f172879e09": {
+  "en": "⟦1⟧How much is allowed.⟦/1⟧ FSSAI's jaggery standards allow up to 2% of matter that does not dissolve. In this glass that is about 0.2 g, so a few specks mean little. Whether a white layer is over the limit, only a lab can say.",
+  "note": "text on learn/check-jaggery-at-home/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.0d9697223ffe": {
+  "en": "The 10 g and the glass of water are FSSAI's. It gives no waiting time. A 2025 study of palm jaggery waited 5 minutes, but with a small piece in a spoonful of water. In a full glass fine chalk has further to sink, so we say half an hour.",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.cbe963f8b003": {
+  "en": "What the glass cannot show",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.9164e3c96b47": {
+  "en": "Added sugar",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.8649c89976c7": {
+  "en": "It dissolves just as the jaggery does.",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.281ed505b6de": {
+  "en": "Washing soda",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.518afb8c2edf": {
+  "en": "It dissolves too.",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.f047e5db46ef": {
+  "en": "Dyes such as metanil yellow",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.05d416e3f135": {
+  "en": "They only colour the water, and jaggery does that by itself: light jaggery turns it yellow, dark jaggery brown. FSSAI does not allow added colour in cane jaggery.",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.a2e6b25c866e": {
+  "en": "Two things to leave out",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.e57b438a505e": {
+  "en": "The acid test",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.47e80a156fa5": {
+  "en": "Do not use acid at home. It can burn you. You may read that bubbles in hydrochloric acid mean washing soda; FSSAI's lab manual has such a test for sugar and flour. In jaggery, bubbles prove little: makers may use cooking soda (sodium bicarbonate) to clear the juice, and what is left of it can bubble too.",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.a8970c492c2b": {
+  "en": "Judging by the colour",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.4af2d4eeb650": {
+  "en": "FSSAI's standards for jaggery do not name a right colour. In the 2025 study of palm jaggery the team put the differences in colour down mostly to the heat of cooking, not to what had been mixed in. Our own cane jaggery is dark. That is how it looks; it proves nothing.",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.33894e62418d": {
+  "en": "When you need a lab",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.71c4eb51a2cb": {
+  "en": "Tell the lab what you are looking for, and ask for the figures, not only for pass or fail:",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.257b5f10f70b": {
+  "en": "⟦1⟧A white layer:⟦/1⟧ matter that does not dissolve in water.",
+  "note": "text on learn/check-jaggery-at-home/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.69a7493e889c": {
+  "en": "⟦1⟧Added sugar:⟦/1⟧ sucrose, reducing sugars and ash, which is what stays behind when jaggery is burnt (sulphated ash for cane jaggery, total ash for palm jaggery). Jaggery with some added sugar can still reach FSSAI's figures.",
+  "note": "text on learn/check-jaggery-at-home/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.b97bb182c922": {
+  "en": "⟦1⟧Washing soda or dyes:⟦/1⟧ each needs a test of its own.",
+  "note": "text on learn/check-jaggery-at-home/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.513c0caeb5d2": {
+  "en": "FSSAI publishes ⟦1⟧a list of the laboratories it has approved⟦/1⟧. Call first and ask for the price and how much to send.",
+  "note": "text on learn/check-jaggery-at-home/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.c7637d3887b1": {
+  "en": "Can I find added sugar in jaggery at home?",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.1322483a9d49": {
+  "en": "No. Sugar dissolves just as jaggery does. A lab can look at the sucrose, the reducing sugars and the ash.",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.b00f8df9e2d6": {
+  "en": "Does the water test work for palm jaggery (thati bellam)?",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.4dc361500369": {
+  "en": "Yes, with one difference. Palm sap is collected in pots coated with lime (sunnam), and poor straining can leave some of it behind. So white at the bottom can also be lime from the pot, and the glass cannot tell the two apart. A few white specks mean little. With a whole layer, keep the rest aside and ask for a test, as with any jaggery.",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.b73d8f9834cb": {
+  "en": "There is a white layer in my glass. What now?",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.3c62b5e16c1b": {
+  "en": "Do not use the rest of that jaggery for now. Tell the seller, and if there is a packet, note the batch number. For a sure answer have a piece of the same jaggery tested in a lab.",
+  "note": "text on learn/check-jaggery-at-home/"
+ },
+ "seg.a49c85d00fab": {
+  "en": "Try the test on ours too. If anything looks off, ⟦1⟧WhatsApp us⟦/1⟧ a photo with the batch number from the pack.",
+  "note": "text on learn/check-jaggery-at-home/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.0a4b9b216a14": {
+  "en": "Jaggery Adulteration Test at Home: Chalk in Bellam and Gud",
+  "note": "browser tab / Google title; keep ' | 1acrefarms' at the end on learn/check-jaggery-at-home/"
+ },
+ "seg.dfbd7621bd0b": {
+  "en": "How to check jaggery (bellam, gud) at home: FSSAI's water test for chalk in 4 steps, what the glass cannot show, and when you need a lab.",
+  "note": "Google description on learn/check-jaggery-at-home/"
+ },
+ "seg.2e78c0d84272": {
+  "en": "How to check jaggery at home · 1acrefarms",
+  "note": "share preview text on learn/check-jaggery-at-home/"
+ },
+ "seg.5c43e6898d44": {
+  "en": "Thati bellam and sugar",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.05333876fead": {
+  "en": "Guide · palm jaggery",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.64f57495441a": {
+  "en": "Original thati bellam: can you tell it from jaggery with sugar?",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.d508add21776": {
+  "en": "⟦#1⟧ · ⟦#2⟧ · Karupatti · Taad ka gud",
+  "note": "text on learn/thati-bellam-and-sugar/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.d9b7b61c43a9": {
+  "en": "Thati bellam is palm jaggery: the sap of the palmyra palm, boiled down until it sets. White sugar costs less than palm jaggery, so people ask how to tell original thati bellam from jaggery with sugar in it.",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.7684c8c5502f": {
+  "en": "We looked for a home test that gives a sure answer and found none. What helps is knowing what a lab can measure, and three plain questions to the seller. Both are below, and so are our own answers to the three questions.",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.06cb6ff32234": {
+  "en": "See where our thati bellam comes from",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.727adf997772": {
+  "en": "⟦1⟧The palmyra palm⟦/1⟧Palmyra palms, thati chettu in Telugu. Thati bellam is made from their sap.",
+  "note": "text on learn/thati-bellam-and-sugar/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.709c3d81551e": {
+  "en": "At home you cannot be sure. Sugar dissolves just as palm jaggery does, and colour, hardness and taste are hints at most. A lab can measure the ash. In a Sri Lankan study it was near 3% in palm jaggery from cooperatives and below 1% in market batches that the team suspected. A low figure is a reason to ask, not a proof. So ask the seller which palm, where it is from and whether sugar went in.",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.931aa4aa5064": {
+  "en": "Signs that do not settle it",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.f73b2718f2ab": {
+  "en": "For a study published in 2025, the Palmyrah Research Institute in Sri Lanka compared 20 batches from local producers with one made in its laboratory.",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.dd5e6b5029bc": {
+  "en": "Dark or light colour",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.b94092b04b3f": {
+  "en": "The team put the differences in colour down mostly to the heat of cooking, not to what had been mixed in.",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.0d5bc36fbb2a": {
+  "en": "Hard or soft",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.e49d77327c34": {
+  "en": "Mixed batches were hard as well as soft, so the team dropped this sign. Still, the three batches they suspected of white sugar were all hard. Hardness is a hint at most.",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.c27742a2ab67": {
+  "en": "Taste and smell",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.90875705076f": {
+  "en": "Fifteen trained tasters, with an unmixed piece beside them, noticed a difference in 12 of the 20 batches. Nine of these held starch; in the other three the team suspected white sugar. Without such a piece to compare, taste is a hint too.",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.c3a0028849f8": {
+  "en": "A piece in a glass of water",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.9b3057934327": {
+  "en": "It shows what does not dissolve, such as chalk, bran or flour. Sugar leaves nothing to see. The steps are in ⟦1⟧how to check jaggery at home⟦/1⟧.",
+  "note": "text on learn/thati-bellam-and-sugar/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.a5b8e10f3323": {
+  "en": "What a lab can measure",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.d51e8d050907": {
+  "en": "The ash figure can point to a lot of added sugar. It cannot prove that there is none.",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.5f734257fb45": {
+  "en": "Palm sap holds minerals, and white sugar has almost none. When jaggery is burnt in a lab, the minerals stay behind as ash. So added sugar lowers the ash. The same institute published these figures in 2022:",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.47d7ba997843": {
+  "en": "Total ash, average",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.32933524ea88": {
+  "en": "30 batches from palm cooperatives",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.601fdcd8ec5b": {
+  "en": "30 market batches the team already suspected of being mixed",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.036b11857ff1": {
+  "en": "Made in the lab, no sugar",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.4605ed03d8f0": {
+  "en": "Made in the lab, 10 g sugar added to 100 g of sap",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.f6f7dd82da29": {
+  "en": "The same with 20 g sugar",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.635601f55e7e": {
+  "en": "The same with 30 g sugar",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.f768b4167dae": {
+  "en": "⟦1⟧How to read a report.⟦/1⟧ If the total ash is nearer to 1% than to 3%, ask the seller why. It is a reason to ask, not a proof: these were Sri Lankan batches, and sap from other places can differ.",
+  "note": "text on learn/thati-bellam-and-sugar/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.e9d4293c4763": {
+  "en": "⟦1⟧A figure near 3% does not rule out sugar.⟦/1⟧ With 10 g it hardly moved. That is not a small share: the sugar went into the raw sap, and most of the sap boils away.",
+  "note": "text on learn/thati-bellam-and-sugar/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.657234f1f5a4": {
+  "en": "⟦1⟧Ask the lab for three figures together:⟦/1⟧ total ash, sucrose and reducing sugars. White sugar pushes the sucrose up and the other two down. In the 2022 study, jaggery made without sugar had about 77 to 84% sucrose and 2 to 4% reducing sugars. The suspected market batches had 93.2% and 0.83%. Neither study mixed in cane jaggery, so we have no figure for that.",
+  "note": "text on learn/thati-bellam-and-sugar/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.dc178e70f691": {
+  "en": "FSSAI publishes ⟦1⟧a list of the laboratories it has approved⟦/1⟧, with addresses in Visakhapatnam and Hyderabad among them. Call first and ask for the price and how much to send.",
+  "note": "text on learn/thati-bellam-and-sugar/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.4e146347f904": {
+  "en": "Three questions for the seller",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.10cc5cc970a7": {
+  "en": "Which palm is the sap from? FSSAI has one standard for jaggery from palmyra, date palm and coconut palm, so “palm jaggery” can be any of the three. Thati means palmyra.",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.86cf286a1299": {
+  "en": "Where is it from? A good answer names a place.",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.ce6a964c5353": {
+  "en": "Did any sugar or cane jaggery go into the pan? On a packet, read the ingredients: a food made from more than one ingredient has to list them all.",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.e48748124b67": {
+  "en": "Our own answers",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.e2688d4eab12": {
+  "en": "Which palm",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.61b3e54b74b2": {
+  "en": "Palmyra.",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.c69a1c8277f8": {
+  "en": "Where it is from",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.b9a1ef332a37": {
+  "en": "Konaseema, in the Godavari delta. Our pouch shows the packing month and the batch number.",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.60b3aad44593": {
+  "en": "Sugar or cane jaggery in the pan",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.ea0bf4f70703": {
+  "en": "Our ingredient list has one entry: palmyra palm jaggery.",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.78dba64ad066": {
+  "en": "Why FSSAI's figures do not settle it",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.69cadba63253": {
+  "en": "All jaggery is mostly sugar, because the sap is sweet. FSSAI's standards for palm jaggery and for cane jaggery both set a minimum for total sugars. That figure does not show where the sugar came from, so jaggery with some white sugar in it can still reach it.",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.b690999bdd0a": {
+  "en": "Is original thati bellam always black?",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.5d193c639759": {
+  "en": "No, and a dark colour proves nothing either way. The 2025 study calls golden yellow the standard colour and puts the differences down mostly to the heat of cooking. FSSAI's standard does not name a colour.",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.0e5b10c70c43": {
+  "en": "Is pure thati bellam the same as karupatti?",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.1646c27186b8": {
+  "en": "Thati bellam is the Telugu name and karupatti the Tamil name for jaggery from palmyra sap. Neither name tells you whether sugar was added.",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.7831a178212e": {
+  "en": "Who can test thati bellam for me?",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.b240d3ed3514": {
+  "en": "A food testing laboratory. Send a piece of the batch you want to know about and ask for total ash, sucrose and reducing sugars.",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.b9818bced4d5": {
+  "en": "Our palm jaggery",
+  "note": "text on learn/thati-bellam-and-sugar/"
+ },
+ "seg.23ad042fa8c1": {
+  "en": "Anything else you want to know about it, ⟦1⟧ask us on WhatsApp⟦/1⟧. The printed label is on the page ⟦2⟧thati bellam⟦/2⟧.",
+  "note": "text on learn/thati-bellam-and-sugar/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.ff19af98e3c7": {
+  "en": "Original Thati Bellam: Can You Tell It From Mixed Jaggery?",
+  "note": "browser tab / Google title; keep ' | 1acrefarms' at the end on learn/thati-bellam-and-sugar/"
+ },
+ "seg.fbb5fce4dc8f": {
+  "en": "Colour, hardness and the water glass do not settle whether palm jaggery has sugar in it. What a lab can measure, and 3 questions to ask before you buy.",
+  "note": "Google description on learn/thati-bellam-and-sugar/"
+ },
+ "seg.36a329b6e26d": {
+  "en": "Three things to find on the packet, and where to look up the company.",
+  "note": "guide list, one line under the guide's name"
+ },
+ "seg.4640eb9b5223": {
+  "en": "The water test for chalk, what it misses, and when you need a lab.",
+  "note": "guide list, one line under the guide's name"
+ },
+ "seg.243cddf85abc": {
+  "en": "Why colour and hardness do not settle it, what a lab can measure, and what to ask.",
+  "note": "guide list, one line under the guide's name"
  }
 }

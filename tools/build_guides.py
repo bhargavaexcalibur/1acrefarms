@@ -18,6 +18,7 @@ Run from the repo root:
   python3 tools/build_pages.py     # packs, sitemap, homepage links, recipes AND these guides
   python3 tools/build_guides.py    # only the guide pages
 """
+import html
 import json
 import os
 import re
@@ -28,6 +29,7 @@ sys.dont_write_bytecode = True  # no tools/__pycache__ left in the repo
 import build_pages as bp  # noqa: E402
 import build_recipes as br  # noqa: E402
 import claim_allow as ca  # noqa: E402
+import i18n_pages as ip  # noqa: E402
 from guide_answers import ANSWERS  # noqa: E402
 
 ROOT = bp.ROOT
@@ -1335,7 +1337,12 @@ GUIDES += ANSWERS
 # A guide with "draft": True is checked on every build, but never written into learn/: the language builder takes every page
 # it finds there, and a page in the tree is public after a push. To look at drafts: GUIDE_DRAFTS=/some/folder outside the
 # site. They stand in no list, menu or sitemap. Take the flag out after Bhargava's yes.
-LISTED = [g for g in GUIDES if not g.get("draft")]
+# "early": ("te",) = live in English and these languages while the others are still being translated. The guide list and the
+# recipe pages exist in all languages, and a name without a translation there stops the build. So an early guide stands in
+# LIVE (sitemap, llms.txt, English pack pages), not in LISTED; early_links() adds it to the lists of its own languages at
+# the very end. When every language is ready, take "early" out: the guide then goes into all lists by itself.
+LIVE = [g for g in GUIDES if not g.get("draft")]
+LISTED = [g for g in LIVE if not g.get("early")]
 
 
 def list_name(g):
@@ -1352,10 +1359,11 @@ def amazon(p):
     return f'<a class="rcp-amazon" href="{bp.AMAZON_STORE}" target="_blank" rel="noopener">Our Amazon store</a>'
 
 
-def links_by_pack():
-    """{pack slug: [(url, short name)]} for the pack pages' guide links. Not the answer pages with packs_last()."""
+def links_by_pack(early=False):
+    """{pack slug: [(url, short name)]} for the pack pages' guide links. Not the answer pages with packs_last(). With
+    early=True also the guides that are not in every language yet: for the English pack pages only."""
     out = {}
-    for g in LISTED:
+    for g in LIVE if early else LISTED:
         if packs_last(g):
             continue
         for s in g["packs"]:
@@ -1612,7 +1620,54 @@ def sitemap_rows():
     """Rows for build_pages.sitemap(): the guide list, then each guide with the pack photos its finished page shows."""
     return [(f"{SITE}/learn/", "monthly", "0.6")] + [
         (f"{SITE}/learn/{g['slug']}/", "monthly", "0.7", bp.shown_images(f"{SITE}/learn/{g['slug']}/", "/assets/packs/"))
-        for g in LISTED]
+        for g in LIVE]
+
+
+def early_links():
+    """One of the last steps of the build: the early guides on the guide list, in English and in each of their languages. After
+    the sitemap, like build_sankranti.recipe_links(): a text without a translation would cost the list its other languages."""
+    for lang in ["en"] + sorted({x for g in LIVE for x in g.get("early", ())}):
+        pre = "" if lang == "en" else f"/{lang}"
+        words = {} if lang == "en" else json.loads((ROOT / "tools" / "i18n" / f"{lang}.json").read_text(encoding="utf-8"))["strings"]
+        new = [g for g in LIVE if g.get("early") and (lang == "en" or lang in g["early"])]
+
+        def say(text):
+            if lang == "en":
+                return text
+            w = words.get(ip.key_of(text))
+            if not w or not w["back"]:
+                sys.exit(f"build_guides: no {lang} text, or no blind reading of it, for {text!r}")
+            for rx in (br.CLAIMS, RISKY, ASKED):
+                hit = rx.search(w["t"]) or rx.search(w["back"])
+                if hit:
+                    sys.exit(f"build_guides: {hit.group(0)!r} in the {lang} guide list")
+            return w["t"]
+        tiles = ""
+        for g in new:
+            if not (ROOT / pre.lstrip("/") / "learn" / g["slug"] / "index.html").exists():
+                sys.exit(f"build_guides: {pre}/learn/{g['slug']}/ is not built")
+            tiles += "\n" + re.sub(r">([^<>\n]+)</span>", lambda m: f">{e(say(html.unescape(m[1])))}</span>",
+                                   tile(g).replace('href="/learn/', f'href="{pre}/learn/'))
+        f = ROOT / pre.lstrip("/") / "learn" / "index.html"
+        page, n = re.subn(r'(<div class="gd-grid">.*?</a>)(\s*</div>)', lambda m: m[1] + tiles + m[2],
+                          f.read_text(encoding="utf-8"), count=1, flags=re.S)
+        if n != 1:
+            sys.exit(f"build_guides: no guide list on {f.relative_to(ROOT)}")
+
+        def ld(m):
+            d = json.loads(m[1])
+            for x in d.get("@graph", ()):
+                if x.get("@type") == "CollectionPage":
+                    items = x["mainEntity"]["itemListElement"]
+                    items += [{"@type": "ListItem", "position": i, "url": f"{SITE}{pre}/learn/{g['slug']}/", "name": say(list_name(g))}
+                              for i, g in enumerate(new, len(items) + 1)]
+            return '<script type="application/ld+json">\n' + json.dumps(d, ensure_ascii=False, indent=2) + "\n  </script>"
+        page = re.sub(r'<script type="application/ld\+json">(.*?)</script>', ld, page, flags=re.S)
+        if lang == "en":
+            check_copy(f.relative_to(ROOT), page)
+        f.write_text(page, encoding="utf-8")
+        if new:
+            print(f"added to {f.relative_to(ROOT)}:", ", ".join(g["slug"] for g in new))
 
 
 def check_copy(name, page):

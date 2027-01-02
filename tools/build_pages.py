@@ -1397,7 +1397,7 @@ def llms_txt(live):
         out.append(f"- [{md(p['name'])} ({md(p['local'])}, {p['te']})]({url}): {plain(p['origin'])}. {plain(p['lede'])} "
                    f"Net weight {p['g']} g." + (f" Order: {', '.join(buy)}." if buy else " Not available to order online yet."))
     out += ["", "## Buyer guides", "", f"- [All guides]({SITE}/learn/)"]
-    out += [f"- [{md(bg.list_name(g))}]({SITE}/learn/{g['slug']}/)" for g in bg.LISTED]
+    out += [f"- [{md(bg.list_name(g))}]({SITE}/learn/{g['slug']}/)" for g in bg.LIVE]
     import build_history as bh
     out += ["", "## History (Andhra and Telangana food history: short reels with text and sources)", "", f"- [All stories]({SITE}/history/)"]
     out += [f"- [{md(s['h1'])}]({SITE}/history/{s['slug']}/)" for s in bh.STORIES]
@@ -2187,7 +2187,7 @@ def main():
     for p in live:
         out = ROOT / p["slug"] / "index.html"
         out.parent.mkdir(exist_ok=True)
-        out.write_text(page(p, live, facts, build_guides.links_by_pack().get(p["slug"], ()),
+        out.write_text(page(p, live, facts, build_guides.links_by_pack(early=True).get(p["slug"], ()),
                             build_recipes.links_by_pack().get(p["slug"], ())), encoding="utf-8")
         print("wrote", out.relative_to(ROOT))
     idx = ROOT / "index.html"
@@ -2223,6 +2223,7 @@ def main():
     save_lastmod()
     print("wrote sitemap.xml with", len(live) + 2 + len(extra), "urls")
     video_sitemap((ROOT / "sitemap.xml").read_text(encoding="utf-8"))  # robots.txt lists it next to sitemap.xml
+    build_guides.early_links()  # after the sitemap on purpose, see there
     build_sankranti.recipe_links()  # last on purpose, see there
 
 
