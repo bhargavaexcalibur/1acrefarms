@@ -15,7 +15,8 @@ A key is used only when it passes every check:
   - every number in the English (prices, grams, days) appears unchanged in t;
   - "1acrefarms" is kept as written;
   - the back-translation passes the claim filter (build_recipes.CLAIMS + build_guides.RISKY), so
-    no "natural", "pure", "fresh", health talk etc. sneaks in through a translation.
+    no "natural", "pure", "fresh", health talk etc. sneaks in through a translation. Only exception: the exact sentences
+    a guide lists in allow= (answer pages that explain such a word), see tools/claim_allow.py.
 A page is built only when all its keys pass. A new product, or a changed English line, therefore
 never breaks the build: it shows up under "PENDING" in the output until it is translated.
 
@@ -46,8 +47,11 @@ import build_pages as bp  # noqa: E402
 import build_recipes as br  # noqa: E402
 import build_guides as bg  # noqa: E402
 import build_checkout as bc  # noqa: E402
+import claim_allow as ca  # noqa: E402
 import i18n_pages as ip  # noqa: E402
 
+ca.check_lists(bg.GUIDES)
+ALLOWED = ca.sentences(bg.GUIDES)  # exact English sentences that explain a claim word (answer pages); empty = no exception
 ROOT = bp.ROOT
 SITE = bp.SITE
 I18N = ROOT / "tools" / "i18n"
@@ -375,14 +379,19 @@ def problem(key, src, row):
         return "markup in translation"
     if sorted(ip.MARK.findall(src)) != sorted(ip.MARK.findall(t)) or t.count("⟦") != len(ip.MARK.findall(t)):
         return "markers changed"
+    fams = ca.families(src, ALLOWED) if ALLOWED and key.startswith("seg.") else set()  # only the guide pages' pieces
     for rx in (br.CLAIMS, bg.RISKY):
-        hit = rx.search(t)
-        if hit:
-            return f"claim word {hit.group(0)!r}"
+        for hit in rx.finditer(t):
+            if not ca.excused(hit.group(0), fams):
+                return f"claim word {hit.group(0)!r}"
     if not back.strip():
         return "no back-translation"
+    if fams and ca.lost_not(src, back, ALLOWED):
+        return "'not' lost in translation"
     for rx in (br.CLAIMS, bg.RISKY):
         for hit in rx.finditer(back):
+            if ca.excused(hit.group(0), fams):
+                continue
             if hit.group(0).lower() == "cold" and re.search(r"\b(cool|chill|cold|temperature)", src, re.I):
                 continue  # "cool evening", "chilled": temperature, not the illness
             if hit.group(0).lower() == "nutri" and re.search(r"\bnutrition table\b", src, re.I) \
