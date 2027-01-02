@@ -344,13 +344,24 @@ def tips(o):
     return rows
 
 
+def order_by_lines(p, words=None, wrap=lambda t: t):
+    """The dated "order by" lines of a running offer for a pack that is not in the offer (cane jaggery, the ariselu pack, keeps
+    its MRP): the dates are about delivery, not price, so its page needs them too (02-01-2027). "" when there is nothing to say."""
+    if not direct(p):
+        return ""
+    out = "".join(f'\n        <p class="offer-tip" data-when{when(a, b)}{"" if now else " hidden"}>{wrap(_txt(o, part, words))}</p>'
+                  for o in OFFER_DOCS if BUILD_NOW < _win(o)[1] for part, a, b, now in tips(o)
+                  if part == "tip" or words is None or OFFER_SHOW[o["id"]][part][0] in words)
+    return f'\n        <div class="price-states">{out}\n        </div>{OFFER_JS}' if out else ""
+
+
 def offer_price_block(p, mrp_html, upp_for, words=None, wrap=lambda t: t):
     """The price block of a pack page: one dated block per offer not yet ended + the MRP block (mrp_html), in a
     .price-states group switched by OFFER_JS. upp_for(price) = the per-gram line; words = translated strings by key;
     wrap(text) = how a translated string is marked up (build_i18n passes its lang wrapper)."""
     states = offer_states(p)
     if not states:
-        return mrp_html
+        return mrp_html + order_by_lines(p, words, wrap)
     shown_offer = any(running(o) for o, _, _ in states)
     out = ['\n        <div class="price-states">']
     for o, price, prior in states:
@@ -720,7 +731,7 @@ PACKS = [
          # 16-12-2026: "thati bellam in english" (198 impressions, position 4), "in hindi" (2.1) and "in tamil" (5.1)
          # got no clicks; the snippet now answers them in its first words.
          desc="Thati bellam in English is palm jaggery; in Hindi taad gud, in Tamil karupatti. Made from palmyra "
-              "sap in the Godavari delta, 540 g pack. MRP ₹495 incl. of all taxes.",
+              "sap in the Godavari delta, 540 g pack. Free delivery on our website.",
          lede="Thati bellam: palm jaggery from the Godavari delta, made from palmyra sap. Packed in Narasaraopet.",
          te_line="గోదావరి డెల్టా నుంచి తాటి బెల్లం, తాటి నీరాతో చేసినది. నరసరావుపేటలో ప్యాక్ చేసినది.",
          hi_line="गोदावरी डेल्टा से ताड़ का गुड़, ताड़ के रस से बना। नरसरावपेट में पैक।",
