@@ -905,7 +905,7 @@
  },
  "seg.4aea49ab18ed": {
   "en": "With Turmeric Powder · serves 4",
-  "note": "text on /recipes/andhra-kodi-kura/"
+  "note": "line on the recipe tile of /recipes/atukula-upma-sunflower/"
  },
  "seg.39e2ef7a56ee": {
   "en": "All recipes",
@@ -1785,7 +1785,7 @@
  },
  "seg.a9d9ae629b3c": {
   "en": "With Sannam Chilli Powder · serves 4",
-  "note": "text on /recipes/chepala-pulusu/"
+  "note": "line on the recipe tile of /recipes/bendakaya-pulusu/"
  },
  "seg.9a2228b1dab5": {
   "en": "Chepala pulusu, Godavari-style fish curry: fish simmered in a tangy tamarind gravy with onions, turmeric and Sannam chilli powder. Serves 4 in 60 minutes.",
@@ -12990,5 +12990,1177 @@
  "seg.2060205f9524": {
   "en": "All 5 packs",
   "note": "Home page, card above the 7 packs. First line of the second button; the total price stands on the next line. It means all five packs together in one order. At most about 16 letters."
+ },
+ "seg.2d83a2d8e079": {
+  "en": "Bendakaya Pulusu",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.dbf40c2df546": {
+  "en": "Bendakaya Pulusu ⟦1⟧(Andhra Okra in Tamarind Gravy)⟦/1⟧",
+  "note": "text on /recipes/bendakaya-pulusu/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.c0c662be3605": {
+  "en": "⟦#1⟧ · ⟦#2⟧ · Bendakaya Pulusu · Imli Wali Bhindi",
+  "note": "text on /recipes/bendakaya-pulusu/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.9a031a7184e6": {
+  "en": "Bendakaya pulusu is okra simmered in a thin, tangy tamarind gravy with onion, chilli and a little jaggery. In Andhra homes it is poured over hot rice, often with plain dal and a spoon of ghee.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.4e285bdd8243": {
+  "en": "Okra turns sticky when it meets water, so here it is wiped dry and fried before the tamarind goes in. Our Sannam chilli powder gives the gravy its red colour and a steady heat, our turmeric gives the golden base, and a spoon of our cane jaggery softens the sourness.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.bbb15a7f8c18": {
+  "en": "The tamarind soaks while you cut the vegetables.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.cd97a2522c64": {
+  "en": "Dry the okra, cut it and fry it with onion until no sticky threads are left. Add tomato, turmeric and salt, then the chilli and coriander powders. Pour in the tamarind water and the last cup of water, add the jaggery, boil, then simmer until the gravy coats the spoon and oil shows at the edge.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.8075452c5055": {
+  "en": "For the tamarind water",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.eea6cfc6615a": {
+  "en": "25 g seedless tamarind ⟦1⟧chintapandu; about 1½ tbsp tightly packed, or a ball about 3.5 cm across⟦/1⟧",
+  "note": "text on /recipes/bendakaya-pulusu/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.014310bcc416": {
+  "en": "2½ cups water ⟦1⟧600 ml in all: 1 cup warm for soaking, ½ cup for the second squeeze, 1 cup for the gravy⟦/1⟧",
+  "note": "text on /recipes/bendakaya-pulusu/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.abd6d0ec35b9": {
+  "en": "250 g okra ⟦1⟧bendakayalu, small and tender; about 3 cups when cut⟦/1⟧",
+  "note": "text on /recipes/bendakaya-pulusu/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.c8f61c2cd5a2": {
+  "en": "3 tbsp oil ⟦1⟧groundnut, sesame or sunflower⟦/1⟧",
+  "note": "text on /recipes/bendakaya-pulusu/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.4c96eb7ce231": {
+  "en": "½ tsp mustard seeds ⟦1⟧avalu⟦/1⟧",
+  "note": "text on /recipes/bendakaya-pulusu/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.293f1c669fb6": {
+  "en": "½ tsp cumin seeds ⟦1⟧jeelakarra⟦/1⟧",
+  "note": "text on /recipes/bendakaya-pulusu/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.028f6b0177c2": {
+  "en": "1 sprig curry leaves ⟦1⟧karivepaku, wiped dry⟦/1⟧",
+  "note": "text on /recipes/bendakaya-pulusu/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.a9c2263be307": {
+  "en": "1 large onion ⟦1⟧finely chopped, about 1 cup⟦/1⟧",
+  "note": "text on /recipes/bendakaya-pulusu/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.ed1283ea486e": {
+  "en": "1 medium tomato ⟦1⟧finely chopped⟦/1⟧",
+  "note": "text on /recipes/bendakaya-pulusu/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.6d35d770428b": {
+  "en": "¼ tsp turmeric powder ⟦1⟧pasupu⟦/1⟧",
+  "note": "text on /recipes/bendakaya-pulusu/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.d5a23a2394aa": {
+  "en": "1½ tsp Sannam chilli powder ⟦1⟧use 1 tsp for less heat, 2 tsp for more⟦/1⟧",
+  "note": "text on /recipes/bendakaya-pulusu/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.b21b06ec8c56": {
+  "en": "1 tsp coriander powder ⟦1⟧dhaniyala podi⟦/1⟧",
+  "note": "text on /recipes/bendakaya-pulusu/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.d27522d11295": {
+  "en": "1 tbsp grated or pounded cane jaggery ⟦1⟧cheruku bellam, about 11 g⟦/1⟧",
+  "note": "text on /recipes/bendakaya-pulusu/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.f9b46b5f577a": {
+  "en": "2 tbsp chopped coriander leaves ⟦1⟧kothimeera⟦/1⟧",
+  "note": "text on /recipes/bendakaya-pulusu/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.3ace5ad499f4": {
+  "en": "Keep children away from the stove, and do not leave hot oil alone.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.afdbc5a3db14": {
+  "en": "Water in hot oil spits. Wipe the curry leaves and chillies dry, slide them in from the side, and stir with a long spoon, never by hand.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.794dab4d86e3": {
+  "en": "Pour the tamarind water in slowly, on a low flame: hot steam rises at once.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.47b77da2d319": {
+  "en": "Soak the tamarind in 1 cup warm water for 15 minutes, squeeze and strain.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.2d83630a81c4": {
+  "en": "Pull it into small bits first. Pour ½ cup water over the squeezed fibres, squeeze once more and strain into the same bowl. Keep this tamarind water. Throw away only the fibres, with any bit of seed or shell.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.d05cccb06701": {
+  "en": "Wash the okra, then wipe it completely dry before you cut it into 2.5 cm pieces.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.f0f98ea5fbfa": {
+  "en": "Do this while the tamarind soaks. Rub each whole pod dry with a cloth, and use a dry knife and board. Cut off both ends. Chop the onion and tomato and slit the green chillies.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.67946610154b": {
+  "en": "Heat the oil on a medium flame in a wide steel or non-stick kadai, not a bare iron one.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.5f2ac70f5b69": {
+  "en": "In bare iron the sour tamarind darkens the gravy and gives it a metal taste. Crackle the mustard seeds in the hot oil, then lower the flame and add the cumin and fenugreek. The fenugreek turns light brown in a few seconds; as soon as it does, add the curry leaves and green chillies. Dark fenugreek tastes bitter.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.d8d0cf60f628": {
+  "en": "Add the onion and fry it on a medium flame for 3–4 minutes, until it is soft and see-through.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.1bf655972d3a": {
+  "en": "Fry the okra with the onion on a medium flame for 8–10 minutes, until no sticky threads are left.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.5003b31d38aa": {
+  "en": "Keep the lid off. Spread the pieces out and turn them gently every minute, so that they do not break. They are ready when they slide apart and have a few light brown spots. If you still see threads, fry them a little longer. Dry okra, a wide pan and no water until the threads are gone: that is what keeps it from turning sticky.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.1c145981ef64": {
+  "en": "Add the tomato, turmeric and salt and cook for 4–5 minutes, until the tomato is soft.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.c381bdefee9f": {
+  "en": "It should mash under the spoon. Turn the flame low, stir in the chilli and coriander powders and fry for 1 minute. Do not let them darken.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.76b92bd6b5a2": {
+  "en": "Add the tamarind water, the last 1 cup of water and the jaggery, raise the flame to medium and bring it to a boil.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.f01589e460bb": {
+  "en": "Pour slowly, and stir from the bottom until the jaggery has melted. Simmer on a low flame for 12–15 minutes, until the gravy coats the spoon. Keep the lid half open. Oil should show at the edge, the okra should be soft but whole, and the raw smell of tamarind should be gone. Pulusu is a pouring gravy: it should run off the spoon and leave only a thin coat. If it is still watery after 15 minutes, take the lid off, raise the flame to medium and boil it for 3–5 minutes more. If it gets too thick, add a splash of hot water.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.07dd5fbdad5b": {
+  "en": "Switch off and taste.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.6616a59aba77": {
+  "en": "Add a pinch of salt or a little more jaggery if it needs it. Scatter the coriander leaves on top and serve hot.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.97352388c395": {
+  "en": "Dry okra, a wide pan and no water until the threads are gone: that is what keeps it from turning sticky.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.09971c8d82ad": {
+  "en": "Choose small, firm, tender pods. Old, large pods stay stringy however long they cook.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.3cdce0069910": {
+  "en": "Weigh the tamarind if you can. A \"lemon-sized\" ball can mean 20 g in one home and 40 g in the next.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.69a5d6cd4739": {
+  "en": "Too sour? Stir in a little more jaggery, ½ tsp at a time, or a splash of hot water.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.ca7e07c5d276": {
+  "en": "With garlic: lightly crush 6 garlic cloves and fry them together with the onion in step 4.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.1e34616e46fd": {
+  "en": "Without tomato: leave it out. Add the turmeric and salt with the chilli powder in step 6; the tamarind alone is sour enough.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.6a5960e16a45": {
+  "en": "Thicker gravy: mix 1 tbsp rice flour with 3 tbsp water until smooth. Stir it in near the end of the simmering and keep stirring until the gravy thickens and no longer tastes floury.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.caab5389b201": {
+  "en": "More sweet and sour: use 2 tbsp grated or pounded cane jaggery (about 22 g). For a sharp pulusu, leave the jaggery out.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.7cd9297cfa2e": {
+  "en": "Serve it hot over steamed rice, with plain dal (mudda pappu), a spoon of ghee and appadalu on the side. It also goes with jonna rotte or ragi sangati.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.ed8ce687626b": {
+  "en": "Put leftovers in the fridge, in a covered steel or glass box, within 2 hours of cooking (1 hour in very hot weather) and eat them within 2 days. Warm the pulusu in a pan with a splash of water until it is steaming hot all through.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.8c49b315d153": {
+  "en": "Mustard seeds. Groundnut oil is peanut oil and sesame oil is from sesame, so choose sunflower oil if a guest cannot eat them. The recipe itself has no milk, wheat, egg or tree nuts; the ghee on the side is milk. Read the labels of packed spice powders.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.8af00efb2746": {
+  "en": "Why is my bendakaya pulusu sticky?",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.043ac7d512be": {
+  "en": "The okra was wet when it was cut, or the tamarind water went in too early. Wipe every pod dry, and fry the pieces in a wide pan until no threads are left.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.716b962c65ff": {
+  "en": "How much tamarind do I need for 250 g okra?",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.179a22b60c46": {
+  "en": "25 g of seedless tamarind, or a ball about 3.5 cm across, for 2½ cups of water in all.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.8078fa7759c8": {
+  "en": "Does pulusu need rice flour or besan?",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.4e43bba944be": {
+  "en": "No. The okra and the simmering thicken it enough to coat a spoon. If you like it thicker, stir in 1 tbsp rice flour mixed with water near the end.",
+  "note": "text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.3050ef2c2b39": {
+  "en": "Bendakaya pulusu, okra in a tangy Andhra tamarind gravy: 250 g okra, 25 g tamarind, Sannam chilli powder and a little jaggery. Serves 4 in 1 hour.",
+  "note": "Google description on /recipes/bendakaya-pulusu/"
+ },
+ "seg.9998ac49af6d": {
+  "en": "Bendakaya Pulusu (Andhra Okra in Tamarind Gravy) · 1acrefarms",
+  "note": "share preview text on /recipes/bendakaya-pulusu/"
+ },
+ "seg.c5e6014cabbb": {
+  "en": "Bendakaya Pulusu: the recipe card from 1acrefarms, with ingredients and method",
+  "note": "image description / label on /recipes/bendakaya-pulusu/"
+ },
+ "seg.d6fad9e320d2": {
+  "en": "Bendakaya Pulusu recipe card",
+  "note": "image description / label on /recipes/bendakaya-pulusu/"
+ },
+ "seg.b0f01a94269a": {
+  "en": "25 g seedless tamarind",
+  "note": "search-engine data on /recipes/bendakaya-pulusu/"
+ },
+ "seg.a2011852d56b": {
+  "en": "250 g okra",
+  "note": "search-engine data on /recipes/bendakaya-pulusu/"
+ },
+ "seg.72b6c811949e": {
+  "en": "1 large onion",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.d1262d4361df": {
+  "en": "1 medium tomato",
+  "note": "search-engine data on /recipes/bendakaya-pulusu/"
+ },
+ "seg.fdf28cb4384b": {
+  "en": "1½ tsp Sannam chilli powder",
+  "note": "search-engine data on /recipes/bendakaya-pulusu/"
+ },
+ "seg.ae343799171a": {
+  "en": "1 tbsp grated or pounded cane jaggery",
+  "note": "search-engine data on /recipes/bendakaya-pulusu/"
+ },
+ "seg.be68ff0e984b": {
+  "en": "Soak the tamarind in 1 cup warm water for 15 minutes, squeeze and strain. Pull it into small bits first. Pour ½ cup water over the squeezed fibres, squeeze once more and strain into the same bowl. Keep this tamarind water. Throw away only the fibres, with any bit of seed or shell.",
+  "note": "search-engine data on /recipes/bendakaya-pulusu/"
+ },
+ "seg.8dd466b00cbd": {
+  "en": "Wash the okra, then wipe it completely dry before you cut it into 2.5 cm pieces. Do this while the tamarind soaks. Rub each whole pod dry with a cloth, and use a dry knife and board. Cut off both ends. Chop the onion and tomato and slit the green chillies.",
+  "note": "search-engine data on /recipes/bendakaya-pulusu/"
+ },
+ "seg.d13628155e3b": {
+  "en": "Heat the oil on a medium flame in a wide steel or non-stick kadai, not a bare iron one. In bare iron the sour tamarind darkens the gravy and gives it a metal taste. Crackle the mustard seeds in the hot oil, then lower the flame and add the cumin and fenugreek. The fenugreek turns light brown in a few seconds; as soon as it does, add the curry leaves and green chillies. Dark fenugreek tastes bitter.",
+  "note": "search-engine data on /recipes/bendakaya-pulusu/"
+ },
+ "seg.dca22e949c26": {
+  "en": "Fry the okra with the onion on a medium flame for 8–10 minutes, until no sticky threads are left. Keep the lid off. Spread the pieces out and turn them gently every minute, so that they do not break. They are ready when they slide apart and have a few light brown spots. If you still see threads, fry them a little longer. Dry okra, a wide pan and no water until the threads are gone: that is what keeps it from turning sticky.",
+  "note": "search-engine data on /recipes/bendakaya-pulusu/"
+ },
+ "seg.5d3a7ba9ce01": {
+  "en": "Add the tomato, turmeric and salt and cook for 4–5 minutes, until the tomato is soft. It should mash under the spoon. Turn the flame low, stir in the chilli and coriander powders and fry for 1 minute. Do not let them darken.",
+  "note": "search-engine data on /recipes/bendakaya-pulusu/"
+ },
+ "seg.eed450ebb2d3": {
+  "en": "Add the tamarind water, the last 1 cup of water and the jaggery, raise the flame to medium and bring it to a boil. Pour slowly, and stir from the bottom until the jaggery has melted. Simmer on a low flame for 12–15 minutes, until the gravy coats the spoon. Keep the lid half open. Oil should show at the edge, the okra should be soft but whole, and the raw smell of tamarind should be gone. Pulusu is a pouring gravy: it should run off the spoon and leave only a thin coat. If it is still watery after 15 minutes, take the lid off, raise the flame to medium and boil it for 3–5 minutes more. If it gets too thick, add a splash of hot water.",
+  "note": "search-engine data on /recipes/bendakaya-pulusu/"
+ },
+ "seg.424b28b89b25": {
+  "en": "Switch off and taste. Add a pinch of salt or a little more jaggery if it needs it. Scatter the coriander leaves on top and serve hot.",
+  "note": "search-engine data on /recipes/bendakaya-pulusu/"
+ },
+ "seg.6a980edfb5d7": {
+  "en": "Atukula Upma with Sunflower Kernels",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.90c89a38c98c": {
+  "en": "With Sunflower Kernels · serves 4",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.b59550d45e83": {
+  "en": "Atukula Upma with Sunflower Kernels ⟦1⟧(Lemon Poha with Peanuts)⟦/1⟧",
+  "note": "text on /recipes/atukula-upma-sunflower/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.3b11c48221fd": {
+  "en": "⟦#1⟧ · ⟦#2⟧ · Atukula Upma · Poha Upma",
+  "note": "text on /recipes/atukula-upma-sunflower/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.b9e120b9b6a8": {
+  "en": "Atukula upma is a quick Telugu tiffin. Thick flattened rice, called atukulu or poha, is rinsed but never boiled. It goes into a hot popu of mustard, dals, peanuts, curry leaves and onion. Our turmeric or hill turmeric makes it yellow, and lemon makes it sharp.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.748399447de3": {
+  "en": "The sunflower kernels on top are a modern topping, not part of the old recipe. Toasted in a dry pan, they are nutty and crisp against the soft poha. Toast them first, keep them on a plate and add them last. It makes 4 plates in about 30 minutes.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.aa8439e6a8bb": {
+  "en": "The poha softens while the kernels toast and the onion cooks.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.081411c0e4e8": {
+  "en": "Rinse thick poha twice, drain it and rest it for 5–10 minutes. Toast raw sunflower kernels in a dry pan for about 5 minutes. Fry the peanuts first, then the dals, mustard and cumin, soften the onion, stir in turmeric and the poha, and steam it under a lid for 3–5 minutes. Add lemon off the flame and the kernels on the plate.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.57098b88aa5f": {
+  "en": "200 g thick poha ⟦1⟧lavu atukulu, about 2 cups; the weight of a cup differs a lot between brands, so weigh it if you can⟦/1⟧",
+  "note": "text on /recipes/atukula-upma-sunflower/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.5532ef755d77": {
+  "en": "2 green chillies ⟦1⟧3 if you like it hot⟦/1⟧",
+  "note": "text on /recipes/atukula-upma-sunflower/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.d0e292261ad5": {
+  "en": "3 tbsp raw peanuts ⟦1⟧about 25 g⟦/1⟧",
+  "note": "text on /recipes/atukula-upma-sunflower/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.8ea767a125b7": {
+  "en": "2 tbsp oil ⟦1⟧30 ml⟦/1⟧",
+  "note": "text on /recipes/atukula-upma-sunflower/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.f063db5d1d09": {
+  "en": "1 sprig curry leaves ⟦1⟧8–10 leaves⟦/1⟧",
+  "note": "text on /recipes/atukula-upma-sunflower/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.ee377bcbf7d1": {
+  "en": "¼ tsp turmeric powder ⟦1⟧Turmeric or Hill Turmeric⟦/1⟧",
+  "note": "text on /recipes/atukula-upma-sunflower/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.b9a6ccb01fa9": {
+  "en": "¾ tsp salt ⟦1⟧taste at the end and add more if needed⟦/1⟧",
+  "note": "text on /recipes/atukula-upma-sunflower/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.01417ef5fe64": {
+  "en": "1 tbsp lemon juice ⟦1⟧15 ml; more to taste⟦/1⟧",
+  "note": "text on /recipes/atukula-upma-sunflower/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.6e77100eda84": {
+  "en": "2 tbsp chopped coriander",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.f2c0b90a1300": {
+  "en": "For the top",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.82ffafd1a7b3": {
+  "en": "4 tbsp raw hulled sunflower kernels ⟦1⟧¼ cup, 35 g⟦/1⟧",
+  "note": "text on /recipes/atukula-upma-sunflower/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.5248474bcd5a": {
+  "en": "Also good with ⟦1⟧Hill Turmeric Powder⟦/1⟧ or ⟦2⟧Cashew Kernels⟦/2⟧.",
+  "note": "text on /recipes/atukula-upma-sunflower/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.79ab6b533c46": {
+  "en": "Stir with a long spoon and keep your face away when the mustard and curry leaves go in.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.f9209f5dc3bc": {
+  "en": "Keep children away from the stove. If the oil smokes, turn off the flame and wait.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.7d99abc3103d": {
+  "en": "Chop the onion, green chillies and coriander finely, and grate the ginger.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.c8aad591bec2": {
+  "en": "Squeeze the lemon and take out the seeds. Wipe the curry leaves dry, because wet leaves spit in hot oil.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.835993bf25aa": {
+  "en": "Rinse the thick poha twice, drain it well and rest it, covered, for 5–10 minutes until soft.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.5e7f0c57952a": {
+  "en": "Use a colander and be quick; do not leave the poha standing in water. It can wait, covered, till the onion is ready.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.62ea7a7b2b6a": {
+  "en": "Toast the sunflower kernels in a dry pan on a medium-low flame for about 5 minutes, then tip them onto a plate at once.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.f769a1f2a30b": {
+  "en": "Do this while the poha rests. Spread them in one layer and keep stirring. Start looking after 2 minutes; a small amount can be ready early. They are done when they are light gold in patches and smell nutty. Kernels can burn within a minute once they are gold: stay at the pan. A hot pan goes on browning them, so let them cool on the plate.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.ad22cab365bb": {
+  "en": "Press a flake of poha between two fingers.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.e7aad6250f31": {
+  "en": "It should press down easily but still hold its shape. If it is hard in the middle, sprinkle on a little water, cover it and check again in 5–10 minutes. Loosen any lumps with a fork.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.052510f22736": {
+  "en": "Fry the peanuts in the oil on a medium flame for 2–3 minutes, then add the dals, mustard and cumin and fry until the dals are golden.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.79827c5a8695": {
+  "en": "Use a wide kadai and heat the oil first. The peanuts should just start to brown before the dals go in. Hold a lid over the kadai, because mustard jumps. In about a minute the crackling slows and the dals turn gold.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.c4f67d7042de": {
+  "en": "Add the curry leaves, then the onion, green chillies and ginger, and stir for 3–5 minutes until the onion is soft.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.ac33c162bf70": {
+  "en": "Stand back a little when the curry leaves go in, because they spit. Keep the flame medium. The onion should be see-through, not brown.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.4c548642a437": {
+  "en": "Stir in the turmeric, then the poha and salt; cover and steam on a low flame for 3–5 minutes.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.e0a8267977a8": {
+  "en": "The turmeric needs only a few seconds before the poha follows. Turn the poha gently from the bottom until every flake is yellow, then put the lid on. It is ready when steam rises and it is hot right through. If it looks dry, sprinkle a little water; do not pour.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.d94072c57abb": {
+  "en": "Turn the flame off and mix in the lemon juice and coriander.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.18f82f3f930b": {
+  "en": "Taste for salt. Spoon the upma onto 4 plates. Sprinkle the kernels over each plate just before you eat. Each plate needs 1 tablespoon of kernels.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.e2b7b15e420c": {
+  "en": "Buy thick poha. Thin poha turns to mush when it is rinsed.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.34e9fae8dce9": {
+  "en": "Once the poha is in, turn it gently from the bottom up. Hard stirring breaks the soft flakes.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.250cb3e9908d": {
+  "en": "Keep the kernels out of the kadai. Steam under the lid takes away their crunch.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.670af081bfb3": {
+  "en": "If you toast extra kernels, cool them completely and keep them in an airtight jar in the fridge for up to 1 week.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.19f1e37b2ce5": {
+  "en": "With cashews: use 3 tbsp cashew kernels in place of the peanuts. Fry them until light gold, lift them out and put them back at the end.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.c384e2ac51dd": {
+  "en": "With vegetables: after the onion, add ½ cup finely chopped carrot and ½ cup green peas. Cover and cook for 4–5 minutes, until soft, before the turmeric goes in.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.d2cae24d49ff": {
+  "en": "Without onion: leave it out, and add 2 broken dry red chillies with the dals.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.d2cb56d6a902": {
+  "en": "Serve it hot, with plain curd or pickle on the side and a cup of tea or coffee.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.6bb29222e6e6": {
+  "en": "Eat it hot, soon after cooking; it dries as it stands. Put leftovers, without kernels, in a covered box in the fridge within 2 hours of cooking, or within 1 hour on a very hot day. Eat them within 24 hours. Reheat once only, covered, with a few drops of water, until steaming hot all through. Add the kernels after that.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.0a7ecd92d2f0": {
+  "en": "Peanut, two pulses (chana dal and urad dal), mustard and sunflower seeds. With the cashew variation it also contains cashew (a tree nut). For children under 5, leave out the peanuts, cashews and sunflower kernels: they can choke on whole nuts and large pieces.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.bc992b614e35": {
+  "en": "Why did my atukula upma turn mushy?",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.794cdb997040": {
+  "en": "The poha was thin, stood in water too long or was stirred too hard. Use thick poha, rinse it quickly and turn it gently.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.93f662ec53ab": {
+  "en": "How do I toast raw sunflower kernels without burning them?",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.1a23340a2e0b": {
+  "en": "Keep the flame medium-low, the layer single and the spoon moving. After about 5 minutes, when they are light gold and smell nutty, tip them onto a plate at once.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.e61acf20f6ab": {
+  "en": "When do I add the sunflower kernels to poha?",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.6b23e59c9f5d": {
+  "en": "On the plate, just before you eat. Mixed in early, they soften in the steam.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.7b193aa75f48": {
+  "en": "Is atukula upma the same as kanda poha?",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.80e0929d8f3a": {
+  "en": "They are close cousins: rinsed poha, onion, mustard, turmeric and lemon. Atukula upma usually has chana dal and urad dal in the popu; kanda poha often has a little sugar.",
+  "note": "text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.f96925ad27c5": {
+  "en": "Atukula upma with thick poha, peanuts, turmeric and lemon, topped with toasted sunflower kernels. Soft, not mushy. Serves 4 in 30 minutes.",
+  "note": "Google description on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.2b0e9f8773a9": {
+  "en": "Atukula Upma with Sunflower Kernels (Lemon Poha with Peanuts) · 1acrefarms",
+  "note": "share preview text on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.950fc6fbbf17": {
+  "en": "Atukula Upma with Sunflower Kernels: the recipe card from 1acrefarms, with ingredients and method",
+  "note": "image description / label on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.ba5d3345e730": {
+  "en": "Atukula Upma with Sunflower Kernels recipe card",
+  "note": "image description / label on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.7051e22bbdd2": {
+  "en": "200 g thick poha",
+  "note": "search-engine data on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.6ffbc702fe50": {
+  "en": "3 tbsp raw peanuts",
+  "note": "search-engine data on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.08aa2da5bd13": {
+  "en": "4 tbsp raw hulled sunflower kernels",
+  "note": "search-engine data on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.ec9dcca10aaa": {
+  "en": "Chop the onion, green chillies and coriander finely, and grate the ginger. Squeeze the lemon and take out the seeds. Wipe the curry leaves dry, because wet leaves spit in hot oil.",
+  "note": "search-engine data on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.26bf0d17fd86": {
+  "en": "Rinse the thick poha twice, drain it well and rest it, covered, for 5–10 minutes until soft. Use a colander and be quick; do not leave the poha standing in water. It can wait, covered, till the onion is ready.",
+  "note": "search-engine data on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.0569fa29d730": {
+  "en": "Toast the sunflower kernels in a dry pan on a medium-low flame for about 5 minutes, then tip them onto a plate at once. Do this while the poha rests. Spread them in one layer and keep stirring. Start looking after 2 minutes; a small amount can be ready early. They are done when they are light gold in patches and smell nutty. Kernels can burn within a minute once they are gold: stay at the pan. A hot pan goes on browning them, so let them cool on the plate.",
+  "note": "search-engine data on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.164c48732106": {
+  "en": "Press a flake of poha between two fingers. It should press down easily but still hold its shape. If it is hard in the middle, sprinkle on a little water, cover it and check again in 5–10 minutes. Loosen any lumps with a fork.",
+  "note": "search-engine data on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.f0ba34227d84": {
+  "en": "Fry the peanuts in the oil on a medium flame for 2–3 minutes, then add the dals, mustard and cumin and fry until the dals are golden. Use a wide kadai and heat the oil first. The peanuts should just start to brown before the dals go in. Hold a lid over the kadai, because mustard jumps. In about a minute the crackling slows and the dals turn gold.",
+  "note": "search-engine data on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.3dfeb8a9f897": {
+  "en": "Add the curry leaves, then the onion, green chillies and ginger, and stir for 3–5 minutes until the onion is soft. Stand back a little when the curry leaves go in, because they spit. Keep the flame medium. The onion should be see-through, not brown.",
+  "note": "search-engine data on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.d2aa326fa7c2": {
+  "en": "Stir in the turmeric, then the poha and salt; cover and steam on a low flame for 3–5 minutes. The turmeric needs only a few seconds before the poha follows. Turn the poha gently from the bottom until every flake is yellow, then put the lid on. It is ready when steam rises and it is hot right through. If it looks dry, sprinkle a little water; do not pour.",
+  "note": "search-engine data on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.ad63fc1d3135": {
+  "en": "Turn the flame off and mix in the lemon juice and coriander. Taste for salt. Spoon the upma onto 4 plates. Sprinkle the kernels over each plate just before you eat. Each plate needs 1 tablespoon of kernels.",
+  "note": "search-engine data on /recipes/atukula-upma-sunflower/"
+ },
+ "seg.191479fc2097": {
+  "en": "Bellam Nimmakaya Sharbat with Sabja",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.ec97d07a175a": {
+  "en": "Drink · makes 2 tall glasses",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.dd806ecd369d": {
+  "en": "Bellam Nimmakaya Sharbat with Sabja ⟦1⟧(Jaggery Lemonade with Sweet Basil Seeds)⟦/1⟧",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.4304fa61ac10": {
+  "en": "⟦#1⟧ · ⟦#2⟧ · Bellam Nimmakaya Sharbat · Gud Nimbu Ka Sharbat",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.4f7f862001b1": {
+  "en": "Bellam nimmakaya sharbat is lemon, jaggery and water in a tall glass, with soaked sabja seeds in every sip. Sabja is the seed of sweet basil. In water each small black seed puts on a soft, clear coat and keeps a light crunch in the middle.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.cd1685dfcd7e": {
+  "en": "Our cane jaggery is dark, so this drink is brown, not pale yellow, and it tastes deeper than one made with sugar. There is nothing to cook. The jaggery dissolves while the seeds soak, and two tall glasses are ready in 25 minutes.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.a89acaf65ab5": {
+  "en": "⟦1⟧Cook⟦/1⟧0 min",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.5f183f2e5b45": {
+  "en": "⟦1⟧Makes⟦/1⟧2 tall glasses",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.8028b5951468": {
+  "en": "Total includes 15 minutes for the seeds to soak.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.4a76f476e25d": {
+  "en": "Soak 2 tsp sabja seeds in 2 cups of drinking water for 15 minutes. Meanwhile dissolve ¼ cup grated cane jaggery in ½ cup water and strain it. Stir in 2 tbsp lemon juice, a pinch of salt and ¼ tsp cardamom, add the soaked seeds with their water, pour over ice and drink at once.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.484dde437002": {
+  "en": "Ingredients ⟦1⟧makes 2 tall glasses⟦/1⟧",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.d1a6d90c69ad": {
+  "en": "For the seeds",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.04e2dfe32acf": {
+  "en": "2 tsp sabja seeds ⟦1⟧sabja ginjalu, 1 tsp for each glass; the seed of sweet basil, not of tulsi⟦/1⟧",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.b11a4a80cc32": {
+  "en": "2 cups drinking water ⟦1⟧480 ml, at room temperature; it all goes into the drink⟦/1⟧",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.a19029aed61c": {
+  "en": "For the drink",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.53eb7fd94353": {
+  "en": "¼ cup grated cane jaggery ⟦1⟧cheruku bellam, 45 g, lightly packed; that is 6 level tsp, about 22 g, for each glass⟦/1⟧",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.725e47294841": {
+  "en": "½ cup drinking water ⟦1⟧120 ml, to dissolve the jaggery⟦/1⟧",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.44ee1c7cabca": {
+  "en": "2 tbsp lemon juice ⟦1⟧nimmarasam, 30 ml, from 1 large or 2 small lemons; 1 tbsp for each glass⟦/1⟧",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.d4bdc39438ca": {
+  "en": "a pinch of salt",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.9a07d230b586": {
+  "en": "¼ tsp cardamom powder ⟦1⟧leave it out if you want only lemon and jaggery⟦/1⟧",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.71cb643316fe": {
+  "en": "4 to 6 ice cubes ⟦1⟧made from drinking water⟦/1⟧",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.401b847c0fd5": {
+  "en": "Care with the seeds and the water",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.53f088c15750": {
+  "en": "Never eat sabja seeds dry: they swell and can cause choking. Nobody should eat them dry, least of all small children or anyone who has trouble swallowing. If swallowing is a problem, ask a doctor before taking even soaked seeds.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.6dacf37317b5": {
+  "en": "Do not give this drink to a child under 2: it has added jaggery, and small seeds can choke a toddler. Older small children should have only fully soaked seeds, with an adult beside them.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.b44674229a59": {
+  "en": "Nothing here is boiled, so use clean drinking water for the seeds, the jaggery and the ice.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.e25b692cb6ab": {
+  "en": "Always soak the sabja first: 1 tsp in a glass of water for 15 minutes. For two glasses of sharbat, put 2 tsp sabja seeds and 2 cups (480 ml) drinking water in a wide bowl. Stir straight away, before the seeds can stick together.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.eb43c6fa8427": {
+  "en": "Grate the jaggery, wash the lemon and squeeze it while the seeds soak.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.116c688bfc5b": {
+  "en": "Grate or pound the cane jaggery until no lump is bigger than a peppercorn, so that it dissolves without heat. Strain the lemon juice to catch the pips and measure 2 tbsp.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.a0bc36be7454": {
+  "en": "Stir the seeds once more after a few minutes.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.c642f658033f": {
+  "en": "Press any clump apart with the back of the spoon, then leave them to swell.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.229260e181a3": {
+  "en": "Dissolve the jaggery in ½ cup drinking water in a small bowl while the seeds soak. Stir now and then for 10 to 15 minutes, until you feel no lumps under the spoon. Strain it through a fine tea strainer or a clean thin cloth, into a jug that holds about 1 litre, and throw away any grit.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.4081f3934902": {
+  "en": "Look at the seeds after the 15 minutes.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.6a33c7ce7b62": {
+  "en": "They are ready when every seed wears its own clear coat and no two are stuck in a clump. The small middle stays dark; that is how it should look. If some seeds are still bare, stir and wait 5 to 10 minutes more. Never eat sabja seeds dry: they swell and can cause choking.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.8cd54ed065b8": {
+  "en": "Stir the lemon juice, salt and cardamom into the jug, then the soaked seeds with their water.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.886edd02254e": {
+  "en": "Stir from the bottom of the jug, where the jaggery water settles.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.5978e03f3b04": {
+  "en": "Taste it before the ice goes in.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.4dfb875d5478": {
+  "en": "It should be a little strong, because the ice will thin it. Too sweet: add lemon juice, 1 tsp at a time. Too sour: add 1 tsp grated jaggery and stir until it is gone. Too thin in taste: add 2 tsp grated jaggery and 1 tsp lemon juice.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.09e26ccc0dc4": {
+  "en": "Put 2 or 3 ice cubes into each tall glass.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.0bce2d0a13c2": {
+  "en": "Each glass must hold about 400 ml; if yours are smaller, share the drink and the ice between 3 glasses. Use only ice made from drinking water. Put a long spoon in each glass, to stir up the seeds as you drink.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.9b66eae2cb55": {
+  "en": "Stir the jug from the bottom just before you pour, because the seeds sink.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.e81de972355e": {
+  "en": "Pour over clean ice and drink at once. Do not give this drink to a child under 2: it has added jaggery, and small seeds can choke a toddler.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.127e786a85b1": {
+  "en": "Be generous with the soaking water. The seeds take only what they need, and a full glass for each teaspoon keeps them from clumping.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.1358841cb4c7": {
+  "en": "If the jaggery is hard and lumps remain, warm the jaggery water on a low flame, stirring with a spoon, only until they melt. Do not touch or taste it while it is hot. Let it cool completely before you add the lemon juice and the seeds.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.a47b8c60006e": {
+  "en": "For a colder drink, keep the strained jaggery water and the soaked seeds, covered, in the fridge for 30 minutes before you mix them.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.1384684f6421": {
+  "en": "Plain lemon water with sabja: leave out the jaggery and cardamom. Stir the lemon juice, the salt and the ½ cup water straight into the soaked seeds.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.e1637bd9cfcf": {
+  "en": "With dry ginger: add ¼ tsp dry ginger powder (sonti podi) together with the cardamom.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.3f19c4e75ecc": {
+  "en": "With cumin: leave out the cardamom. Add ½ tsp roasted cumin powder, and use ¼ tsp black salt in place of the pinch of salt.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.88816cccc6b8": {
+  "en": "In falooda: drain the soaked seeds and spoon them into boiled and chilled milk with rose syrup and boiled, cooled falooda sev; no lemon here, because it curdles milk.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.58d369256f76": {
+  "en": "Serve it as soon as it is mixed, each glass with a long spoon. It goes well beside something salty, such as a plate of kaju upma. Put a lemon wedge on the side for anyone who likes it more sour.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.bed7bdb5032f": {
+  "en": "This drink turns thicker as it stands, so mix only what you will drink now. If some is left, cover it, put it in the fridge and finish it the same day. Soaked seeds keep better on their own: as soon as they have swelled, cover them, put them in the fridge and use them within 1 day. Stir in a little drinking water if they have set thick. Throw them away if they smell sour or show bubbles.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.e424539283db": {
+  "en": "The basic drink has no milk, wheat, nuts, peanut, soya or sesame in its ingredient list. Seeds and spices can carry traces of other foods, so read the label of each pack if you have an allergy. The falooda variation contains milk, and some falooda sev contains wheat (gluten).",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.e0cfaf4a1b07": {
+  "en": "Can I eat sabja seeds dry?",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.3605f83a4111": {
+  "en": "No. Never eat sabja seeds dry: they swell and can cause choking. This matters most for small children and for people who have trouble swallowing.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.b94a26694d58": {
+  "en": "How long should sabja seeds soak?",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.32261f8a1b44": {
+  "en": "Always soak the sabja first: 1 tsp in a glass of water for 15 minutes. They are ready when every seed has its own clear coat. If some are still bare, give them 5 to 10 minutes more.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.9c034bc6450d": {
+  "en": "Can I soak sabja seeds the night before?",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.d593841c1533": {
+  "en": "Yes. Soak them, cover them, keep them in the fridge and use them within 1 day. Add the jaggery water and lemon juice only when you are ready to drink.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.a9fa2ee77efc": {
+  "en": "How many glasses can I make from one pack of jaggery?",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.079d89f712eb": {
+  "en": "One 540 g pack of cane jaggery is enough to make this recipe 12 times, which is 24 tall glasses.",
+  "note": "text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.1b6b07ecdabb": {
+  "en": "Lemon juice, cane jaggery and soaked sabja seeds over ice. Always soak first: 1 tsp sabja in a glass of water for 15 minutes. Makes 2 tall glasses.",
+  "note": "Google description on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.65b4d0a10334": {
+  "en": "Bellam Nimmakaya Sharbat with Sabja (Jaggery Lemonade with Sweet Basil Seeds) · 1acrefarms",
+  "note": "share preview text on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.6e4507630b83": {
+  "en": "Bellam Nimmakaya Sharbat with Sabja: the recipe card from 1acrefarms, with ingredients and method",
+  "note": "image description / label on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.c88c497724d2": {
+  "en": "2 tsp sabja seeds",
+  "note": "search-engine data on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.d26c425477b0": {
+  "en": "2 cups drinking water",
+  "note": "search-engine data on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.bbe51fc3bb10": {
+  "en": "¼ cup grated cane jaggery",
+  "note": "search-engine data on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.41188aa7e787": {
+  "en": "½ cup drinking water",
+  "note": "search-engine data on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.3e4d281da336": {
+  "en": "2 tbsp lemon juice",
+  "note": "search-engine data on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.b9940c585123": {
+  "en": "4 to 6 ice cubes",
+  "note": "search-engine data on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.a0ff92cff3a1": {
+  "en": "Grate the jaggery, wash the lemon and squeeze it while the seeds soak. Grate or pound the cane jaggery until no lump is bigger than a peppercorn, so that it dissolves without heat. Strain the lemon juice to catch the pips and measure 2 tbsp.",
+  "note": "search-engine data on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.c122d60d3539": {
+  "en": "Stir the seeds once more after a few minutes. Press any clump apart with the back of the spoon, then leave them to swell.",
+  "note": "search-engine data on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.c9de71104950": {
+  "en": "Look at the seeds after the 15 minutes. They are ready when every seed wears its own clear coat and no two are stuck in a clump. The small middle stays dark; that is how it should look. If some seeds are still bare, stir and wait 5 to 10 minutes more. Never eat sabja seeds dry: they swell and can cause choking.",
+  "note": "search-engine data on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.9f525a3e972d": {
+  "en": "Stir the lemon juice, salt and cardamom into the jug, then the soaked seeds with their water. Stir from the bottom of the jug, where the jaggery water settles.",
+  "note": "search-engine data on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.b73ddd095078": {
+  "en": "Taste it before the ice goes in. It should be a little strong, because the ice will thin it. Too sweet: add lemon juice, 1 tsp at a time. Too sour: add 1 tsp grated jaggery and stir until it is gone. Too thin in taste: add 2 tsp grated jaggery and 1 tsp lemon juice.",
+  "note": "search-engine data on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.4f3130fa3dab": {
+  "en": "Put 2 or 3 ice cubes into each tall glass. Each glass must hold about 400 ml; if yours are smaller, share the drink and the ice between 3 glasses. Use only ice made from drinking water. Put a long spoon in each glass, to stir up the seeds as you drink.",
+  "note": "search-engine data on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.84e431f79073": {
+  "en": "Stir the jug from the bottom just before you pour, because the seeds sink. Pour over clean ice and drink at once. Do not give this drink to a child under 2: it has added jaggery, and small seeds can choke a toddler.",
+  "note": "search-engine data on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.f19c95b26b3c": {
+  "en": "Chia Pudding with Milk and Palm Jaggery",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.9c508bf21ff9": {
+  "en": "Modern sweet · makes 2 bowls",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.1719d534ec6e": {
+  "en": "Chia Pudding with Milk and Palm Jaggery ⟦1⟧(Chia Ginjalu in Milk)⟦/1⟧",
+  "note": "text on /recipes/chia-milk-palm-jaggery/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.288e906067d9": {
+  "en": "⟦#1⟧ · ⟦#2⟧ · Chia Ginjala Pudding · Tad Ke Gud Wali Chia Pudding",
+  "note": "text on /recipes/chia-milk-palm-jaggery/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.eaa3b5fa36b4": {
+  "en": "This is a modern sweet, not an old Telugu recipe. Chia comes from Mexico and Central America and is new to our kitchens. The tiny seeds drink up the milk, grow a coat of jelly and turn it into a soft, thick pudding that you eat with a spoon.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.1e8227714bfd": {
+  "en": "Our palm jaggery gives it a pale toffee colour and a deep, slightly smoky taste. You melt it, strain it and let it cool first, so that the milk does not split. The work takes about 20 minutes and the fridge does the rest: mix it in the morning for the evening, or at night for breakfast. This recipe makes 2 bowls.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.3490dae1158f": {
+  "en": "⟦1⟧Total⟦/1⟧4 h 35 min",
+  "note": "text on /recipes/chia-milk-palm-jaggery/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.9cf80c9a1044": {
+  "en": "⟦1⟧Makes⟦/1⟧2 bowls",
+  "note": "text on /recipes/chia-milk-palm-jaggery/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.4a13f6b68dff": {
+  "en": "Total includes 4 hours in the fridge, but not the time the boiled milk takes to cool.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.fe70d79c1696": {
+  "en": "Stir ¼ cup chia seeds into 1 cup lukewarm milk sweetened with cool palm jaggery syrup. Stir again at 5 and 15 minutes, then chill for at least 4 hours or overnight. Top with banana or mango.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.bfa8deec4f55": {
+  "en": "Ingredients ⟦1⟧makes 2 bowls⟦/1⟧",
+  "note": "text on /recipes/chia-milk-palm-jaggery/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.7c5a959c8718": {
+  "en": "For the pudding",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.3ad85212fe44": {
+  "en": "1 cup milk ⟦1⟧240 ml; any milk you use at home⟦/1⟧",
+  "note": "text on /recipes/chia-milk-palm-jaggery/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.2d581572294f": {
+  "en": "¼ cup chia seeds ⟦1⟧4 level tbsp, about 45 g⟦/1⟧",
+  "note": "text on /recipes/chia-milk-palm-jaggery/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.d2545fb58689": {
+  "en": "2 tbsp grated palm jaggery ⟦1⟧thati bellam, 20 g; up to 3 tbsp, 30 g, if you like it sweeter⟦/1⟧",
+  "note": "text on /recipes/chia-milk-palm-jaggery/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.0f45076ed69c": {
+  "en": "2 tbsp water ⟦1⟧30 ml, to melt the jaggery⟦/1⟧",
+  "note": "text on /recipes/chia-milk-palm-jaggery/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.1520aab870a7": {
+  "en": "a pinch of cardamom powder (optional)",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.b3e1562ee099": {
+  "en": "1 small ripe banana or ½ cup ripe mango pieces ⟦1⟧cut just before you eat⟦/1⟧",
+  "note": "text on /recipes/chia-milk-palm-jaggery/; keep every ⟦n⟧ ⟦/n⟧ ⟦#n⟧ marker, around the matching words"
+ },
+ "seg.9d18e159a18d": {
+  "en": "Care with hot milk, hot syrup and dry seeds",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.83b3ddf0a908": {
+  "en": "Milk rises and boils over in seconds. Stay beside the pan, and keep children away from the stove.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.aaf8ba9de2eb": {
+  "en": "Hot jaggery syrup sticks to skin. Stir it with a spoon, and never touch or taste it while it is hot.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.c5bdeaedaea7": {
+  "en": "Never eat chia seeds dry: they swell in liquid and can cause choking.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.c1a63b280fb3": {
+  "en": "Grate or pound the palm jaggery finely and measure 2 level tablespoons.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.dbf0d8d4a0fe": {
+  "en": "Boil the milk on a medium flame, then pour it into a clean steel bowl that holds at least 2 cups.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.4c102a37da25": {
+  "en": "Use a small, heavy pan, and switch off when the milk comes to a full boil, after about 5 minutes. Let it cool until it is lukewarm. In a hot kitchen, stand the bowl in a wide plate of cool water. Stir the milk now and then, or it cools too slowly. Change the water once, and let none of it get into the milk. The milk is ready when the bowl feels just warm in your hands and a drop on the inside of your wrist is warm, not hot. If you have boiled milk in the fridge from earlier in the day, pour it chilled into the bowl and skip the rest of this step. Then the pudding must be back in the fridge within 2 hours of taking the milk out, or within 1 hour if your kitchen is above 32°C.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.e30864a284cb": {
+  "en": "While the milk cools, melt the palm jaggery in the water on a low flame until no lump is left.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.0308e4186c73": {
+  "en": "Stir it with a spoon, and never touch or taste it while it is hot. Use your smallest pan; it takes a few minutes. It only has to dissolve, so do not boil it thick. Strain it and let it cool. Pour it through a fine tea strainer into a small steel cup; any grit stays behind. Wait until the cup no longer feels hot.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.040f660bd084": {
+  "en": "Stir the cool syrup and the cardamom into the lukewarm milk, then stir in the chia a spoon at a time.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.d972ceebf859": {
+  "en": "Keep the milk moving with a fork or a small whisk, so that the seeds do not stick together.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.692c3dd5a3c7": {
+  "en": "Stir again after 5 minutes and once more at 15 minutes. Scrape the sides and the bottom, and press any lump against the bowl with the back of the spoon.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.fe9e2d286fcf": {
+  "en": "In lukewarm milk each seed now wears a thin coat of jelly, but the mix is still loose, like thin porridge. In chilled milk the seeds are slower; the fridge does the rest.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.d4d5aebd070e": {
+  "en": "Cover the bowl and chill the pudding for at least 4 hours, until it is thick enough to hold on a spoon.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.841c528133ab": {
+  "en": "Stir once from the bottom.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.f756925c85f3": {
+  "en": "If it is too stiff, loosen it with a spoon or two of boiled and chilled milk. If it is thin, stir in 1 tsp more chia and give it another hour in the fridge. Do not sprinkle dry seeds on top. Never eat chia seeds dry: they swell in liquid and can cause choking.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.643e89a2cf9a": {
+  "en": "Spoon it into 2 bowls.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.5c186f95b6fb": {
+  "en": "Cut the banana or mango only now, put it on top and serve chilled. Do not give the pudding to a child under 2: it has added jaggery, and small seeds can choke a toddler. Do not heat the pudding: milk with jaggery in it can split on the flame.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.0d744225b665": {
+  "en": "Do not skip the two stirs. Seeds that sit in a clump stay hard, because the milk cannot reach them.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.0204a6232a4e": {
+  "en": "Measure with level spoons. One spoon of chia more or less changes the set.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.c16b249c6a3b": {
+  "en": "For 4 bowls, double everything and use a wide bowl. The time in the fridge stays the same.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.f944b97a46cc": {
+  "en": "Mango layers: fill two glasses with the set chia and ½ cup ripe mango pulp, one layer of each in turn.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.8c29d63c33d2": {
+  "en": "Softer set: use 3 tbsp chia seeds to 1 cup milk.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.3b9ed730bdb0": {
+  "en": "With coconut milk: use 1 cup thin coconut milk in place of the milk. Do not boil it; start with the syrup. The chia and the hours stay the same.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.0f1695e84a27": {
+  "en": "With cane jaggery: use the same amount of grated Cane Jaggery. It tastes lighter, more like caramel.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.c47870344b0f": {
+  "en": "Serve it chilled, as an evening sweet or at breakfast, one bowl each. If chia is new to you, start with half a bowl. Do not give the pudding to a child under 2: it has added jaggery, and small seeds can choke a toddler. Give older small children only the fully set pudding, in small spoonfuls, sitting down. Ask a doctor first for anyone who has trouble swallowing.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.10f8b6c387dd": {
+  "en": "Keep the pudding covered in the fridge, without the fruit, and eat it within 2 days. Throw it away if it has stood outside the fridge for more than 2 hours (1 hour above 32°C), or if it smells sour.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.bff4d52f1ede": {
+  "en": "Milk. With coconut milk it contains coconut instead. Read the label of your chia seeds for nuts, sesame or other seeds packed in the same place.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.d11bde0b30ae": {
+  "en": "How long do chia seeds soak in milk, and can I eat them dry?",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.f7e2354c8f31": {
+  "en": "Why did my milk split when I added palm jaggery?",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.e238c44b416e": {
+  "en": "The milk or the syrup was still hot. Mix them only when the milk is lukewarm and the syrup is cool, and do not heat the milk again.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.063c65f4515c": {
+  "en": "Why is my chia pudding thin or lumpy?",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.4ecf2366fda2": {
+  "en": "Lumpy: it was not stirred again in the first 15 minutes. Thin: give it more time, or 1 tsp more chia and another hour in the fridge.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.6f83900d941e": {
+  "en": "Are chia seeds and sabja seeds the same?",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.6bc768728fe0": {
+  "en": "No. Sabja is the seed of sweet basil and puts on its jelly within minutes. Chia is the seed of another plant; it takes longer and sets milk thick enough for a spoon.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.9abdcc98e690": {
+  "en": "Chia set in milk with palm jaggery: ¼ cup seeds to 1 cup milk, two stirs, 4 hours in the fridge. How to stop lumps and keep the milk from splitting.",
+  "note": "Google description on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.7bd79bd6dbc9": {
+  "en": "Chia Pudding with Milk and Palm Jaggery (Chia Ginjalu in Milk) · 1acrefarms",
+  "note": "share preview text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.27915cb5446d": {
+  "en": "Chia Pudding with Milk and Palm Jaggery: the recipe card from 1acrefarms, with ingredients and method",
+  "note": "image description / label on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.64becc6c0cf7": {
+  "en": "¼ cup chia seeds",
+  "note": "search-engine data on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.c4914da768c7": {
+  "en": "2 tbsp grated palm jaggery",
+  "note": "search-engine data on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.5afe9e5b1076": {
+  "en": "2 tbsp water",
+  "note": "search-engine data on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.1b82ef8f1539": {
+  "en": "1 small ripe banana or ½ cup ripe mango pieces",
+  "note": "search-engine data on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.e8aa4265a849": {
+  "en": "Boil the milk on a medium flame, then pour it into a clean steel bowl that holds at least 2 cups. Use a small, heavy pan, and switch off when the milk comes to a full boil, after about 5 minutes. Let it cool until it is lukewarm. In a hot kitchen, stand the bowl in a wide plate of cool water. Stir the milk now and then, or it cools too slowly. Change the water once, and let none of it get into the milk. The milk is ready when the bowl feels just warm in your hands and a drop on the inside of your wrist is warm, not hot. If you have boiled milk in the fridge from earlier in the day, pour it chilled into the bowl and skip the rest of this step. Then the pudding must be back in the fridge within 2 hours of taking the milk out, or within 1 hour if your kitchen is above 32°C.",
+  "note": "search-engine data on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.65774e18f988": {
+  "en": "While the milk cools, melt the palm jaggery in the water on a low flame until no lump is left. Stir it with a spoon, and never touch or taste it while it is hot. Use your smallest pan; it takes a few minutes. It only has to dissolve, so do not boil it thick. Strain it and let it cool. Pour it through a fine tea strainer into a small steel cup; any grit stays behind. Wait until the cup no longer feels hot.",
+  "note": "search-engine data on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.d537a305dea9": {
+  "en": "Stir the cool syrup and the cardamom into the lukewarm milk, then stir in the chia a spoon at a time. Keep the milk moving with a fork or a small whisk, so that the seeds do not stick together.",
+  "note": "search-engine data on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.85d59dd24338": {
+  "en": "Stir again after 5 minutes and once more at 15 minutes. Scrape the sides and the bottom, and press any lump against the bowl with the back of the spoon. In lukewarm milk each seed now wears a thin coat of jelly, but the mix is still loose, like thin porridge. In chilled milk the seeds are slower; the fridge does the rest.",
+  "note": "search-engine data on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.80883be601c4": {
+  "en": "Stir once from the bottom. If it is too stiff, loosen it with a spoon or two of boiled and chilled milk. If it is thin, stir in 1 tsp more chia and give it another hour in the fridge. Do not sprinkle dry seeds on top. Never eat chia seeds dry: they swell in liquid and can cause choking.",
+  "note": "search-engine data on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.a0ecd0f934f0": {
+  "en": "Spoon it into 2 bowls. Cut the banana or mango only now, put it on top and serve chilled. Do not give the pudding to a child under 2: it has added jaggery, and small seeds can choke a toddler. Do not heat the pudding: milk with jaggery in it can split on the flame.",
+  "note": "search-engine data on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.ce7aca36677c": {
+  "en": "Bellam Nimmakaya Sharbat with Sabja recipe card",
+  "note": "image description / label on /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.dcdb4526b38e": {
+  "en": "With Palm Jaggery · makes 2 bowls",
+  "note": "line on the recipe tile of /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.0d516bf64df1": {
+  "en": "Chia Pudding with Milk and Palm Jaggery recipe card",
+  "note": "image description / label on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.9bdf01475184": {
+  "en": "With Cane Jaggery · 25 minutes",
+  "note": "line on the recipe tile of /recipes/bellam-nimmakaya-sharbat-sabja/"
+ },
+ "seg.9b43a71f72af": {
+  "en": "Overnight in the fridge gives a firmer set. Put it into the fridge within 2 hours of boiling the milk, and within 1 hour if your kitchen is above 32°C.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.e2cf7b92aa6a": {
+  "en": "Never eat chia seeds dry: they swell in liquid and can cause choking. For a drink, stir 1 tbsp well into a glass of milk and stir once more after a few minutes. Wait at least 15 minutes, and drink it only when every seed wears a coat of jelly. Chilled milk is slower than water and can need 30 minutes or more. This thick pudding needs at least 4 hours in the fridge, or overnight. If food or water will not go down after you have eaten chia, go to a hospital at once.",
+  "note": "text on /recipes/chia-milk-palm-jaggery/"
+ },
+ "seg.cd28b48b8bf0": {
+  "en": "Cover the bowl and chill the pudding for at least 4 hours, until it is thick enough to hold on a spoon. Overnight in the fridge gives a firmer set. Put it into the fridge within 2 hours of boiling the milk, and within 1 hour if your kitchen is above 32°C.",
+  "note": "search-engine data on /recipes/chia-milk-palm-jaggery/"
  }
 }

@@ -42,7 +42,7 @@ MONTH = re.compile(r"\b(?:January|February|March|April|May|June|July|August|Sept
 SLUGS = {p["slug"] for p in DATA}
 # a caution beside the name, above the button: two kinds of seed must be soaked first (English, and the same in Telugu)
 CARE = {t: ("Soak before eating. Never eat the seeds dry: they swell and can cause choking.",
-            "నానబెట్టాకే తినండి. నానబెట్టని గింజలను ఎప్పుడూ తినకండి: అవి తడికి ఉబ్బి, మింగేటప్పుడు అడ్డం పడి, ఊపిరి ఆడకపోవచ్చు.") for t in ("CHIA", "SABJ")}
+            "నానబెట్టాకే తినండి. నానబెట్టకుండా ఈ గింజలను ఎప్పుడూ తినకండి: అవి తడికి ఉబ్బి, మింగేటప్పుడు అడ్డం పడి, ఊపిరి ఆడకపోవచ్చు.") for t in ("CHIA", "SABJ")}
 # the last words of the search description, one true thing per pack, from the printed "how to use"
 FOR = {"CHIA": "To soak in curd, milk or lemon water.", "FLAX": "To roast and grind into karam podi.", "SUNF": "For poha, upma, salads and curd rice.",
        "SABJ": "To soak for sharbat, falooda and lassi.", "RSBK": "For payasam and plum cake.", "RSGR": "For payasam, kesari and pongali.", "TAMR": "Deseeded, for pulusu and rasam."}

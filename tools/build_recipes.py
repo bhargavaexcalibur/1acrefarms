@@ -861,7 +861,8 @@ def recipe_ld(r, url):
         "keywords": r["keywords"],
         "prepTime": iso(prep),
         "cookTime": iso(cook),
-        "totalTime": iso(total),
+        # ld_no_total (optional, chia 02-01-2027): no total when the cooling time has no source
+        **({} if r.get("ld_no_total") else {"totalTime": iso(total)}),
         "recipeYield": r["yields"][2],
         "recipeIngredient": items(r),
         "recipeInstructions": [{"@type": "HowToStep", "position": i, "text": s, "url": f"{url}#step-{i}"}

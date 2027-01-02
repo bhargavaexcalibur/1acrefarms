@@ -2474,7 +2474,7 @@
   "seg.4aea49ab18ed": {
    "src": "With Turmeric Powder · serves 4",
    "t": "हळद पावडरसह · 4 जणांसाठी",
-   "back": "With turmeric powder · for 4 people"
+   "back": "With turmeric powder · For 4 people"
   },
   "seg.cac9cd8f66c3": {
    "src": "Tomato Pappu recipe card",
@@ -16905,6 +16905,1471 @@
    "src": "All 5 packs",
    "t": "सर्व 5 पॅक",
    "back": "All 5 packs"
+  },
+  "seg.2d83a2d8e079": {
+   "src": "Bendakaya Pulusu",
+   "t": "बेंडकाया पुलुसु",
+   "back": "Bendakaya Pulusu"
+  },
+  "seg.dbf40c2df546": {
+   "src": "Bendakaya Pulusu ⟦1⟧(Andhra Okra in Tamarind Gravy)⟦/1⟧",
+   "t": "बेंडकाया पुलुसु ⟦1⟧(चिंचेच्या ग्रेव्हीतली आंध्र भेंडी)⟦/1⟧",
+   "back": "Bendakaya Pulusu ⟦1⟧(Andhra okra in tamarind gravy)⟦/1⟧"
+  },
+  "seg.c0c662be3605": {
+   "src": "⟦#1⟧ · ⟦#2⟧ · Bendakaya Pulusu · Imli Wali Bhindi",
+   "t": "⟦#1⟧ · ⟦#2⟧ · बेंडकाया पुलुसु · इमली वाली भिंडी",
+   "back": "⟦#1⟧ · ⟦#2⟧ · Bendakaya Pulusu · Imli wali bhindi (okra with tamarind, in Hindi)"
+  },
+  "seg.9a031a7184e6": {
+   "src": "Bendakaya pulusu is okra simmered in a thin, tangy tamarind gravy with onion, chilli and a little jaggery. In Andhra homes it is poured over hot rice, often with plain dal and a spoon of ghee.",
+   "t": "बेंडकाया पुलुसु म्हणजे कांदा, मिरची आणि थोडा गूळ घालून चिंचेच्या पातळ, आंबट ग्रेव्हीत मंद आचेवर शिजवलेली भेंडी. आंध्रच्या घरांत हा पुलुसु गरम भातावर ओतून खातात, अनेकदा साधे वरण आणि चमचाभर तुपासोबत.",
+   "back": "Bendakaya pulusu means okra cooked on a low flame in a thin, sour tamarind gravy, with onion, chilli and a little jaggery added. In Andhra homes this pulusu is poured over hot rice and eaten, often with plain dal and a spoonful of ghee."
+  },
+  "seg.4e285bdd8243": {
+   "src": "Okra turns sticky when it meets water, so here it is wiped dry and fried before the tamarind goes in. Our Sannam chilli powder gives the gravy its red colour and a steady heat, our turmeric gives the golden base, and a spoon of our cane jaggery softens the sourness.",
+   "t": "पाणी लागले की भेंडी चिकट होते, म्हणून इथे ती आधी पुसून कोरडी करतात आणि परततात, चिंच त्यानंतरच घालतात. आमच्या सन्नम मिरची पावडरमुळे ग्रेव्हीला लाल रंग आणि एकसारखा तिखटपणा येतो, आमच्या हळद पावडरमुळे सोनेरी बेस मिळतो, आणि आमच्या उसाच्या गुळाचा एक चमचा आंबटपणा सौम्य करतो.",
+   "back": "Okra becomes sticky as soon as water touches it, so here it is first wiped dry and sautéed, and the tamarind is added only after that. Our Sannam chilli powder gives the gravy a red colour and an even heat, our turmeric powder gives a golden base, and one spoon of our cane jaggery softens the sourness."
+  },
+  "seg.bbb15a7f8c18": {
+   "src": "The tamarind soaks while you cut the vegetables.",
+   "t": "तुम्ही भाज्या चिरत असतानाच चिंच भिजत असते.",
+   "back": "The tamarind is soaking while you are cutting the vegetables."
+  },
+  "seg.cd97a2522c64": {
+   "src": "Dry the okra, cut it and fry it with onion until no sticky threads are left. Add tomato, turmeric and salt, then the chilli and coriander powders. Pour in the tamarind water and the last cup of water, add the jaggery, boil, then simmer until the gravy coats the spoon and oil shows at the edge.",
+   "t": "भेंडी पुसून कोरडी करा, चिरा आणि तिच्या चिकट तारा पूर्णपणे जाईपर्यंत कांद्यासोबत परता. टोमॅटो, हळद आणि मीठ घाला, मग मिरची पावडर आणि धणे पूड. चिंचेचे पाणी आणि उरलेले एक कप पाणी ओता, गूळ घाला, उकळी येऊ द्या, मग चमच्यावर ग्रेव्हीचा थर बसेपर्यंत आणि कडेला तेल दिसेपर्यंत मंद आचेवर शिजवा.",
+   "back": "Wipe the okra dry, cut it, and sauté it with the onion until its sticky strings are completely gone. Add tomato, turmeric and salt, then chilli powder and coriander powder. Pour in the tamarind water and the remaining one cup of water, add jaggery, let it come to a boil, then cook on a low flame until a layer of gravy settles on the spoon and oil is seen at the edge."
+  },
+  "seg.8075452c5055": {
+   "src": "For the tamarind water",
+   "t": "चिंचेच्या पाण्यासाठी",
+   "back": "For the tamarind water"
+  },
+  "seg.eea6cfc6615a": {
+   "src": "25 g seedless tamarind ⟦1⟧chintapandu; about 1½ tbsp tightly packed, or a ball about 3.5 cm across⟦/1⟧",
+   "t": "25 g बिया काढलेली चिंच ⟦1⟧चिंतपंडु; चमच्यात घट्ट दाबून भरलेली, सुमारे 1½ मोठा चमचा, किंवा सुमारे 3.5 cm रुंद गोळा⟦/1⟧",
+   "back": "25 g tamarind with seeds removed ⟦1⟧chintapandu; pressed tightly into the spoon, about 1½ big spoons, or a ball about 3.5 cm wide⟦/1⟧"
+  },
+  "seg.014310bcc416": {
+   "src": "2½ cups water ⟦1⟧600 ml in all: 1 cup warm for soaking, ½ cup for the second squeeze, 1 cup for the gravy⟦/1⟧",
+   "t": "2½ कप पाणी ⟦1⟧एकूण 600 ml: चिंच भिजवायला 1 कप कोमट पाणी, चिंच दुसऱ्यांदा पिळताना ½ कप पाणी, ग्रेव्हीसाठी 1 कप पाणी⟦/1⟧",
+   "back": "2½ cups water ⟦1⟧600 ml in total: 1 cup lukewarm water to soak the tamarind, ½ cup water when squeezing the tamarind a second time, 1 cup water for the gravy⟦/1⟧"
+  },
+  "seg.abd6d0ec35b9": {
+   "src": "250 g okra ⟦1⟧bendakayalu, small and tender; about 3 cups when cut⟦/1⟧",
+   "t": "250 g भेंडी ⟦1⟧बेंडकायलु, लहान आणि कोवळी; चिरल्यावर सुमारे 3 कप⟦/1⟧",
+   "back": "250 g okra ⟦1⟧bendakayalu, small and tender; about 3 cups once cut⟦/1⟧"
+  },
+  "seg.c8f61c2cd5a2": {
+   "src": "3 tbsp oil ⟦1⟧groundnut, sesame or sunflower⟦/1⟧",
+   "t": "3 मोठे चमचे तेल ⟦1⟧शेंगदाणा, तीळ किंवा सूर्यफूल तेल⟦/1⟧",
+   "back": "3 big spoons oil ⟦1⟧peanut, sesame or sunflower oil⟦/1⟧"
+  },
+  "seg.4c96eb7ce231": {
+   "src": "½ tsp mustard seeds ⟦1⟧avalu⟦/1⟧",
+   "t": "½ छोटा चमचा मोहरी ⟦1⟧आवालु⟦/1⟧",
+   "back": "½ small spoon mustard seeds ⟦1⟧aavalu⟦/1⟧"
+  },
+  "seg.293f1c669fb6": {
+   "src": "½ tsp cumin seeds ⟦1⟧jeelakarra⟦/1⟧",
+   "t": "½ छोटा चमचा जिरे ⟦1⟧जीलकर्र⟦/1⟧",
+   "back": "½ small spoon cumin ⟦1⟧jeelakarra⟦/1⟧"
+  },
+  "seg.028f6b0177c2": {
+   "src": "1 sprig curry leaves ⟦1⟧karivepaku, wiped dry⟦/1⟧",
+   "t": "कढीपत्त्याची 1 डहाळी ⟦1⟧करिवेपाकु, पुसून कोरडी केलेली⟦/1⟧",
+   "back": "1 sprig of curry leaves ⟦1⟧karivepaku, wiped dry⟦/1⟧"
+  },
+  "seg.a9c2263be307": {
+   "src": "1 large onion ⟦1⟧finely chopped, about 1 cup⟦/1⟧",
+   "t": "1 मोठा कांदा ⟦1⟧बारीक चिरलेला, सुमारे 1 कप⟦/1⟧",
+   "back": "1 large onion ⟦1⟧finely chopped, about 1 cup⟦/1⟧"
+  },
+  "seg.ed1283ea486e": {
+   "src": "1 medium tomato ⟦1⟧finely chopped⟦/1⟧",
+   "t": "1 मध्यम टोमॅटो ⟦1⟧बारीक चिरलेला⟦/1⟧",
+   "back": "1 medium tomato ⟦1⟧finely chopped⟦/1⟧"
+  },
+  "seg.6d35d770428b": {
+   "src": "¼ tsp turmeric powder ⟦1⟧pasupu⟦/1⟧",
+   "t": "¼ छोटा चमचा हळद पावडर ⟦1⟧पसुपु⟦/1⟧",
+   "back": "¼ small spoon turmeric powder ⟦1⟧pasupu⟦/1⟧"
+  },
+  "seg.d5a23a2394aa": {
+   "src": "1½ tsp Sannam chilli powder ⟦1⟧use 1 tsp for less heat, 2 tsp for more⟦/1⟧",
+   "t": "1½ छोटा चमचा सन्नम मिरची पावडर ⟦1⟧कमी तिखट हवे असल्यास 1 छोटा चमचा, जास्त तिखट हवे असल्यास 2 छोटे चमचे वापरा⟦/1⟧",
+   "back": "1½ small spoons Sannam chilli powder ⟦1⟧use 1 small spoon if you want it less hot, 2 small spoons if you want it hotter⟦/1⟧"
+  },
+  "seg.b21b06ec8c56": {
+   "src": "1 tsp coriander powder ⟦1⟧dhaniyala podi⟦/1⟧",
+   "t": "1 छोटा चमचा धणे पूड ⟦1⟧धनियाल पोडि⟦/1⟧",
+   "back": "1 small spoon coriander powder ⟦1⟧dhaniyala podi⟦/1⟧"
+  },
+  "seg.d27522d11295": {
+   "src": "1 tbsp grated or pounded cane jaggery ⟦1⟧cheruku bellam, about 11 g⟦/1⟧",
+   "t": "1 मोठा चमचा किसलेला किंवा कुटलेला उसाचा गूळ ⟦1⟧चेरुकु बेल्लम, सुमारे 11 g⟦/1⟧",
+   "back": "1 big spoon grated or pounded cane jaggery ⟦1⟧cheruku bellam, about 11 g⟦/1⟧"
+  },
+  "seg.f9b46b5f577a": {
+   "src": "2 tbsp chopped coriander leaves ⟦1⟧kothimeera⟦/1⟧",
+   "t": "2 मोठे चमचे चिरलेली कोथिंबीर ⟦1⟧कोत्तिमीर⟦/1⟧",
+   "back": "2 big spoons chopped coriander leaves ⟦1⟧kottimeera⟦/1⟧"
+  },
+  "seg.3ace5ad499f4": {
+   "src": "Keep children away from the stove, and do not leave hot oil alone.",
+   "t": "मुलांना शेगडीपासून दूर ठेवा, आणि गरम तेल तसेच सोडून जाऊ नका.",
+   "back": "Keep children away from the stove, and do not go away leaving hot oil as it is."
+  },
+  "seg.afdbc5a3db14": {
+   "src": "Water in hot oil spits. Wipe the curry leaves and chillies dry, slide them in from the side, and stir with a long spoon, never by hand.",
+   "t": "गरम तेलात पाणी पडले की तेल उडते. कढीपत्ता आणि हिरव्या मिरच्या पुसून कोरड्या करा, त्या कढईच्या कडेने हळूच तेलात सरकवा, आणि लांब चमच्याने ढवळा, हाताने कधीही नाही.",
+   "back": "Oil splashes as soon as water falls into hot oil. Wipe the curry leaves and green chillies dry, slide them gently into the oil along the side of the pan, and stir with a long spoon, never with the hand."
+  },
+  "seg.794dab4d86e3": {
+   "src": "Pour the tamarind water in slowly, on a low flame: hot steam rises at once.",
+   "t": "चिंचेचे पाणी मंद आचेवर हळूहळू ओता: पाणी पडताच गरम वाफ वर येते.",
+   "back": "Pour in the tamarind water slowly on a low flame: hot steam rises as soon as the water falls in."
+  },
+  "seg.47b77da2d319": {
+   "src": "Soak the tamarind in 1 cup warm water for 15 minutes, squeeze and strain.",
+   "t": "चिंच 1 कप कोमट पाण्यात 15 मिनिटे भिजवा, हाताने पिळा आणि गाळून घ्या.",
+   "back": "Soak the tamarind in 1 cup lukewarm water for 15 minutes, squeeze it by hand and strain it."
+  },
+  "seg.2d83630a81c4": {
+   "src": "Pull it into small bits first. Pour ½ cup water over the squeezed fibres, squeeze once more and strain into the same bowl. Keep this tamarind water. Throw away only the fibres, with any bit of seed or shell.",
+   "t": "भिजवण्याआधी चिंच तोडून तिचे बारीक तुकडे करा. पिळून उरलेल्या चोथ्यावर ½ कप पाणी ओता, चोथा पुन्हा एकदा पिळा आणि पाणी त्याच भांड्यात गाळा. हे चिंचेचे पाणी ठेवा. फक्त चोथा टाकून द्या, आणि त्यात बी किंवा टरफलाचा एखादा तुकडा असेल तर तोही.",
+   "back": "Before soaking, tear the tamarind apart into small pieces. Pour ½ cup water over the pulp left after squeezing, squeeze the pulp once again and strain the water into the same vessel. Keep this tamarind water. Throw away only the pulp, and also any seed or piece of shell if there is one in it."
+  },
+  "seg.d05cccb06701": {
+   "src": "Wash the okra, then wipe it completely dry before you cut it into 2.5 cm pieces.",
+   "t": "भेंडी धुवा, मग ती पुसून पूर्ण कोरडी करा, आणि त्यानंतरच तिचे 2.5 cm चे तुकडे करा.",
+   "back": "Wash the okra, then wipe it completely dry, and only after that cut it into 2.5 cm pieces."
+  },
+  "seg.f0f98ea5fbfa": {
+   "src": "Do this while the tamarind soaks. Rub each whole pod dry with a cloth, and use a dry knife and board. Cut off both ends. Chop the onion and tomato and slit the green chillies.",
+   "t": "चिंच भिजत असताना हे काम करा. प्रत्येक अख्खी भेंडी कापडाने पुसून कोरडी करा, आणि सुरी व चॉपिंग बोर्डही कोरडे वापरा. भेंडीची दोन्ही टोके कापून टाका. कांदा आणि टोमॅटो चिरा आणि हिरव्या मिरच्यांना उभी चीर द्या.",
+   "back": "Do this work while the tamarind is soaking. Wipe each whole okra dry with a cloth, and use a dry knife and chopping board too. Cut off both ends of the okra. Chop the onion and tomato and give the green chillies a lengthwise slit."
+  },
+  "seg.67946610154b": {
+   "src": "Heat the oil on a medium flame in a wide steel or non-stick kadai, not a bare iron one.",
+   "t": "स्टीलच्या किंवा नॉन-स्टिक रुंद कढईत मध्यम आचेवर तेल गरम करा; कोटिंग नसलेली लोखंडी कढई घेऊ नका.",
+   "back": "Heat the oil on a medium flame in a wide steel or non-stick pan; do not take an iron pan that has no coating."
+  },
+  "seg.5f2ac70f5b69": {
+   "src": "In bare iron the sour tamarind darkens the gravy and gives it a metal taste. Crackle the mustard seeds in the hot oil, then lower the flame and add the cumin and fenugreek. The fenugreek turns light brown in a few seconds; as soon as it does, add the curry leaves and green chillies. Dark fenugreek tastes bitter.",
+   "t": "कोटिंग नसलेल्या लोखंडी कढईत आंबट चिंचेमुळे ग्रेव्ही काळपट होते आणि तिला धातूची चव येते. गरम तेलात मोहरी घाला आणि तडतडू द्या, मग आच मंद करा आणि जिरे व मेथी दाणे घाला. मेथी दाण्यांचा रंग काही सेकंदांतच बदलतो; ते हलके तपकिरी होताच लगेच कढीपत्ता आणि हिरव्या मिरच्या घाला. मेथी दाणे गडद झाले तर कडू लागतात.",
+   "back": "In an iron pan without coating, the sour tamarind makes the gravy blackish and gives it a metal taste. Put mustard seeds in the hot oil and let them crackle, then lower the flame and add cumin and fenugreek seeds. The colour of the fenugreek seeds changes in just a few seconds; as soon as they turn light brown, add the curry leaves and green chillies at once. If the fenugreek seeds get dark they taste bitter."
+  },
+  "seg.d8d0cf60f628": {
+   "src": "Add the onion and fry it on a medium flame for 3–4 minutes, until it is soft and see-through.",
+   "t": "कांदा घाला आणि तो मऊ आणि पारदर्शक होईपर्यंत मध्यम आचेवर 3–4 मिनिटे परता.",
+   "back": "Add the onion and sauté on a medium flame for 3–4 minutes until it becomes soft and see-through."
+  },
+  "seg.1bf655972d3a": {
+   "src": "Fry the okra with the onion on a medium flame for 8–10 minutes, until no sticky threads are left.",
+   "t": "भेंडी कांद्यासोबत मध्यम आचेवर 8–10 मिनिटे परता, तिच्या चिकट तारा पूर्णपणे जाईपर्यंत.",
+   "back": "Sauté the okra with the onion on a medium flame for 8–10 minutes, until its sticky strings are completely gone."
+  },
+  "seg.5003b31d38aa": {
+   "src": "Keep the lid off. Spread the pieces out and turn them gently every minute, so that they do not break. They are ready when they slide apart and have a few light brown spots. If you still see threads, fry them a little longer. Dry okra, a wide pan and no water until the threads are gone: that is what keeps it from turning sticky.",
+   "t": "झाकण ठेवू नका. भेंडीचे तुकडे पसरवून ठेवा आणि दर मिनिटाला ते हलक्या हाताने उलटवा, म्हणजे ते तुटणार नाहीत. तुकडे एकमेकांना न चिकटता सुटे होऊ लागले आणि त्यांच्यावर थोडे हलके तपकिरी डाग दिसले की ते तयार आहेत. चिकट तारा अजूनही दिसत असतील तर तुकडे आणखी थोडा वेळ परता. कोरडी भेंडी, रुंद कढई आणि चिकट तारा जाईपर्यंत पाणी अजिबात नाही: यामुळेच भेंडी चिकट होत नाही.",
+   "back": "Do not put a lid on. Keep the okra pieces spread out and turn them over with a light hand every minute, so that they do not break. They are ready when the pieces start coming loose without sticking to each other and a few light brown spots are seen on them. If sticky strings are still seen, sauté the pieces a little while longer. Dry okra, a wide kadhai and no water at all until the sticky strings are gone: this is exactly why the okra does not become sticky."
+  },
+  "seg.1c145981ef64": {
+   "src": "Add the tomato, turmeric and salt and cook for 4–5 minutes, until the tomato is soft.",
+   "t": "टोमॅटो, हळद आणि मीठ घाला आणि टोमॅटो मऊ होईपर्यंत 4–5 मिनिटे शिजवा.",
+   "back": "Add tomato, turmeric and salt and cook for 4–5 minutes until the tomato becomes soft."
+  },
+  "seg.c381bdefee9f": {
+   "src": "It should mash under the spoon. Turn the flame low, stir in the chilli and coriander powders and fry for 1 minute. Do not let them darken.",
+   "t": "चमच्याने दाबल्यावर टोमॅटो चेचला जायला हवा. आच मंद करा, मिरची पावडर आणि धणे पूड घालून ढवळा आणि 1 मिनिट परता. या पावडरींचा रंग गडद होऊ देऊ नका.",
+   "back": "The tomato should get crushed when pressed with a spoon. Lower the flame, add chilli powder and coriander powder, stir, and sauté for 1 minute. Do not let the colour of these powders become dark."
+  },
+  "seg.76b92bd6b5a2": {
+   "src": "Add the tamarind water, the last 1 cup of water and the jaggery, raise the flame to medium and bring it to a boil.",
+   "t": "चिंचेचे पाणी, उरलेले 1 कप पाणी आणि गूळ घाला, आच मध्यम करा आणि उकळी येऊ द्या.",
+   "back": "Add the tamarind water, the remaining 1 cup of water and the jaggery, turn the flame to medium and let it come to a boil."
+  },
+  "seg.f01589e460bb": {
+   "src": "Pour slowly, and stir from the bottom until the jaggery has melted. Simmer on a low flame for 12–15 minutes, until the gravy coats the spoon. Keep the lid half open. Oil should show at the edge, the okra should be soft but whole, and the raw smell of tamarind should be gone. Pulusu is a pouring gravy: it should run off the spoon and leave only a thin coat. If it is still watery after 15 minutes, take the lid off, raise the flame to medium and boil it for 3–5 minutes more. If it gets too thick, add a splash of hot water.",
+   "t": "पाणी हळूहळू ओता, आणि गूळ विरघळेपर्यंत तळापासून ढवळा. चमच्यावर ग्रेव्हीचा थर बसेपर्यंत मंद आचेवर 12–15 मिनिटे शिजवा. झाकण अर्धे उघडे ठेवा. कडेला तेल दिसायला हवे, भेंडी मऊ व्हायला हवी पण अख्खी राहायला हवी, आणि चिंचेचा कच्चा वास जायला हवा. पुलुसुची ग्रेव्ही ओतता येईल इतकी पातळ असते: ती चमच्यावरून वाहून जायला हवी आणि चमच्यावर फक्त पातळ थर राहायला हवा. 15 मिनिटांनंतरही ग्रेव्ही पाण्यासारखी असेल तर झाकण काढा, आच मध्यम करा आणि आणखी 3–5 मिनिटे उकळा. ग्रेव्ही खूप घट्ट झाली तर थोडेसे गरम पाणी घाला.",
+   "back": "Pour the water slowly, and stir from the bottom until the jaggery dissolves. Cook on a low flame for 12–15 minutes until the gravy forms a coat on the spoon. Keep the lid half open. Oil should be seen at the edge, the okra should become soft but should stay whole, and the raw smell of the tamarind should go. Pulusu gravy is thin enough to be poured: it should run off the spoon and only a thin coat should stay on the spoon. If the gravy is still like water even after 15 minutes, take off the lid, turn the flame to medium and boil for 3–5 minutes more. If the gravy becomes too thick, add a little hot water."
+  },
+  "seg.07dd5fbdad5b": {
+   "src": "Switch off and taste.",
+   "t": "आच बंद करा आणि चव पाहा.",
+   "back": "Turn off the flame and check the taste."
+  },
+  "seg.6616a59aba77": {
+   "src": "Add a pinch of salt or a little more jaggery if it needs it. Scatter the coriander leaves on top and serve hot.",
+   "t": "गरज वाटल्यास चिमूटभर मीठ किंवा आणखी थोडा गूळ घाला. वरून कोथिंबीर भुरभुरा आणि गरम वाढा.",
+   "back": "If you feel the need, add a pinch of salt or a little more jaggery. Sprinkle coriander leaves on top and serve hot."
+  },
+  "seg.97352388c395": {
+   "src": "Dry okra, a wide pan and no water until the threads are gone: that is what keeps it from turning sticky.",
+   "t": "कोरडी भेंडी, रुंद कढई आणि चिकट तारा जाईपर्यंत पाणी अजिबात नाही: यामुळेच भेंडी चिकट होत नाही.",
+   "back": "Dry okra, a wide pan and no water at all until the sticky strings go: this is why the okra does not become sticky."
+  },
+  "seg.09971c8d82ad": {
+   "src": "Choose small, firm, tender pods. Old, large pods stay stringy however long they cook.",
+   "t": "लहान, टणक आणि कोवळी भेंडी निवडा. जून झालेली, मोठी भेंडी कितीही वेळ शिजवली तरी चिवटच राहते आणि तिच्यात धागे लागतातच.",
+   "back": "Choose small, firm and tender okra. Overgrown, large okra stays tough however long you cook it, and you will always find threads in it."
+  },
+  "seg.3cdce0069910": {
+   "src": "Weigh the tamarind if you can. A \"lemon-sized\" ball can mean 20 g in one home and 40 g in the next.",
+   "t": "शक्य असल्यास चिंचेचे वजन करा. \"लिंबाएवढा\" गोळा एका घरात 20 g चा असू शकतो आणि दुसऱ्या घरात 40 g चा.",
+   "back": "Weigh the tamarind if possible. A \"lemon-sized\" ball can be 20 g in one house and 40 g in another."
+  },
+  "seg.69a5d6cd4739": {
+   "src": "Too sour? Stir in a little more jaggery, ½ tsp at a time, or a splash of hot water.",
+   "t": "पुलुसु खूप आंबट झाला? आणखी थोडा गूळ घालून ढवळा, एका वेळी ½ छोटा चमचा, किंवा थोडेसे गरम पाणी घाला.",
+   "back": "Has the pulusu become too sour? Add a little more jaggery and stir, ½ small spoon at a time, or add a little hot water."
+  },
+  "seg.ca7e07c5d276": {
+   "src": "With garlic: lightly crush 6 garlic cloves and fry them together with the onion in step 4.",
+   "t": "लसूण घालून: लसणाच्या 6 पाकळ्या हलक्या ठेचा आणि पायरी 4 मध्ये कांद्यासोबतच परता.",
+   "back": "With garlic: lightly crush 6 cloves of garlic and sauté them together with the onion in step 4."
+  },
+  "seg.1e34616e46fd": {
+   "src": "Without tomato: leave it out. Add the turmeric and salt with the chilli powder in step 6; the tamarind alone is sour enough.",
+   "t": "टोमॅटोशिवाय: टोमॅटो घालू नका. हळद आणि मीठ पायरी 6 मध्ये मिरची पावडरसोबत घाला; आंबटपणासाठी नुसती चिंच पुरेशी आहे.",
+   "back": "Without tomato: do not add tomato. Add the turmeric and salt with the chilli powder in step 6; tamarind alone is enough for sourness."
+  },
+  "seg.6a5960e16a45": {
+   "src": "Thicker gravy: mix 1 tbsp rice flour with 3 tbsp water until smooth. Stir it in near the end of the simmering and keep stirring until the gravy thickens and no longer tastes floury.",
+   "t": "जास्त घट्ट ग्रेव्ही: 1 मोठा चमचा तांदळाचे पीठ 3 मोठे चमचे पाण्यात गुठळ्या राहणार नाहीत असे मिसळा. ग्रेव्ही मंद आचेवर शिजत आली की शेवटी हे मिश्रण घाला आणि ग्रेव्ही घट्ट होईपर्यंत आणि पिठाची कच्ची चव जाईपर्यंत ढवळत राहा.",
+   "back": "Thicker gravy: mix 1 big spoon rice flour in 3 big spoons of water so that no lumps remain. When the gravy is nearly cooked on the low flame, add this mixture at the end and keep stirring until the gravy thickens and the raw taste of the flour goes."
+  },
+  "seg.caab5389b201": {
+   "src": "More sweet and sour: use 2 tbsp grated or pounded cane jaggery (about 22 g). For a sharp pulusu, leave the jaggery out.",
+   "t": "जास्त आंबट-गोड: 2 मोठे चमचे किसलेला किंवा कुटलेला उसाचा गूळ (सुमारे 22 g) वापरा. पुलुसु चांगला आंबट हवा असेल तर गूळ घालू नका.",
+   "back": "More sour-sweet: use 2 big spoons of grated or pounded cane jaggery (about 22 g). If you want the pulusu properly sour, do not add jaggery."
+  },
+  "seg.7cd9297cfa2e": {
+   "src": "Serve it hot over steamed rice, with plain dal (mudda pappu), a spoon of ghee and appadalu on the side. It also goes with jonna rotte or ragi sangati.",
+   "t": "पुलुसु वाफवलेल्या भातावर घालून गरम वाढा, सोबत साधे वरण (मुद्दपप्पु), एक चमचा तूप आणि पापड (अप्पडालु). जोन्ना रोट्टे (ज्वारीची भाकरी) किंवा रागी संगटी (नाचणी आणि तांदळाचा गरम गोळा) यांच्यासोबतही तो चालतो.",
+   "back": "Serve the pulusu hot, put over steamed rice, with plain dal (muddapappu), one spoon of ghee and papad (appadalu). It also goes with jonna rotte (sorghum flatbread) or ragi sangati (hot ball of finger millet and rice)."
+  },
+  "seg.ed8ce687626b": {
+   "src": "Put leftovers in the fridge, in a covered steel or glass box, within 2 hours of cooking (1 hour in very hot weather) and eat them within 2 days. Warm the pulusu in a pan with a splash of water until it is steaming hot all through.",
+   "t": "उरलेला पुलुसु शिजवल्यापासून 2 तासांच्या आत (खूप उकाडा असेल तर 1 तासाच्या आत) स्टीलच्या किंवा काचेच्या डब्यात झाकून फ्रिजमध्ये ठेवा आणि 2 दिवसांच्या आत खा. थोडेसे पाणी घालून पॅनमध्ये पुलुसु आतपर्यंत पूर्ण वाफाळता गरम होईपर्यंत गरम करा.",
+   "back": "Put the leftover pulusu covered in the fridge, in a steel or glass container, within 2 hours of cooking (within 1 hour if it is very hot weather), and eat it within 2 days. Add a little water and heat the pulusu in a pan until it is fully steaming hot right through to the inside."
+  },
+  "seg.8c49b315d153": {
+   "src": "Mustard seeds. Groundnut oil is peanut oil and sesame oil is from sesame, so choose sunflower oil if a guest cannot eat them. The recipe itself has no milk, wheat, egg or tree nuts; the ghee on the side is milk. Read the labels of packed spice powders.",
+   "t": "मोहरी. शेंगदाणा तेल शेंगदाण्यांपासून आणि तिळाचे तेल तिळापासून बनते, म्हणून एखाद्या पाहुण्याला शेंगदाणे किंवा तीळ खाता येत नसतील तर सूर्यफूल तेल निवडा. या पाककृतीत दूध, गहू, अंडे किंवा ट्री नट (काजू-बदामासारखा सुका मेवा) नाही; सोबत वाढायचे तूप मात्र दुधाचे असते. पॅकेटमधल्या मसाला पावडरींची लेबले वाचा.",
+   "back": "Mustard. Peanut oil is made from peanuts and sesame oil from sesame, so if a guest cannot eat peanuts or sesame, choose sunflower oil. There is no milk, wheat, egg or tree nut (dry fruit like cashew and almond) in this recipe; but the ghee served alongside is from milk. Read the labels of the spice powders in packets."
+  },
+  "seg.8af00efb2746": {
+   "src": "Why is my bendakaya pulusu sticky?",
+   "t": "माझा बेंडकाया पुलुसु चिकट का झाला?",
+   "back": "Why did my bendakaya pulusu become sticky?"
+  },
+  "seg.043ac7d512be": {
+   "src": "The okra was wet when it was cut, or the tamarind water went in too early. Wipe every pod dry, and fry the pieces in a wide pan until no threads are left.",
+   "t": "चिरताना भेंडी ओली होती, किंवा चिंचेचे पाणी खूप लवकर घातले गेले. प्रत्येक भेंडी पुसून कोरडी करा, आणि चिकट तारा पूर्णपणे जाईपर्यंत तुकडे रुंद कढईत परता.",
+   "back": "The okra was wet when it was being cut, or the tamarind water was put in too early. Wipe every okra dry, and sauté the pieces in a wide kadhai until the sticky strings are completely gone."
+  },
+  "seg.716b962c65ff": {
+   "src": "How much tamarind do I need for 250 g okra?",
+   "t": "250 g भेंडीसाठी किती चिंच लागते?",
+   "back": "How much tamarind is needed for 250 g okra?"
+  },
+  "seg.179a22b60c46": {
+   "src": "25 g of seedless tamarind, or a ball about 3.5 cm across, for 2½ cups of water in all.",
+   "t": "25 g बिया काढलेली चिंच, किंवा सुमारे 3.5 cm रुंद गोळा; त्यासाठी पाणी एकूण 2½ कप.",
+   "back": "25 g tamarind with seeds removed, or a ball about 3.5 cm wide; the water for it is 2½ cups in total."
+  },
+  "seg.8078fa7759c8": {
+   "src": "Does pulusu need rice flour or besan?",
+   "t": "पुलुसुमध्ये तांदळाचे पीठ किंवा बेसन घालावे लागते का?",
+   "back": "Does one have to add rice flour or gram flour to pulusu?"
+  },
+  "seg.4e43bba944be": {
+   "src": "No. The okra and the simmering thicken it enough to coat a spoon. If you like it thicker, stir in 1 tbsp rice flour mixed with water near the end.",
+   "t": "नाही. भेंडीमुळे आणि मंद आचेवर शिजल्यामुळे ग्रेव्ही चमच्यावर थर बसण्याइतकी घट्ट होते. आणखी घट्ट आवडत असेल तर ग्रेव्ही शिजत आल्यावर 1 मोठा चमचा तांदळाचे पीठ पाण्यात मिसळून घाला आणि ढवळा.",
+   "back": "No. Because of the okra and because of cooking on a low flame, the gravy becomes thick enough to form a coat on the spoon. If you like it still thicker, when the gravy is nearly cooked mix 1 big spoon rice flour in water, add it and stir."
+  },
+  "seg.3050ef2c2b39": {
+   "src": "Bendakaya pulusu, okra in a tangy Andhra tamarind gravy: 250 g okra, 25 g tamarind, Sannam chilli powder and a little jaggery. Serves 4 in 1 hour.",
+   "t": "बेंडकाया पुलुसु, आंध्रच्या आंबट चिंचेच्या ग्रेव्हीतली भेंडी: 250 g भेंडी, 25 g चिंच, सन्नम मिरची पावडर आणि थोडा गूळ. 1 तासात, 4 जणांसाठी.",
+   "back": "Bendakaya pulusu, okra in Andhra's sour tamarind gravy: 250 g okra, 25 g tamarind, Sannam chilli powder and a little jaggery. In 1 hour, for 4 people."
+  },
+  "seg.9998ac49af6d": {
+   "src": "Bendakaya Pulusu (Andhra Okra in Tamarind Gravy) · 1acrefarms",
+   "t": "बेंडकाया पुलुसु (चिंचेच्या ग्रेव्हीतली आंध्र भेंडी) · 1acrefarms",
+   "back": "Bendakaya Pulusu (Andhra okra in tamarind gravy) · 1acrefarms"
+  },
+  "seg.c5e6014cabbb": {
+   "src": "Bendakaya Pulusu: the recipe card from 1acrefarms, with ingredients and method",
+   "t": "बेंडकाया पुलुसु: 1acrefarms चे पाककृती कार्ड, साहित्य आणि कृतीसह",
+   "back": "Bendakaya pulusu: recipe card from 1acrefarms, with ingredients and method"
+  },
+  "seg.b0f01a94269a": {
+   "src": "25 g seedless tamarind",
+   "t": "25 g बिया काढलेली चिंच",
+   "back": "25 g tamarind with seeds removed"
+  },
+  "seg.a2011852d56b": {
+   "src": "250 g okra",
+   "t": "250 g भेंडी",
+   "back": "250 g okra"
+  },
+  "seg.72b6c811949e": {
+   "src": "1 large onion",
+   "t": "1 मोठा कांदा",
+   "back": "1 large onion"
+  },
+  "seg.d1262d4361df": {
+   "src": "1 medium tomato",
+   "t": "1 मध्यम टोमॅटो",
+   "back": "1 medium tomato"
+  },
+  "seg.fdf28cb4384b": {
+   "src": "1½ tsp Sannam chilli powder",
+   "t": "1½ छोटा चमचा सन्नम मिरची पावडर",
+   "back": "1½ small spoons Sannam chilli powder"
+  },
+  "seg.ae343799171a": {
+   "src": "1 tbsp grated or pounded cane jaggery",
+   "t": "1 मोठा चमचा किसलेला किंवा कुटलेला उसाचा गूळ",
+   "back": "1 big spoon grated or pounded cane jaggery"
+  },
+  "seg.be68ff0e984b": {
+   "src": "Soak the tamarind in 1 cup warm water for 15 minutes, squeeze and strain. Pull it into small bits first. Pour ½ cup water over the squeezed fibres, squeeze once more and strain into the same bowl. Keep this tamarind water. Throw away only the fibres, with any bit of seed or shell.",
+   "t": "चिंच 1 कप कोमट पाण्यात 15 मिनिटे भिजवा, हाताने पिळा आणि गाळून घ्या. भिजवण्याआधी चिंच तोडून तिचे बारीक तुकडे करा. पिळून उरलेल्या चोथ्यावर ½ कप पाणी ओता, चोथा पुन्हा एकदा पिळा आणि पाणी त्याच भांड्यात गाळा. हे चिंचेचे पाणी ठेवा. फक्त चोथा टाकून द्या, आणि त्यात बी किंवा टरफलाचा एखादा तुकडा असेल तर तोही.",
+   "back": "Soak the tamarind in 1 cup lukewarm water for 15 minutes, squeeze it by hand and strain it. Before soaking, tear the tamarind apart into small pieces. Pour ½ cup water over the pulp left after squeezing, squeeze the pulp once again and strain the water into the same vessel. Keep this tamarind water. Throw away only the pulp, and also any seed or piece of shell if there is one in it."
+  },
+  "seg.8dd466b00cbd": {
+   "src": "Wash the okra, then wipe it completely dry before you cut it into 2.5 cm pieces. Do this while the tamarind soaks. Rub each whole pod dry with a cloth, and use a dry knife and board. Cut off both ends. Chop the onion and tomato and slit the green chillies.",
+   "t": "भेंडी धुवा, मग ती पुसून पूर्ण कोरडी करा, आणि त्यानंतरच तिचे 2.5 cm चे तुकडे करा. चिंच भिजत असताना हे काम करा. प्रत्येक अख्खी भेंडी कापडाने पुसून कोरडी करा, आणि सुरी व चॉपिंग बोर्डही कोरडे वापरा. भेंडीची दोन्ही टोके कापून टाका. कांदा आणि टोमॅटो चिरा आणि हिरव्या मिरच्यांना उभी चीर द्या.",
+   "back": "Wash the okra, then wipe it completely dry, and only after that cut it into 2.5 cm pieces. Do this work while the tamarind is soaking. Wipe each whole okra dry with a cloth, and use a dry knife and chopping board too. Cut off both ends of the okra. Chop the onion and tomato and give the green chillies a lengthwise slit."
+  },
+  "seg.d13628155e3b": {
+   "src": "Heat the oil on a medium flame in a wide steel or non-stick kadai, not a bare iron one. In bare iron the sour tamarind darkens the gravy and gives it a metal taste. Crackle the mustard seeds in the hot oil, then lower the flame and add the cumin and fenugreek. The fenugreek turns light brown in a few seconds; as soon as it does, add the curry leaves and green chillies. Dark fenugreek tastes bitter.",
+   "t": "स्टीलच्या किंवा नॉन-स्टिक रुंद कढईत मध्यम आचेवर तेल गरम करा; कोटिंग नसलेली लोखंडी कढई घेऊ नका. कोटिंग नसलेल्या लोखंडी कढईत आंबट चिंचेमुळे ग्रेव्ही काळपट होते आणि तिला धातूची चव येते. गरम तेलात मोहरी घाला आणि तडतडू द्या, मग आच मंद करा आणि जिरे व मेथी दाणे घाला. मेथी दाण्यांचा रंग काही सेकंदांतच बदलतो; ते हलके तपकिरी होताच लगेच कढीपत्ता आणि हिरव्या मिरच्या घाला. मेथी दाणे गडद झाले तर कडू लागतात.",
+   "back": "Heat the oil on a medium flame in a wide steel or non-stick pan; do not take an iron pan that has no coating. In an iron pan without coating, the sour tamarind makes the gravy blackish and gives it a metal taste. Put mustard seeds in the hot oil and let them crackle, then lower the flame and add cumin and fenugreek seeds. The colour of the fenugreek seeds changes in just a few seconds; as soon as they turn light brown, add the curry leaves and green chillies at once. If the fenugreek seeds get dark they taste bitter."
+  },
+  "seg.dca22e949c26": {
+   "src": "Fry the okra with the onion on a medium flame for 8–10 minutes, until no sticky threads are left. Keep the lid off. Spread the pieces out and turn them gently every minute, so that they do not break. They are ready when they slide apart and have a few light brown spots. If you still see threads, fry them a little longer. Dry okra, a wide pan and no water until the threads are gone: that is what keeps it from turning sticky.",
+   "t": "भेंडी कांद्यासोबत मध्यम आचेवर 8–10 मिनिटे परता, तिच्या चिकट तारा पूर्णपणे जाईपर्यंत. झाकण ठेवू नका. भेंडीचे तुकडे पसरवून ठेवा आणि दर मिनिटाला ते हलक्या हाताने उलटवा, म्हणजे ते तुटणार नाहीत. तुकडे एकमेकांना न चिकटता सुटे होऊ लागले आणि त्यांच्यावर थोडे हलके तपकिरी डाग दिसले की ते तयार आहेत. चिकट तारा अजूनही दिसत असतील तर तुकडे आणखी थोडा वेळ परता. कोरडी भेंडी, रुंद कढई आणि चिकट तारा जाईपर्यंत पाणी अजिबात नाही: यामुळेच भेंडी चिकट होत नाही.",
+   "back": "Sauté the okra with the onion on a medium flame for 8–10 minutes, until its sticky strings are completely gone. Do not put a lid on. Keep the okra pieces spread out and turn them over with a light hand every minute, so that they do not break. They are ready when the pieces start coming loose without sticking to each other and a few light brown spots are seen on them. If sticky strings are still seen, sauté the pieces a little while longer. Dry okra, a wide kadhai and no water at all until the sticky strings are gone: this is exactly why the okra does not become sticky."
+  },
+  "seg.5d3a7ba9ce01": {
+   "src": "Add the tomato, turmeric and salt and cook for 4–5 minutes, until the tomato is soft. It should mash under the spoon. Turn the flame low, stir in the chilli and coriander powders and fry for 1 minute. Do not let them darken.",
+   "t": "टोमॅटो, हळद आणि मीठ घाला आणि टोमॅटो मऊ होईपर्यंत 4–5 मिनिटे शिजवा. चमच्याने दाबल्यावर टोमॅटो चेचला जायला हवा. आच मंद करा, मिरची पावडर आणि धणे पूड घालून ढवळा आणि 1 मिनिट परता. या पावडरींचा रंग गडद होऊ देऊ नका.",
+   "back": "Add tomato, turmeric and salt and cook for 4–5 minutes until the tomato becomes soft. The tomato should get crushed when pressed with a spoon. Lower the flame, add chilli powder and coriander powder, stir, and sauté for 1 minute. Do not let the colour of these powders become dark."
+  },
+  "seg.eed450ebb2d3": {
+   "src": "Add the tamarind water, the last 1 cup of water and the jaggery, raise the flame to medium and bring it to a boil. Pour slowly, and stir from the bottom until the jaggery has melted. Simmer on a low flame for 12–15 minutes, until the gravy coats the spoon. Keep the lid half open. Oil should show at the edge, the okra should be soft but whole, and the raw smell of tamarind should be gone. Pulusu is a pouring gravy: it should run off the spoon and leave only a thin coat. If it is still watery after 15 minutes, take the lid off, raise the flame to medium and boil it for 3–5 minutes more. If it gets too thick, add a splash of hot water.",
+   "t": "चिंचेचे पाणी, उरलेले 1 कप पाणी आणि गूळ घाला, आच मध्यम करा आणि उकळी येऊ द्या. पाणी हळूहळू ओता, आणि गूळ विरघळेपर्यंत तळापासून ढवळा. चमच्यावर ग्रेव्हीचा थर बसेपर्यंत मंद आचेवर 12–15 मिनिटे शिजवा. झाकण अर्धे उघडे ठेवा. कडेला तेल दिसायला हवे, भेंडी मऊ व्हायला हवी पण अख्खी राहायला हवी, आणि चिंचेचा कच्चा वास जायला हवा. पुलुसुची ग्रेव्ही ओतता येईल इतकी पातळ असते: ती चमच्यावरून वाहून जायला हवी आणि चमच्यावर फक्त पातळ थर राहायला हवा. 15 मिनिटांनंतरही ग्रेव्ही पाण्यासारखी असेल तर झाकण काढा, आच मध्यम करा आणि आणखी 3–5 मिनिटे उकळा. ग्रेव्ही खूप घट्ट झाली तर थोडेसे गरम पाणी घाला.",
+   "back": "Add the tamarind water, the remaining 1 cup of water and the jaggery, turn the flame to medium and let it come to a boil. Pour the water slowly, and stir from the bottom until the jaggery dissolves. Cook on a low flame for 12–15 minutes until the gravy forms a coat on the spoon. Keep the lid half open. Oil should be seen at the edge, the okra should become soft but should stay whole, and the raw smell of the tamarind should go. Pulusu gravy is thin enough to be poured: it should run off the spoon and only a thin coat should stay on the spoon. If the gravy is still like water even after 15 minutes, take off the lid, turn the flame to medium and boil for 3–5 minutes more. If the gravy becomes too thick, add a little hot water."
+  },
+  "seg.424b28b89b25": {
+   "src": "Switch off and taste. Add a pinch of salt or a little more jaggery if it needs it. Scatter the coriander leaves on top and serve hot.",
+   "t": "आच बंद करा आणि चव पाहा. गरज वाटल्यास चिमूटभर मीठ किंवा आणखी थोडा गूळ घाला. वरून कोथिंबीर भुरभुरा आणि गरम वाढा.",
+   "back": "Turn off the flame and check the taste. If you feel the need, add a pinch of salt or a little more jaggery. Sprinkle coriander leaves on top and serve hot."
+  },
+  "seg.6a980edfb5d7": {
+   "src": "Atukula Upma with Sunflower Kernels",
+   "t": "सूर्यफुलाच्या सोललेल्या बियांसह अटुकुला उपमा",
+   "back": "Atukula upma with peeled sunflower seeds"
+  },
+  "seg.90c89a38c98c": {
+   "src": "With Sunflower Kernels · serves 4",
+   "t": "सूर्यफुलाच्या सोललेल्या बियांसह · 4 जणांसाठी",
+   "back": "With peeled sunflower seeds · For 4 people"
+  },
+  "seg.b59550d45e83": {
+   "src": "Atukula Upma with Sunflower Kernels ⟦1⟧(Lemon Poha with Peanuts)⟦/1⟧",
+   "t": "सूर्यफुलाच्या सोललेल्या बियांसह अटुकुला उपमा ⟦1⟧(शेंगदाणे घातलेले लिंबाचे पोहे)⟦/1⟧",
+   "back": "Atukula upma with peeled sunflower seeds ⟦1⟧(lemon poha with peanuts put in)⟦/1⟧"
+  },
+  "seg.3b11c48221fd": {
+   "src": "⟦#1⟧ · ⟦#2⟧ · Atukula Upma · Poha Upma",
+   "t": "⟦#1⟧ · ⟦#2⟧ · अटुकुला उपमा · पोह्यांचा उपमा",
+   "back": "⟦#1⟧ · ⟦#2⟧ · Atukula upma · Upma of poha"
+  },
+  "seg.b9e120b9b6a8": {
+   "src": "Atukula upma is a quick Telugu tiffin. Thick flattened rice, called atukulu or poha, is rinsed but never boiled. It goes into a hot popu of mustard, dals, peanuts, curry leaves and onion. Our turmeric or hill turmeric makes it yellow, and lemon makes it sharp.",
+   "t": "अटुकुला उपमा हा तेलुगु घरांतला झटपट होणारा टिफिन (नाश्ता) आहे. तेलुगुत पोह्यांना अटुकुलु म्हणतात. जाड पोहे फक्त धुतले जातात, कधीच उकळले जात नाहीत. मग ते मोहरी, डाळी, शेंगदाणे, कढीपत्ता आणि कांदा यांच्या गरम फोडणीत (पोपु) घातले जातात. आमच्या हळद पावडरने किंवा डोंगरी हळद पावडरने उपम्याला पिवळा रंग येतो, आणि लिंबाने त्याला आंबट चव येते.",
+   "back": "Atukula upma is a quickly made tiffin (breakfast) of Telugu homes. In Telugu, poha (flattened rice) is called atukulu. Thick poha is only washed, never boiled. Then it is put into a hot tempering (popu) of mustard, dals, peanuts, curry leaves and onion. Our turmeric powder or hill turmeric powder gives the upma a yellow colour, and lemon gives it a sour taste."
+  },
+  "seg.748399447de3": {
+   "src": "The sunflower kernels on top are a modern topping, not part of the old recipe. Toasted in a dry pan, they are nutty and crisp against the soft poha. Toast them first, keep them on a plate and add them last. It makes 4 plates in about 30 minutes.",
+   "t": "वरून सूर्यफुलाच्या सोललेल्या बिया घालणे ही नवी पद्धत आहे; जुन्या पाककृतीत त्या नसतात. कोरड्या पॅनमध्ये भाजल्यावर या बियांना सुक्या मेव्यासारखी खमंग चव येते, आणि मऊ पोह्यांसोबत त्या कुरकुरीत लागतात. बिया सगळ्यात आधी भाजा, प्लेटमध्ये काढून ठेवा आणि सगळ्यात शेवटी घाला. या पाककृतीने सुमारे 30 मिनिटांत 4 प्लेट उपमा होतो.",
+   "back": "Putting peeled sunflower seeds on top is a new way; they are not in the old recipes. After roasting in a dry pan these seeds get a toasty taste like dry fruit and nuts, and they taste crunchy along with the soft poha. Roast the seeds first of all, take them out onto a plate and put them in last of all. With this recipe 4 plates of upma are made in about 30 minutes."
+  },
+  "seg.aa8439e6a8bb": {
+   "src": "The poha softens while the kernels toast and the onion cooks.",
+   "t": "सूर्यफुलाच्या बिया भाजून आणि कांदा शिजून होईपर्यंत पोहे मऊ होतात.",
+   "back": "By the time the sunflower seeds are roasted and the onion is cooked, the poha becomes soft."
+  },
+  "seg.081411c0e4e8": {
+   "src": "Rinse thick poha twice, drain it and rest it for 5–10 minutes. Toast raw sunflower kernels in a dry pan for about 5 minutes. Fry the peanuts first, then the dals, mustard and cumin, soften the onion, stir in turmeric and the poha, and steam it under a lid for 3–5 minutes. Add lemon off the flame and the kernels on the plate.",
+   "t": "जाड पोहे दोनदा धुवा, पाणी निथळू द्या आणि 5–10 मिनिटे तसेच ठेवा. सूर्यफुलाच्या कच्च्या, सोललेल्या बिया कोरड्या पॅनमध्ये सुमारे 5 मिनिटे भाजा. तेलात आधी शेंगदाणे परता, मग डाळी, मोहरी आणि जिरे घाला, कांदा मऊ होईपर्यंत परता, हळद आणि पोहे घालून मिसळा, आणि झाकण ठेवून 3–5 मिनिटे वाफवा. आच बंद केल्यावर लिंबाचा रस घाला, आणि बिया प्लेटमध्ये वाढलेल्या उपम्यावर घाला.",
+   "back": "Wash the thick poha twice, let the water drain and leave it as it is for 5–10 minutes. Roast raw, peeled sunflower seeds in a dry pan for about 5 minutes. In oil first fry the peanuts, then add the dals, mustard and cumin, fry the onion until it is soft, add turmeric and poha and mix, and cover with a lid and steam for 3–5 minutes. After turning off the flame add the lemon juice, and put the seeds on the upma served in the plate."
+  },
+  "seg.57098b88aa5f": {
+   "src": "200 g thick poha ⟦1⟧lavu atukulu, about 2 cups; the weight of a cup differs a lot between brands, so weigh it if you can⟦/1⟧",
+   "t": "200 g जाड पोहे ⟦1⟧लावु अटुकुलु, सुमारे 2 कप; एक कप पोह्यांचे वजन प्रत्येक ब्रँडमध्ये बरेच वेगळे असते, म्हणून शक्य असेल तर वजन करून घ्या⟦/1⟧",
+   "back": "200 g thick poha ⟦1⟧lavu atukulu, about 2 cups; the weight of one cup of poha is quite different in every brand, so weigh it if possible⟦/1⟧"
+  },
+  "seg.5532ef755d77": {
+   "src": "2 green chillies ⟦1⟧3 if you like it hot⟦/1⟧",
+   "t": "2 हिरव्या मिरच्या ⟦1⟧तिखट आवडत असेल तर 3⟦/1⟧",
+   "back": "2 green chillies ⟦1⟧3 if you like it hot⟦/1⟧"
+  },
+  "seg.d0e292261ad5": {
+   "src": "3 tbsp raw peanuts ⟦1⟧about 25 g⟦/1⟧",
+   "t": "3 मोठे चमचे कच्चे शेंगदाणे ⟦1⟧सुमारे 25 g⟦/1⟧",
+   "back": "3 big spoons raw peanuts ⟦1⟧about 25 g⟦/1⟧"
+  },
+  "seg.8ea767a125b7": {
+   "src": "2 tbsp oil ⟦1⟧30 ml⟦/1⟧",
+   "t": "2 मोठे चमचे तेल ⟦1⟧30 ml⟦/1⟧",
+   "back": "2 big spoons oil ⟦1⟧30 ml⟦/1⟧"
+  },
+  "seg.f063db5d1d09": {
+   "src": "1 sprig curry leaves ⟦1⟧8–10 leaves⟦/1⟧",
+   "t": "कढीपत्त्याची 1 डहाळी ⟦1⟧8–10 पाने⟦/1⟧",
+   "back": "1 sprig of curry leaves ⟦1⟧8–10 leaves⟦/1⟧"
+  },
+  "seg.ee377bcbf7d1": {
+   "src": "¼ tsp turmeric powder ⟦1⟧Turmeric or Hill Turmeric⟦/1⟧",
+   "t": "¼ छोटा चमचा हळद पावडर ⟦1⟧हळद पावडर किंवा डोंगरी हळद पावडर⟦/1⟧",
+   "back": "¼ small spoon turmeric powder ⟦1⟧turmeric powder or hill turmeric powder⟦/1⟧"
+  },
+  "seg.b9a6ccb01fa9": {
+   "src": "¾ tsp salt ⟦1⟧taste at the end and add more if needed⟦/1⟧",
+   "t": "¾ छोटा चमचा मीठ ⟦1⟧शेवटी चव पाहा आणि लागल्यास आणखी घाला⟦/1⟧",
+   "back": "¾ small spoon salt ⟦1⟧taste at the end and add more if needed⟦/1⟧"
+  },
+  "seg.01417ef5fe64": {
+   "src": "1 tbsp lemon juice ⟦1⟧15 ml; more to taste⟦/1⟧",
+   "t": "1 मोठा चमचा लिंबाचा रस ⟦1⟧15 ml; चवीनुसार जास्त घाला⟦/1⟧",
+   "back": "1 big spoon lemon juice ⟦1⟧15 ml; add more to taste⟦/1⟧"
+  },
+  "seg.6e77100eda84": {
+   "src": "2 tbsp chopped coriander",
+   "t": "2 मोठे चमचे चिरलेली कोथिंबीर",
+   "back": "2 big spoons chopped coriander leaves"
+  },
+  "seg.f2c0b90a1300": {
+   "src": "For the top",
+   "t": "वरून घालण्यासाठी",
+   "back": "For putting on top"
+  },
+  "seg.82ffafd1a7b3": {
+   "src": "4 tbsp raw hulled sunflower kernels ⟦1⟧¼ cup, 35 g⟦/1⟧",
+   "t": "4 मोठे चमचे सूर्यफुलाच्या कच्च्या, सोललेल्या बिया ⟦1⟧¼ कप, 35 g⟦/1⟧",
+   "back": "4 big spoons raw, peeled sunflower seeds ⟦1⟧¼ cup, 35 g⟦/1⟧"
+  },
+  "seg.5248474bcd5a": {
+   "src": "Also good with ⟦1⟧Hill Turmeric Powder⟦/1⟧ or ⟦2⟧Cashew Kernels⟦/2⟧.",
+   "t": "हा उपमा ⟦1⟧डोंगरी हळद पावडर⟦/1⟧ किंवा ⟦2⟧काजू⟦/2⟧ घालूनही छान लागतो.",
+   "back": "This upma tastes good also with ⟦1⟧hill turmeric powder⟦/1⟧ or ⟦2⟧cashews⟦/2⟧ put in."
+  },
+  "seg.79ab6b533c46": {
+   "src": "Stir with a long spoon and keep your face away when the mustard and curry leaves go in.",
+   "t": "लांब चमच्याने ढवळा. मोहरी आणि कढीपत्ता घालताना चेहरा दूर ठेवा.",
+   "back": "Stir with a long spoon. Keep your face away when putting in the mustard and curry leaves."
+  },
+  "seg.f9209f5dc3bc": {
+   "src": "Keep children away from the stove. If the oil smokes, turn off the flame and wait.",
+   "t": "मुलांना शेगडीपासून दूर ठेवा. तेलातून धूर येऊ लागला तर आच बंद करा आणि धूर बंद होईपर्यंत थांबा.",
+   "back": "Keep children away from the stove. If smoke starts to come from the oil, turn off the flame and wait until the smoke stops."
+  },
+  "seg.7d99abc3103d": {
+   "src": "Chop the onion, green chillies and coriander finely, and grate the ginger.",
+   "t": "कांदा, हिरव्या मिरच्या आणि कोथिंबीर बारीक चिरा, आणि आलं किसून घ्या.",
+   "back": "Chop the onion, green chillies and coriander leaves finely, and grate the ginger."
+  },
+  "seg.c8aad591bec2": {
+   "src": "Squeeze the lemon and take out the seeds. Wipe the curry leaves dry, because wet leaves spit in hot oil.",
+   "t": "लिंबू पिळून रस काढा आणि लिंबाच्या बिया काढून टाका. कढीपत्त्याची पाने पुसून कोरडी करा, कारण ओली पाने गरम तेलात पडली की तेलाचे शिंतोडे उडतात.",
+   "back": "Squeeze the lemon to take out the juice and remove the lemon seeds. Wipe the curry leaves dry, because if wet leaves fall in hot oil, the oil splashes."
+  },
+  "seg.835993bf25aa": {
+   "src": "Rinse the thick poha twice, drain it well and rest it, covered, for 5–10 minutes until soft.",
+   "t": "जाड पोहे दोनदा धुवा, पाणी चांगले निथळू द्या आणि पोहे मऊ होईपर्यंत 5–10 मिनिटे झाकून ठेवा.",
+   "back": "Wash the thick poha twice, let the water drain well and keep it covered for 5–10 minutes until the poha becomes soft."
+  },
+  "seg.5e7f0c57952a": {
+   "src": "Use a colander and be quick; do not leave the poha standing in water. It can wait, covered, till the onion is ready.",
+   "t": "पोहे मोठ्या भोकांच्या चाळणीत घेऊन पटकन धुवा; ते पाण्यात तसेच राहू देऊ नका. कांदा तयार होईपर्यंत पोहे झाकून ठेवता येतात.",
+   "back": "Take the poha in a sieve with big holes and wash it quickly; do not let it stay in the water. The poha can be kept covered until the onion is ready."
+  },
+  "seg.62ea7a7b2b6a": {
+   "src": "Toast the sunflower kernels in a dry pan on a medium-low flame for about 5 minutes, then tip them onto a plate at once.",
+   "t": "सूर्यफुलाच्या सोललेल्या बिया कोरड्या पॅनमध्ये मध्यम-मंद आचेवर सुमारे 5 मिनिटे भाजा, मग लगेच प्लेटमध्ये काढा.",
+   "back": "Roast the peeled sunflower seeds in a dry pan on a medium-low flame for about 5 minutes, then take them out onto a plate at once."
+  },
+  "seg.f769a1f2a30b": {
+   "src": "Do this while the poha rests. Spread them in one layer and keep stirring. Start looking after 2 minutes; a small amount can be ready early. They are done when they are light gold in patches and smell nutty. Kernels can burn within a minute once they are gold: stay at the pan. A hot pan goes on browning them, so let them cool on the plate.",
+   "t": "पोहे झाकून ठेवलेले असतानाच हे करा. बिया एकाच थरात पसरा आणि सतत हलवत राहा. 2 मिनिटांनंतर त्यांच्या रंगाकडे लक्ष ठेवायला सुरुवात करा; बिया थोड्या असतील तर त्या लवकर तयार होऊ शकतात. बियांवर ठिकठिकाणी हलका सोनेरी रंग आला आणि सुक्या मेव्यासारखा खमंग वास येऊ लागला की त्या तयार आहेत. सोनेरी झाल्यावर बिया एका मिनिटाच्या आत करपू शकतात: पॅनजवळून हलू नका. गरम पॅनमध्ये राहिल्या तर त्या आणखी तपकिरी होत जातात, म्हणून त्यांना प्लेटमध्येच थंड होऊ द्या.",
+   "back": "Do this while the poha is still kept covered. Spread the seeds in a single layer and keep moving them all the time. After 2 minutes start watching their colour; if the seeds are few they can be ready sooner. When a light golden colour has come on the seeds here and there and a toasty smell like dry fruit and nuts starts to come, they are ready. Once golden, the seeds can burn within one minute: do not move away from the pan. If they stay in the hot pan they go on getting browner, so let them cool on the plate itself."
+  },
+  "seg.ad22cab365bb": {
+   "src": "Press a flake of poha between two fingers.",
+   "t": "एक पोहा दोन बोटांमध्ये दाबून पाहा.",
+   "back": "Press one flake of poha between two fingers and see."
+  },
+  "seg.e7aad6250f31": {
+   "src": "It should press down easily but still hold its shape. If it is hard in the middle, sprinkle on a little water, cover it and check again in 5–10 minutes. Loosen any lumps with a fork.",
+   "t": "पोहा सहज दाबला जायला हवा, पण त्याचा आकार टिकून राहायला हवा. तो मध्यभागी कडक असेल, तर पोह्यांवर थोडे पाणी शिंपडा, झाकून ठेवा आणि 5–10 मिनिटांनी पुन्हा पाहा. पोह्यांचे गोळे झाले असतील तर ते काट्याच्या चमच्याने मोकळे करा.",
+   "back": "The flake should press easily, but its shape should hold. If it is hard in the middle, sprinkle a little water on the poha, keep it covered and check again after 5–10 minutes. If the poha has formed lumps, loosen them with a fork."
+  },
+  "seg.052510f22736": {
+   "src": "Fry the peanuts in the oil on a medium flame for 2–3 minutes, then add the dals, mustard and cumin and fry until the dals are golden.",
+   "t": "शेंगदाणे तेलात मध्यम आचेवर 2–3 मिनिटे परता, मग डाळी, मोहरी आणि जिरे घाला आणि डाळी सोनेरी होईपर्यंत परता.",
+   "back": "Fry the peanuts in oil on a medium flame for 2–3 minutes, then add the dals, mustard and cumin and fry until the dals are golden."
+  },
+  "seg.79827c5a8695": {
+   "src": "Use a wide kadai and heat the oil first. The peanuts should just start to brown before the dals go in. Hold a lid over the kadai, because mustard jumps. In about a minute the crackling slows and the dals turn gold.",
+   "t": "रुंद कढई घ्या आणि आधी तेल गरम करा. शेंगदाणे नुकतेच तपकिरी होऊ लागले की मगच डाळी घाला. कढईवर झाकण धरा, कारण मोहरी उडते. सुमारे एका मिनिटात मोहरीचे तडतडणे कमी होते आणि डाळी सोनेरी होतात.",
+   "back": "Take a wide kadhai and first heat the oil. Add the dals only when the peanuts have just begun to turn brown. Hold a lid over the kadhai, because mustard jumps. In about one minute the crackling of the mustard lessens and the dals turn golden."
+  },
+  "seg.c4f67d7042de": {
+   "src": "Add the curry leaves, then the onion, green chillies and ginger, and stir for 3–5 minutes until the onion is soft.",
+   "t": "कढीपत्ता घाला, मग कांदा, हिरव्या मिरच्या आणि आलं घाला, आणि कांदा मऊ होईपर्यंत 3–5 मिनिटे ढवळत परता.",
+   "back": "Add the curry leaves, then add the onion, green chillies and ginger, and fry, stirring, for 3–5 minutes until the onion is soft."
+  },
+  "seg.ac33c162bf70": {
+   "src": "Stand back a little when the curry leaves go in, because they spit. Keep the flame medium. The onion should be see-through, not brown.",
+   "t": "कढीपत्ता घालताना थोडे मागे सरकून उभे राहा, कारण गरम तेलाचे शिंतोडे उडतात. आच मध्यम ठेवा. कांदा पारदर्शक दिसायला हवा, तपकिरी नाही.",
+   "back": "Stand back a little when adding the curry leaves, because hot oil splashes. Keep the flame medium. The onion should look see-through, not brown."
+  },
+  "seg.4c548642a437": {
+   "src": "Stir in the turmeric, then the poha and salt; cover and steam on a low flame for 3–5 minutes.",
+   "t": "हळद घालून ढवळा, मग पोहे आणि मीठ घालून मिसळा; झाकण ठेवून मंद आचेवर 3–5 मिनिटे वाफवा.",
+   "back": "Add the turmeric and stir, then add the poha and salt and mix; cover with a lid and steam on a low flame for 3–5 minutes."
+  },
+  "seg.e0a8267977a8": {
+   "src": "The turmeric needs only a few seconds before the poha follows. Turn the poha gently from the bottom until every flake is yellow, then put the lid on. It is ready when steam rises and it is hot right through. If it looks dry, sprinkle a little water; do not pour.",
+   "t": "हळद फक्त काही सेकंद परता, मग पोहे घाला. प्रत्येक पोहा पिवळा होईपर्यंत पोहे हलक्या हाताने खालून वर परता, मग झाकण ठेवा. वाफ येऊ लागली आणि पोहे आतपर्यंत गरम झाले की उपमा तयार आहे. तो कोरडा वाटला तर थोडे पाणी शिंपडा; पाणी ओतू नका.",
+   "back": "Fry the turmeric for only a few seconds, then add the poha. Turn the poha from bottom to top with a light hand until every flake is yellow, then put on the lid. When steam starts to come and the poha is hot right through, the upma is ready. If it seems dry, sprinkle a little water; do not pour water."
+  },
+  "seg.d94072c57abb": {
+   "src": "Turn the flame off and mix in the lemon juice and coriander.",
+   "t": "आच बंद करा आणि लिंबाचा रस आणि कोथिंबीर घालून मिसळा.",
+   "back": "Turn off the flame and add lemon juice and coriander leaves and mix."
+  },
+  "seg.18f82f3f930b": {
+   "src": "Taste for salt. Spoon the upma onto 4 plates. Sprinkle the kernels over each plate just before you eat. Each plate needs 1 tablespoon of kernels.",
+   "t": "मीठ बरोबर आहे का ते चाखून पाहा. उपमा 4 प्लेटमध्ये वाढा. खाण्याच्या अगदी आधी प्रत्येक प्लेटमधल्या उपम्यावर सूर्यफुलाच्या भाजलेल्या बिया भुरभुरा. प्रत्येक प्लेटसाठी 1 मोठा चमचा बिया लागतात.",
+   "back": "Taste to see whether the salt is right. Serve the upma in 4 plates. Just before eating, sprinkle roasted sunflower seeds on the upma in each plate. For each plate 1 big spoon of seeds is needed."
+  },
+  "seg.e2b7b15e420c": {
+   "src": "Buy thick poha. Thin poha turns to mush when it is rinsed.",
+   "t": "जाड पोहे विकत घ्या. पातळ पोहे धुतल्यावर त्यांचा गिचका होतो.",
+   "back": "Buy thick flattened rice. Thin flattened rice turns to mush once it is washed."
+  },
+  "seg.34e9fae8dce9": {
+   "src": "Once the poha is in, turn it gently from the bottom up. Hard stirring breaks the soft flakes.",
+   "t": "पोहे घातल्यावर ते हलक्या हाताने खालून वर परता. जोरात ढवळल्याने मऊ पोहे मोडतात.",
+   "back": "After putting in the poha, turn it from bottom to top with a light hand. Stirring hard breaks the soft poha."
+  },
+  "seg.250cb3e9908d": {
+   "src": "Keep the kernels out of the kadai. Steam under the lid takes away their crunch.",
+   "t": "सूर्यफुलाच्या भाजलेल्या बिया कढईत घालू नका. झाकणाखालच्या वाफेने त्यांचा कुरकुरीतपणा जातो.",
+   "back": "Do not put the roasted sunflower seeds in the kadhai. The steam under the lid takes away their crunchiness."
+  },
+  "seg.670af081bfb3": {
+   "src": "If you toast extra kernels, cool them completely and keep them in an airtight jar in the fridge for up to 1 week.",
+   "t": "सूर्यफुलाच्या जास्तीच्या बिया भाजून ठेवायच्या असतील, तर भाजल्यावर त्या पूर्ण थंड करा आणि हवाबंद बरणीत भरून फ्रिजमध्ये ठेवा, जास्तीत जास्त 1 आठवडा.",
+   "back": "If you want to roast and keep extra sunflower seeds, cool them completely after roasting and fill them in an airtight jar and keep in the fridge, for 1 week at the most."
+  },
+  "seg.19f1e37b2ce5": {
+   "src": "With cashews: use 3 tbsp cashew kernels in place of the peanuts. Fry them until light gold, lift them out and put them back at the end.",
+   "t": "काजूसह: शेंगदाण्यांऐवजी 3 मोठे चमचे काजू वापरा. ते हलके सोनेरी होईपर्यंत तळा, बाहेर काढा आणि शेवटी पुन्हा उपम्यात घाला.",
+   "back": "With cashews: use 3 big spoons of cashews instead of peanuts. Fry them until light golden, take them out and put them back in the upma at the end."
+  },
+  "seg.c384e2ac51dd": {
+   "src": "With vegetables: after the onion, add ½ cup finely chopped carrot and ½ cup green peas. Cover and cook for 4–5 minutes, until soft, before the turmeric goes in.",
+   "t": "भाज्यांसह: कांद्यानंतर ½ कप बारीक चिरलेले गाजर आणि ½ कप हिरवे वाटाणे घाला. हळद घालण्याआधी या भाज्या झाकण ठेवून, मऊ होईपर्यंत 4–5 मिनिटे शिजवा.",
+   "back": "With vegetables: after the onion add ½ cup finely chopped carrot and ½ cup green peas. Before adding the turmeric, cook these vegetables with the lid on for 4–5 minutes until soft."
+  },
+  "seg.d2cae24d49ff": {
+   "src": "Without onion: leave it out, and add 2 broken dry red chillies with the dals.",
+   "t": "कांद्याशिवाय: कांदा वगळा, आणि डाळींसोबत 2 सुक्या लाल मिरच्या मोडून घाला.",
+   "back": "Without onion: leave out the onion, and break 2 dry red chillies and add them along with the dals."
+  },
+  "seg.d2cb56d6a902": {
+   "src": "Serve it hot, with plain curd or pickle on the side and a cup of tea or coffee.",
+   "t": "उपमा गरमागरम वाढा, सोबत साधे दही किंवा लोणचे आणि एक कप चहा किंवा कॉफी.",
+   "back": "Serve the upma piping hot, along with plain curd or pickle and a cup of tea or coffee."
+  },
+  "seg.6bb29222e6e6": {
+   "src": "Eat it hot, soon after cooking; it dries as it stands. Put leftovers, without kernels, in a covered box in the fridge within 2 hours of cooking, or within 1 hour on a very hot day. Eat them within 24 hours. Reheat once only, covered, with a few drops of water, until steaming hot all through. Add the kernels after that.",
+   "t": "उपमा झाल्यावर थोड्याच वेळात, गरमागरम खा; ठेवल्यावर तो कोरडा होतो. उरलेला उपमा, सूर्यफुलाच्या बिया न घालता, झाकणाच्या डब्यात भरा आणि शिजवल्यापासून 2 तासांच्या आत फ्रिजमध्ये ठेवा, किंवा खूप उकाड्याच्या दिवशी 1 तासाच्या आत. तो 24 तासांच्या आत खा. तो फक्त एकदाच पुन्हा गरम करा: पाण्याचे काही थेंब शिंपडा, झाकण ठेवा आणि आतपर्यंत गरम होऊन वाफा येईपर्यंत गरम करा. बिया त्यानंतरच घाला.",
+   "back": "Eat the upma piping hot, within a short time after it is made; it becomes dry on keeping. Fill the left-over upma, without putting in sunflower seeds, in a box with a lid and keep it in the fridge within 2 hours of cooking, or within 1 hour on a very hot day. Eat it within 24 hours. Reheat it only once: sprinkle a few drops of water, put on the lid and heat until it is hot right through and steam comes. Add the seeds only after that."
+  },
+  "seg.0a7ecd92d2f0": {
+   "src": "Peanut, two pulses (chana dal and urad dal), mustard and sunflower seeds. With the cashew variation it also contains cashew (a tree nut). For children under 5, leave out the peanuts, cashews and sunflower kernels: they can choke on whole nuts and large pieces.",
+   "t": "शेंगदाणे, दोन डाळी (चणा डाळ आणि उडीद डाळ), मोहरी आणि सूर्यफुलाच्या बिया. काजू घातलेल्या प्रकारात काजूही असतात (ट्री नट, म्हणजे झाडावर येणारा सुकामेवा). 5 वर्षांखालील मुलांसाठी शेंगदाणे, काजू आणि सूर्यफुलाच्या बिया घालू नका: अख्खे शेंगदाणे, अख्खे काजू आणि मोठे तुकडे अडकून मुलांचा श्वास अडू शकतो.",
+   "back": "Peanuts, two dals (chana dal and urad dal), mustard and sunflower seeds. In the version with cashews there are also cashews (tree nut, that is, a dry fruit that grows on a tree). For children under 5 years do not put in peanuts, cashews and sunflower seeds: whole peanuts, whole cashews and big pieces can get stuck and block children's breath."
+  },
+  "seg.bc992b614e35": {
+   "src": "Why did my atukula upma turn mushy?",
+   "t": "माझ्या अटुकुला उपम्याचा गिचका का झाला?",
+   "back": "Why did my atukula upma turn to mush?"
+  },
+  "seg.794cdb997040": {
+   "src": "The poha was thin, stood in water too long or was stirred too hard. Use thick poha, rinse it quickly and turn it gently.",
+   "t": "पोहे पातळ होते, पाण्यात जास्त वेळ राहिले किंवा खूप जोरात ढवळले गेले. जाड पोहे वापरा, ते पटकन धुवा आणि हलक्या हाताने परता.",
+   "back": "The poha was thin, stayed in water too long or was stirred too hard. Use thick poha, wash it quickly and turn it with a light hand."
+  },
+  "seg.93f662ec53ab": {
+   "src": "How do I toast raw sunflower kernels without burning them?",
+   "t": "सूर्यफुलाच्या कच्च्या बिया न करपता कशा भाजायच्या?",
+   "back": "How to roast raw sunflower seeds without burning them?"
+  },
+  "seg.1a23340a2e0b": {
+   "src": "Keep the flame medium-low, the layer single and the spoon moving. After about 5 minutes, when they are light gold and smell nutty, tip them onto a plate at once.",
+   "t": "आच मध्यम-मंद ठेवा, बिया एकाच थरात पसरा आणि चमच्याने सतत हलवत राहा. सुमारे 5 मिनिटांनी, बिया हलक्या सोनेरी झाल्या आणि सुक्या मेव्यासारखा खमंग वास येऊ लागला की, त्या लगेच प्लेटमध्ये काढा.",
+   "back": "Keep the flame medium-low, spread the seeds in a single layer and keep moving them all the time with a spoon. After about 5 minutes, when the seeds have become light golden and a toasty smell like dry fruit and nuts starts to come, take them out onto a plate at once."
+  },
+  "seg.e61acf20f6ab": {
+   "src": "When do I add the sunflower kernels to poha?",
+   "t": "पोह्यांमध्ये सूर्यफुलाच्या बिया कधी घालाव्यात?",
+   "back": "When should sunflower seeds be put in the poha?"
+  },
+  "seg.6b23e59c9f5d": {
+   "src": "On the plate, just before you eat. Mixed in early, they soften in the steam.",
+   "t": "प्लेटमध्ये वाढल्यावर, खाण्याच्या अगदी आधी. आधीच मिसळल्या तर सूर्यफुलाच्या बिया वाफेने मऊ पडतात.",
+   "back": "After serving in the plate, just before eating. If mixed in beforehand, the sunflower seeds go soft from the steam."
+  },
+  "seg.7b193aa75f48": {
+   "src": "Is atukula upma the same as kanda poha?",
+   "t": "अटुकुला उपमा आणि कांदा पोहे एकच आहेत का?",
+   "back": "Are atukula upma and kanda poha the same?"
+  },
+  "seg.80e0929d8f3a": {
+   "src": "They are close cousins: rinsed poha, onion, mustard, turmeric and lemon. Atukula upma usually has chana dal and urad dal in the popu; kanda poha often has a little sugar.",
+   "t": "हे दोन्ही पदार्थ एकमेकांशी खूप मिळतेजुळते आहेत: दोन्हींत धुतलेले पोहे, कांदा, मोहरी, हळद आणि लिंबू असते. अटुकुला उपम्याच्या फोडणीत सहसा चणा डाळ आणि उडीद डाळ असते; कांदा पोह्यांत अनेकदा थोडी साखर असते.",
+   "back": "These two dishes are very similar to each other: both have washed poha, onion, mustard, turmeric and lemon. The tempering of atukula upma usually has chana dal and urad dal; kanda poha often has a little sugar."
+  },
+  "seg.f96925ad27c5": {
+   "src": "Atukula upma with thick poha, peanuts, turmeric and lemon, topped with toasted sunflower kernels. Soft, not mushy. Serves 4 in 30 minutes.",
+   "t": "अटुकुला उपमा: जाड पोहे, शेंगदाणे, हळद आणि लिंबू, वरून सूर्यफुलाच्या भाजलेल्या बिया. हा उपमा मऊ असतो, पण त्याचा गिचका होत नाही. 4 जणांसाठी, 30 मिनिटांत.",
+   "back": "Atukula upma: thick flattened rice, peanuts, turmeric and lemon, with roasted sunflower seeds on top. This upma is soft, but it does not turn to mush. For 4 people, in 30 minutes."
+  },
+  "seg.2b0e9f8773a9": {
+   "src": "Atukula Upma with Sunflower Kernels (Lemon Poha with Peanuts) · 1acrefarms",
+   "t": "सूर्यफुलाच्या सोललेल्या बियांसह अटुकुला उपमा (शेंगदाणे घातलेले लिंबाचे पोहे) · 1acrefarms",
+   "back": "Atukula upma with peeled sunflower seeds (lemon poha with peanuts put in) · 1acrefarms"
+  },
+  "seg.950fc6fbbf17": {
+   "src": "Atukula Upma with Sunflower Kernels: the recipe card from 1acrefarms, with ingredients and method",
+   "t": "सूर्यफुलाच्या सोललेल्या बियांसह अटुकुला उपमा: 1acrefarms चे पाककृती कार्ड, साहित्य आणि कृतीसह",
+   "back": "Atukula upma with peeled sunflower seeds: recipe card of 1acrefarms, with ingredients and method"
+  },
+  "seg.7051e22bbdd2": {
+   "src": "200 g thick poha",
+   "t": "200 g जाड पोहे",
+   "back": "200 g thick poha"
+  },
+  "seg.6ffbc702fe50": {
+   "src": "3 tbsp raw peanuts",
+   "t": "3 मोठे चमचे कच्चे शेंगदाणे",
+   "back": "3 big spoons raw peanuts"
+  },
+  "seg.08aa2da5bd13": {
+   "src": "4 tbsp raw hulled sunflower kernels",
+   "t": "4 मोठे चमचे सूर्यफुलाच्या कच्च्या, सोललेल्या बिया",
+   "back": "4 big spoons raw, peeled sunflower seeds"
+  },
+  "seg.ec9dcca10aaa": {
+   "src": "Chop the onion, green chillies and coriander finely, and grate the ginger. Squeeze the lemon and take out the seeds. Wipe the curry leaves dry, because wet leaves spit in hot oil.",
+   "t": "कांदा, हिरव्या मिरच्या आणि कोथिंबीर बारीक चिरा, आणि आलं किसून घ्या. लिंबू पिळून रस काढा आणि लिंबाच्या बिया काढून टाका. कढीपत्त्याची पाने पुसून कोरडी करा, कारण ओली पाने गरम तेलात पडली की तेलाचे शिंतोडे उडतात.",
+   "back": "Chop the onion, green chillies and coriander leaves finely, and grate the ginger. Squeeze the lemon to take out the juice and remove the lemon seeds. Wipe the curry leaves dry, because if wet leaves fall in hot oil, the oil splashes."
+  },
+  "seg.26bf0d17fd86": {
+   "src": "Rinse the thick poha twice, drain it well and rest it, covered, for 5–10 minutes until soft. Use a colander and be quick; do not leave the poha standing in water. It can wait, covered, till the onion is ready.",
+   "t": "जाड पोहे दोनदा धुवा, पाणी चांगले निथळू द्या आणि पोहे मऊ होईपर्यंत 5–10 मिनिटे झाकून ठेवा. पोहे मोठ्या भोकांच्या चाळणीत घेऊन पटकन धुवा; ते पाण्यात तसेच राहू देऊ नका. कांदा तयार होईपर्यंत पोहे झाकून ठेवता येतात.",
+   "back": "Wash the thick poha twice, let the water drain well and keep it covered for 5–10 minutes until the poha becomes soft. Take the poha in a sieve with big holes and wash it quickly; do not let it stay in the water. The poha can be kept covered until the onion is ready."
+  },
+  "seg.0569fa29d730": {
+   "src": "Toast the sunflower kernels in a dry pan on a medium-low flame for about 5 minutes, then tip them onto a plate at once. Do this while the poha rests. Spread them in one layer and keep stirring. Start looking after 2 minutes; a small amount can be ready early. They are done when they are light gold in patches and smell nutty. Kernels can burn within a minute once they are gold: stay at the pan. A hot pan goes on browning them, so let them cool on the plate.",
+   "t": "सूर्यफुलाच्या सोललेल्या बिया कोरड्या पॅनमध्ये मध्यम-मंद आचेवर सुमारे 5 मिनिटे भाजा, मग लगेच प्लेटमध्ये काढा. पोहे झाकून ठेवलेले असतानाच हे करा. बिया एकाच थरात पसरा आणि सतत हलवत राहा. 2 मिनिटांनंतर त्यांच्या रंगाकडे लक्ष ठेवायला सुरुवात करा; बिया थोड्या असतील तर त्या लवकर तयार होऊ शकतात. बियांवर ठिकठिकाणी हलका सोनेरी रंग आला आणि सुक्या मेव्यासारखा खमंग वास येऊ लागला की त्या तयार आहेत. सोनेरी झाल्यावर बिया एका मिनिटाच्या आत करपू शकतात: पॅनजवळून हलू नका. गरम पॅनमध्ये राहिल्या तर त्या आणखी तपकिरी होत जातात, म्हणून त्यांना प्लेटमध्येच थंड होऊ द्या.",
+   "back": "Roast the peeled sunflower seeds in a dry pan on a medium-low flame for about 5 minutes, then take them out onto a plate at once. Do this while the poha is still kept covered. Spread the seeds in a single layer and keep moving them all the time. After 2 minutes start watching their colour; if the seeds are few they can be ready sooner. When a light golden colour has come on the seeds here and there and a toasty smell like dry fruit and nuts starts to come, they are ready. Once golden, the seeds can burn within one minute: do not move away from the pan. If they stay in the hot pan they go on getting browner, so let them cool on the plate itself."
+  },
+  "seg.164c48732106": {
+   "src": "Press a flake of poha between two fingers. It should press down easily but still hold its shape. If it is hard in the middle, sprinkle on a little water, cover it and check again in 5–10 minutes. Loosen any lumps with a fork.",
+   "t": "एक पोहा दोन बोटांमध्ये दाबून पाहा. पोहा सहज दाबला जायला हवा, पण त्याचा आकार टिकून राहायला हवा. तो मध्यभागी कडक असेल, तर पोह्यांवर थोडे पाणी शिंपडा, झाकून ठेवा आणि 5–10 मिनिटांनी पुन्हा पाहा. पोह्यांचे गोळे झाले असतील तर ते काट्याच्या चमच्याने मोकळे करा.",
+   "back": "Press one flake of poha between two fingers and see. The flake should press easily, but its shape should hold. If it is hard in the middle, sprinkle a little water on the poha, keep it covered and check again after 5–10 minutes. If the poha has formed lumps, loosen them with a fork."
+  },
+  "seg.f0ba34227d84": {
+   "src": "Fry the peanuts in the oil on a medium flame for 2–3 minutes, then add the dals, mustard and cumin and fry until the dals are golden. Use a wide kadai and heat the oil first. The peanuts should just start to brown before the dals go in. Hold a lid over the kadai, because mustard jumps. In about a minute the crackling slows and the dals turn gold.",
+   "t": "शेंगदाणे तेलात मध्यम आचेवर 2–3 मिनिटे परता, मग डाळी, मोहरी आणि जिरे घाला आणि डाळी सोनेरी होईपर्यंत परता. रुंद कढई घ्या आणि आधी तेल गरम करा. शेंगदाणे नुकतेच तपकिरी होऊ लागले की मगच डाळी घाला. कढईवर झाकण धरा, कारण मोहरी उडते. सुमारे एका मिनिटात मोहरीचे तडतडणे कमी होते आणि डाळी सोनेरी होतात.",
+   "back": "Fry the peanuts in oil on a medium flame for 2–3 minutes, then add the dals, mustard and cumin and fry until the dals are golden. Take a wide kadhai and first heat the oil. Add the dals only when the peanuts have just begun to turn brown. Hold a lid over the kadhai, because mustard jumps. In about one minute the crackling of the mustard lessens and the dals turn golden."
+  },
+  "seg.3dfeb8a9f897": {
+   "src": "Add the curry leaves, then the onion, green chillies and ginger, and stir for 3–5 minutes until the onion is soft. Stand back a little when the curry leaves go in, because they spit. Keep the flame medium. The onion should be see-through, not brown.",
+   "t": "कढीपत्ता घाला, मग कांदा, हिरव्या मिरच्या आणि आलं घाला, आणि कांदा मऊ होईपर्यंत 3–5 मिनिटे ढवळत परता. कढीपत्ता घालताना थोडे मागे सरकून उभे राहा, कारण गरम तेलाचे शिंतोडे उडतात. आच मध्यम ठेवा. कांदा पारदर्शक दिसायला हवा, तपकिरी नाही.",
+   "back": "Add the curry leaves, then add the onion, green chillies and ginger, and fry, stirring, for 3–5 minutes until the onion is soft. Stand back a little when adding the curry leaves, because hot oil splashes. Keep the flame medium. The onion should look see-through, not brown."
+  },
+  "seg.d2aa326fa7c2": {
+   "src": "Stir in the turmeric, then the poha and salt; cover and steam on a low flame for 3–5 minutes. The turmeric needs only a few seconds before the poha follows. Turn the poha gently from the bottom until every flake is yellow, then put the lid on. It is ready when steam rises and it is hot right through. If it looks dry, sprinkle a little water; do not pour.",
+   "t": "हळद घालून ढवळा, मग पोहे आणि मीठ घालून मिसळा; झाकण ठेवून मंद आचेवर 3–5 मिनिटे वाफवा. हळद फक्त काही सेकंद परता, मग पोहे घाला. प्रत्येक पोहा पिवळा होईपर्यंत पोहे हलक्या हाताने खालून वर परता, मग झाकण ठेवा. वाफ येऊ लागली आणि पोहे आतपर्यंत गरम झाले की उपमा तयार आहे. तो कोरडा वाटला तर थोडे पाणी शिंपडा; पाणी ओतू नका.",
+   "back": "Add the turmeric and stir, then add the poha and salt and mix; cover with a lid and steam on a low flame for 3–5 minutes. Fry the turmeric for only a few seconds, then add the poha. Turn the poha from bottom to top with a light hand until every flake is yellow, then put on the lid. When steam starts to come and the poha is hot right through, the upma is ready. If it seems dry, sprinkle a little water; do not pour water."
+  },
+  "seg.ad63fc1d3135": {
+   "src": "Turn the flame off and mix in the lemon juice and coriander. Taste for salt. Spoon the upma onto 4 plates. Sprinkle the kernels over each plate just before you eat. Each plate needs 1 tablespoon of kernels.",
+   "t": "आच बंद करा आणि लिंबाचा रस आणि कोथिंबीर घालून मिसळा. मीठ बरोबर आहे का ते चाखून पाहा. उपमा 4 प्लेटमध्ये वाढा. खाण्याच्या अगदी आधी प्रत्येक प्लेटमधल्या उपम्यावर सूर्यफुलाच्या भाजलेल्या बिया भुरभुरा. प्रत्येक प्लेटसाठी 1 मोठा चमचा बिया लागतात.",
+   "back": "Turn off the flame and add lemon juice and coriander leaves and mix. Taste to see whether the salt is right. Serve the upma in 4 plates. Just before eating, sprinkle roasted sunflower seeds on the upma in each plate. For each plate 1 big spoon of seeds is needed."
+  },
+  "seg.d6fad9e320d2": {
+   "src": "Bendakaya Pulusu recipe card",
+   "t": "बेंडकाया पुलुसुचे पाककृती कार्ड",
+   "back": "Bendakaya Pulusu recipe card"
+  },
+  "seg.ba5d3345e730": {
+   "src": "Atukula Upma with Sunflower Kernels recipe card",
+   "t": "सूर्यफुलाच्या सोललेल्या बियांसह अटुकुला उपमाचे पाककृती कार्ड",
+   "back": "Atukula upma with peeled sunflower seeds recipe card"
+  },
+  "seg.191479fc2097": {
+   "src": "Bellam Nimmakaya Sharbat with Sabja",
+   "t": "सब्जा बियांसह बेल्लम निम्मकाया सरबत",
+   "back": "Bellam nimmakaya sharbat with sabja seeds"
+  },
+  "seg.ec97d07a175a": {
+   "src": "Drink · makes 2 tall glasses",
+   "t": "पेय · 2 उंच ग्लासांसाठी",
+   "back": "Drink · for 2 tall glasses"
+  },
+  "seg.dd806ecd369d": {
+   "src": "Bellam Nimmakaya Sharbat with Sabja ⟦1⟧(Jaggery Lemonade with Sweet Basil Seeds)⟦/1⟧",
+   "t": "सब्जा बियांसह बेल्लम निम्मकाया सरबत ⟦1⟧(स्वीट बेसिलच्या बिया घातलेले गुळाचे लिंबू सरबत)⟦/1⟧",
+   "back": "Bellam nimmakaya sharbat with sabja seeds ⟦1⟧(jaggery lemon sharbat with sweet basil seeds put in)⟦/1⟧"
+  },
+  "seg.4304fa61ac10": {
+   "src": "⟦#1⟧ · ⟦#2⟧ · Bellam Nimmakaya Sharbat · Gud Nimbu Ka Sharbat",
+   "t": "⟦#1⟧ · ⟦#2⟧ · बेल्लम निम्मकाया सरबत · गुड निंबू का शरबत",
+   "back": "⟦#1⟧ · ⟦#2⟧ · Bellam nimmakaya sharbat · jaggery lemon sharbat"
+  },
+  "seg.4f7f862001b1": {
+   "src": "Bellam nimmakaya sharbat is lemon, jaggery and water in a tall glass, with soaked sabja seeds in every sip. Sabja is the seed of sweet basil. In water each small black seed puts on a soft, clear coat and keeps a light crunch in the middle.",
+   "t": "बेल्लम निम्मकाया सरबत म्हणजे उंच ग्लासमध्ये लिंबू, गूळ आणि पाणी, आणि प्रत्येक घोटात भिजवलेल्या सब्जा बिया. सब्जा म्हणजे स्वीट बेसिल नावाच्या रोपाची बी. पाण्यात प्रत्येक छोट्या काळ्या बीवर मऊ, पारदर्शक थर चढतो, आणि मध्यभागी ती हलकी कुरकुरीत राहते.",
+   "back": "Bellam nimmakaya sharbat means lemon, jaggery and water in a tall glass, and soaked sabja seeds in every sip. Sabja means the seed of a plant named sweet basil. In water a soft, transparent layer forms on every small black seed, and in the middle it stays lightly crunchy."
+  },
+  "seg.cd1685dfcd7e": {
+   "src": "Our cane jaggery is dark, so this drink is brown, not pale yellow, and it tastes deeper than one made with sugar. There is nothing to cook. The jaggery dissolves while the seeds soak, and two tall glasses are ready in 25 minutes.",
+   "t": "आमचा उसाचा गूळ गडद रंगाचा आहे, म्हणून हे सरबत फिकट पिवळे नाही, तर तपकिरी होते, आणि त्याची चव साखरेच्या सरबतापेक्षा जास्त गहिरी लागते. यात काहीही शिजवावे लागत नाही. सब्जा बिया भिजत असतानाच गूळ विरघळतो, आणि 25 मिनिटांत दोन उंच ग्लास तयार होतात.",
+   "back": "Our cane jaggery is dark in colour, so this sharbat turns out brown, not pale yellow, and its taste feels deeper than that of a sugar sharbat. Nothing has to be cooked in this. The jaggery dissolves while the sabja seeds are soaking, and two tall glasses are ready in 25 minutes."
+  },
+  "seg.a89acaf65ab5": {
+   "src": "⟦1⟧Cook⟦/1⟧0 min",
+   "t": "⟦1⟧शिजवणे⟦/1⟧0 मिनिटे",
+   "back": "⟦1⟧Cooking⟦/1⟧0 minutes"
+  },
+  "seg.5f183f2e5b45": {
+   "src": "⟦1⟧Makes⟦/1⟧2 tall glasses",
+   "t": "⟦1⟧प्रमाण⟦/1⟧2 उंच ग्लास",
+   "back": "⟦1⟧Quantity⟦/1⟧2 tall glasses"
+  },
+  "seg.8028b5951468": {
+   "src": "Total includes 15 minutes for the seeds to soak.",
+   "t": "एकूण वेळेत सब्जा बिया भिजण्याची 15 मिनिटेही धरली आहेत.",
+   "back": "The total time also includes the 15 minutes of soaking the sabja seeds."
+  },
+  "seg.4a76f476e25d": {
+   "src": "Soak 2 tsp sabja seeds in 2 cups of drinking water for 15 minutes. Meanwhile dissolve ¼ cup grated cane jaggery in ½ cup water and strain it. Stir in 2 tbsp lemon juice, a pinch of salt and ¼ tsp cardamom, add the soaked seeds with their water, pour over ice and drink at once.",
+   "t": "2 छोटे चमचे सब्जा बिया 2 कप पिण्याच्या पाण्यात 15 मिनिटे भिजवा. तोपर्यंत ¼ कप किसलेला उसाचा गूळ ½ कप पाण्यात विरघळवा आणि ते पाणी गाळून घ्या. त्यात 2 मोठे चमचे लिंबाचा रस, चिमूटभर मीठ आणि ¼ छोटा चमचा वेलची पूड ढवळून मिसळा, भिजवलेल्या बिया त्यांच्या पाण्यासह घाला, सरबत बर्फावर ओता आणि लगेच प्या.",
+   "back": "Soak 2 small spoons of sabja seeds in 2 cups of drinking water for 15 minutes. Meanwhile dissolve ¼ cup of grated cane jaggery in ½ cup of water and strain that water. Stir into it 2 big spoons of lemon juice, a pinch of salt and ¼ small spoon of cardamom powder, add the soaked seeds along with their water, pour the sharbat over ice and drink at once."
+  },
+  "seg.484dde437002": {
+   "src": "Ingredients ⟦1⟧makes 2 tall glasses⟦/1⟧",
+   "t": "साहित्य ⟦1⟧2 उंच ग्लासांसाठी⟦/1⟧",
+   "back": "Ingredients ⟦1⟧for 2 tall glasses⟦/1⟧"
+  },
+  "seg.d1a6d90c69ad": {
+   "src": "For the seeds",
+   "t": "बियांसाठी",
+   "back": "For the seeds"
+  },
+  "seg.04e2dfe32acf": {
+   "src": "2 tsp sabja seeds ⟦1⟧sabja ginjalu, 1 tsp for each glass; the seed of sweet basil, not of tulsi⟦/1⟧",
+   "t": "2 छोटे चमचे सब्जा बिया ⟦1⟧सब्जा गिंजलु, प्रत्येक ग्लाससाठी 1 छोटा चमचा; या स्वीट बेसिलच्या बिया आहेत, तुळशीच्या नाहीत⟦/1⟧",
+   "back": "2 small spoons of sabja seeds ⟦1⟧sabja ginjalu, 1 small spoon for each glass; these are sweet basil seeds, not tulsi seeds⟦/1⟧"
+  },
+  "seg.b11a4a80cc32": {
+   "src": "2 cups drinking water ⟦1⟧480 ml, at room temperature; it all goes into the drink⟦/1⟧",
+   "t": "2 कप पिण्याचे पाणी ⟦1⟧480 ml, खोलीच्या तापमानाचे; हे सगळे पाणी सरबतातच जाते⟦/1⟧",
+   "back": "2 cups of drinking water ⟦1⟧480 ml, at room temperature; all this water goes into the sharbat itself⟦/1⟧"
+  },
+  "seg.a19029aed61c": {
+   "src": "For the drink",
+   "t": "सरबतासाठी",
+   "back": "For the sharbat"
+  },
+  "seg.53eb7fd94353": {
+   "src": "¼ cup grated cane jaggery ⟦1⟧cheruku bellam, 45 g, lightly packed; that is 6 level tsp, about 22 g, for each glass⟦/1⟧",
+   "t": "¼ कप किसलेला उसाचा गूळ ⟦1⟧चेरुकु बेल्लम, 45 g, हलका दाबून भरलेला; म्हणजे प्रत्येक ग्लाससाठी काठापर्यंत सपाट भरलेले 6 छोटे चमचे, सुमारे 22 g⟦/1⟧",
+   "back": "¼ cup of grated cane jaggery ⟦1⟧cheruku bellam, 45 g, filled with a light press; that is, 6 small spoons filled level to the rim for each glass, about 22 g⟦/1⟧"
+  },
+  "seg.725e47294841": {
+   "src": "½ cup drinking water ⟦1⟧120 ml, to dissolve the jaggery⟦/1⟧",
+   "t": "½ कप पिण्याचे पाणी ⟦1⟧120 ml, गूळ विरघळवण्यासाठी⟦/1⟧",
+   "back": "½ cup of drinking water ⟦1⟧120 ml, for dissolving the jaggery⟦/1⟧"
+  },
+  "seg.44ee1c7cabca": {
+   "src": "2 tbsp lemon juice ⟦1⟧nimmarasam, 30 ml, from 1 large or 2 small lemons; 1 tbsp for each glass⟦/1⟧",
+   "t": "2 मोठे चमचे लिंबाचा रस ⟦1⟧निम्मरसम, 30 ml, 1 मोठ्या किंवा 2 छोट्या लिंबांचा; प्रत्येक ग्लाससाठी 1 मोठा चमचा⟦/1⟧",
+   "back": "2 big spoons of lemon juice ⟦1⟧nimmarasam, 30 ml, from 1 big or 2 small lemons; 1 big spoon for each glass⟦/1⟧"
+  },
+  "seg.d4bdc39438ca": {
+   "src": "a pinch of salt",
+   "t": "चिमूटभर मीठ",
+   "back": "A pinch of salt"
+  },
+  "seg.9a07d230b586": {
+   "src": "¼ tsp cardamom powder ⟦1⟧leave it out if you want only lemon and jaggery⟦/1⟧",
+   "t": "¼ छोटा चमचा वेलची पूड ⟦1⟧फक्त लिंबू आणि गुळाचीच चव हवी असेल तर घालू नका⟦/1⟧",
+   "back": "¼ small spoon of cardamom powder ⟦1⟧do not add it if you want only the taste of lemon and jaggery⟦/1⟧"
+  },
+  "seg.71cb643316fe": {
+   "src": "4 to 6 ice cubes ⟦1⟧made from drinking water⟦/1⟧",
+   "t": "बर्फाचे 4 ते 6 तुकडे ⟦1⟧पिण्याच्या पाण्यापासून केलेले⟦/1⟧",
+   "back": "4 to 6 pieces of ice ⟦1⟧made from drinking water⟦/1⟧"
+  },
+  "seg.401b847c0fd5": {
+   "src": "Care with the seeds and the water",
+   "t": "बिया आणि पाण्याबाबत काळजी",
+   "back": "Care about the seeds and the water"
+  },
+  "seg.53f088c15750": {
+   "src": "Never eat sabja seeds dry: they swell and can cause choking. Nobody should eat them dry, least of all small children or anyone who has trouble swallowing. If swallowing is a problem, ask a doctor before taking even soaked seeds.",
+   "t": "न भिजवलेल्या सब्जा बिया कधीही खाऊ नका: ओल्या होताच त्या फुगतात, गिळताना अडकू शकतात आणि श्वास अडू शकतो. न भिजवलेल्या बिया कोणीही खाऊ नयेत; लहान मुलांनी आणि ज्यांना गिळायला त्रास होतो त्यांनी तर न भिजवलेल्या बिया मुळीच खाऊ नयेत. गिळायला त्रास होत असेल, तर भिजवलेल्या बिया घेण्याआधीही डॉक्टरांना विचारा.",
+   "back": "Never eat sabja seeds that have not been soaked: as soon as they get wet they swell, they can get stuck while swallowing and the breath can get blocked. Nobody should eat unsoaked seeds; small children and those who have trouble swallowing should not eat unsoaked seeds at all. If there is trouble swallowing, ask the doctor even before taking soaked seeds."
+  },
+  "seg.6dacf37317b5": {
+   "src": "Do not give this drink to a child under 2: it has added jaggery, and small seeds can choke a toddler. Older small children should have only fully soaked seeds, with an adult beside them.",
+   "t": "2 वर्षांखालील मुलांना हे सरबत देऊ नका: यात गूळ घातलेला असतो, आणि छोट्या बिया अडकून त्यांचा श्वास अडू शकतो. त्यांच्यापेक्षा थोड्या मोठ्या मुलांना फक्त पूर्ण भिजलेल्या बियाच द्या, आणि तेव्हा एक मोठी व्यक्ती त्यांच्याजवळ असायला हवी.",
+   "back": "Do not give this sharbat to children under 2 years: it has jaggery added, and the small seeds can get stuck and block their breathing. To children a little older than them give only fully soaked seeds, and a grown-up person should be near them at that time."
+  },
+  "seg.b44674229a59": {
+   "src": "Nothing here is boiled, so use clean drinking water for the seeds, the jaggery and the ice.",
+   "t": "यात काहीही उकळले जात नाही, म्हणून बिया, गूळ आणि बर्फ या तिन्हींसाठी पिण्याचे स्वच्छ पाणीच वापरा.",
+   "back": "Nothing is boiled in this, so use only clean drinking water for all three: seeds, jaggery and ice."
+  },
+  "seg.e25b692cb6ab": {
+   "src": "Always soak the sabja first: 1 tsp in a glass of water for 15 minutes. For two glasses of sharbat, put 2 tsp sabja seeds and 2 cups (480 ml) drinking water in a wide bowl. Stir straight away, before the seeds can stick together.",
+   "t": "सब्जा बिया नेहमी आधी भिजवा: ग्लासभर पाण्यात 1 छोटा चमचा, 15 मिनिटे. दोन ग्लास सरबतासाठी, एका रुंद भांड्यात 2 छोटे चमचे सब्जा बिया आणि 2 कप (480 ml) पिण्याचे पाणी घाला. बिया एकमेकांना चिकटण्याआधी, लगेच ढवळा.",
+   "back": "Always soak sabja seeds first: 1 small spoon in a glassful of water, 15 minutes. For two glasses of sharbat, put 2 small spoons of sabja seeds and 2 cups (480 ml) of drinking water in a wide vessel. Stir at once, before the seeds stick to each other."
+  },
+  "seg.eb43c6fa8427": {
+   "src": "Grate the jaggery, wash the lemon and squeeze it while the seeds soak.",
+   "t": "सब्जा बिया भिजत असताना गूळ किसा, लिंबू धुवा आणि पिळून त्याचा रस काढा.",
+   "back": "While the sabja seeds are soaking, grate the jaggery, wash the lemon and squeeze out its juice."
+  },
+  "seg.116c688bfc5b": {
+   "src": "Grate or pound the cane jaggery until no lump is bigger than a peppercorn, so that it dissolves without heat. Strain the lemon juice to catch the pips and measure 2 tbsp.",
+   "t": "उसाचा गूळ इतका किसा किंवा कुटा की एकही खडा मिरीच्या दाण्यापेक्षा मोठा राहणार नाही, म्हणजे तो गरम न करताच विरघळेल. लिंबाच्या बिया निघून जाण्यासाठी लिंबाचा रस गाळा, आणि 2 मोठे चमचे रस मोजून घ्या.",
+   "back": "Grate or pound the cane jaggery so much that not a single lump bigger than a peppercorn remains, so that it dissolves without being heated. Strain the lemon juice so that the lemon pips come out, and measure out 2 big spoons of juice."
+  },
+  "seg.a0bc36be7454": {
+   "src": "Stir the seeds once more after a few minutes.",
+   "t": "काही मिनिटांनी सब्जा बिया आणखी एकदा ढवळा.",
+   "back": "After a few minutes stir the sabja seeds once more."
+  },
+  "seg.c642f658033f": {
+   "src": "Press any clump apart with the back of the spoon, then leave them to swell.",
+   "t": "कुठे बिया एकमेकांना चिकटून गुठळी झाली असेल, तर चमच्याच्या मागच्या बाजूने दाबून बिया सुट्या करा, मग त्यांना फुगू द्या.",
+   "back": "If seeds have stuck to each other and formed a lump anywhere, press with the back of a spoon to loosen the seeds, then let them swell."
+  },
+  "seg.229260e181a3": {
+   "src": "Dissolve the jaggery in ½ cup drinking water in a small bowl while the seeds soak. Stir now and then for 10 to 15 minutes, until you feel no lumps under the spoon. Strain it through a fine tea strainer or a clean thin cloth, into a jug that holds about 1 litre, and throw away any grit.",
+   "t": "सब्जा बिया भिजत असताना एका छोट्या भांड्यात ½ कप पिण्याच्या पाण्यात गूळ विरघळवा. चमच्याखाली एकही खडा लागणार नाही तोपर्यंत, 10 ते 15 मिनिटे मधूनमधून ढवळा. हे गुळाचे पाणी चहाच्या बारीक गाळणीतून किंवा स्वच्छ, पातळ कापडातून, साधारण 1 लिटर मावेल अशा जगमध्ये गाळा, आणि गाळल्यावर उरलेली रेती किंवा बारीक दगड टाकून द्या.",
+   "back": "While the sabja seeds are soaking, dissolve the jaggery in ½ cup of drinking water in a small vessel. Stir now and then for 10 to 15 minutes, until not a single lump is felt under the spoon. Strain this jaggery water through a fine tea strainer or a clean, thin cloth into a jug that holds about 1 litre, and throw away the sand or fine stones left after straining."
+  },
+  "seg.4081f3934902": {
+   "src": "Look at the seeds after the 15 minutes.",
+   "t": "15 मिनिटांनंतर सब्जा बिया पाहा.",
+   "back": "After 15 minutes, look at the sabja seeds."
+  },
+  "seg.6a33c7ce7b62": {
+   "src": "They are ready when every seed wears its own clear coat and no two are stuck in a clump. The small middle stays dark; that is how it should look. If some seeds are still bare, stir and wait 5 to 10 minutes more. Never eat sabja seeds dry: they swell and can cause choking.",
+   "t": "प्रत्येक बीवर तिचा स्वतःचा पारदर्शक थर चढला असेल आणि कोणत्याही दोन बिया एकमेकांना चिकटलेल्या नसतील, तेव्हा त्या तयार आहेत. बीचा मधला छोटा भाग गडदच राहतो; तो तसाच दिसायला हवा. काही बियांवर अजून थर चढला नसेल, तर बिया ढवळा आणि आणखी 5 ते 10 मिनिटे थांबा. न भिजवलेल्या सब्जा बिया कधीही खाऊ नका: ओल्या होताच त्या फुगतात, गिळताना अडकू शकतात आणि श्वास अडू शकतो.",
+   "back": "They are ready when each seed has its own transparent layer on it and no two seeds are stuck to each other. The small middle part of the seed stays dark; it should look just like that. If some seeds do not have a layer yet, stir the seeds and wait 5 to 10 minutes more. Never eat unsoaked sabja seeds: as soon as they get wet they swell, they can get stuck while swallowing and breathing can be blocked."
+  },
+  "seg.8cd54ed065b8": {
+   "src": "Stir the lemon juice, salt and cardamom into the jug, then the soaked seeds with their water.",
+   "t": "जगमधल्या गुळाच्या पाण्यात लिंबाचा रस, मीठ आणि वेलची ढवळून मिसळा, मग भिजवलेल्या बिया त्यांच्या पाण्यासह घालून ढवळा.",
+   "back": "Stir the lemon juice, salt and cardamom into the jaggery water in the jug, then add the soaked seeds along with their water and stir."
+  },
+  "seg.886edd02254e": {
+   "src": "Stir from the bottom of the jug, where the jaggery water settles.",
+   "t": "सरबत जगच्या तळापासून ढवळा, कारण गुळाचे पाणी तळाशी बसते.",
+   "back": "Stir the sharbat from the bottom of the jug, because the jaggery water settles at the bottom."
+  },
+  "seg.5978e03f3b04": {
+   "src": "Taste it before the ice goes in.",
+   "t": "बर्फ घालण्याआधी सरबताची चव पाहा.",
+   "back": "Taste the sharbat before adding ice."
+  },
+  "seg.4dfb875d5478": {
+   "src": "It should be a little strong, because the ice will thin it. Too sweet: add lemon juice, 1 tsp at a time. Too sour: add 1 tsp grated jaggery and stir until it is gone. Too thin in taste: add 2 tsp grated jaggery and 1 tsp lemon juice.",
+   "t": "सरबताची चव थोडी तीव्र असायला हवी, कारण बर्फामुळे ती सौम्य होईल. जास्त गोड असेल तर: लिंबाचा रस घाला, एका वेळी 1 छोटा चमचा. जास्त आंबट असेल तर: 1 छोटा चमचा किसलेला गूळ घाला आणि तो पूर्ण विरघळेपर्यंत ढवळा. चव सपक असेल तर: 2 छोटे चमचे किसलेला गूळ आणि 1 छोटा चमचा लिंबाचा रस घाला.",
+   "back": "The taste of the sharbat should be a little strong, because the ice will make it milder. If it is too sweet: add lemon juice, 1 small spoon at a time. If it is too sour: add 1 small spoon of grated jaggery and stir until it dissolves fully. If the taste is bland: add 2 small spoons of grated jaggery and 1 small spoon of lemon juice."
+  },
+  "seg.09e26ccc0dc4": {
+   "src": "Put 2 or 3 ice cubes into each tall glass.",
+   "t": "प्रत्येक उंच ग्लासमध्ये बर्फाचे 2 किंवा 3 तुकडे घाला.",
+   "back": "Put 2 or 3 pieces of ice in each tall glass."
+  },
+  "seg.0bce2d0a13c2": {
+   "src": "Each glass must hold about 400 ml; if yours are smaller, share the drink and the ice between 3 glasses. Use only ice made from drinking water. Put a long spoon in each glass, to stir up the seeds as you drink.",
+   "t": "प्रत्येक ग्लासमध्ये सुमारे 400 ml मावायला हवे; तुमचे ग्लास छोटे असतील, तर सरबत आणि बर्फ 3 ग्लासांमध्ये वाटून घ्या. फक्त पिण्याच्या पाण्यापासून केलेलाच बर्फ वापरा. प्रत्येक ग्लासमध्ये एक लांब चमचा ठेवा, म्हणजे पिताना बिया ढवळता येतील.",
+   "back": "Each glass should hold about 400 ml; if your glasses are small, divide the sharbat and ice among 3 glasses. Use only ice made from drinking water. Keep a long spoon in each glass, so that the seeds can be stirred while drinking."
+  },
+  "seg.9b66eae2cb55": {
+   "src": "Stir the jug from the bottom just before you pour, because the seeds sink.",
+   "t": "ग्लासमध्ये ओतण्याच्या अगदी आधी जगमधले सरबत तळापासून ढवळा, कारण बिया खाली बसतात.",
+   "back": "Stir the sharbat in the jug from the bottom just before pouring it into the glasses, because the seeds settle down."
+  },
+  "seg.e81de972355e": {
+   "src": "Pour over clean ice and drink at once. Do not give this drink to a child under 2: it has added jaggery, and small seeds can choke a toddler.",
+   "t": "सरबत स्वच्छ बर्फावर ओता आणि लगेच प्या. 2 वर्षांखालील मुलांना हे सरबत देऊ नका: यात गूळ घातलेला असतो, आणि छोट्या बिया अडकून त्यांचा श्वास अडू शकतो.",
+   "back": "Pour the sharbat over clean ice and drink at once. Do not give this sharbat to children under 2 years: it has jaggery added, and the small seeds can get stuck and block their breathing."
+  },
+  "seg.127e786a85b1": {
+   "src": "Be generous with the soaking water. The seeds take only what they need, and a full glass for each teaspoon keeps them from clumping.",
+   "t": "भिजवण्यासाठी पाणी भरपूर घ्या. बिया त्यांना लागेल तेवढेच पाणी घेतात, आणि बियांच्या प्रत्येक छोट्या चमच्यासाठी ग्लासभर पाणी असले की त्या एकमेकांना चिकटत नाहीत.",
+   "back": "Take plenty of water for soaking. The seeds take only as much water as they need, and when there is a glassful of water for each small spoon of seeds they do not stick to each other."
+  },
+  "seg.1358841cb4c7": {
+   "src": "If the jaggery is hard and lumps remain, warm the jaggery water on a low flame, stirring with a spoon, only until they melt. Do not touch or taste it while it is hot. Let it cool completely before you add the lemon juice and the seeds.",
+   "t": "गूळ कडक असेल आणि खडे राहिले, तर गुळाचे पाणी मंद आचेवर चमच्याने ढवळत गरम करा, फक्त खडे वितळेपर्यंत. ते गरम असताना त्याला हात लावू नका आणि ते चाखू नका. लिंबाचा रस आणि बिया घालण्याआधी ते पूर्ण थंड होऊ द्या.",
+   "back": "If the jaggery is hard and lumps remain, heat the jaggery water on a low flame while stirring with a spoon, only until the lumps melt. While it is hot do not touch it and do not taste it. Let it cool completely before adding the lemon juice and seeds."
+  },
+  "seg.a47b8c60006e": {
+   "src": "For a colder drink, keep the strained jaggery water and the soaked seeds, covered, in the fridge for 30 minutes before you mix them.",
+   "t": "सरबत आणखी थंड हवे असेल, तर गाळलेले गुळाचे पाणी आणि भिजवलेल्या बिया एकत्र करण्याआधी दोन्ही झाकून 30 मिनिटे फ्रिजमध्ये ठेवा.",
+   "back": "If you want the sharbat colder, cover both the strained jaggery water and the soaked seeds and keep them in the fridge for 30 minutes before combining them."
+  },
+  "seg.1384684f6421": {
+   "src": "Plain lemon water with sabja: leave out the jaggery and cardamom. Stir the lemon juice, the salt and the ½ cup water straight into the soaked seeds.",
+   "t": "सब्जा बिया घातलेले साधे लिंबू पाणी: गूळ आणि वेलची वगळा. लिंबाचा रस, मीठ आणि ½ कप पाणी थेट भिजवलेल्या बियांमध्ये ढवळून मिसळा.",
+   "back": "Plain lemon water with sabja seeds: leave out the jaggery and cardamom. Stir the lemon juice, salt and ½ cup of water directly into the soaked seeds."
+  },
+  "seg.e1637bd9cfcf": {
+   "src": "With dry ginger: add ¼ tsp dry ginger powder (sonti podi) together with the cardamom.",
+   "t": "सुंठीसह: वेलचीसोबतच ¼ छोटा चमचा सुंठ पूड (सोंठि पोडि) घाला.",
+   "back": "With dry ginger: along with the cardamom add ¼ small spoon of dry ginger powder (sonthi podi)."
+  },
+  "seg.3f19c4e75ecc": {
+   "src": "With cumin: leave out the cardamom. Add ½ tsp roasted cumin powder, and use ¼ tsp black salt in place of the pinch of salt.",
+   "t": "जिऱ्यासह: वेलची वगळा. ½ छोटा चमचा भाजलेल्या जिऱ्याची पूड घाला, आणि चिमूटभर मिठाऐवजी ¼ छोटा चमचा काळे मीठ वापरा.",
+   "back": "With cumin: leave out the cardamom. Add ½ small spoon of roasted cumin powder, and use ¼ small spoon of black salt instead of the pinch of salt."
+  },
+  "seg.88816cccc6b8": {
+   "src": "In falooda: drain the soaked seeds and spoon them into boiled and chilled milk with rose syrup and boiled, cooled falooda sev; no lemon here, because it curdles milk.",
+   "t": "फालुद्यात: भिजवलेल्या बियांमधले पाणी निथळून टाका. उकळून थंड केलेल्या दुधात गुलाबाचे सिरप, उकडून थंड केलेली फालुदा शेव आणि या बिया चमच्याने घाला; यात लिंबू घालू नका, कारण त्यामुळे दूध फाटते.",
+   "back": "In falooda: drain off and throw away the water in the soaked seeds. Into milk that has been boiled and cooled, add rose syrup, falooda sev that has been boiled and cooled, and these seeds with a spoon; do not add lemon to this, because it makes the milk curdle."
+  },
+  "seg.58d369256f76": {
+   "src": "Serve it as soon as it is mixed, each glass with a long spoon. It goes well beside something salty, such as a plate of kaju upma. Put a lemon wedge on the side for anyone who likes it more sour.",
+   "t": "सरबत मिसळून झाले की लगेच द्या, प्रत्येक ग्लाससोबत एक लांब चमचा ठेवून. त्यासोबत एखादा खारा पदार्थ छान लागतो, जसे काजू उपम्याची एक प्लेट. ज्यांना जास्त आंबट आवडते त्यांच्यासाठी बाजूला लिंबाची एक फोड ठेवा.",
+   "back": "Serve the sharbat as soon as it is mixed, keeping a long spoon with each glass. Some salty dish tastes nice with it, such as a plate of cashew upma. For those who like it more sour, keep a wedge of lemon on the side."
+  },
+  "seg.bed7bdb5032f": {
+   "src": "This drink turns thicker as it stands, so mix only what you will drink now. If some is left, cover it, put it in the fridge and finish it the same day. Soaked seeds keep better on their own: as soon as they have swelled, cover them, put them in the fridge and use them within 1 day. Stir in a little drinking water if they have set thick. Throw them away if they smell sour or show bubbles.",
+   "t": "हे सरबत ठेवल्यावर घट्ट होत जाते, म्हणून आत्ता प्यायचे असेल तेवढेच मिसळा. थोडे उरले, तर ते झाकून फ्रिजमध्ये ठेवा आणि त्याच दिवशी संपवा. भिजवलेल्या बिया वेगळ्या ठेवल्या तर जास्त टिकतात: त्या फुगल्या की लगेच झाकून फ्रिजमध्ये ठेवा आणि 1 दिवसाच्या आत वापरा. त्या घट्ट झाल्या असतील, तर थोडे पिण्याचे पाणी घालून ढवळा. बियांना आंबट वास आला किंवा त्यांत बुडबुडे दिसले, तर त्या टाकून द्या.",
+   "back": "This sharbat goes on thickening when kept, so mix only as much as you want to drink now. If a little is left over, cover it, keep it in the fridge and finish it the same day. Soaked seeds keep longer if kept separately: as soon as they have swollen, cover them, keep them in the fridge and use within 1 day. If they have become thick, add a little drinking water and stir. If the seeds smell sour or bubbles are seen in them, throw them away."
+  },
+  "seg.e424539283db": {
+   "src": "The basic drink has no milk, wheat, nuts, peanut, soya or sesame in its ingredient list. Seeds and spices can carry traces of other foods, so read the label of each pack if you have an allergy. The falooda variation contains milk, and some falooda sev contains wheat (gluten).",
+   "t": "साध्या सरबताच्या साहित्यात दूध, गहू, काजू-बदामासारखे नट्स, शेंगदाणे, सोया किंवा तीळ नाहीत. बिया आणि मसाल्यांमध्ये इतर पदार्थांचे अंश असू शकतात, म्हणून ॲलर्जी असेल तर प्रत्येक पॅकवरचे लेबल वाचा. फालुद्याच्या प्रकारात दूध असते, आणि काही फालुदा शेवेत गहू (ग्लूटेन) असतो.",
+   "back": "The ingredients of the plain sharbat have no milk, wheat, nuts such as cashew and almond, peanuts, soya or sesame. Seeds and spices can have traces of other foods, so if you have an allergy read the label on each pack. The falooda version has milk, and some falooda sev has wheat (gluten)."
+  },
+  "seg.e0cfaf4a1b07": {
+   "src": "Can I eat sabja seeds dry?",
+   "t": "सब्जा बिया न भिजवता खाता येतात का?",
+   "back": "Can sabja seeds be eaten without soaking?"
+  },
+  "seg.3605f83a4111": {
+   "src": "No. Never eat sabja seeds dry: they swell and can cause choking. This matters most for small children and for people who have trouble swallowing.",
+   "t": "नाही. न भिजवलेल्या सब्जा बिया कधीही खाऊ नका: ओल्या होताच त्या फुगतात, गिळताना अडकू शकतात आणि श्वास अडू शकतो. हे लहान मुलांसाठी आणि ज्यांना गिळायला त्रास होतो त्यांच्यासाठी सर्वात महत्त्वाचे आहे.",
+   "back": "No. Never eat unsoaked sabja seeds: as soon as they get wet they swell, they can get stuck while swallowing and breathing can be blocked. This is most important for small children and for those who have trouble swallowing."
+  },
+  "seg.b94a26694d58": {
+   "src": "How long should sabja seeds soak?",
+   "t": "सब्जा बिया किती वेळ भिजवाव्यात?",
+   "back": "How long should sabja seeds be soaked?"
+  },
+  "seg.32261f8a1b44": {
+   "src": "Always soak the sabja first: 1 tsp in a glass of water for 15 minutes. They are ready when every seed has its own clear coat. If some are still bare, give them 5 to 10 minutes more.",
+   "t": "सब्जा बिया नेहमी आधी भिजवा: ग्लासभर पाण्यात 1 छोटा चमचा, 15 मिनिटे. प्रत्येक बीवर तिचा स्वतःचा पारदर्शक थर चढला की त्या तयार आहेत. काही बियांवर अजून थर चढला नसेल, तर त्यांना आणखी 5 ते 10 मिनिटे द्या.",
+   "back": "Always soak sabja seeds first: 1 small spoon in a glassful of water, 15 minutes. They are ready once each seed has its own transparent layer on it. If some seeds do not have a layer yet, give them 5 to 10 minutes more."
+  },
+  "seg.9c034bc6450d": {
+   "src": "Can I soak sabja seeds the night before?",
+   "t": "सब्जा बिया आदल्या रात्री भिजवून ठेवता येतात का?",
+   "back": "Can sabja seeds be soaked the night before and kept?"
+  },
+  "seg.d593841c1533": {
+   "src": "Yes. Soak them, cover them, keep them in the fridge and use them within 1 day. Add the jaggery water and lemon juice only when you are ready to drink.",
+   "t": "हो. त्या भिजवा, झाका, फ्रिजमध्ये ठेवा आणि 1 दिवसाच्या आत वापरा. गुळाचे पाणी आणि लिंबाचा रस प्यायच्या वेळीच घाला.",
+   "back": "Yes. Soak them, cover them, keep them in the fridge and use within 1 day. Add the jaggery water and lemon juice only at the time of drinking."
+  },
+  "seg.a9fa2ee77efc": {
+   "src": "How many glasses can I make from one pack of jaggery?",
+   "t": "गुळाच्या एका पॅकमधून किती ग्लास सरबत करता येते?",
+   "back": "How many glasses of sharbat can be made from one pack of jaggery?"
+  },
+  "seg.079d89f712eb": {
+   "src": "One 540 g pack of cane jaggery is enough to make this recipe 12 times, which is 24 tall glasses.",
+   "t": "उसाच्या गुळाचा एक 540 g पॅक ही पाककृती 12 वेळा करायला पुरतो, म्हणजे 24 उंच ग्लास सरबत.",
+   "back": "One 540 g pack of cane jaggery is enough to make this recipe 12 times, that is, 24 tall glasses of sharbat."
+  },
+  "seg.1b6b07ecdabb": {
+   "src": "Lemon juice, cane jaggery and soaked sabja seeds over ice. Always soak first: 1 tsp sabja in a glass of water for 15 minutes. Makes 2 tall glasses.",
+   "t": "लिंबाचा रस, उसाचा गूळ आणि भिजवलेल्या सब्जा बिया, बर्फावर ओतून. बिया नेहमी आधी भिजवा: ग्लासभर पाण्यात 1 छोटा चमचा सब्जा बिया, 15 मिनिटे. 2 उंच ग्लासांसाठी.",
+   "back": "Lemon juice, cane jaggery and soaked sabja seeds, poured over ice. Always soak the seeds first: 1 small spoon of sabja seeds in a glassful of water, 15 minutes. For 2 tall glasses."
+  },
+  "seg.65b4d0a10334": {
+   "src": "Bellam Nimmakaya Sharbat with Sabja (Jaggery Lemonade with Sweet Basil Seeds) · 1acrefarms",
+   "t": "सब्जा बियांसह बेल्लम निम्मकाया सरबत (स्वीट बेसिलच्या बिया घातलेले गुळाचे लिंबू सरबत) · 1acrefarms",
+   "back": "Bellam nimmakaya sharbat with sabja seeds (jaggery lemon sharbat with sweet basil seeds put in) · 1acrefarms"
+  },
+  "seg.6e4507630b83": {
+   "src": "Bellam Nimmakaya Sharbat with Sabja: the recipe card from 1acrefarms, with ingredients and method",
+   "t": "सब्जा बियांसह बेल्लम निम्मकाया सरबत: 1acrefarms चे पाककृती कार्ड, साहित्य आणि कृतीसह",
+   "back": "Bellam nimmakaya sharbat with sabja seeds: recipe card of 1acrefarms, with ingredients and method"
+  },
+  "seg.c88c497724d2": {
+   "src": "2 tsp sabja seeds",
+   "t": "2 छोटे चमचे सब्जा बिया",
+   "back": "2 small spoons of sabja seeds"
+  },
+  "seg.d26c425477b0": {
+   "src": "2 cups drinking water",
+   "t": "2 कप पिण्याचे पाणी",
+   "back": "2 cups of drinking water"
+  },
+  "seg.bbe51fc3bb10": {
+   "src": "¼ cup grated cane jaggery",
+   "t": "¼ कप किसलेला उसाचा गूळ",
+   "back": "¼ cup of grated cane jaggery"
+  },
+  "seg.41188aa7e787": {
+   "src": "½ cup drinking water",
+   "t": "½ कप पिण्याचे पाणी",
+   "back": "½ cup of drinking water"
+  },
+  "seg.3e4d281da336": {
+   "src": "2 tbsp lemon juice",
+   "t": "2 मोठे चमचे लिंबाचा रस",
+   "back": "2 big spoons of lemon juice"
+  },
+  "seg.b9940c585123": {
+   "src": "4 to 6 ice cubes",
+   "t": "बर्फाचे 4 ते 6 तुकडे",
+   "back": "4 to 6 pieces of ice"
+  },
+  "seg.a0ff92cff3a1": {
+   "src": "Grate the jaggery, wash the lemon and squeeze it while the seeds soak. Grate or pound the cane jaggery until no lump is bigger than a peppercorn, so that it dissolves without heat. Strain the lemon juice to catch the pips and measure 2 tbsp.",
+   "t": "सब्जा बिया भिजत असताना गूळ किसा, लिंबू धुवा आणि पिळून त्याचा रस काढा. उसाचा गूळ इतका किसा किंवा कुटा की एकही खडा मिरीच्या दाण्यापेक्षा मोठा राहणार नाही, म्हणजे तो गरम न करताच विरघळेल. लिंबाच्या बिया निघून जाण्यासाठी लिंबाचा रस गाळा, आणि 2 मोठे चमचे रस मोजून घ्या.",
+   "back": "While the sabja seeds are soaking, grate the jaggery, wash the lemon and squeeze out its juice. Grate or pound the cane jaggery so much that not a single lump bigger than a peppercorn remains, so that it dissolves without being heated. Strain the lemon juice so that the lemon pips come out, and measure out 2 big spoons of juice."
+  },
+  "seg.c122d60d3539": {
+   "src": "Stir the seeds once more after a few minutes. Press any clump apart with the back of the spoon, then leave them to swell.",
+   "t": "काही मिनिटांनी सब्जा बिया आणखी एकदा ढवळा. कुठे बिया एकमेकांना चिकटून गुठळी झाली असेल, तर चमच्याच्या मागच्या बाजूने दाबून बिया सुट्या करा, मग त्यांना फुगू द्या.",
+   "back": "After a few minutes stir the sabja seeds once more. If seeds have stuck to each other and formed a lump anywhere, press with the back of a spoon to loosen the seeds, then let them swell."
+  },
+  "seg.c9de71104950": {
+   "src": "Look at the seeds after the 15 minutes. They are ready when every seed wears its own clear coat and no two are stuck in a clump. The small middle stays dark; that is how it should look. If some seeds are still bare, stir and wait 5 to 10 minutes more. Never eat sabja seeds dry: they swell and can cause choking.",
+   "t": "15 मिनिटांनंतर सब्जा बिया पाहा. प्रत्येक बीवर तिचा स्वतःचा पारदर्शक थर चढला असेल आणि कोणत्याही दोन बिया एकमेकांना चिकटलेल्या नसतील, तेव्हा त्या तयार आहेत. बीचा मधला छोटा भाग गडदच राहतो; तो तसाच दिसायला हवा. काही बियांवर अजून थर चढला नसेल, तर बिया ढवळा आणि आणखी 5 ते 10 मिनिटे थांबा. न भिजवलेल्या सब्जा बिया कधीही खाऊ नका: ओल्या होताच त्या फुगतात, गिळताना अडकू शकतात आणि श्वास अडू शकतो.",
+   "back": "After 15 minutes, look at the sabja seeds. They are ready when each seed has its own transparent layer on it and no two seeds are stuck to each other. The small middle part of the seed stays dark; it should look just like that. If some seeds do not have a layer yet, stir the seeds and wait 5 to 10 minutes more. Never eat unsoaked sabja seeds: as soon as they get wet they swell, they can get stuck while swallowing and breathing can be blocked."
+  },
+  "seg.9f525a3e972d": {
+   "src": "Stir the lemon juice, salt and cardamom into the jug, then the soaked seeds with their water. Stir from the bottom of the jug, where the jaggery water settles.",
+   "t": "जगमधल्या गुळाच्या पाण्यात लिंबाचा रस, मीठ आणि वेलची ढवळून मिसळा, मग भिजवलेल्या बिया त्यांच्या पाण्यासह घालून ढवळा. सरबत जगच्या तळापासून ढवळा, कारण गुळाचे पाणी तळाशी बसते.",
+   "back": "Stir the lemon juice, salt and cardamom into the jaggery water in the jug, then add the soaked seeds along with their water and stir. Stir the sharbat from the bottom of the jug, because the jaggery water settles at the bottom."
+  },
+  "seg.b73ddd095078": {
+   "src": "Taste it before the ice goes in. It should be a little strong, because the ice will thin it. Too sweet: add lemon juice, 1 tsp at a time. Too sour: add 1 tsp grated jaggery and stir until it is gone. Too thin in taste: add 2 tsp grated jaggery and 1 tsp lemon juice.",
+   "t": "बर्फ घालण्याआधी सरबताची चव पाहा. सरबताची चव थोडी तीव्र असायला हवी, कारण बर्फामुळे ती सौम्य होईल. जास्त गोड असेल तर: लिंबाचा रस घाला, एका वेळी 1 छोटा चमचा. जास्त आंबट असेल तर: 1 छोटा चमचा किसलेला गूळ घाला आणि तो पूर्ण विरघळेपर्यंत ढवळा. चव सपक असेल तर: 2 छोटे चमचे किसलेला गूळ आणि 1 छोटा चमचा लिंबाचा रस घाला.",
+   "back": "Taste the sharbat before adding ice. The taste of the sharbat should be a little strong, because the ice will make it milder. If it is too sweet: add lemon juice, 1 small spoon at a time. If it is too sour: add 1 small spoon of grated jaggery and stir until it dissolves fully. If the taste is bland: add 2 small spoons of grated jaggery and 1 small spoon of lemon juice."
+  },
+  "seg.4f3130fa3dab": {
+   "src": "Put 2 or 3 ice cubes into each tall glass. Each glass must hold about 400 ml; if yours are smaller, share the drink and the ice between 3 glasses. Use only ice made from drinking water. Put a long spoon in each glass, to stir up the seeds as you drink.",
+   "t": "प्रत्येक उंच ग्लासमध्ये बर्फाचे 2 किंवा 3 तुकडे घाला. प्रत्येक ग्लासमध्ये सुमारे 400 ml मावायला हवे; तुमचे ग्लास छोटे असतील, तर सरबत आणि बर्फ 3 ग्लासांमध्ये वाटून घ्या. फक्त पिण्याच्या पाण्यापासून केलेलाच बर्फ वापरा. प्रत्येक ग्लासमध्ये एक लांब चमचा ठेवा, म्हणजे पिताना बिया ढवळता येतील.",
+   "back": "Put 2 or 3 pieces of ice in each tall glass. Each glass should hold about 400 ml; if your glasses are small, divide the sharbat and ice among 3 glasses. Use only ice made from drinking water. Keep a long spoon in each glass, so that the seeds can be stirred while drinking."
+  },
+  "seg.84e431f79073": {
+   "src": "Stir the jug from the bottom just before you pour, because the seeds sink. Pour over clean ice and drink at once. Do not give this drink to a child under 2: it has added jaggery, and small seeds can choke a toddler.",
+   "t": "ग्लासमध्ये ओतण्याच्या अगदी आधी जगमधले सरबत तळापासून ढवळा, कारण बिया खाली बसतात. सरबत स्वच्छ बर्फावर ओता आणि लगेच प्या. 2 वर्षांखालील मुलांना हे सरबत देऊ नका: यात गूळ घातलेला असतो, आणि छोट्या बिया अडकून त्यांचा श्वास अडू शकतो.",
+   "back": "Stir the sharbat in the jug from the bottom just before pouring it into the glasses, because the seeds settle down. Pour the sharbat over clean ice and drink at once. Do not give this sharbat to children under 2 years: it has jaggery added, and the small seeds can get stuck and block their breathing."
+  },
+  "seg.f19c95b26b3c": {
+   "src": "Chia Pudding with Milk and Palm Jaggery",
+   "t": "दूध आणि ताडाच्या गुळाचे चिया पुडिंग",
+   "back": "Chia pudding of milk and palm jaggery"
+  },
+  "seg.9c508bf21ff9": {
+   "src": "Modern sweet · makes 2 bowls",
+   "t": "आधुनिक गोड पदार्थ · 2 वाट्या होतात",
+   "back": "Modern sweet dish · makes 2 small bowls"
+  },
+  "seg.1719d534ec6e": {
+   "src": "Chia Pudding with Milk and Palm Jaggery ⟦1⟧(Chia Ginjalu in Milk)⟦/1⟧",
+   "t": "दूध आणि ताडाच्या गुळाचे चिया पुडिंग ⟦1⟧(दुधात भिजवलेल्या चिया बिया)⟦/1⟧",
+   "back": "Chia pudding of milk and palm jaggery ⟦1⟧(chia seeds soaked in milk)⟦/1⟧"
+  },
+  "seg.288e906067d9": {
+   "src": "⟦#1⟧ · ⟦#2⟧ · Chia Ginjala Pudding · Tad Ke Gud Wali Chia Pudding",
+   "t": "⟦#1⟧ · ⟦#2⟧ · चिया गिंजला पुडिंग · ताडाच्या गुळाचे चिया पुडिंग",
+   "back": "⟦#1⟧ · ⟦#2⟧ · Chia ginjala pudding · Chia pudding of palm jaggery"
+  },
+  "seg.eaa3b5fa36b4": {
+   "src": "This is a modern sweet, not an old Telugu recipe. Chia comes from Mexico and Central America and is new to our kitchens. The tiny seeds drink up the milk, grow a coat of jelly and turn it into a soft, thick pudding that you eat with a spoon.",
+   "t": "हा आधुनिक गोड पदार्थ आहे, जुनी तेलुगु पाककृती नाही. चिया मूळची मेक्सिको आणि मध्य अमेरिकेतली आहे, आणि आपल्या स्वयंपाकघरांत ती नवीन आहे. या बारीक बिया दूध शोषून घेतात, त्यांच्यावर जेलीसारखे आवरण येते, आणि दुधाचे मऊ, घट्ट पुडिंग होते, जे चमच्याने खातात.",
+   "back": "This is a modern sweet dish, not an old Telugu recipe. Chia is originally from Mexico and Central America, and it is new in our kitchens. These tiny seeds soak up milk, a jelly-like coating comes on them, and the milk becomes a soft, thick pudding, which is eaten with a spoon."
+  },
+  "seg.1e8227714bfd": {
+   "src": "Our palm jaggery gives it a pale toffee colour and a deep, slightly smoky taste. You melt it, strain it and let it cool first, so that the milk does not split. The work takes about 20 minutes and the fridge does the rest: mix it in the morning for the evening, or at night for breakfast. This recipe makes 2 bowls.",
+   "t": "आमच्या ताडाच्या गुळामुळे पुडिंगला टॉफीसारखा फिकट रंग आणि गहिरी, किंचित धुरकट चव येते. गूळ आधी वितळवायचा, गाळायचा आणि थंड होऊ द्यायचा, म्हणजे दूध फाटत नाही. कामाला सुमारे 20 मिनिटे लागतात आणि बाकीचे काम फ्रिज करतो: संध्याकाळसाठी सकाळी मिसळून ठेवा, किंवा नाश्त्यासाठी रात्री. या पाककृतीत 2 वाट्या पुडिंग होते.",
+   "back": "Because of our palm jaggery the pudding gets a pale toffee-like colour and a deep, slightly smoky taste. The jaggery is to be melted first, strained and allowed to cool, so that the milk does not split. The work takes about 20 minutes and the fridge does the rest of the work: mix it in the morning and keep it for the evening, or at night for breakfast. This recipe makes 2 small bowls of pudding."
+  },
+  "seg.3490dae1158f": {
+   "src": "⟦1⟧Total⟦/1⟧4 h 35 min",
+   "t": "⟦1⟧एकूण⟦/1⟧4 तास 35 मिनिटे",
+   "back": "⟦1⟧Total⟦/1⟧4 hours 35 minutes"
+  },
+  "seg.9cf80c9a1044": {
+   "src": "⟦1⟧Makes⟦/1⟧2 bowls",
+   "t": "⟦1⟧होतात⟦/1⟧2 वाट्या",
+   "back": "⟦1⟧Makes⟦/1⟧2 small bowls"
+  },
+  "seg.4a13f6b68dff": {
+   "src": "Total includes 4 hours in the fridge, but not the time the boiled milk takes to cool.",
+   "t": "एकूण वेळेत फ्रिजमधले 4 तास धरले आहेत, पण उकळलेले दूध थंड व्हायला लागणारा वेळ धरलेला नाही.",
+   "back": "The total time counts the 4 hours in the fridge, but does not count the time the boiled milk needs to cool."
+  },
+  "seg.fe70d79c1696": {
+   "src": "Stir ¼ cup chia seeds into 1 cup lukewarm milk sweetened with cool palm jaggery syrup. Stir again at 5 and 15 minutes, then chill for at least 4 hours or overnight. Top with banana or mango.",
+   "t": "ताडाच्या गुळाचा थंड झालेला पाक घालून गोड केलेल्या 1 कप कोमट दुधात ¼ कप चिया बिया ढवळून मिसळा. 5 मिनिटांनी पुन्हा ढवळा आणि एकूण 15 मिनिटे झाल्यावर आणखी एकदा ढवळा, मग कमीत कमी 4 तास किंवा रात्रभर फ्रिजमध्ये थंड करा. वरून केळे किंवा आंबा घाला.",
+   "back": "Stir ¼ cup chia seeds into 1 cup lukewarm milk sweetened by adding cooled palm jaggery syrup. Stir again after 5 minutes and stir one more time when 15 minutes in all have passed, then chill in the fridge for at least 4 hours or overnight. Put banana or mango on top."
+  },
+  "seg.bfa8deec4f55": {
+   "src": "Ingredients ⟦1⟧makes 2 bowls⟦/1⟧",
+   "t": "साहित्य ⟦1⟧2 वाट्या होतात⟦/1⟧",
+   "back": "Ingredients ⟦1⟧makes 2 small bowls⟦/1⟧"
+  },
+  "seg.7c5a959c8718": {
+   "src": "For the pudding",
+   "t": "पुडिंगसाठी",
+   "back": "For the pudding"
+  },
+  "seg.3ad85212fe44": {
+   "src": "1 cup milk ⟦1⟧240 ml; any milk you use at home⟦/1⟧",
+   "t": "1 कप दूध ⟦1⟧240 ml; घरी वापरता ते कोणतेही दूध चालेल⟦/1⟧",
+   "back": "1 cup milk ⟦1⟧240 ml; any milk that you use at home will do⟦/1⟧"
+  },
+  "seg.2d581572294f": {
+   "src": "¼ cup chia seeds ⟦1⟧4 level tbsp, about 45 g⟦/1⟧",
+   "t": "¼ कप चिया बिया ⟦1⟧4 मोठे चमचे, सपाट भरलेले, सुमारे 45 g⟦/1⟧",
+   "back": "¼ cup chia seeds ⟦1⟧4 big spoons, filled level, about 45 g⟦/1⟧"
+  },
+  "seg.d2545fb58689": {
+   "src": "2 tbsp grated palm jaggery ⟦1⟧thati bellam, 20 g; up to 3 tbsp, 30 g, if you like it sweeter⟦/1⟧",
+   "t": "2 मोठे चमचे किसलेला ताडाचा गूळ ⟦1⟧ताटि बेल्लम, 20 g; जास्त गोड आवडत असेल तर 3 मोठे चमचे, म्हणजे 30 g पर्यंत⟦/1⟧",
+   "back": "2 big spoons grated palm jaggery ⟦1⟧tati bellam, 20 g; if you like it sweeter, 3 big spoons, that is up to 30 g⟦/1⟧"
+  },
+  "seg.0f45076ed69c": {
+   "src": "2 tbsp water ⟦1⟧30 ml, to melt the jaggery⟦/1⟧",
+   "t": "2 मोठे चमचे पाणी ⟦1⟧30 ml, गूळ वितळवण्यासाठी⟦/1⟧",
+   "back": "2 big spoons water ⟦1⟧30 ml, for melting the jaggery⟦/1⟧"
+  },
+  "seg.1520aab870a7": {
+   "src": "a pinch of cardamom powder (optional)",
+   "t": "चिमूटभर वेलची पूड (हवी असल्यास)",
+   "back": "A pinch of cardamom powder (if wanted)"
+  },
+  "seg.b3e1562ee099": {
+   "src": "1 small ripe banana or ½ cup ripe mango pieces ⟦1⟧cut just before you eat⟦/1⟧",
+   "t": "1 लहान पिकलेले केळे किंवा ½ कप पिकलेल्या आंब्याचे तुकडे ⟦1⟧खाण्याच्या अगदी आधी कापा⟦/1⟧",
+   "back": "1 small ripe banana or ½ cup pieces of ripe mango ⟦1⟧cut just before eating⟦/1⟧"
+  },
+  "seg.9d18e159a18d": {
+   "src": "Care with hot milk, hot syrup and dry seeds",
+   "t": "गरम दूध, गरम पाक आणि न भिजवलेल्या बिया यांपासून सावध राहा",
+   "back": "Be careful of hot milk, hot syrup and seeds that have not been soaked"
+  },
+  "seg.83b3ddf0a908": {
+   "src": "Milk rises and boils over in seconds. Stay beside the pan, and keep children away from the stove.",
+   "t": "दूध काही सेकंदांतच वर येते आणि उतू जाते. पातेल्याजवळच थांबा, आणि मुलांना चुलीपासून दूर ठेवा.",
+   "back": "Milk rises within just a few seconds and boils over. Stay right by the pan, and keep children away from the stove."
+  },
+  "seg.aaf8ba9de2eb": {
+   "src": "Hot jaggery syrup sticks to skin. Stir it with a spoon, and never touch or taste it while it is hot.",
+   "t": "गुळाचा गरम पाक त्वचेला चिकटतो. तो चमच्यानेच ढवळा, आणि पाक गरम असताना त्याला कधीही हात लावू नका आणि तो चाखूही नका.",
+   "back": "Hot jaggery syrup sticks to the skin. Stir it only with a spoon, and while the syrup is hot never touch it with your hand and do not taste it either."
+  },
+  "seg.c5bdeaedaea7": {
+   "src": "Never eat chia seeds dry: they swell in liquid and can cause choking.",
+   "t": "चिया बिया भिजवल्याशिवाय कधीही खाऊ नका: ओल्या झाल्यावर त्या फुगतात, आणि गिळताना त्या अडकून श्वास अडू शकतो.",
+   "back": "Never eat chia seeds without soaking them: once wet they swell, and while swallowing they can get stuck and the breath can be blocked."
+  },
+  "seg.c1a63b280fb3": {
+   "src": "Grate or pound the palm jaggery finely and measure 2 level tablespoons.",
+   "t": "ताडाचा गूळ बारीक किसा किंवा कुटा आणि 2 मोठे चमचे सपाट भरून मोजून घ्या.",
+   "back": "Grate the palm jaggery finely or pound it and measure out 2 big spoons filled level."
+  },
+  "seg.dbf0d8d4a0fe": {
+   "src": "Boil the milk on a medium flame, then pour it into a clean steel bowl that holds at least 2 cups.",
+   "t": "दूध मध्यम आचेवर उकळा, मग ते कमीत कमी 2 कप मावतील अशा स्वच्छ स्टीलच्या भांड्यात ओता.",
+   "back": "Boil the milk on medium heat, then pour it into a clean steel vessel that holds at least 2 cups."
+  },
+  "seg.4c102a37da25": {
+   "src": "Use a small, heavy pan, and switch off when the milk comes to a full boil, after about 5 minutes. Let it cool until it is lukewarm. In a hot kitchen, stand the bowl in a wide plate of cool water. Stir the milk now and then, or it cools too slowly. Change the water once, and let none of it get into the milk. The milk is ready when the bowl feels just warm in your hands and a drop on the inside of your wrist is warm, not hot. If you have boiled milk in the fridge from earlier in the day, pour it chilled into the bowl and skip the rest of this step. Then the pudding must be back in the fridge within 2 hours of taking the milk out, or within 1 hour if your kitchen is above 32°C.",
+   "t": "लहान, जाड बुडाचे पातेले वापरा, आणि सुमारे 5 मिनिटांनी दुधाला पूर्ण उकळी आली की आच बंद करा. दूध कोमट होईपर्यंत थंड होऊ द्या. स्वयंपाकघर गरम असेल तर दुधाचे भांडे थंड पाणी घातलेल्या पसरट ताटात ठेवा. दूध मधूनमधून ढवळा, नाहीतर ते खूप हळू थंड होते. ताटातले पाणी एकदा बदला, आणि ते पाणी दुधात अजिबात जाऊ देऊ नका. भांडे हातांना जेमतेम गरम लागले, आणि मनगटाच्या आतल्या बाजूवर टाकलेला दुधाचा थेंब फक्त कोमट लागला, गरम लागला नाही, की दूध तयार आहे. त्याच दिवशी आधी उकळलेले दूध फ्रिजमध्ये असेल, तर ते थंडगारच भांड्यात ओता आणि या पायरीतले बाकीचे काम सोडून द्या. मग दूध फ्रिजमधून काढल्यापासून 2 तासांच्या आत पुडिंग परत फ्रिजमध्ये ठेवायला हवे, किंवा स्वयंपाकघराचे तापमान 32°C पेक्षा जास्त असेल तर 1 तासाच्या आत.",
+   "back": "Use a small, thick-bottomed pan, and turn off the heat when the milk comes to a full boil after about 5 minutes. Let the milk cool until it is lukewarm. If the kitchen is hot, set the vessel of milk in a wide plate with cold water in it. Stir the milk from time to time, otherwise it cools very slowly. Change the water in the plate once, and do not let that water get into the milk at all. When the vessel feels barely warm to the hands, and a drop of milk put on the inner side of the wrist feels only lukewarm, not hot, the milk is ready. If there is milk in the fridge that was boiled earlier the same day, pour it into the vessel cold as it is and leave out the rest of the work in this step. Then the pudding must go back in the fridge within 2 hours of taking the milk out of the fridge, or within 1 hour if the kitchen temperature is more than 32°C."
+  },
+  "seg.e30864a284cb": {
+   "src": "While the milk cools, melt the palm jaggery in the water on a low flame until no lump is left.",
+   "t": "दूध थंड होत असताना ताडाचा गूळ मोजलेल्या पाण्यात घालून मंद आचेवर वितळवा, त्यात एकही गुठळी उरणार नाही इतका.",
+   "back": "While the milk is cooling, put the palm jaggery in the measured water and melt it on low heat, so far that not a single lump remains in it."
+  },
+  "seg.0308e4186c73": {
+   "src": "Stir it with a spoon, and never touch or taste it while it is hot. Use your smallest pan; it takes a few minutes. It only has to dissolve, so do not boil it thick. Strain it and let it cool. Pour it through a fine tea strainer into a small steel cup; any grit stays behind. Wait until the cup no longer feels hot.",
+   "t": "पाक चमच्यानेच ढवळा, आणि तो गरम असताना त्याला कधीही हात लावू नका आणि तो चाखूही नका. तुमच्याकडचे सर्वात लहान पातेले वापरा; याला काही मिनिटे लागतात. गूळ फक्त विरघळायला हवा, म्हणून पाक उकळून घट्ट करू नका. पाक गाळा आणि थंड होऊ द्या. तो चहाच्या बारीक गाळणीतून स्टीलच्या छोट्या वाटीत ओता; गुळात रेती किंवा खडे असतील तर ते गाळणीत राहतात. वाटी हाताला गरम लागेनाशी होईपर्यंत थांबा.",
+   "back": "Stir the syrup only with a spoon, and while it is hot never touch it with your hand and do not taste it either. Use the smallest pan you have; this takes a few minutes. The jaggery only needs to dissolve, so do not boil the syrup thick. Strain the syrup and let it cool. Pour it through a fine tea strainer into a small steel bowl; if there is sand or grit in the jaggery, it stays in the strainer. Wait until the bowl no longer feels hot to the hand."
+  },
+  "seg.040f660bd084": {
+   "src": "Stir the cool syrup and the cardamom into the lukewarm milk, then stir in the chia a spoon at a time.",
+   "t": "थंड झालेला गुळाचा पाक आणि वेलची पूड कोमट दुधात ढवळून मिसळा, मग दूध ढवळत चिया बिया एकेक चमचा करून घाला.",
+   "back": "Stir the cooled jaggery syrup and the cardamom powder into the lukewarm milk, then, while stirring the milk, add the chia seeds one spoon at a time."
+  },
+  "seg.d972ceebf859": {
+   "src": "Keep the milk moving with a fork or a small whisk, so that the seeds do not stick together.",
+   "t": "फोर्कने किंवा छोट्या व्हिस्कने दूध सतत ढवळत राहा, म्हणजे बिया एकमेकींना चिकटणार नाहीत.",
+   "back": "Keep stirring the milk all the time with a fork or a small whisk, so that the seeds do not stick to one another."
+  },
+  "seg.692c3dd5a3c7": {
+   "src": "Stir again after 5 minutes and once more at 15 minutes. Scrape the sides and the bottom, and press any lump against the bowl with the back of the spoon.",
+   "t": "5 मिनिटांनी पुन्हा ढवळा आणि एकूण 15 मिनिटे झाल्यावर आणखी एकदा ढवळा. भांड्याच्या कडा आणि तळ खरवडा, आणि गुठळी दिसली तर ती चमच्याच्या मागच्या बाजूने भांड्याच्या कडेवर दाबून फोडा.",
+   "back": "Stir again after 5 minutes and stir one more time when 15 minutes in all have passed. Scrape the sides and bottom of the vessel, and if you see a lump, break it by pressing it against the side of the vessel with the back of the spoon."
+  },
+  "seg.fe9e2d286fcf": {
+   "src": "In lukewarm milk each seed now wears a thin coat of jelly, but the mix is still loose, like thin porridge. In chilled milk the seeds are slower; the fridge does the rest.",
+   "t": "कोमट दुधात आता प्रत्येक बीवर जेलीसारखे पातळ आवरण आलेले असते, पण मिश्रण अजून सैल असते, पातळ लापशीसारखे. थंडगार दुधात बिया हळू फुगतात; बाकीचे काम फ्रिज करतो.",
+   "back": "In lukewarm milk every seed now has a thin jelly-like coating, but the mixture is still loose, like thin gruel. In chilled milk the seeds swell slowly; the fridge does the rest of the work."
+  },
+  "seg.d4d5aebd070e": {
+   "src": "Cover the bowl and chill the pudding for at least 4 hours, until it is thick enough to hold on a spoon.",
+   "t": "भांडे झाका आणि पुडिंग कमीत कमी 4 तास फ्रिजमध्ये थंड करा, चमच्यावर टिकून राहील इतके घट्ट होईपर्यंत.",
+   "back": "Cover the vessel and chill the pudding in the fridge for at least 4 hours, until it is thick enough to hold on a spoon."
+  },
+  "seg.841c528133ab": {
+   "src": "Stir once from the bottom.",
+   "t": "पुडिंग तळापासून एकदा ढवळा.",
+   "back": "Stir the pudding once from the bottom."
+  },
+  "seg.f756925c85f3": {
+   "src": "If it is too stiff, loosen it with a spoon or two of boiled and chilled milk. If it is thin, stir in 1 tsp more chia and give it another hour in the fridge. Do not sprinkle dry seeds on top. Never eat chia seeds dry: they swell in liquid and can cause choking.",
+   "t": "पुडिंग खूप घट्ट झाले असेल, तर उकळून थंडगार केलेले दूध एक-दोन चमचे घालून ते सैल करा. पुडिंग पातळ असेल, तर आणखी 1 छोटा चमचा चिया बिया ढवळून मिसळा आणि ते आणखी एक तास फ्रिजमध्ये ठेवा. वरून न भिजवलेल्या बिया भुरभुरू नका. चिया बिया भिजवल्याशिवाय कधीही खाऊ नका: ओल्या झाल्यावर त्या फुगतात, आणि गिळताना त्या अडकून श्वास अडू शकतो.",
+   "back": "If the pudding has become very thick, loosen it by adding one or two spoons of milk that has been boiled and chilled. If the pudding is thin, stir in 1 more small spoon of chia seeds and keep it in the fridge for one more hour. Do not sprinkle unsoaked seeds on top. Never eat chia seeds without soaking them: once wet they swell, and while swallowing they can get stuck and the breath can be blocked."
+  },
+  "seg.643e89a2cf9a": {
+   "src": "Spoon it into 2 bowls.",
+   "t": "पुडिंग चमच्याने 2 वाट्यांमध्ये काढा.",
+   "back": "Spoon the pudding out into 2 small bowls."
+  },
+  "seg.5c186f95b6fb": {
+   "src": "Cut the banana or mango only now, put it on top and serve chilled. Do not give the pudding to a child under 2: it has added jaggery, and small seeds can choke a toddler. Do not heat the pudding: milk with jaggery in it can split on the flame.",
+   "t": "केळे किंवा आंबा आत्ताच कापा, त्याआधी नाही; फळ पुडिंगवर घाला आणि पुडिंग थंडगार वाढा. 2 वर्षांखालील मुलाला हे पुडिंग देऊ नका: त्यात गूळ घातलेला असतो, आणि बारीक बिया अडकून लहान मुलाचा श्वास अडू शकतो. पुडिंग गरम करू नका: गूळ घातलेले दूध आचेवर फाटू शकते.",
+   "back": "Cut the banana or mango only now, not before that; put the fruit on the pudding and serve the pudding chilled. Do not give this pudding to a child under 2 years: it has jaggery in it, and the tiny seeds can get stuck and block a small child's breath. Do not heat the pudding: milk with jaggery in it can split on the heat."
+  },
+  "seg.0d744225b665": {
+   "src": "Do not skip the two stirs. Seeds that sit in a clump stay hard, because the milk cannot reach them.",
+   "t": "दोन्ही वेळा ढवळणे चुकवू नका. गुठळीत राहिलेल्या बिया कडकच राहतात, कारण दूध त्यांच्यापर्यंत पोहोचत नाही.",
+   "back": "Do not miss stirring both times. Seeds left inside a lump stay hard, because the milk does not reach them."
+  },
+  "seg.0204a6232a4e": {
+   "src": "Measure with level spoons. One spoon of chia more or less changes the set.",
+   "t": "चमचे सपाट भरून मोजा. चिया बियांचा एक चमचा कमी किंवा जास्त झाला तर पुडिंगचा घट्टपणा बदलतो.",
+   "back": "Measure the spoons filled level. If there is one spoon of chia seeds less or more, the thickness of the pudding changes."
+  },
+  "seg.c16b249c6a3b": {
+   "src": "For 4 bowls, double everything and use a wide bowl. The time in the fridge stays the same.",
+   "t": "4 वाट्यांसाठी सर्व साहित्य दुप्पट घ्या आणि पसरट भांडे वापरा. फ्रिजमध्ये ठेवण्याचा वेळ तेवढाच राहतो.",
+   "back": "For 4 small bowls take double of all the ingredients and use a wide vessel. The time of keeping in the fridge stays the same."
+  },
+  "seg.f944b97a46cc": {
+   "src": "Mango layers: fill two glasses with the set chia and ½ cup ripe mango pulp, one layer of each in turn.",
+   "t": "आंब्याचे थर: दोन ग्लासांत घट्ट झालेले चिया पुडिंग आणि ½ कप पिकलेल्या आंब्याचा गर आळीपाळीने भरा, एक थर पुडिंगचा, एक थर आंब्याचा.",
+   "back": "Mango layers: in two glasses fill set chia pudding and ½ cup pulp of ripe mango by turns, one layer of pudding, one layer of mango."
+  },
+  "seg.8c29d63c33d2": {
+   "src": "Softer set: use 3 tbsp chia seeds to 1 cup milk.",
+   "t": "जास्त मऊ पुडिंग: 1 कप दुधाला 3 मोठे चमचे चिया बिया वापरा.",
+   "back": "Softer pudding: use 3 big spoons of chia seeds for 1 cup milk."
+  },
+  "seg.3b9ed730bdb0": {
+   "src": "With coconut milk: use 1 cup thin coconut milk in place of the milk. Do not boil it; start with the syrup. The chia and the hours stay the same.",
+   "t": "नारळाच्या दुधासह: दुधाऐवजी 1 कप पातळ नारळाचे दूध वापरा. ते उकळू नका; थेट पाक करण्यापासून सुरुवात करा. चिया बियांचे प्रमाण आणि फ्रिजमधले तास तेवढेच राहतात.",
+   "back": "With coconut milk: use 1 cup thin coconut milk instead of milk. Do not boil it; start directly from making the syrup. The quantity of chia seeds and the hours in the fridge stay the same."
+  },
+  "seg.0f1695e84a27": {
+   "src": "With cane jaggery: use the same amount of grated Cane Jaggery. It tastes lighter, more like caramel.",
+   "t": "उसाच्या गुळासह: तेवढाच किसलेला उसाचा गूळ वापरा. त्याची चव हलकी आणि जास्त कॅरमेलसारखी लागते.",
+   "back": "With sugarcane jaggery: use the same amount of grated sugarcane jaggery. Its taste is lighter and more like caramel."
+  },
+  "seg.c47870344b0f": {
+   "src": "Serve it chilled, as an evening sweet or at breakfast, one bowl each. If chia is new to you, start with half a bowl. Do not give the pudding to a child under 2: it has added jaggery, and small seeds can choke a toddler. Give older small children only the fully set pudding, in small spoonfuls, sitting down. Ask a doctor first for anyone who has trouble swallowing.",
+   "t": "पुडिंग थंडगार वाढा, संध्याकाळी गोड म्हणून किंवा सकाळी नाश्त्याला, प्रत्येकी एक वाटी. तुम्ही चिया पहिल्यांदाच खात असाल, तर अर्ध्या वाटीने सुरुवात करा. 2 वर्षांखालील मुलाला हे पुडिंग देऊ नका: त्यात गूळ घातलेला असतो, आणि बारीक बिया अडकून लहान मुलाचा श्वास अडू शकतो. त्याहून थोड्या मोठ्या मुलांना फक्त पूर्ण घट्ट झालेले पुडिंग द्या, छोट्या चमच्याने थोडे थोडे, आणि बसवून. ज्यांना गिळायला त्रास होतो त्यांना पुडिंग देण्याआधी डॉक्टरांना विचारा.",
+   "back": "Serve the pudding chilled, in the evening as a sweet or in the morning for breakfast, one small bowl each. If you are eating chia for the first time, start with half a bowl. Do not give this pudding to a child under 2 years: it has jaggery in it, and the tiny seeds can get stuck and block a small child's breath. To children a little older than that give only fully set pudding, little by little with a small spoon, and with the child sitting. For those who have trouble swallowing, ask the doctor before giving them the pudding."
+  },
+  "seg.10f8b6c387dd": {
+   "src": "Keep the pudding covered in the fridge, without the fruit, and eat it within 2 days. Throw it away if it has stood outside the fridge for more than 2 hours (1 hour above 32°C), or if it smells sour.",
+   "t": "पुडिंग फळ न घालता झाकून फ्रिजमध्ये ठेवा आणि 2 दिवसांच्या आत खा. पुडिंग फ्रिजबाहेर 2 तासांपेक्षा जास्त वेळ राहिले असेल (तापमान 32°C पेक्षा जास्त असेल तर 1 तासापेक्षा जास्त), किंवा त्याला आंबट वास येत असेल, तर ते टाकून द्या.",
+   "back": "Keep the pudding in the fridge covered, without adding fruit, and eat it within 2 days. If the pudding has been out of the fridge for more than 2 hours (more than 1 hour if the temperature is more than 32°C), or if it smells sour, throw it away."
+  },
+  "seg.bff4d52f1ede": {
+   "src": "Milk. With coconut milk it contains coconut instead. Read the label of your chia seeds for nuts, sesame or other seeds packed in the same place.",
+   "t": "दूध. नारळाच्या दुधाने केल्यास त्यात दुधाऐवजी नारळ असतो. त्याच ठिकाणी सुकामेवा, तीळ किंवा इतर बिया पॅक होतात का, हे पाहण्यासाठी तुमच्या चिया बियांच्या पाकिटावरचे लेबल वाचा.",
+   "back": "Milk. If made with coconut milk, it has coconut instead of milk. To see whether nuts and dry fruit, sesame or other seeds are packed in the same place, read the label on your packet of chia seeds."
+  },
+  "seg.d11bde0b30ae": {
+   "src": "How long do chia seeds soak in milk, and can I eat them dry?",
+   "t": "चिया बिया दुधात किती वेळ भिजवायच्या, आणि त्या न भिजवता खाता येतात का?",
+   "back": "How long should chia seeds be soaked in milk, and can they be eaten without soaking?"
+  },
+  "seg.f7e2354c8f31": {
+   "src": "Why did my milk split when I added palm jaggery?",
+   "t": "ताडाचा गूळ घातल्यावर माझे दूध का फाटले?",
+   "back": "Why did my milk split when I added palm jaggery?"
+  },
+  "seg.e238c44b416e": {
+   "src": "The milk or the syrup was still hot. Mix them only when the milk is lukewarm and the syrup is cool, and do not heat the milk again.",
+   "t": "मिसळताना दूध किंवा गुळाचा पाक अजून गरम होता. दूध कोमट झाल्यावर आणि पाक थंड झाल्यावरच ते एकत्र करा, आणि दूध पुन्हा गरम करू नका.",
+   "back": "The milk or the jaggery syrup was still hot when mixing. Combine them only after the milk is lukewarm and the syrup is cool, and do not heat the milk again."
+  },
+  "seg.063c65f4515c": {
+   "src": "Why is my chia pudding thin or lumpy?",
+   "t": "माझे चिया पुडिंग पातळ का राहिले, किंवा त्यात गुठळ्या का झाल्या?",
+   "back": "Why did my chia pudding stay thin, or why did lumps form in it?"
+  },
+  "seg.4ecf2366fda2": {
+   "src": "Lumpy: it was not stirred again in the first 15 minutes. Thin: give it more time, or 1 tsp more chia and another hour in the fridge.",
+   "t": "गुठळ्या झाल्या, कारण पहिल्या 15 मिनिटांत पुडिंग पुन्हा ढवळले गेले नाही. पुडिंग पातळ असेल, तर त्याला आणखी वेळ द्या, किंवा आणखी 1 छोटा चमचा चिया बिया मिसळा आणि ते आणखी एक तास फ्रिजमध्ये ठेवा.",
+   "back": "Lumps formed because the pudding was not stirred again in the first 15 minutes. If the pudding is thin, give it more time, or mix in 1 more small spoon of chia seeds and keep it in the fridge for one more hour."
+  },
+  "seg.6f83900d941e": {
+   "src": "Are chia seeds and sabja seeds the same?",
+   "t": "चिया बिया आणि सब्जा बिया एकच आहेत का?",
+   "back": "Are chia seeds and sabja seeds the same?"
+  },
+  "seg.6bc768728fe0": {
+   "src": "No. Sabja is the seed of sweet basil and puts on its jelly within minutes. Chia is the seed of another plant; it takes longer and sets milk thick enough for a spoon.",
+   "t": "नाही. सब्जा म्हणजे स्वीट बेसिल नावाच्या रोपाच्या बिया, आणि त्यांच्यावर काही मिनिटांतच जेलीसारखे आवरण येते. चिया म्हणजे दुसऱ्या रोपाच्या बिया; त्यांना जास्त वेळ लागतो, आणि त्यांच्यामुळे दूध चमच्याने खाता येईल इतके घट्ट होते.",
+   "back": "No. Sabja is the seeds of a plant named sweet basil, and a jelly-like coating comes on them within just a few minutes. Chia is the seeds of another plant; they take more time, and because of them the milk becomes thick enough to be eaten with a spoon."
+  },
+  "seg.9abdcc98e690": {
+   "src": "Chia set in milk with palm jaggery: ¼ cup seeds to 1 cup milk, two stirs, 4 hours in the fridge. How to stop lumps and keep the milk from splitting.",
+   "t": "दूध आणि ताडाच्या गुळात घट्ट झालेल्या चिया बिया: 1 कप दुधाला ¼ कप बिया, दोनदा ढवळणे, 4 तास फ्रिजमध्ये. गुठळ्या कशा टाळाव्यात आणि दूध फाटू नये म्हणून काय करावे.",
+   "back": "Chia seeds set in milk and palm jaggery: ¼ cup seeds to 1 cup milk, stirring twice, 4 hours in the fridge. How to avoid lumps and what to do so that the milk does not split."
+  },
+  "seg.7bd79bd6dbc9": {
+   "src": "Chia Pudding with Milk and Palm Jaggery (Chia Ginjalu in Milk) · 1acrefarms",
+   "t": "दूध आणि ताडाच्या गुळाचे चिया पुडिंग (दुधात भिजवलेल्या चिया बिया) · 1acrefarms",
+   "back": "Chia pudding of milk and palm jaggery (chia seeds soaked in milk) · 1acrefarms"
+  },
+  "seg.27915cb5446d": {
+   "src": "Chia Pudding with Milk and Palm Jaggery: the recipe card from 1acrefarms, with ingredients and method",
+   "t": "दूध आणि ताडाच्या गुळाचे चिया पुडिंग: 1acrefarms चे पाककृती कार्ड, साहित्य आणि कृतीसह",
+   "back": "Chia pudding of milk and palm jaggery: recipe card of 1acrefarms, with ingredients and method"
+  },
+  "seg.64becc6c0cf7": {
+   "src": "¼ cup chia seeds",
+   "t": "¼ कप चिया बिया",
+   "back": "¼ cup chia seeds"
+  },
+  "seg.c4914da768c7": {
+   "src": "2 tbsp grated palm jaggery",
+   "t": "2 मोठे चमचे किसलेला ताडाचा गूळ",
+   "back": "2 big spoons grated palm jaggery"
+  },
+  "seg.5afe9e5b1076": {
+   "src": "2 tbsp water",
+   "t": "2 मोठे चमचे पाणी",
+   "back": "2 big spoons water"
+  },
+  "seg.1b82ef8f1539": {
+   "src": "1 small ripe banana or ½ cup ripe mango pieces",
+   "t": "1 लहान पिकलेले केळे किंवा ½ कप पिकलेल्या आंब्याचे तुकडे",
+   "back": "1 small ripe banana or ½ cup pieces of ripe mango"
+  },
+  "seg.e8aa4265a849": {
+   "src": "Boil the milk on a medium flame, then pour it into a clean steel bowl that holds at least 2 cups. Use a small, heavy pan, and switch off when the milk comes to a full boil, after about 5 minutes. Let it cool until it is lukewarm. In a hot kitchen, stand the bowl in a wide plate of cool water. Stir the milk now and then, or it cools too slowly. Change the water once, and let none of it get into the milk. The milk is ready when the bowl feels just warm in your hands and a drop on the inside of your wrist is warm, not hot. If you have boiled milk in the fridge from earlier in the day, pour it chilled into the bowl and skip the rest of this step. Then the pudding must be back in the fridge within 2 hours of taking the milk out, or within 1 hour if your kitchen is above 32°C.",
+   "t": "दूध मध्यम आचेवर उकळा, मग ते कमीत कमी 2 कप मावतील अशा स्वच्छ स्टीलच्या भांड्यात ओता. लहान, जाड बुडाचे पातेले वापरा, आणि सुमारे 5 मिनिटांनी दुधाला पूर्ण उकळी आली की आच बंद करा. दूध कोमट होईपर्यंत थंड होऊ द्या. स्वयंपाकघर गरम असेल तर दुधाचे भांडे थंड पाणी घातलेल्या पसरट ताटात ठेवा. दूध मधूनमधून ढवळा, नाहीतर ते खूप हळू थंड होते. ताटातले पाणी एकदा बदला, आणि ते पाणी दुधात अजिबात जाऊ देऊ नका. भांडे हातांना जेमतेम गरम लागले, आणि मनगटाच्या आतल्या बाजूवर टाकलेला दुधाचा थेंब फक्त कोमट लागला, गरम लागला नाही, की दूध तयार आहे. त्याच दिवशी आधी उकळलेले दूध फ्रिजमध्ये असेल, तर ते थंडगारच भांड्यात ओता आणि या पायरीतले बाकीचे काम सोडून द्या. मग दूध फ्रिजमधून काढल्यापासून 2 तासांच्या आत पुडिंग परत फ्रिजमध्ये ठेवायला हवे, किंवा स्वयंपाकघराचे तापमान 32°C पेक्षा जास्त असेल तर 1 तासाच्या आत.",
+   "back": "Boil the milk on medium heat, then pour it into a clean steel vessel that holds at least 2 cups. Use a small, thick-bottomed pan, and turn off the heat when the milk comes to a full boil after about 5 minutes. Let the milk cool until it is lukewarm. If the kitchen is hot, set the vessel of milk in a wide plate with cold water in it. Stir the milk from time to time, otherwise it cools very slowly. Change the water in the plate once, and do not let that water get into the milk at all. When the vessel feels barely warm to the hands, and a drop of milk put on the inner side of the wrist feels only lukewarm, not hot, the milk is ready. If there is milk in the fridge that was boiled earlier the same day, pour it into the vessel cold as it is and leave out the rest of the work in this step. Then the pudding must go back in the fridge within 2 hours of taking the milk out of the fridge, or within 1 hour if the kitchen temperature is more than 32°C."
+  },
+  "seg.65774e18f988": {
+   "src": "While the milk cools, melt the palm jaggery in the water on a low flame until no lump is left. Stir it with a spoon, and never touch or taste it while it is hot. Use your smallest pan; it takes a few minutes. It only has to dissolve, so do not boil it thick. Strain it and let it cool. Pour it through a fine tea strainer into a small steel cup; any grit stays behind. Wait until the cup no longer feels hot.",
+   "t": "दूध थंड होत असताना ताडाचा गूळ मोजलेल्या पाण्यात घालून मंद आचेवर वितळवा, त्यात एकही गुठळी उरणार नाही इतका. पाक चमच्यानेच ढवळा, आणि तो गरम असताना त्याला कधीही हात लावू नका आणि तो चाखूही नका. तुमच्याकडचे सर्वात लहान पातेले वापरा; याला काही मिनिटे लागतात. गूळ फक्त विरघळायला हवा, म्हणून पाक उकळून घट्ट करू नका. पाक गाळा आणि थंड होऊ द्या. तो चहाच्या बारीक गाळणीतून स्टीलच्या छोट्या वाटीत ओता; गुळात रेती किंवा खडे असतील तर ते गाळणीत राहतात. वाटी हाताला गरम लागेनाशी होईपर्यंत थांबा.",
+   "back": "While the milk is cooling, put the palm jaggery in the measured water and melt it on low heat, so far that not a single lump remains in it. Stir the syrup only with a spoon, and while it is hot never touch it with your hand and do not taste it either. Use the smallest pan you have; this takes a few minutes. The jaggery only needs to dissolve, so do not boil the syrup thick. Strain the syrup and let it cool. Pour it through a fine tea strainer into a small steel bowl; if there is sand or grit in the jaggery, it stays in the strainer. Wait until the bowl no longer feels hot to the hand."
+  },
+  "seg.d537a305dea9": {
+   "src": "Stir the cool syrup and the cardamom into the lukewarm milk, then stir in the chia a spoon at a time. Keep the milk moving with a fork or a small whisk, so that the seeds do not stick together.",
+   "t": "थंड झालेला गुळाचा पाक आणि वेलची पूड कोमट दुधात ढवळून मिसळा, मग दूध ढवळत चिया बिया एकेक चमचा करून घाला. फोर्कने किंवा छोट्या व्हिस्कने दूध सतत ढवळत राहा, म्हणजे बिया एकमेकींना चिकटणार नाहीत.",
+   "back": "Stir the cooled jaggery syrup and the cardamom powder into the lukewarm milk, then, while stirring the milk, add the chia seeds one spoon at a time. Keep stirring the milk all the time with a fork or a small whisk, so that the seeds do not stick to one another."
+  },
+  "seg.85d59dd24338": {
+   "src": "Stir again after 5 minutes and once more at 15 minutes. Scrape the sides and the bottom, and press any lump against the bowl with the back of the spoon. In lukewarm milk each seed now wears a thin coat of jelly, but the mix is still loose, like thin porridge. In chilled milk the seeds are slower; the fridge does the rest.",
+   "t": "5 मिनिटांनी पुन्हा ढवळा आणि एकूण 15 मिनिटे झाल्यावर आणखी एकदा ढवळा. भांड्याच्या कडा आणि तळ खरवडा, आणि गुठळी दिसली तर ती चमच्याच्या मागच्या बाजूने भांड्याच्या कडेवर दाबून फोडा. कोमट दुधात आता प्रत्येक बीवर जेलीसारखे पातळ आवरण आलेले असते, पण मिश्रण अजून सैल असते, पातळ लापशीसारखे. थंडगार दुधात बिया हळू फुगतात; बाकीचे काम फ्रिज करतो.",
+   "back": "Stir again after 5 minutes and stir one more time when 15 minutes in all have passed. Scrape the sides and bottom of the vessel, and if you see a lump, break it by pressing it against the side of the vessel with the back of the spoon. In lukewarm milk every seed now has a thin jelly-like coating, but the mixture is still loose, like thin gruel. In chilled milk the seeds swell slowly; the fridge does the rest of the work."
+  },
+  "seg.80883be601c4": {
+   "src": "Stir once from the bottom. If it is too stiff, loosen it with a spoon or two of boiled and chilled milk. If it is thin, stir in 1 tsp more chia and give it another hour in the fridge. Do not sprinkle dry seeds on top. Never eat chia seeds dry: they swell in liquid and can cause choking.",
+   "t": "पुडिंग तळापासून एकदा ढवळा. पुडिंग खूप घट्ट झाले असेल, तर उकळून थंडगार केलेले दूध एक-दोन चमचे घालून ते सैल करा. पुडिंग पातळ असेल, तर आणखी 1 छोटा चमचा चिया बिया ढवळून मिसळा आणि ते आणखी एक तास फ्रिजमध्ये ठेवा. वरून न भिजवलेल्या बिया भुरभुरू नका. चिया बिया भिजवल्याशिवाय कधीही खाऊ नका: ओल्या झाल्यावर त्या फुगतात, आणि गिळताना त्या अडकून श्वास अडू शकतो.",
+   "back": "Stir the pudding once from the bottom. If the pudding has become very thick, loosen it by adding one or two spoons of milk that has been boiled and chilled. If the pudding is thin, stir in 1 more small spoon of chia seeds and keep it in the fridge for one more hour. Do not sprinkle unsoaked seeds on top. Never eat chia seeds without soaking them: once wet they swell, and while swallowing they can get stuck and the breath can be blocked."
+  },
+  "seg.a0ecd0f934f0": {
+   "src": "Spoon it into 2 bowls. Cut the banana or mango only now, put it on top and serve chilled. Do not give the pudding to a child under 2: it has added jaggery, and small seeds can choke a toddler. Do not heat the pudding: milk with jaggery in it can split on the flame.",
+   "t": "पुडिंग चमच्याने 2 वाट्यांमध्ये काढा. केळे किंवा आंबा आत्ताच कापा, त्याआधी नाही; फळ पुडिंगवर घाला आणि पुडिंग थंडगार वाढा. 2 वर्षांखालील मुलाला हे पुडिंग देऊ नका: त्यात गूळ घातलेला असतो, आणि बारीक बिया अडकून लहान मुलाचा श्वास अडू शकतो. पुडिंग गरम करू नका: गूळ घातलेले दूध आचेवर फाटू शकते.",
+   "back": "Spoon the pudding out into 2 small bowls. Cut the banana or mango only now, not before that; put the fruit on the pudding and serve the pudding chilled. Do not give this pudding to a child under 2 years: it has jaggery in it, and the tiny seeds can get stuck and block a small child's breath. Do not heat the pudding: milk with jaggery in it can split on the heat."
+  },
+  "seg.ce7aca36677c": {
+   "src": "Bellam Nimmakaya Sharbat with Sabja recipe card",
+   "t": "सब्जा बियांसह बेल्लम निम्मकाया सरबत: पाककृती कार्ड",
+   "back": "Bellam nimmakaya sharbat with sabja seeds: recipe card"
+  },
+  "seg.dcdb4526b38e": {
+   "src": "With Palm Jaggery · makes 2 bowls",
+   "t": "ताडाच्या गुळासह · 2 वाट्या होतात",
+   "back": "With palm jaggery · makes 2 small bowls"
+  },
+  "seg.0d516bf64df1": {
+   "src": "Chia Pudding with Milk and Palm Jaggery recipe card",
+   "t": "दूध आणि ताडाच्या गुळाचे चिया पुडिंग: पाककृती कार्ड",
+   "back": "Chia pudding of milk and palm jaggery: recipe card"
+  },
+  "seg.9bdf01475184": {
+   "src": "With Cane Jaggery · 25 minutes",
+   "t": "उसाच्या गुळासह · 25 मिनिटे",
+   "back": "With sugarcane jaggery · 25 minutes"
+  },
+  "seg.9b43a71f72af": {
+   "src": "Overnight in the fridge gives a firmer set. Put it into the fridge within 2 hours of boiling the milk, and within 1 hour if your kitchen is above 32°C.",
+   "t": "रात्रभर फ्रिजमध्ये ठेवल्यास पुडिंग आणखी घट्ट होते. दूध उकळल्यापासून 2 तासांच्या आत पुडिंग फ्रिजमध्ये ठेवा, आणि स्वयंपाकघराचे तापमान 32°C पेक्षा जास्त असेल तर 1 तासाच्या आत.",
+   "back": "If kept in the fridge overnight, the pudding becomes even thicker. Put the pudding in the fridge within 2 hours from when the milk boiled, and if the kitchen's temperature is more than 32°C, within 1 hour."
+  },
+  "seg.e2cf7b92aa6a": {
+   "src": "Never eat chia seeds dry: they swell in liquid and can cause choking. For a drink, stir 1 tbsp well into a glass of milk and stir once more after a few minutes. Wait at least 15 minutes, and drink it only when every seed wears a coat of jelly. Chilled milk is slower than water and can need 30 minutes or more. This thick pudding needs at least 4 hours in the fridge, or overnight. If food or water will not go down after you have eaten chia, go to a hospital at once.",
+   "t": "चिया बिया भिजवल्याशिवाय कधीही खाऊ नका: ओल्या झाल्यावर त्या फुगतात, आणि गिळताना त्या अडकून श्वास अडू शकतो. पिण्यासाठी करायचे असेल, तर एक ग्लास दुधात 1 मोठा चमचा चिया बिया नीट ढवळून मिसळा आणि काही मिनिटांनी आणखी एकदा ढवळा. कमीत कमी 15 मिनिटे थांबा, आणि प्रत्येक बीवर जेलीसारखे आवरण आल्यावरच ते दूध प्या. थंडगार दुधात बिया पाण्यापेक्षा हळू फुगतात, आणि त्यांना 30 मिनिटे किंवा त्याहून जास्त वेळ लागू शकतो. हे घट्ट पुडिंग व्हायला फ्रिजमध्ये कमीत कमी 4 तास किंवा पूर्ण रात्र लागते. चिया खाल्ल्यानंतर अन्न किंवा पाणी खाली उतरत नसेल, तर लगेच हॉस्पिटलमध्ये जा.",
+   "back": "Never eat chia seeds without soaking them: once wet they swell, and while swallowing they can get stuck and the breath can get blocked. If it is to be made for drinking, mix 1 big spoon of chia seeds into one glass of milk, stirring properly, and after a few minutes stir once more. Wait at least 15 minutes, and drink that milk only once a jelly-like coating has come on every seed. In ice-cold milk the seeds swell more slowly than water, and they can take 30 minutes or more time than that. For this thick pudding to form, it takes at least 4 hours or a full night in the fridge. If food or water is not going down after eating chia, go to the hospital immediately."
+  },
+  "seg.cd28b48b8bf0": {
+   "src": "Cover the bowl and chill the pudding for at least 4 hours, until it is thick enough to hold on a spoon. Overnight in the fridge gives a firmer set. Put it into the fridge within 2 hours of boiling the milk, and within 1 hour if your kitchen is above 32°C.",
+   "t": "भांडे झाका आणि पुडिंग कमीत कमी 4 तास फ्रिजमध्ये थंड करा, चमच्यावर टिकून राहील इतके घट्ट होईपर्यंत. रात्रभर फ्रिजमध्ये ठेवल्यास पुडिंग आणखी घट्ट होते. दूध उकळल्यापासून 2 तासांच्या आत पुडिंग फ्रिजमध्ये ठेवा, आणि स्वयंपाकघराचे तापमान 32°C पेक्षा जास्त असेल तर 1 तासाच्या आत.",
+   "back": "Cover the vessel and chill the pudding in the fridge for at least 4 hours, until it is thick enough to hold on a spoon. If kept in the fridge overnight, the pudding becomes even thicker. Put the pudding in the fridge within 2 hours from when the milk boiled, and if the kitchen's temperature is more than 32°C, within 1 hour."
   }
  }
 }
