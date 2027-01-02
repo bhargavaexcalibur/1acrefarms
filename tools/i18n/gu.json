@@ -10067,9 +10067,9 @@
    "back": "Sankranti prices on this website"
   },
   "ui.sankranti_order_by": {
-   "src": "Order by Wed 6 Jan for delivery before Bhogi (14 Jan)",
-   "t": "ભોગી (14 જાન્યુઆરી) પહેલાં ડિલિવરી માટે બુધવાર 6 જાન્યુઆરી સુધીમાં ઑર્ડર કરો",
-   "back": "For delivery before Bhogi (14 January), order by Wednesday 6 January"
+   "src": "Order by Wed 6 Jan for delivery by Bhogi (14 Jan) in most of India",
+   "t": "બુધવાર 6 જાન્યુઆરી સુધીમાં ઑર્ડર કરો, ભારતના મોટા ભાગમાં ભોગી પર્વ (14 જાન્યુઆરી) સુધીમાં ડિલિવરી",
+   "back": "Order by Wednesday 6 January; delivery by Bhogi (14 January) in the greater part of India."
   },
   "co.packPrior": {
    "src": "Lowest price in the 30 days before 1 Jan: {prior}",
@@ -15616,20 +15616,30 @@
    "t": "શેરડીના ગોળ સાથે · આશરે 24 બને છે",
    "back": "With sugarcane jaggery · makes about 24"
   },
-  "seg.7a8ea403ec6c": {
-   "src": "Order by Wed 6 Jan for delivery before Bhogi (14 Jan)",
-   "t": "ભોગી (14 જાન્યુઆરી) પહેલાં ડિલિવરી માટે બુધવાર 6 જાન્યુઆરી સુધીમાં ઑર્ડર કરો",
-   "back": "For delivery before Bhogi (14 January), order by Wednesday 6 January"
-  },
   "seg.99c2a1e6c1f7": {
    "src": "Representative photo",
    "t": "પ્રતીકાત્મક તસવીર",
    "back": "symbolic picture"
   },
-  "seg.36d8a2539228": {
-   "src": "Sankranti prices on this website",
-   "t": "આ વેબસાઇટ પર સંક્રાંતિ કિંમતો",
-   "back": "Sankranti prices on this website"
+  "seg.ae370be530e7": {
+   "src": "Order by Wed 6 Jan for delivery by Bhogi (14 Jan) in most of India",
+   "t": "બુધવાર 6 જાન્યુઆરી સુધીમાં ઑર્ડર કરો, ભારતના મોટા ભાગમાં ભોગી પર્વ (14 જાન્યુઆરી) સુધીમાં ડિલિવરી",
+   "back": "Order by Wednesday 6 January; delivery by Bhogi (14 January) in the greater part of India."
+  },
+  "ui.sankranti_order_by_ap": {
+   "src": "Order by Fri 8 Jan for delivery before Bhogi (14 Jan) in most of Andhra Pradesh and Telangana",
+   "t": "શુક્રવાર 8 જાન્યુઆરી સુધીમાં ઑર્ડર કરો, આંધ્રપ્રદેશ અને તેલંગાણાના મોટા ભાગમાં ભોગી પર્વ (14 જાન્યુઆરી) પહેલાં ડિલિવરી",
+   "back": "Order by Friday 8 January; delivery before the Bhogi festival (14 January) in the greater part of Andhra Pradesh and Telangana"
+  },
+  "seg.45aa8aac5754": {
+   "src": "Order by Fri 8 Jan for delivery before Bhogi (14 Jan) in most of Andhra Pradesh and Telangana",
+   "t": "શુક્રવાર 8 જાન્યુઆરી સુધીમાં ઑર્ડર કરો, આંધ્રપ્રદેશ અને તેલંગાણાના મોટા ભાગમાં ભોગી પર્વ (14 જાન્યુઆરી) પહેલાં ડિલિવરી",
+   "back": "Order by Friday 8 January; delivery before the Bhogi festival (14 January) in the greater part of Andhra Pradesh and Telangana"
+  },
+  "seg.9d366408c2e4": {
+   "src": "Our 5 packs for Sankranti cooking",
+   "t": "સંક્રાંતિની રસોઈ માટે અમારા 5 પેક",
+   "back": "Our 5 packs for Sankranti cooking"
   }
  }
 }

@@ -953,14 +953,14 @@ FESTIVAL_DISHES = ("ariselu", "bellam-pongali", "sunnundalu", "andhra-kodi-kura"
 
 
 def festival_line(r):
-    """On the Sankranti dishes: the order-by date, until it has passed (OFFER_JS hides it by date). A piece every language
+    """On the Sankranti dishes: the order-by lines, each inside its own dates (OFFER_JS switches them). Pieces every language
     file has. build_sankranti adds the way to /sankranti/ after it on the English and Telugu pages."""
     o = next((x for x in bp.OFFER_DOCS if x["id"] == "sankranti-2027"), None)
-    until = bp.OFFER_SHOW["sankranti-2027"]["tip_until"]
-    if r["slug"] not in FESTIVAL_DISHES or not o or bp.BUILD_NOW >= bp.dt.datetime.fromisoformat(until):
+    if r["slug"] not in FESTIVAL_DISHES or not o or not bp.tips(o):
         return ""
+    lines = " ".join(f'<span data-when{bp.when(a, b)}{"" if now else " hidden"}>{e(bp._txt(o, part))}</span>' for part, a, b, now in bp.tips(o))
     return f"""
-            <p class="rmt-fest price-states"><span data-when{bp.when(o["start"], until)}{"" if bp.running(o) else " hidden"}>{e(bp.SANKRANTI_ORDER_BY)}</span></p>"""
+            <p class="rmt-fest price-states">{lines}</p>"""
 
 
 def made_top(r):
@@ -1004,7 +1004,9 @@ def made_top(r):
 def offer_js(r):
     """The script that switches made_top's dated prices; after <main>, because i18n_pages cannot read a script inside it."""
     needs, optional = cook_packs(r)
-    return bp.OFFER_JS if any(bp.offer_states(p) for p in needs + optional) else ""
+    o = next((x for x in bp.OFFER_DOCS if x["id"] == "sankranti-2027"), None)
+    dated = r["slug"] in FESTIVAL_DISHES and o and bp.BUILD_NOW < bp._win(o)[1]  # festival_line, and build_sankranti's link after it
+    return bp.OFFER_JS if dated or any(bp.offer_states(p) for p in needs + optional) else ""
 
 
 def cook_links():

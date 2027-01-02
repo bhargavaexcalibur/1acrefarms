@@ -25,22 +25,28 @@ DISHES = ("ariselu", "bellam-pongali", "sunnundalu", "andhra-kodi-kura")
 HOME_HELD = ("brx",)   # the Bodo home page still has the short layout (since 12-2026), so no block there
 MORE = ("kajjikayalu", "nuvvula-undalu", "poornam-boorelu", "chakralu")
 OFFER = "sankranti-2027"
-TIP_UNTIL = bp.OFFER_SHOW[OFFER]["tip_until"]
+TIP_UNTIL = bp.OFFER_SHOW[OFFER]["tip_until"]    # most of India
+FAQ_UNTIL = bp.OFFER_SHOW[OFFER]["tip2_until"]   # Andhra Pradesh and Telangana
 PATH = {"en": "/sankranti/", "te": "/sankranti/te/"}
+FIVE_PACKS = "Our 5 packs for Sankranti cooking"         # says that packs are sold here, not cooked food
 PHOTO = "/assets/home/sk-{}.webp"                          # 480 x 360, cut from the recipe's own dish photo
 
 T = {
     "en": {
         "title": "Sankranti Cooking: Ariselu, Pongali, Sunnundalu | 1acrefarms",
         "og": "Sankranti cooking: our packs in one cart · 1acrefarms",
-        "desc": ("Ariselu, bellam pongali, sunnundalu and a Kanuma chicken curry: the 5 packs they use and one button that "
-                 "fills the cart. Order by Wed 6 January for Bhogi."),
+        "desc": ("Ariselu, bellam pongali, sunnundalu and a Kanuma chicken curry: the 5 packs they use, one button "
+                 "fills the cart."),
+        "desc_by": " Order by 6 Jan for Bhogi in most of India.",
         "crumb": "Sankranti cooking",
         "link": "All the Sankranti packs in one cart",
         "when": "Bhogi 14 · Sankranti 15 · Kanuma 16 Jan",
         "h1": "Sankranti cooking: our packs in one cart",
         "lede": "Ariselu, bellam pongali, sunnundalu and a chicken curry for Kanuma: one button puts the five packs they use in your cart.",
+        "lede_some": "Ariselu, bellam pongali, sunnundalu and a chicken curry for Kanuma: one button puts our packs for them in your cart.",
+        "desc_some": "Ariselu, bellam pongali, sunnundalu and a Kanuma chicken curry: our packs for them, one button fills the cart.",
         "fill": "Fill my cart",
+        "fill_some": "Fill my cart",
         "note": "One 540\u00a0g pack of each. You can change or remove any pack in the cart.",
         "in_cart": "What goes in the cart",
         "dishes": "Or buy for one dish",
@@ -49,32 +55,50 @@ T = {
         "photo": "Representative photos",
         "more": "More for the Sankranti plate",
         "faq_h": "Questions",
+        # "Send it home" (Narada, 02-01-2027): for children working away who order to Amma's address. No gift wrap, note or
+        # hidden price is promised: the bill comes with the parcel. "Type": the "my location" button finds the buyer, not the home.
+        "home": {"h": "Every festival, Amma sends. This time, you send.",
+                 "packs": {"CBEL": "Cane jaggery, one pack: about 22 ariselu + pongali for 4",
+                           "TBEL": "Palm jaggery, one pack: about 45 sunnundalu"},
+                 "free": "Free delivery to Amma's home.",
+                 "how": "Type Amma's name, number and address in the order. Put your own e-mail. Tell Amma beforehand: the courier may phone her."},
+        "faq_by": ["When should I order for Bhogi?",
+             "By Wednesday 6 January; in most of Andhra Pradesh and Telangana you have until Friday 8 January. We ship on the next working day; after that it usually takes 2–4 days in Andhra Pradesh and "
+             "Telangana and 4–7 days in most other states, so it comes by Bhogi, Thursday 14 January. It can take up to 10 days in "
+             "the North-East, Himachal Pradesh, Uttarakhand, J&K, Ladakh and the islands, so a parcel there may arrive after Bhogi. "
+             "Festival rush can add a few days, so order earlier if you can."],
+        "faq_late": ["When should I order for Bhogi?",
+                     "Bhogi is on Thursday 14 January. For delivery before it in most of Andhra Pradesh and Telangana, order by Friday 8 January. "
+                     "In other states a parcel ordered now may arrive after Bhogi. Festival rush can add a few days."],
         "faq": [
-            ["When should I order for Bhogi?",
-             "By Wednesday 6 January, for delivery before Bhogi on Thursday 14 January. Delivery can take up to 10 days in the "
-             "North-East, Himachal Pradesh, Uttarakhand, J&K, Ladakh and the islands, so a parcel there may arrive after Bhogi."],
             ["How far does one pack go?",
              "Going by our recipes, the ariselu take 360 g of cane jaggery and the pongali about 150 g, so one 540 g pack covers "
-             "both. The sunnundalu take 1 cup of palm jaggery and the pongali 15 cashews, so one pack of each is enough. The "
+             "both. The sunnundalu take about 180 g of palm jaggery and the pongali 15 cashews, so one pack of each is enough. The "
              "curry takes 2 teaspoons of Teja chilli powder and half a teaspoon of turmeric powder, so those two packs last "
-             "long after the festival."],
+             "long after the festival. If you make kajjikayalu, nuvvula undalu or poornam boorelu as well, add one more pack of "
+             "cane jaggery. Chakralu use our Sannam chilli powder, which is not in these 5 packs; add it separately if you want it."],
             ["What else do I need at home?",
-             "Rice, moong dal, urad dal, ghee, oil, sesame, cardamom, and chicken for the curry. Each recipe page has the full list."],
+             "For the sweets: raw rice (not parboiled), moong dal, urad dal, ghee, oil, sesame, cardamom and a few raisins. For the "
+             "curry: chicken, curd, onions, tomatoes, green chillies, curry leaves, ginger-garlic paste, coriander powder, garam "
+             "masala, cloves, cinnamon, coriander leaves, oil and salt. Each recipe page has the amounts."],
             ["Is delivery free?",
              "Yes, on every order, anywhere in India. You never pay more than the MRP printed on the pack."],
         ],
     },
     "te": {
         "title": "సంక్రాంతి వంటలు: అరిసెలు, పొంగలి, సున్నుండలు | 1acrefarms",
-        "og": "సంక్రాంతి వంటలకు మా ప్యాక్‌లన్నీ ఒకే కార్ట్‌లో · 1acrefarms",
-        "desc": ("అరిసెలు, బెల్లం పొంగలి, సున్నుండలు, కనుమ రోజు కోడి కూర: వీటికి వాడే 5 ప్యాక్‌లనూ ఒక్క బటన్‌తో కార్ట్‌లో వేసుకోండి. "
-                 "భోగికి ముందే అందాలంటే జనవరి 6, బుధవారం లోపు ఆర్డర్ చేయండి."),
+        "og": "సంక్రాంతి వంటలకు వాడే ప్యాక్‌లన్నీ ఒకే కార్ట్‌లో · 1acrefarms",
+        "desc": ("అరిసెలు, పొంగలి, సున్నుండలు, కనుమకు కోడి కూర: వీటికి వాడే 5 ప్యాక్‌లూ ఒక్క బటన్‌తో కార్ట్‌లోకి."),
+        "desc_by": " భోగికల్లా అందాలంటే జనవరి 6 లోపు ఆర్డర్ చేయండి (చాలా ప్రాంతాలకు).",
         "crumb": "సంక్రాంతి వంటలు",
         "link": "సంక్రాంతి ప్యాక్‌లన్నీ ఒకే కార్ట్‌లో",
         "when": "భోగి 14 · సంక్రాంతి 15 · కనుమ 16 జనవరి",
-        "h1": "సంక్రాంతి వంటలకు మా ప్యాక్‌లన్నీ ఒకే కార్ట్‌లో",
+        "h1": "సంక్రాంతి వంటలకు వాడే ప్యాక్‌లన్నీ ఒకే కార్ట్‌లో",
         "lede": "అరిసెలు, బెల్లం పొంగలి, సున్నుండలు, కనుమ రోజు కోడి కూర: ఈ నాలుగు వంటల్లో వాడే ఐదు ప్యాక్‌లూ ఒక్క బటన్‌తో మీ కార్ట్‌లోకి.",
+        "lede_some": "అరిసెలు, బెల్లం పొంగలి, సున్నుండలు, కనుమ రోజు కోడి కూర: ఈ వంటల్లో వాడే మా ప్యాక్‌లు ఒక్క బటన్‌తో మీ కార్ట్‌లోకి.",
+        "desc_some": "అరిసెలు, బెల్లం పొంగలి, సున్నుండలు, కనుమ రోజు కోడి కూర: వీటికి వాడే మా ప్యాక్‌లను ఒక్క బటన్‌తో కార్ట్‌లో వేసుకోండి.",
         "fill": "5 ప్యాక్‌లూ కార్ట్‌లో వేయండి",
+        "fill_some": "ప్యాక్‌లు కార్ట్‌లో వేయండి",
         "note": "ఒక్కో రకానికి ఒక 540\u00a0g ప్యాక్ చొప్పున. కార్ట్‌లో ఎన్ని కావాలో మార్చుకోవచ్చు, వద్దనుకున్నవి తీసేయవచ్చు.",
         "in_cart": "కార్ట్‌లో చేరే ప్యాక్‌లు",
         "dishes": "లేదా ఒక్కో వంటకు విడిగా కొనండి",
@@ -83,16 +107,29 @@ T = {
         "photo": "ప్రతీకాత్మక చిత్రాలు",
         "more": "సంక్రాంతికి మరికొన్ని పిండివంటలు",
         "faq_h": "ప్రశ్నలు",
+        "home": {"h": "ప్రతి పండక్కీ అమ్మే పంపుతుంది. ఈసారి మీరు పంపండి.",
+                 "packs": {"CBEL": "చెరుకు బెల్లం, ఒక ప్యాక్: సుమారు 22 అరిసెలు + 4 మందికి పొంగలి",
+                           "TBEL": "తాటి బెల్లం, ఒక ప్యాక్: సుమారు 45 సున్నుండలు"},
+                 "free": "అమ్మ ఇంటికి ఉచిత డెలివరీ.",
+                 "how": "ఆర్డర్‌లో అమ్మ పేరు, ఫోన్ నంబర్, ఇంటి అడ్రస్ ఇవ్వండి. ఈమెయిల్ మాత్రం మీది. అమ్మకి ముందే చెప్పండి: కొరియర్ నుంచి ఫోన్ రావచ్చు."},
+        "faq_by": ["భోగికి అందాలంటే ఎప్పటిలోపు ఆర్డర్ చేయాలి?",
+             "భోగి జనవరి 14, గురువారం. ఆ రోజుకల్లా అందాలంటే జనవరి 6, బుధవారం లోపు ఆర్డర్ చేయండి; ఆంధ్రప్రదేశ్, తెలంగాణలో చాలా ప్రాంతాలకైతే జనవరి 8, శుక్రవారం వరకు చేయవచ్చు. పంపిన తర్వాత ఆంధ్రప్రదేశ్, "
+             "తెలంగాణకు మామూలుగా 2–4 రోజులు, మిగతా చాలా రాష్ట్రాలకు 4–7 రోజులు పడుతుంది. ఈశాన్య రాష్ట్రాలు, హిమాచల్ ప్రదేశ్, ఉత్తరాఖండ్, "
+             "జమ్మూ కాశ్మీర్, లద్దాఖ్, దీవులకు 10 రోజుల వరకు పట్టవచ్చు, కాబట్టి అక్కడ మీ ప్యాక్‌లు భోగి తర్వాత అందవచ్చు. పండగ రద్దీలో ఇంకొన్ని "
+             "రోజులు ఆలస్యం కావచ్చు, వీలైతే ముందే ఆర్డర్ చేయండి."],
+        "faq_late": ["భోగికి అందాలంటే ఎప్పటిలోపు ఆర్డర్ చేయాలి?",
+                     "భోగి జనవరి 14, గురువారం. అంతకు ముందే అందాలంటే జనవరి 8, శుక్రవారం లోపు ఆర్డర్ చేయండి (ఆంధ్రప్రదేశ్, తెలంగాణలో చాలా ప్రాంతాలకు). "
+                     "మిగతా రాష్ట్రాలకు ఇప్పుడు ఆర్డర్ చేస్తే భోగి తర్వాత అందవచ్చు. పండగ రద్దీలో ఇంకొన్ని రోజులు ఆలస్యం కావచ్చు."],
         "faq": [
-            ["భోగికి అందాలంటే ఎప్పటిలోపు ఆర్డర్ చేయాలి?",
-             "భోగి జనవరి 14, గురువారం. అంతకు ముందే అందాలంటే జనవరి 6, బుధవారం లోపు ఆర్డర్ చేయండి. ఈశాన్య రాష్ట్రాలు, హిమాచల్ ప్రదేశ్, "
-             "ఉత్తరాఖండ్, జమ్మూ కశ్మీర్, లడఖ్, ద్వీపాలకు డెలివరీకి 10 రోజుల వరకు పట్టవచ్చు, కాబట్టి అక్కడికి భోగి తర్వాత చేరవచ్చు."],
             ["ఒక్కో ప్యాక్ ఎంతవరకు సరిపోతుంది?",
              "మా వంటకాల్లోని కొలతల ప్రకారం అరిసెలకు 360 g, పొంగలికి సుమారు 150 g చెరుకు బెల్లం కావాలి, కాబట్టి ఒక 540 g ప్యాక్ రెండింటికీ "
-             "సరిపోతుంది. సున్నుండలకు 1 కప్పు తాటి బెల్లం, పొంగలికి 15 జీడిపప్పులు కావాలి; వాటికి ఒక్కో ప్యాక్ చాలు. కోడి కూరకు 2 టీస్పూన్ల తేజ కారం, అర టీస్పూన్ పసుపు చాలు, కాబట్టి ఆ రెండు ప్యాక్‌లు పండగ తర్వాత "
-             "కూడా చాలా రోజులు వస్తాయి."],
+             "సరిపోతుంది. సున్నుండలకు సుమారు 180 g తాటి బెల్లం, పొంగలికి 15 జీడిపప్పులు కావాలి; వాటికి ఒక్కో ప్యాక్ చాలు. కోడి కూరకు 2 టీస్పూన్ల తేజ కారం, అర టీస్పూన్ పసుపు చాలు, కాబట్టి ఆ రెండు ప్యాక్‌లు పండగ తర్వాత "
+             "కూడా చాలా రోజులు వస్తాయి. కజ్జికాయలు, నువ్వుల ఉండలు లేదా పూర్ణం బూరెలు కూడా చేస్తే, ఇంకో చెరుకు బెల్లం ప్యాక్ చేర్చుకోండి. "
+             "చక్రాలకు వాడే సన్నం కారం ఈ 5 ప్యాక్‌లలో లేదు; కావాలంటే విడిగా చేర్చుకోండి."],
             ["ఇంట్లో ఇంకా ఏమేం ఉండాలి?",
-             "బియ్యం, పెసరపప్పు, మినప్పప్పు, నెయ్యి, నూనె, నువ్వులు, యాలకులు, కూరకు చికెన్. పూర్తి జాబితా ప్రతి వంటకం పేజీలో ఉంది."],
+             "తీపి వంటలకు పచ్చి బియ్యం (ఉప్పుడు బియ్యం కాదు), పెసరపప్పు, మినప్పప్పు, నెయ్యి, నూనె, నువ్వులు, యాలకులు, కొంచెం కిస్మిస్. కోడి కూరకు "
+             "చికెన్, పెరుగు, ఉల్లిపాయలు, టమాటాలు, పచ్చిమిర్చి, కరివేపాకు, అల్లం వెల్లుల్లి ముద్ద, ధనియాల పొడి, గరం మసాలా, లవంగాలు, దాల్చిన చెక్క, "
+             "కొత్తిమీర, ఉప్పు, నూనె. కొలతలు ప్రతి వంటకం పేజీలో ఉన్నాయి."],
             ["డెలివరీ ఉచితమేనా?",
              "అవును, భారతదేశంలో ఎక్కడికైనా, ప్రతి ఆర్డర్‌కూ ఉచితం. ప్యాక్ మీద ముద్రించిన MRP కంటే మీరు ఎప్పుడూ ఎక్కువ చెల్లించక్కర్లేదు."],
         ],
@@ -109,12 +146,32 @@ def offer():
     return next((o for o in bp.OFFER_DOCS if o["id"] == OFFER), None)
 
 
-def tip(text, tag="p", cls="sk-tip"):
-    """The order-by line, gone by itself after 6 January (OFFER_JS reads data-when inside .price-states)."""
+def tip(tr=lambda s: s, sep="\n            "):
+    """The order-by lines: most of India until 6 January, Andhra Pradesh and Telangana on the 7th and 8th, then none
+    (OFFER_JS reads data-when inside .price-states)."""
     o = offer()
-    if not o or bp.BUILD_NOW >= bp.dt.datetime.fromisoformat(TIP_UNTIL):
-        return ""
-    return f'<{tag} class="{cls}" data-when{bp.when(o["start"], TIP_UNTIL)}{"" if bp.running(o) else " hidden"}>{text}</{tag}>'
+    return sep.join(f'<p class="sk-tip" data-when{bp.when(a, b)}{"" if now else " hidden"}>{e(tr(bp._txt(o, part)))}</p>'
+                    for part, a, b, now in bp.tips(o)) if o else ""
+
+
+def before(until):
+    return bool(offer()) and bp.BUILD_NOW < bp.dt.datetime.fromisoformat(until)
+
+
+def texts(lang):
+    """T[lang] for today: the order-by date only until it has passed, and no "five packs" while one of them is off sale."""
+    t, o = dict(T[lang]), offer()
+    if len(packs()) != len(CODES):
+        t.update(lede=t["lede_some"], desc=t["desc_some"], fill=t["fill_some"])
+    if before(TIP_UNTIL):
+        t["desc"] += t["desc_by"]
+    # the answer on the order-by date changes with the date: until the 6th, on the 7th and 8th, then none. Both stand in the
+    # page (OFFER_JS switches them), the one of the build day goes into the FAQ data for search engines too.
+    t["faq_dated"] = ([(t["faq_by"], o["start"], TIP_UNTIL)] if before(TIP_UNTIL) else []) + ([(t["faq_late"], TIP_UNTIL, FAQ_UNTIL)] if before(FAQ_UNTIL) else [])
+    t["faq_plain"], t["faq"] = t["faq"], [x[0] for x in t["faq_dated"][:1]] + t["faq"]
+    if not o or bp.BUILD_NOW >= bp._win(o)[1]:
+        t["when"] = ""
+    return t
 
 
 def buy(lang, ps):
@@ -138,9 +195,9 @@ def home_block():
           <a class="sk-pics" href="/sankranti/" tabindex="-1" aria-hidden="true">{pics}</a>
           <div class="sk-in">
             <p class="sk-rep">Representative photo</p>
-            <p class="sk-k">{e(bp.SANKRANTI_BAR)}</p>
+            <p class="sk-k">{e(FIVE_PACKS)}</p>
             <h2 class="sk-h"><a href="/sankranti/">{names}</a></h2>
-            {tip(e(bp.SANKRANTI_ORDER_BY))}
+            {tip()}
             <div class="sk-row">
               <span class="sk-pouches" aria-hidden="true">{pouches}</span>
               <a class="sk-buy" href="{buy(None, ps)}" rel="nofollow"><span>Buy now</span> {bp.short_total(ps)}</a>
@@ -167,7 +224,7 @@ def words(lang):
 
 
 def main_html(lang, shell):
-    t, w, pre, ps = T[lang], words(lang), "" if lang == "en" else f"/{lang}", packs()
+    t, w, pre, ps = texts(lang), words(lang), "" if lang == "en" else f"/{lang}", packs()
     say = {v["src"]: v["t"] for v in json.loads((ROOT / "tools" / "i18n" / f"{lang}.json").read_text(encoding="utf-8"))["strings"].values()
            if v.get("src")} if lang != "en" else {}
     tr = lambda s: say.get(s, s)
@@ -195,6 +252,8 @@ def main_html(lang, shell):
     for slug in DISHES:
         r = recipe(slug)
         needs, _ = br.cook_packs(r)
+        if not needs:  # its only pack is off sale today
+            continue
         pic = (f'<img src="{PHOTO.format(slug)}" alt="{dish_name[slug]}" width="480" height="360" loading="lazy" decoding="async" />'
                if has_photo(slug) else
                '<span class="sk-pair">' + "".join(f'<img src="/assets/home/pouch-{p["code"]}.webp" alt="" width="195" height="300" loading="lazy" decoding="async" />' for p in needs) + "</span>")
@@ -209,23 +268,42 @@ def main_html(lang, shell):
                 <a class="sk-rec" href="{pre}/recipes/{slug}/">{t['recipe']}</a></p>
             </div>
           </li>""")
-    faq = "\n".join(f"""          <div class="rcp-qa">
-            <h3>{e(q)}</h3>
-            <p>{e(a)}</p>
-          </div>""" for q, a in t["faq"])
-    order_by = tr(bp.SANKRANTI_ORDER_BY)
+    def qa(item, attrs=""):
+        return f"""          <div class="rcp-qa"{attrs}>
+            <h3>{e(item[0])}</h3>
+            <p>{e(item[1])}</p>
+          </div>"""
+    now = lambda a, b: bp.dt.datetime.fromisoformat(a) <= bp.BUILD_NOW < bp.dt.datetime.fromisoformat(b)
+    faq = "\n".join([qa(x, f' data-when{bp.when(a, b)}{"" if now(a, b) else " hidden"}') for x, a, b in t["faq_dated"]] + [qa(x) for x in t["faq_plain"]])
     home = tr("Home")
+    hm, gift, home_sec = t["home"], [p for p in ps if p["code"] in t["home"]["packs"]], ""
+    if len(gift) == len(hm["packs"]):
+        lis = "\n".join(f'          <li><img src="/assets/home/pouch-{p["code"]}.webp" alt="" width="195" height="300" loading="lazy" decoding="async" /> '
+                        f'<span>{e(hm["packs"][p["code"]])}</span></li>' for p in gift)
+        home_sec = f"""
+    <section class="sk-sec" id="amma">
+      <h2>{e(hm['h'])}</h2>
+      <div class="sk-box price-states">
+        <ul class="sk-gift" role="list">
+{lis}
+        </ul>
+        {tip(tr, sep=chr(10) + "        ")}
+        <a class="btn btn-primary sk-fill" href="{buy(lang, gift)}" rel="nofollow"><span>{tr('Buy now')}</span> {bp.short_total(gift)}</a>
+        <p class="sk-note"><b>{e(hm['free'])}</b> {e(hm['how'])}</p>
+      </div>
+    </section>
+"""
     return f"""<main class="container sk-page">
     <nav class="crumbs" aria-label="{re.search(r'class="crumbs" aria-label="([^"]*)"', shell)[1]}"><a href="{pre}/">{home}</a> <span aria-hidden="true">›</span> <span aria-current="page">{t['crumb']}</span></nav>
 
     <section class="sk-top">
-      <p class="eyebrow">{t['when']}</p>
+      {f'<p class="eyebrow">{t["when"]}</p>' if t["when"] else ""}
       <h1>{t['h1']}</h1>
       <p class="pdp-lede">{t['lede']}</p>
       <div class="sk-box price-states">
-        {tip(order_by)}
+        {tip(tr, sep=chr(10) + "        ")}
         <div class="sk-pouches" aria-hidden="true">{pouches}</div>
-        <a class="btn btn-primary sk-fill" href="{buy(lang, ps)}" rel="nofollow"><span>{t['fill']}</span> {bp.short_total(ps)}</a>
+        {f'<a class="btn btn-primary sk-fill" href="{buy(lang, ps)}" rel="nofollow"><span>{t["fill"]}</span> {bp.short_total(ps)}</a>' if ps else ""}
         <p class="sk-note"><b>{tr('Free delivery')}</b> · {t['note']}</p>
       </div>
     </section>
@@ -237,7 +315,7 @@ def main_html(lang, shell):
       </ul>
       <p class="sk-photo">{t['photo']}</p>
     </section>
-
+{home_sec}
     <section class="sk-sec">
       <h2>{t['in_cart']}</h2>
       <ul class="sk-packs" role="list">
@@ -252,7 +330,7 @@ def main_html(lang, shell):
       </div>
     </section>
 
-    <section class="sk-sec rcp-faq">
+    <section class="sk-sec rcp-faq price-states">
       <h2>{t['faq_h']}</h2>
 {faq}
     </section>
@@ -291,11 +369,15 @@ CSS = """  <style>
     .sk-txt .sk-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 10px; }
     .sk-acts .btn { min-height: 44px; padding: 10px 13px; display: inline-flex; align-items: baseline; gap: 7px; font-size: .95rem; white-space: nowrap; }
     .sk-rec { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+    .sk-page #amma .sk-box { max-width: 640px; }
+    .sk-gift { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 12px; }
+    .sk-gift li { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 14px; align-items: center; line-height: 1.45; }
+    .sk-gift img { width: 44px; height: auto; }
     .sk-photo { margin: 10px 0 0; font-size: .85rem; color: var(--ink-soft); }
     .sk-pack { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 14px; align-items: center; }
     .sk-pack img { width: 44px; height: auto; }
     .sk-pack .po-name { font-weight: 600; color: var(--ink); }
-    .sk-pack [hidden], .sk-box [hidden] { display: none !important; }
+    .sk-pack [hidden], .sk-box [hidden], .rcp-qa[hidden] { display: none !important; }
     .sk-pack .po-price, .sk-pack .po-prior { display: block; font-size: .92rem; line-height: 1.5; color: var(--ink-soft); }
     @media (min-width: 760px) {
       .sk-list { grid-template-columns: 1fr 1fr; gap: 20px 32px; }
@@ -308,7 +390,7 @@ CSS = """  <style>
 def page(lang):
     shell_file = ROOT / ("" if lang == "en" else lang) / "recipes" / "index.html"
     shell = shell_file.read_text(encoding="utf-8")
-    t, pre = T[lang], "" if lang == "en" else f"/{lang}"
+    t, pre = texts(lang), "" if lang == "en" else f"/{lang}"
     url, old = SITE + PATH[lang], f"{SITE}{pre}/recipes/"
     a, b = shell.index("<main"), shell.index("</main>")
     head_end = shell.index("</head>")
@@ -375,12 +457,42 @@ def build(live):
         print("wrote", f.relative_to(ROOT))
     f = ROOT / "te" / "index.html"
     f.write_text(f.read_text(encoding="utf-8").replace(f'href="{PATH["en"]}"', f'href="{PATH["te"]}"'), encoding="utf-8")
+    for f in homes():  # the language builder does not carry the script over from the English home
+        s = f.read_text(encoding="utf-8")
+        if 'class="sk-wrap' in s and bp.OFFER_JS not in s:
+            if s.count("</main>") != 1:
+                sys.exit(f"build_sankranti: no single </main> in {f.relative_to(ROOT)}")
+            f.write_text(s.replace("</main>", "</main>" + bp.OFFER_JS, 1), encoding="utf-8")
+    # the pack pages in the other languages get the first order-by line from the language builder; the second one (7 and 8
+    # January) is put after it here, in the same wrapping
+    o, key = offer(), bp.OFFER_SHOW[OFFER]["tip2"][0]
+    late = [(x, y, now) for part, x, y, now in bp.tips(o) if part == "tip2"] if o else []
+    for f in homes() if late else []:
+        said = json.loads((ROOT / "tools" / "i18n" / f"{f.parent.name}.json").read_text(encoding="utf-8"))["strings"]
+        one, two = (e(said[k]["t"]) for k in (bp.OFFER_SHOW[OFFER]["tip"][0], key))
+        x, y, now = late[0]
+        for p in bp.PACKS:
+            g = f.parent / p["slug"] / "index.html"
+            s = g.read_text(encoding="utf-8") if g.exists() else ""
+            m = re.search(r'\n *<p class="offer-tip" data-when[^>]*>.*?</p>', s)
+            if not m or f'data-when{bp.when(x, y)}' in s:
+                continue
+            inner = re.search(r"data-when[^>]*>(.*)</p>$", m[0])[1]
+            if re.sub(r'</?bdi[^>]*>', "", inner) != one:
+                sys.exit(f"build_sankranti: the order-by line on {g.relative_to(ROOT)} is not the one in the language file")
+            said2 = re.sub(r"\d+", r'<bdi dir="ltr">\g<0></bdi>', two) if "<bdi" in inner else two  # numbers in right-to-left text
+            new = re.sub(r'data-when[^>]*>', f'data-when{bp.when(x, y)}{"" if now else " hidden"}>', m[0], count=1).replace(inner, said2)
+            g.write_text(s[:m.end()] + new + s[m.end():], encoding="utf-8")
     # a home text without a translation makes the language homes fall back, without a word, to an old short page
     if home_block():
-        short = [x.name for x in ROOT.iterdir() if x.is_dir() and re.fullmatch(r"[a-z]{2,3}", x.name) and x.name not in HOME_HELD and (x / "index.html").exists()
-                 and (x / "recipes").is_dir() and 'class="sk-wrap' not in (x / "index.html").read_text(encoding="utf-8")]
+        short = [f.parent.name for f in homes() if f.parent.name not in HOME_HELD and 'class="sk-wrap' not in f.read_text(encoding="utf-8")]
         if short:
             sys.exit(f"build_sankranti: the home page of {short} has no Sankranti block: a text on the English home page is not translated")
+
+
+def homes():
+    return sorted(x / "index.html" for x in ROOT.iterdir() if x.is_dir() and re.fullmatch(r"[a-z]{2,3}", x.name)
+                  and (x / "index.html").exists() and (x / "recipes").is_dir())
 
 
 def recipe_links():
@@ -400,13 +512,19 @@ def recipe_links():
         line = (f'\n            <p class="rmt-fest price-states"><a href="{PATH[lang]}" data-when{bp.when(o["start"], o["end"])}'
                 f'{"" if bp.running(o) else " hidden"}>{t["link"]}</a></p>')
         for slug in br.FESTIVAL_DISHES:
+            needs, _ = br.cook_packs(recipe(slug))
+            if not needs or any(p["code"] not in CODES for p in needs):  # sold out today, or not in this cart (chakralu)
+                continue
             f = ROOT / pre.lstrip("/") / "recipes" / slug / "index.html"
             s, n = re.subn(r'(<p class="gd-free">[^<]*</p>(?:\s*<p class="rmt-fest.*?</p>)?)', lambda m: m[1] + line,
                            f.read_text(encoding="utf-8"), count=1, flags=re.S)
             if n != 1:
                 sys.exit(f"build_sankranti: no pack box on {f.relative_to(ROOT)}")
+            if bp.OFFER_JS not in s:
+                sys.exit(f"build_sankranti: {f.relative_to(ROOT)} has dated lines but not the script that ends them")
             f.write_text(s, encoding="utf-8")
 
 
 def sitemap_rows():
-    return [(SITE + x, "weekly", "0.8") for x in PATH.values()]
+    o = offer()  # out of the sitemap once the festival prices have ended
+    return [(SITE + x, "weekly", "0.8") for x in PATH.values()] if o and bp.BUILD_NOW < bp._win(o)[1] else []

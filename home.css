@@ -69,6 +69,7 @@ ul, ol { list-style: none; }
 }
 .offerbar b { color: var(--gold-l); font-weight: 600; }
 @media (max-width: 379px) { .ob-tail { display: none; } }
+@media (max-width: 759px) { .offerbar [data-offer-tip] { display: none !important; } }  /* never cut off on a phone: the block under the bar has the whole line */
 @media (max-width: 389px) { .hdr .hdr-in { gap: 6px; padding-right: 8px; } .hdr .hdr-tools, .hdr .hdr-cta { gap: 5px; } .m-home .hdr .brand { gap: 7px; } .m-home .hdr .brand-mark { width: 27px; height: 27px; } .m-home .hdr .brand-name { font-size: 17.5px; } }
 
 @media (max-width: 345px) { .hdr .hdr-in { gap: 4px; padding: 0 6px 0 12px; } .hdr .hdr-tools, .hdr .hdr-cta { gap: 3px; } .m-home .hdr .brand { gap: 5px; } .m-home .hdr .brand-mark { width: 24px; height: 24px; } .m-home .hdr .brand-name { font-size: 16px; } }

@@ -10067,9 +10067,9 @@
    "back": "Sankranti prices on this website"
   },
   "ui.sankranti_order_by": {
-   "src": "Order by Wed 6 Jan for delivery before Bhogi (14 Jan)",
-   "t": "போகிக்கு (14 ஜனவரி) முன் டெலிவரிக்கு புதன்கிழமை 6 ஜனவரிக்குள் ஆர்டர் செய்யுங்கள்",
-   "back": "For delivery before Bhogi (14 January), please order by Wednesday 6 January"
+   "src": "Order by Wed 6 Jan for delivery by Bhogi (14 Jan) in most of India",
+   "t": "ஜனவரி 6 புதன்கிழமைக்குள் ஆர்டர் செய்யுங்கள், இந்தியாவின் பெரும்பாலான இடங்களில் போகி நாளான ஜனவரி 14-க்குள் டெலிவரி",
+   "back": "Order by (literally 'within') Wednesday 6 January; delivery by (within) Bhogi day (14 January) in most places in India."
   },
   "co.packPrior": {
    "src": "Lowest price in the 30 days before 1 Jan: {prior}",
@@ -15616,20 +15616,30 @@
    "t": "கரும்பு வெல்லத்துடன் · சுமார் 24",
    "back": "With sugarcane jaggery · about 24"
   },
-  "seg.7a8ea403ec6c": {
-   "src": "Order by Wed 6 Jan for delivery before Bhogi (14 Jan)",
-   "t": "போகிக்கு (14 ஜனவரி) முன் டெலிவரிக்கு புதன்கிழமை 6 ஜனவரிக்குள் ஆர்டர் செய்யுங்கள்",
-   "back": "For delivery before Bhogi (14 January), please order by Wednesday 6 January"
-  },
   "seg.99c2a1e6c1f7": {
    "src": "Representative photo",
    "t": "மாதிரிப் படம்",
    "back": "sample picture"
   },
-  "seg.36d8a2539228": {
-   "src": "Sankranti prices on this website",
-   "t": "இந்த இணையதளத்தில் சங்கராந்தி விலைகள்",
-   "back": "Sankranti prices on this website"
+  "seg.ae370be530e7": {
+   "src": "Order by Wed 6 Jan for delivery by Bhogi (14 Jan) in most of India",
+   "t": "ஜனவரி 6 புதன்கிழமைக்குள் ஆர்டர் செய்யுங்கள், இந்தியாவின் பெரும்பாலான இடங்களில் போகி நாளான ஜனவரி 14-க்குள் டெலிவரி",
+   "back": "Order by (literally 'within') Wednesday 6 January; delivery by (within) Bhogi day (14 January) in most places in India."
+  },
+  "ui.sankranti_order_by_ap": {
+   "src": "Order by Fri 8 Jan for delivery before Bhogi (14 Jan) in most of Andhra Pradesh and Telangana",
+   "t": "ஜனவரி 8 வெள்ளிக்கிழமைக்குள் ஆர்டர் செய்யுங்கள், ஆந்திரப் பிரதேசம் மற்றும் தெலங்கானாவின் பெரும்பாலான இடங்களில் போகி நாளான ஜனவரி 14-க்கு முன் டெலிவரி",
+   "back": "Order by Friday, January 8; delivery before January 14, the day of Bhogi, in most places of Andhra Pradesh and Telangana"
+  },
+  "seg.45aa8aac5754": {
+   "src": "Order by Fri 8 Jan for delivery before Bhogi (14 Jan) in most of Andhra Pradesh and Telangana",
+   "t": "ஜனவரி 8 வெள்ளிக்கிழமைக்குள் ஆர்டர் செய்யுங்கள், ஆந்திரப் பிரதேசம் மற்றும் தெலங்கானாவின் பெரும்பாலான இடங்களில் போகி நாளான ஜனவரி 14-க்கு முன் டெலிவரி",
+   "back": "Order by Friday, January 8; delivery before January 14, the day of Bhogi, in most places of Andhra Pradesh and Telangana"
+  },
+  "seg.9d366408c2e4": {
+   "src": "Our 5 packs for Sankranti cooking",
+   "t": "சங்கராந்தி சமையலுக்கு எங்கள் 5 பாக்கெட்டுகள்",
+   "back": "Our 5 packets for Sankranti cooking"
   }
  }
 }

@@ -10067,9 +10067,9 @@
    "back": "Sankranti price(s) on this website"
   },
   "ui.sankranti_order_by": {
-   "src": "Order by Wed 6 Jan for delivery before Bhogi (14 Jan)",
-   "t": "ଭୋଗୀ (14 ଜାନୁଆରୀ) ପୂର୍ବରୁ ଡେଲିଭରି ପାଇଁ ବୁଧବାର 6 ଜାନୁଆରୀ ସୁଦ୍ଧା ଅର୍ଡର କରନ୍ତୁ",
-   "back": "For delivery before Bhogi (14 January), please order by Wednesday 6 January"
+   "src": "Order by Wed 6 Jan for delivery by Bhogi (14 Jan) in most of India",
+   "t": "ଭାରତର ଅଧିକାଂଶ ସ୍ଥାନରେ ଭୋଗୀ (14 ଜାନୁଆରୀ) ସୁଦ୍ଧା ଡେଲିଭରି ପାଇଁ ବୁଧବାର 6 ଜାନୁଆରୀ ସୁଦ୍ଧା ଅର୍ଡର କରନ୍ତୁ",
+   "back": "For delivery by Bhogi (14 January) in most places in India, order by Wednesday 6 January."
   },
   "co.packPrior": {
    "src": "Lowest price in the 30 days before 1 Jan: {prior}",
@@ -15616,20 +15616,30 @@
    "t": "ଆଖୁ ଗୁଡ଼ ସହିତ · ପ୍ରାୟ 24ଟି ହୁଏ",
    "back": "With cane jaggery · makes about 24"
   },
-  "seg.7a8ea403ec6c": {
-   "src": "Order by Wed 6 Jan for delivery before Bhogi (14 Jan)",
-   "t": "ଭୋଗୀ (14 ଜାନୁଆରୀ) ପୂର୍ବରୁ ଡେଲିଭରି ପାଇଁ ବୁଧବାର 6 ଜାନୁଆରୀ ସୁଦ୍ଧା ଅର୍ଡର କରନ୍ତୁ",
-   "back": "For delivery before Bhogi (14 January), please order by Wednesday 6 January"
-  },
   "seg.99c2a1e6c1f7": {
    "src": "Representative photo",
    "t": "ପ୍ରତୀକାତ୍ମକ ଚିତ୍ର",
    "back": "symbolic picture"
   },
-  "seg.36d8a2539228": {
-   "src": "Sankranti prices on this website",
-   "t": "ଏହି ୱେବସାଇଟରେ ସଂକ୍ରାନ୍ତି ଦାମ",
-   "back": "Sankranti price(s) on this website"
+  "seg.ae370be530e7": {
+   "src": "Order by Wed 6 Jan for delivery by Bhogi (14 Jan) in most of India",
+   "t": "ଭାରତର ଅଧିକାଂଶ ସ୍ଥାନରେ ଭୋଗୀ (14 ଜାନୁଆରୀ) ସୁଦ୍ଧା ଡେଲିଭରି ପାଇଁ ବୁଧବାର 6 ଜାନୁଆରୀ ସୁଦ୍ଧା ଅର୍ଡର କରନ୍ତୁ",
+   "back": "For delivery by Bhogi (14 January) in most places in India, order by Wednesday 6 January."
+  },
+  "ui.sankranti_order_by_ap": {
+   "src": "Order by Fri 8 Jan for delivery before Bhogi (14 Jan) in most of Andhra Pradesh and Telangana",
+   "t": "ଆନ୍ଧ୍ର ପ୍ରଦେଶ ଓ ତେଲେଙ୍ଗାନାର ଅଧିକାଂଶ ସ୍ଥାନରେ ଭୋଗୀ (14 ଜାନୁଆରୀ) ପୂର୍ବରୁ ଡେଲିଭରି ପାଇଁ ଶୁକ୍ରବାର 8 ଜାନୁଆରୀ ସୁଦ୍ଧା ଅର୍ଡର କରନ୍ତୁ",
+   "back": "In most places of Andhra Pradesh and Telangana, for delivery before Bhogi (14 January), order by Friday 8 January"
+  },
+  "seg.45aa8aac5754": {
+   "src": "Order by Fri 8 Jan for delivery before Bhogi (14 Jan) in most of Andhra Pradesh and Telangana",
+   "t": "ଆନ୍ଧ୍ର ପ୍ରଦେଶ ଓ ତେଲେଙ୍ଗାନାର ଅଧିକାଂଶ ସ୍ଥାନରେ ଭୋଗୀ (14 ଜାନୁଆରୀ) ପୂର୍ବରୁ ଡେଲିଭରି ପାଇଁ ଶୁକ୍ରବାର 8 ଜାନୁଆରୀ ସୁଦ୍ଧା ଅର୍ଡର କରନ୍ତୁ",
+   "back": "In most places of Andhra Pradesh and Telangana, for delivery before Bhogi (14 January), order by Friday 8 January"
+  },
+  "seg.9d366408c2e4": {
+   "src": "Our 5 packs for Sankranti cooking",
+   "t": "ସଂକ୍ରାନ୍ତି ରୋଷେଇ ପାଇଁ ଆମର 5ଟି ପ୍ୟାକେଟ",
+   "back": "Our 5 packets for Sankranti cooking"
   }
  }
 }

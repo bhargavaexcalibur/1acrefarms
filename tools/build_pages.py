@@ -175,13 +175,20 @@ PRIOR_LABEL = "Lowest price in the 30 days before 1 Jan"
 PRIOR_LABEL_START = "2027-01-01"
 SANKRANTI_LABEL = "Sankranti price"
 SANKRANTI_BAR = "Sankranti prices on this website"
-SANKRANTI_ORDER_BY = "Order by Wed 6 Jan for delivery before Bhogi (14 Jan)"
+# "by", not "before", and not everywhere (02-01-2027): an order on 6 January ships on the 7th and takes 4-7 days outside Andhra
+# Pradesh and Telangana, so it can come on the 14th itself; the North-East, hill states and islands take up to 10 days.
+SANKRANTI_ORDER_BY = "Order by Wed 6 Jan for delivery by Bhogi (14 Jan) in most of India"
+# 7 and 8 January only: Andhra Pradesh and Telangana take 2-4 days, so an order on Friday 8 January still comes by the 13th
+# (run through the checkout's own delivery dates by Shiva, 02-01-2027); "most of", because nobody has figures for villages in
+# the festival rush (Shani). It holds only if parcels leave on Saturday 9 January. From 9 January no page names Bhogi.
+SANKRANTI_ORDER_BY_AP = "Order by Fri 8 Jan for delivery before Bhogi (14 Jan) in most of Andhra Pradesh and Telangana"
 # How each offer is shown (prices live in catalogue.json; words live here). label/prior/tip = (i18n key, English).
 # strike = the MRP shown struck through (only before the prior-price rule); tip_until = the tip's own end (exclusive).
 OFFER_SHOW = {
     "web9-2026": {"label": ("ui.offer", OFFER_LABEL), "strike": True},
     "sankranti-2027": {"label": ("ui.offer_sankranti", SANKRANTI_LABEL), "prior": ("ui.prior_30", PRIOR_LABEL),
                        "tip": ("ui.sankranti_order_by", SANKRANTI_ORDER_BY), "tip_until": "2027-01-07T00:00:00+05:30",
+                       "tip2": ("ui.sankranti_order_by_ap", SANKRANTI_ORDER_BY_AP), "tip2_until": "2027-01-09T00:00:00+05:30",
                        "bar": ("ui.sankranti_bar", SANKRANTI_BAR), "strike": False},
 }
 
@@ -325,6 +332,18 @@ def _txt(o, part, words=None):
     return (words or {}).get(key) or en_text
 
 
+def tips(o):
+    """The dated lines of one offer that are not over yet: [(part, from, until, showing now)], one after the other."""
+    show, start, rows = OFFER_SHOW[o["id"]], o["start"], []
+    for part in ("tip", "tip2"):
+        if show.get(part):
+            until = show[part + "_until"]
+            if BUILD_NOW < dt.datetime.fromisoformat(until):
+                rows.append((part, start, until, dt.datetime.fromisoformat(start) <= BUILD_NOW))
+            start = until
+    return rows
+
+
 def offer_price_block(p, mrp_html, upp_for, words=None, wrap=lambda t: t):
     """The price block of a pack page: one dated block per offer not yet ended + the MRP block (mrp_html), in a
     .price-states group switched by OFFER_JS. upp_for(price) = the per-gram line; words = translated strings by key;
@@ -345,11 +364,8 @@ def offer_price_block(p, mrp_html, upp_for, words=None, wrap=lambda t: t):
                        f'<b class="offer-price">₹{price}</b></span>\n          <span class="upp">{upp_for(price)}</span>\n        </div>'
                        f'\n        <p class="offer-tag">{label} · {dates}</p>\n        </div>')
         else:
-            tip = ""
-            if show.get("tip"):
-                tip = (f'\n        <p class="offer-tip" data-when{when(o["start"], show["tip_until"])}'
-                       f'{"" if running(o) and BUILD_NOW < dt.datetime.fromisoformat(show["tip_until"]) else " hidden"}>'
-                       f'{wrap(_txt(o, "tip", words))}</p>')
+            tip = "".join(f'\n        <p class="offer-tip" data-when{when(a, b)}{"" if now else " hidden"}>{wrap(_txt(o, part, words))}</p>'
+                          for part, a, b, now in tips(o) if part == "tip" or words is None or show[part][0] in words)
             out.append(f'\n        <div class="offer-state" data-offer="{o["id"]}"{when(o["start"], o["end"])}{hid}>'
                        f'\n        <div class="price-row">\n          <span class="mrp"><small>{label}</small> '
                        f'<b class="offer-price">₹{price}</b></span>\n          <span class="upp">{upp_for(price)}</span>\n        </div>'

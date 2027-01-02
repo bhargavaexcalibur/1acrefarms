@@ -10062,9 +10062,9 @@
    "back": "Sankranti's price(s) on this website"
   },
   "ui.sankranti_order_by": {
-   "src": "Order by Wed 6 Jan for delivery before Bhogi (14 Jan)",
-   "t": "ভোগীৰ (14 জানুৱাৰী) আগতে ডেলিভাৰীৰ বাবে বুধবাৰ 6 জানুৱাৰীৰ ভিতৰত অৰ্ডাৰ কৰক",
-   "back": "For delivery before Bhogi (14 January), please order by Wednesday 6 January"
+   "src": "Order by Wed 6 Jan for delivery by Bhogi (14 Jan) in most of India",
+   "t": "ভাৰতৰ বেছিভাগ ঠাইত 14 জানুৱাৰীৰ (ভোগী উৎসৱ) ভিতৰত ডেলিভাৰীৰ বাবে বুধবাৰ 6 জানুৱাৰীৰ ভিতৰত অৰ্ডাৰ কৰক",
+   "back": "For delivery by (within) Bhogi (14 January) in most places in India, order by (within) Wednesday 6 January."
   },
   "co.packPrior": {
    "src": "Lowest price in the 30 days before 1 Jan: {prior}",
@@ -15616,20 +15616,30 @@
    "t": "কুঁহিয়াৰৰ গুড়েৰে · প্ৰায় 24টা হয়",
    "back": "With sugarcane jaggery · makes about 24"
   },
-  "seg.7a8ea403ec6c": {
-   "src": "Order by Wed 6 Jan for delivery before Bhogi (14 Jan)",
-   "t": "ভোগীৰ (14 জানুৱাৰী) আগতে ডেলিভাৰীৰ বাবে বুধবাৰ 6 জানুৱাৰীৰ ভিতৰত অৰ্ডাৰ কৰক",
-   "back": "For delivery before Bhogi (14 January), please order by Wednesday 6 January"
-  },
   "seg.99c2a1e6c1f7": {
    "src": "Representative photo",
    "t": "প্ৰতিনিধিত্বমূলক ছবি",
    "back": "representation-based picture (representative picture)"
   },
-  "seg.36d8a2539228": {
-   "src": "Sankranti prices on this website",
-   "t": "এই ৱেবছাইটত সংক্ৰান্তিৰ দাম",
-   "back": "Sankranti's price(s) on this website"
+  "seg.ae370be530e7": {
+   "src": "Order by Wed 6 Jan for delivery by Bhogi (14 Jan) in most of India",
+   "t": "ভাৰতৰ বেছিভাগ ঠাইত 14 জানুৱাৰীৰ (ভোগী উৎসৱ) ভিতৰত ডেলিভাৰীৰ বাবে বুধবাৰ 6 জানুৱাৰীৰ ভিতৰত অৰ্ডাৰ কৰক",
+   "back": "For delivery by (within) Bhogi (14 January) in most places in India, order by (within) Wednesday 6 January."
+  },
+  "ui.sankranti_order_by_ap": {
+   "src": "Order by Fri 8 Jan for delivery before Bhogi (14 Jan) in most of Andhra Pradesh and Telangana",
+   "t": "অন্ধ্ৰপ্ৰদেশ আৰু তেলেংগানাৰ বেছিভাগ ঠাইত 14 জানুৱাৰীৰ (ভোগী উৎসৱ) আগতে ডেলিভাৰীৰ বাবে শুক্ৰবাৰ 8 জানুৱাৰীৰ ভিতৰত অৰ্ডাৰ কৰক",
+   "back": "In most places of Andhra Pradesh and Telangana, for delivery before 14 January (Bhogi festival), please order by (within) Friday 8 January"
+  },
+  "seg.45aa8aac5754": {
+   "src": "Order by Fri 8 Jan for delivery before Bhogi (14 Jan) in most of Andhra Pradesh and Telangana",
+   "t": "অন্ধ্ৰপ্ৰদেশ আৰু তেলেংগানাৰ বেছিভাগ ঠাইত 14 জানুৱাৰীৰ (ভোগী উৎসৱ) আগতে ডেলিভাৰীৰ বাবে শুক্ৰবাৰ 8 জানুৱাৰীৰ ভিতৰত অৰ্ডাৰ কৰক",
+   "back": "In most places of Andhra Pradesh and Telangana, for delivery before 14 January (Bhogi festival), please order by (within) Friday 8 January"
+  },
+  "seg.9d366408c2e4": {
+   "src": "Our 5 packs for Sankranti cooking",
+   "t": "সংক্ৰান্তিৰ ৰন্ধনৰ বাবে আমাৰ 5টা পেকেট",
+   "back": "Our 5 packets for Sankranti cooking"
   }
  }
 }

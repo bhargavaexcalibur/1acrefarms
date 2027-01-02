@@ -72,8 +72,11 @@ PHOTOS = {
     # do not cut wider: in the prawn original some rice at the lower left is smeared. Two thin lines removed.
     "royyala-iguru": ("E_774b0b17_cleaned2.jpg",  # prawns in red-brown masala with curry leaves, on rice
                      {"16x9": (0.5, 0.5), "4x3": (0.46, 0.5), "1x1": (0.44, 0.5)}),
-    "sunnundalu": ("A_3e2fa6a3-6853-4307-b164-3f8194bcf21a.jpg",  # golden laddus on a silver tray
-                  {"16x9": (0.5, 0.5), "4x3": (0.53, 0.52), "1x1": (0.55, 0.55)}),
+    # 02-01-2027 (Narada): brown laddus like the recipe's, from our own sunnundalu reel (put together from two licensed Envato
+    # photos); the golden ones with sesame on them (A_3e2fa6a3) were another laddu
+    "sunnundalu": ("/Users/bhargava/1acrefarms/docs/marketing/video/stock/envato/sankranti_p2/"
+                   "SNK2v3_two-bowls_3e88bac8-7c52240f_9x16warm_nf5_054.png",
+                   {"16x9": (0.5, 0.625), "4x3": (0.5, 0.645), "1x1": (0.5, 0.71)}),
     "tomato-pachadi": ("A_c7efd7a1-1725-4901-aca7-a5aa454a386c.jpg",  # tomato chutney with curry leaves and mustard
                       {"16x9": (0.5, 0.5), "4x3": (0.5, 0.5), "1x1": (0.5, 0.5)}),
     "tomato-pappu": ("E_af99de22_narada-crop.jpg",  # yellow dal with tomato pieces, steel kadai, from above

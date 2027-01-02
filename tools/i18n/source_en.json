@@ -176,8 +176,8 @@
   "note": "thin strip at the top of the home page: during the Sankranti festival days this website charges lower prices (the dates follow in digits); plain, no hype, no 'sale', no 'off'"
  },
  "ui.sankranti_order_by": {
-  "en": "Order by Wed 6 Jan for delivery before Bhogi (14 Jan)",
-  "note": "a tip: orders placed by Wednesday 6 January reach before Bhogi, the first day of Sankranti (14 January). Keep 'Bhogi' as the festival's name; keep the digits 6 and 14"
+  "en": "Order by Wed 6 Jan for delivery by Bhogi (14 Jan) in most of India",
+  "note": "a tip: an order placed by Wednesday 6 January comes by Bhogi, the first day of Sankranti (14 January), in most of India, not everywhere. 'by', not 'before'. Keep 'Bhogi' as the festival's name; keep the digits 6 and 14"
  },
  "ui.h_skip": {
   "en": "Skip to the 7 packs",
@@ -11959,16 +11959,24 @@
   "en": "With Cane Jaggery · makes about 24",
   "note": "text on /recipes/"
  },
- "seg.7a8ea403ec6c": {
-  "en": "Order by Wed 6 Jan for delivery before Bhogi (14 Jan)",
-  "note": "The Sankranti block on the home page and the recipe pages of the Sankranti dishes, until the date has passed; same words as ui.sankranti_order_by"
- },
  "seg.99c2a1e6c1f7": {
   "en": "Representative photo",
   "note": "Under the dish photos of the Sankranti block on the home page; same words as ui.dish_photo"
  },
- "seg.36d8a2539228": {
-  "en": "Sankranti prices on this website",
-  "note": "The Sankranti block on the home page; same words as ui.sankranti_bar"
+ "seg.ae370be530e7": {
+  "en": "Order by Wed 6 Jan for delivery by Bhogi (14 Jan) in most of India",
+  "note": "The Sankranti block on the home page and the recipe pages of the Sankranti dishes; same words as ui.sankranti_order_by"
+ },
+ "ui.sankranti_order_by_ap": {
+  "en": "Order by Fri 8 Jan for delivery before Bhogi (14 Jan) in most of Andhra Pradesh and Telangana",
+  "note": "the same tip on 7 and 8 January, for the two states only: an order placed by Friday 8 January comes before Bhogi (14 January) in most places of Andhra Pradesh and Telangana. Keep the digits 8 and 14"
+ },
+ "seg.45aa8aac5754": {
+  "en": "Order by Fri 8 Jan for delivery before Bhogi (14 Jan) in most of Andhra Pradesh and Telangana",
+  "note": "The Sankranti block on the home page and the recipe pages of the Sankranti dishes; same words as ui.sankranti_order_by_ap"
+ },
+ "seg.9d366408c2e4": {
+  "en": "Our 5 packs for Sankranti cooking",
+  "note": "Small heading of the Sankranti block on the home page: our 5 packs (one each) that the Sankranti dishes use; it says that packs are sold here, not cooked food"
  }
 }

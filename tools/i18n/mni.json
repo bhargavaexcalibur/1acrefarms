@@ -10062,9 +10062,9 @@
    "back": "Sankranti prices on this website"
   },
   "ui.sankranti_order_by": {
-   "src": "Order by Wed 6 Jan for delivery before Bhogi (14 Jan)",
-   "t": "ꯚꯣꯒꯤ (ꯖꯥꯅꯨꯋꯥꯔꯤ 14) ꯒꯤ ꯃꯃꯥꯡꯗꯥ ꯗꯦꯂꯤꯕꯔꯤ ꯐꯪꯅꯕꯥ ꯌꯨꯝꯁꯀꯩꯁꯥ ꯖꯥꯅꯨꯋꯥꯔꯤ 6 ꯐꯥꯑꯣꯕ ꯑꯣꯔꯗꯔ ꯇꯧꯕꯤꯌꯨ",
-   "back": "To get delivery before Bhogi (January 14), please order by Wednesday January 6"
+   "src": "Order by Wed 6 Jan for delivery by Bhogi (14 Jan) in most of India",
+   "t": "ꯏꯟꯗꯤꯌꯥꯒꯤ ꯃꯐꯝ ꯑꯌꯥꯝꯕꯗꯥ ꯖꯥꯅꯨꯋꯥꯔꯤ 14 (ꯚꯣꯒꯤ) ꯐꯥꯑꯣꯕꯒꯤ ꯃꯅꯨꯡꯗꯥ ꯗꯦꯂꯤꯕꯔꯤ ꯐꯪꯅꯕꯥ ꯌꯨꯝꯁꯀꯩꯁꯥ ꯖꯥꯅꯨꯋꯥꯔꯤ 6 ꯐꯥꯑꯣꯕ ꯑꯣꯔꯗꯔ ꯇꯧꯕꯤꯌꯨ",
+   "back": "To get delivery within the time up to Bhogi (January 14) in most / many places of India, please order up to Wednesday January 6."
   },
   "co.packPrior": {
    "src": "Lowest price in the 30 days before 1 Jan: {prior}",
@@ -15616,20 +15616,30 @@
    "t": "ꯆꯨꯒꯤ ꯒꯨꯔꯒꯥ · 24 ꯔꯣꯝ ꯐꯪꯏ",
    "back": "With sugarcane jaggery · gives about 24"
   },
-  "seg.7a8ea403ec6c": {
-   "src": "Order by Wed 6 Jan for delivery before Bhogi (14 Jan)",
-   "t": "ꯚꯣꯒꯤ (ꯖꯥꯅꯨꯋꯥꯔꯤ 14) ꯒꯤ ꯃꯃꯥꯡꯗꯥ ꯗꯦꯂꯤꯕꯔꯤ ꯐꯪꯅꯕꯥ ꯌꯨꯝꯁꯀꯩꯁꯥ ꯖꯥꯅꯨꯋꯥꯔꯤ 6 ꯐꯥꯑꯣꯕ ꯑꯣꯔꯗꯔ ꯇꯧꯕꯤꯌꯨ",
-   "back": "To get delivery before Bhogi (January 14), please order by Wednesday January 6"
-  },
   "seg.99c2a1e6c1f7": {
    "src": "Representative photo",
    "t": "ꯈꯨꯗꯝ ꯑꯣꯏꯅꯥ ꯎꯠꯄ ꯃꯃꯤ",
    "back": "picture shown as an example"
   },
-  "seg.36d8a2539228": {
-   "src": "Sankranti prices on this website",
-   "t": "ꯋꯦꯕꯁꯥꯏꯠ ꯑꯁꯤꯗꯥ ꯁꯪꯀ꯭ꯔꯥꯟꯇꯤ ꯃꯃꯜꯁꯤꯡ",
-   "back": "Sankranti prices on this website"
+  "seg.ae370be530e7": {
+   "src": "Order by Wed 6 Jan for delivery by Bhogi (14 Jan) in most of India",
+   "t": "ꯏꯟꯗꯤꯌꯥꯒꯤ ꯃꯐꯝ ꯑꯌꯥꯝꯕꯗꯥ ꯖꯥꯅꯨꯋꯥꯔꯤ 14 (ꯚꯣꯒꯤ) ꯐꯥꯑꯣꯕꯒꯤ ꯃꯅꯨꯡꯗꯥ ꯗꯦꯂꯤꯕꯔꯤ ꯐꯪꯅꯕꯥ ꯌꯨꯝꯁꯀꯩꯁꯥ ꯖꯥꯅꯨꯋꯥꯔꯤ 6 ꯐꯥꯑꯣꯕ ꯑꯣꯔꯗꯔ ꯇꯧꯕꯤꯌꯨ",
+   "back": "To get delivery within the time up to Bhogi (January 14) in most / many places of India, please order up to Wednesday January 6."
+  },
+  "ui.sankranti_order_by_ap": {
+   "src": "Order by Fri 8 Jan for delivery before Bhogi (14 Jan) in most of Andhra Pradesh and Telangana",
+   "t": "ꯑꯟꯙ꯭ꯔ ꯄ꯭ꯔꯗꯦꯁ ꯑꯃꯁꯨꯡ ꯇꯦꯂꯪꯒꯥꯅꯥꯒꯤ ꯃꯐꯝ ꯑꯌꯥꯝꯕꯗꯥ ꯖꯥꯅꯨꯋꯥꯔꯤ 14 (ꯚꯣꯒꯤ) ꯒꯤ ꯃꯃꯥꯡꯗꯥ ꯗꯦꯂꯤꯕꯔꯤ ꯐꯪꯅꯕꯥ ꯏꯔꯥꯏ ꯖꯥꯅꯨꯋꯥꯔꯤ 8 ꯐꯥꯑꯣꯕ ꯑꯣꯔꯗꯔ ꯇꯧꯕꯤꯌꯨ",
+   "back": "In many/most places of Andhra Pradesh and Telangana, to get delivery before January 14 (Bhogi), please order up to Friday January 8"
+  },
+  "seg.45aa8aac5754": {
+   "src": "Order by Fri 8 Jan for delivery before Bhogi (14 Jan) in most of Andhra Pradesh and Telangana",
+   "t": "ꯑꯟꯙ꯭ꯔ ꯄ꯭ꯔꯗꯦꯁ ꯑꯃꯁꯨꯡ ꯇꯦꯂꯪꯒꯥꯅꯥꯒꯤ ꯃꯐꯝ ꯑꯌꯥꯝꯕꯗꯥ ꯖꯥꯅꯨꯋꯥꯔꯤ 14 (ꯚꯣꯒꯤ) ꯒꯤ ꯃꯃꯥꯡꯗꯥ ꯗꯦꯂꯤꯕꯔꯤ ꯐꯪꯅꯕꯥ ꯏꯔꯥꯏ ꯖꯥꯅꯨꯋꯥꯔꯤ 8 ꯐꯥꯑꯣꯕ ꯑꯣꯔꯗꯔ ꯇꯧꯕꯤꯌꯨ",
+   "back": "In many/most places of Andhra Pradesh and Telangana, to get delivery before January 14 (Bhogi), please order up to Friday January 8"
+  },
+  "seg.9d366408c2e4": {
+   "src": "Our 5 packs for Sankranti cooking",
+   "t": "ꯁꯪꯛꯔꯥꯟꯇꯤꯒꯤ ꯆꯤꯟꯖꯥꯛ ꯊꯣꯡꯅꯕꯥ ꯑꯩꯈꯣꯌꯒꯤ ꯄꯦꯛ 5",
+   "back": "Our 5 packs for cooking Sankranti food (word order is 'our pack 5')"
   }
  }
 }
