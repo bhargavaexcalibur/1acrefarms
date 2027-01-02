@@ -247,6 +247,14 @@ function renderPacks() {
   }).join("") + more;
 }
 
+// The delivery window for the PIN in the form, shown before the Pay button (the same dates as after payment and in the
+// confirmation e-mail). Nothing until the PIN is valid and fits the chosen state; the general times stay below it.
+function deliveryBeforePay() {
+  const v = validateCustomer(formValues());
+  if (v.errors.some((e) => e.field === "pin")) return "";
+  return deliveryLine(expectedDelivery({ paidAt: Date.now(), pin: v.value.pin, state: v.value.state }));
+}
+
 function renderSummary() {
   const q = quote();
   const box = $("summary");
@@ -263,10 +271,12 @@ function renderSummary() {
   const gst = g.kind === "intra" ? h(`sumGstIntra${o}`, { tax: esc(inr2(g.taxPaise)), half: g.halfRatePct, cgst: esc(inr2(g.cgstPaise)), sgst: esc(inr2(g.sgstPaise)) })
     : g.kind === "inter" ? h(`sumGstInter${o}`, { tax: esc(inr2(g.taxPaise)), rate: g.ratePct })
       : h(`sumGstNoState${o}`, { rate: g.ratePct });
+  const when = deliveryBeforePay();
   box.innerHTML = `
     <div class="r"><span>${h("sumPacks", { n: q.packs })}</span><span>${esc(inr(q.subtotalPaise))}</span></div>
     <p class="gst">${gst}</p>
     <div class="r"><span>${h("sumDelivery")}</span><span class="free">${h("sumDeliveryFree", { amount: esc(inr(q.deliveryPaise)) })}</span></div>
+    ${when ? `<p class="when">${when}</p>` : ""}
     <div class="r total"><span>${h("sumTotal")}</span><span>${esc(inr(q.totalPaise))}</span></div>
     <p class="co-note">${h(q.savedPaise > 0 ? "sumOfferNote" : "sumMrpOnly")}</p>
     ${q.errors.length ? `<p class="co-err">${itemError(q.errors[0])}</p>` : ""}`;
