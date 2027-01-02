@@ -6151,10 +6151,10 @@
    "t": "झींगे पाओ ते मुड़ने ते गुलाबी होने तगर पकाओ, 5–6 मिंट. अखीर च गरम मसाला पाओ. दरम्यानी-तेज़ अग्गी पर बार-बार हलाओ तां जे मसाला सुक्कियै झींगें पर चढ़ी जा.",
    "back": "Add the prawns and cook until they curl and turn pink, 5–6 minutes. Add garam masala at the end. Stir often on a medium-high flame so that the masala dries and coats the prawns."
   },
-  "seg.af87e48d1429": {
-   "src": "Check doneness: prawns are cooked when they are pink and opaque all the way through and curled into a loose C. Cut one open if unsure; there should be no grey, see-through centre.",
-   "t": "पकने दी जांच करो: झींगे तां पक्के न जिसलै ओह् अंदर तगर गुलाबी ते अपारदर्शी होन ते ढिल्ले C आंगर मुड़ी जान. जेकर पक्का नेईं पता, तां इक कट्टियै खोलो; बिच्च कोई सलेटी, आर-पार दिक्खने आह्ला हिस्सा नेईं होना चाहिदा.",
-   "back": "Check for doneness: the prawns are done when they are pink and opaque right through to the inside and curl like a loose C. If not sure, then cut one open; there should be no grey, see-through part in the middle."
+  "seg.7c53e786567c": {
+   "src": "Check doneness: prawns are cooked when they are pink outside, white and opaque all the way through, and curled into a loose C. Cut one open if unsure; there should be no grey, see-through centre.",
+   "t": "पकने दी जांच करो: झींगे तां पक्के न जिसलै ओह् बाहरा गुलाबी होन, अंदर बिच्च तगर चिट्टे होन ते कुतै बी आर-पार नेईं लब्भै, ते ढिल्ले C आंगर मुड़ी जान. जेकर पक्का नेईं पता, तां इक कट्टियै खोलो; बिच्च कोई सलेटी, आर-पार दिक्खने आह्ला हिस्सा नेईं होना चाहिदा.",
+   "back": "Check the cooking: prawns are cooked when they are pink on the outside, white inside up to the middle and nothing shows through them anywhere, and they bend like a loose C. If you do not know for sure, cut one open; there should be no grey part in the middle that can be seen through."
   },
   "seg.32e58c09609e": {
    "src": "Taste for salt, scatter the coriander leaves and switch off. Do not keep cooking once the prawns are done, or they turn rubbery.",
@@ -6211,10 +6211,10 @@
    "t": "मिगी कि'यां पता लग्गै जे झींगे पक्की गेदे न?",
    "back": "How do I know that the prawns have cooked?"
   },
-  "seg.45cd36ecb77b": {
-   "src": "They turn pink and opaque all the way through and curl into a loose C shape, usually in 5–6 minutes in the hot masala. A grey, see-through centre means they need a little longer.",
-   "t": "ओह् अंदर तगर गुलाबी ते अपारदर्शी होई जंदे न ते ढिल्ले C आकार च मुड़ी जंदे न, आमतौर पर गर्म मसाले च 5–6 मिंटें च. बिच्च सलेटी, आर-पार दिक्खने आह्ला हिस्सा मतलब उनेंगी थोढ़ा होर समां चाहिदा ऐ.",
-   "back": "They become pink and opaque right through to the inside and curl into a loose C shape, usually in 5–6 minutes in hot masala. A grey, see-through part in the middle means they need a little more time."
+  "seg.d64b1ba7d2e9": {
+   "src": "They turn pink outside, white and opaque all the way through, and curl into a loose C shape, usually in 5–6 minutes in the hot masala. A grey, see-through centre means they need a little longer.",
+   "t": "ओह् बाहरा गुलाबी होई जंदे न, अंदर बिच्च तगर चिट्टे होई जंदे न ते कुतै बी आर-पार नेईं लभदा, ते ढिल्ले C आकार च मुड़ी जंदे न, आमतौर पर गर्म मसाले च 5–6 मिंटें च. बिच्च सलेटी, आर-पार दिक्खने आह्ला हिस्सा मतलब उनेंगी थोढ़ा होर समां चाहिदा ऐ.",
+   "back": "They become pink on the outside, become white inside up to the middle and nothing shows through them anywhere, and they bend into a loose C shape, usually in 5–6 minutes in hot masala. A grey, see-through part in the middle means they need a little more time."
   },
   "seg.2e4c4a4632d7": {
    "src": "What is the difference between iguru and vepudu?",
@@ -12161,10 +12161,10 @@
    "t": "चिकन पर दई, तेजा मिर्च पाउडर, हल्दी पाउडर ते लूण मलो. 30 मिंट फ्रिज च रक्खी देओ. इस सारे समें च कटोरे गी ढक्कियै रक्खो, ते अपने हत्थ, छुरी ते कटिंग बोर्ड साबन कन्नै धोई लैओ.",
    "back": "Rub curd, Teja chilli powder, turmeric powder and salt on the chicken. Put it in the fridge for 30 minutes. During all this time keep the bowl covered, and wash your hands, knife and cutting board with soap."
   },
-  "seg.34748959e0ea": {
-   "src": "Royyala pulusu: use 400 g cleaned prawns and simmer only 5–6 minutes, until they are pink and opaque all the way through.",
-   "t": "रोय्याला पुलुसु: 400 g साफ कीते दे झींगे बरतो ते सिर्फ 5–6 मिंट रिज्झन देओ, इन्ना जे ओह् गुलाबी होई जान ते अंदर बिच्च तगर कुतै बी आर-पार नेईं लब्भै.",
-   "back": "Royyala pulusu: use 400 g cleaned prawns and let them simmer only 5–6 minutes, just so much that they turn pink and cannot be seen through anywhere, right to the middle inside."
+  "seg.53e227866982": {
+   "src": "Royyala pulusu: use 400 g cleaned prawns and simmer only 5–6 minutes, until they are pink outside, and white and opaque all the way through.",
+   "t": "रोय्याला पुलुसु: 400 g साफ कीते दे झींगे बरतो ते सिर्फ 5–6 मिंट रिज्झन देओ, इन्ना जे ओह् बाहरा गुलाबी होई जान, अंदर बिच्च तगर चिट्टे होई जान ते कुतै बी आर-पार नेईं लब्भै.",
+   "back": "Royyala pulusu: use 400 g cleaned prawns and let them boil only 5–6 minutes, just so much that they become pink on the outside, become white inside up to the middle and nothing shows through them anywhere."
   },
   "seg.5ca46c4f2cdb": {
    "src": "4 cups gongura leaves ⟦1⟧about 2 bunches (200 g), picked from the stems, washed and drained well⟦/1⟧",
@@ -12186,10 +12186,10 @@
    "t": "गोंगुरा चिकन: 750 g हड्डी आह्ला चिकन बरतो, प्रेशर कुकर नेईं बरतो ते गोंगुरा पाने शा पैह्लें उसी मसाले च 1 कप गर्म पानी कन्नै ढक्कियै 20–25 मिंट पकाओ, जिच्चर हड्डी कोल दा गुलाबीपन पूरी चाल्ली मुक्की नेईं जंदा.",
    "back": "Gongura chicken: use 750 g chicken with bone, do not use the pressure cooker, and before adding the gongura cook it covered in the masala with 1 cup hot water for 20–25 minutes, until the pinkness near the bone is completely gone."
   },
-  "seg.3c9c2fc23dd9": {
-   "src": "Gongura royyalu: use 500 g cleaned prawns with the same spices, and skip the pressure cooker and the water. Add them after the onions and cook 5–6 minutes, just until they are pink and opaque all the way through, then add the gongura and garam masala and cook only 2–3 minutes more.",
-   "t": "गोंगुरा रोय्यालु: 500 g साफ कीते दे झींगे इनें गै मसालें कन्नै बरतो, पर प्रेशर कुकर ते पानी नेईं बरतो. झींगें गी प्याजें दे बाद पाओ ते 5–6 मिंट पकाओ, बस इन्ना जे ओह् गुलाबी होई जान ते अंदर बिच्च तगर कुतै बी आर-पार नेईं लब्भै, फ्ही गोंगुरा ते गरम मसाला पाओ ते सिर्फ 2–3 मिंट होर पकाओ.",
-   "back": "Gongura royyalu: use 500 g cleaned prawns with these same spices, but do not use the pressure cooker or water. Add the prawns after the onions and cook 5–6 minutes, only so much that they turn pink and cannot be seen through anywhere, right to the middle inside, then add the gongura and garam masala and cook only 2–3 minutes more."
+  "seg.05e94ea8cf75": {
+   "src": "Gongura royyalu: use 500 g cleaned prawns with the same spices, and skip the pressure cooker and the water. Add them after the onions and cook 5–6 minutes, just until they are pink outside, and white and opaque all the way through, then add the gongura and garam masala and cook only 2–3 minutes more.",
+   "t": "गोंगुरा रोय्यालु: 500 g साफ कीते दे झींगे इनें गै मसालें कन्नै बरतो, पर प्रेशर कुकर ते पानी नेईं बरतो. झींगें गी प्याजें दे बाद पाओ ते 5–6 मिंट पकाओ, बस इन्ना जे ओह् बाहरा गुलाबी होई जान, अंदर बिच्च तगर चिट्टे होई जान ते कुतै बी आर-पार नेईं लब्भै, फ्ही गोंगुरा ते गरम मसाला पाओ ते सिर्फ 2–3 मिंट होर पकाओ.",
+   "back": "Gongura royyalu: use 500 g cleaned prawns with these same spices, but do not use a pressure cooker or water. Put the prawns in after the onions and cook 5–6 minutes, only so much that they become pink on the outside, become white inside up to the middle and nothing shows through them anywhere, then put in the gongura and garam masala and cook only 2–3 minutes more."
   },
   "seg.e3f7164c4b2a": {
    "src": "Red chilli gongura: fry 6 dried red chillies with the gongura, let them cool completely and grind them together for a darker, sharper curry.",

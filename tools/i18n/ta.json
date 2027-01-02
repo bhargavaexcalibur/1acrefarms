@@ -6151,10 +6151,10 @@
    "t": "இறாலைச் சேர்த்து, அவை சுருண்டு இளஞ்சிவப்பாகும் வரை 5–6 நிமிடம் சமையுங்கள். கரம் மசாலா சேர்த்து முடியுங்கள். மசாலா உலர்ந்து இறாலில் பூசும்படி மிதமான-அதிகத் தீயில் அடிக்கடி கிளறுங்கள்.",
    "back": "Add the prawns and cook 5–6 minutes until they curl and turn pink. Finish by adding garam masala. Stir often on medium-high flame so the masala dries and coats the prawns."
   },
-  "seg.af87e48d1429": {
-   "src": "Check doneness: prawns are cooked when they are pink and opaque all the way through and curled into a loose C. Cut one open if unsure; there should be no grey, see-through centre.",
-   "t": "வெந்ததா என்று பாருங்கள்: இறால் உள்ளே வரை இளஞ்சிவப்பாகவும் ஒளிபுகாததாகவும் மாறி, தளர்வான C வடிவில் சுருண்டால் வெந்துவிட்டது. உறுதியில்லையென்றால் ஒன்றை வெட்டிப் பாருங்கள்; நடுவில் சாம்பல் நிறமோ, கண்ணாடி போல ஊடுருவித் தெரியும் பகுதியோ இருக்கக் கூடாது.",
-   "back": "Check if done: the prawns are cooked when they have turned pink and opaque right through to the inside and curled into a loose C shape. If unsure, cut one and look; there should be no grey colour or glassy see-through part in the middle."
+  "seg.7c53e786567c": {
+   "src": "Check doneness: prawns are cooked when they are pink outside, white and opaque all the way through, and curled into a loose C. Cut one open if unsure; there should be no grey, see-through centre.",
+   "t": "வெந்ததா என்று பாருங்கள்: இறால் வெளியே இளஞ்சிவப்பாகவும், உள்ளே நடுப்பகுதி வரை வெண்மையாகவும் மாறி, கண்ணாடி போலத் தெரிவது முழுவதும் மறைந்து, தளர்வான C வடிவில் சுருண்டால் வெந்துவிட்டது. உறுதியில்லையென்றால் ஒன்றை வெட்டிப் பாருங்கள்; நடுவில் சாம்பல் நிறமோ, கண்ணாடி போல ஊடுருவித் தெரியும் பகுதியோ இருக்கக் கூடாது.",
+   "back": "See whether it has cooked: if the prawns have turned pink on the outside and white inside as far as the middle part, the glass-like look has completely disappeared, and they have curled into a loose C shape, they are cooked. If not sure, cut one and look; in the middle there must be neither grey colour nor any part that can be seen through like glass."
   },
   "seg.32e58c09609e": {
    "src": "Taste for salt, scatter the coriander leaves and switch off. Do not keep cooking once the prawns are done, or they turn rubbery.",
@@ -6211,10 +6211,10 @@
    "t": "இறால் வெந்துவிட்டது என்று எப்படித் தெரிந்துகொள்வது?",
    "back": "How to know the prawns are cooked?"
   },
-  "seg.45cd36ecb77b": {
-   "src": "They turn pink and opaque all the way through and curl into a loose C shape, usually in 5–6 minutes in the hot masala. A grey, see-through centre means they need a little longer.",
-   "t": "அவை உள்ளே வரை இளஞ்சிவப்பாகவும் ஒளிபுகாததாகவும் மாறி, தளர்வான C வடிவில் சுருளும்; சூடான மசாலாவில் பொதுவாக 5–6 நிமிடத்தில். நடுவில் சாம்பல் நிறமாக, கண்ணாடி போல ஊடுருவித் தெரிந்தால் இன்னும் சற்று நேரம் தேவை.",
-   "back": "They turn pink and opaque right through to the inside and curl into a loose C shape; in hot masala usually in 5–6 minutes. If the middle is grey and glassy see-through, they need a little more time."
+  "seg.d64b1ba7d2e9": {
+   "src": "They turn pink outside, white and opaque all the way through, and curl into a loose C shape, usually in 5–6 minutes in the hot masala. A grey, see-through centre means they need a little longer.",
+   "t": "அவை வெளியே இளஞ்சிவப்பாகவும், உள்ளே நடுப்பகுதி வரை வெண்மையாகவும் மாறி, கண்ணாடி போலத் தெரிவது முழுவதும் மறைந்து, தளர்வான C வடிவில் சுருளும்; சூடான மசாலாவில் பொதுவாக 5–6 நிமிடத்தில். நடுவில் சாம்பல் நிறமாக, கண்ணாடி போல ஊடுருவித் தெரிந்தால் இன்னும் சற்று நேரம் தேவை.",
+   "back": "They turn pink on the outside and white inside as far as the middle part, the glass-like look completely disappears, and they curl into a loose C shape; in hot masala, usually in 5–6 minutes. If the middle is grey and can be seen through like glass, a little more time is needed."
   },
   "seg.2e4c4a4632d7": {
    "src": "What is the difference between iguru and vepudu?",
@@ -12161,10 +12161,10 @@
    "t": "கோழியில் தயிர், தேஜா மிளகாய் தூள், மஞ்சள் தூள், உப்பு தடவுங்கள். 30 நிமிடம் ஃப்ரிட்ஜில் ஊறவிடுங்கள். ஊறும்போது கிண்ணத்தை மூடி வையுங்கள்; உங்கள் கைகளையும் கத்தியையும் வெட்டும் பலகையையும் சோப்பு போட்டுக் கழுவுங்கள்.",
    "back": "Rub yogurt, Teja chilli powder, turmeric powder and salt onto the chicken. Let it soak in the fridge for 30 minutes. While it soaks keep the bowl covered; wash your hands, the knife and the cutting board with soap."
   },
-  "seg.34748959e0ea": {
-   "src": "Royyala pulusu: use 400 g cleaned prawns and simmer only 5–6 minutes, until they are pink and opaque all the way through.",
-   "t": "ரொய்யல புலுசு (இறால் குழம்பு): சுத்தம் செய்த 400 g இறால் பயன்படுத்தி, அவை இளஞ்சிவப்பாகி, உள்ளே நடுப்பகுதி வரை கண்ணாடி போலத் தெரிவது முழுவதும் மறையும் வரை குறைந்த தீயில் 5–6 நிமிடம் மட்டும் கொதிக்கவிடுங்கள்.",
-   "back": "Royyala pulusu (prawn kuzhambu): using 400 g of cleaned prawns, let it boil on a low flame for 5–6 minutes only, until they turn pink and the glass-like look inside, right to the middle, disappears completely."
+  "seg.53e227866982": {
+   "src": "Royyala pulusu: use 400 g cleaned prawns and simmer only 5–6 minutes, until they are pink outside, and white and opaque all the way through.",
+   "t": "ரொய்யல புலுசு (இறால் குழம்பு): சுத்தம் செய்த 400 g இறால் பயன்படுத்தி, அவை வெளியே இளஞ்சிவப்பாகி, உள்ளே நடுப்பகுதி வரை வெண்மையாகி, கண்ணாடி போலத் தெரிவது முழுவதும் மறையும் வரை குறைந்த தீயில் 5–6 நிமிடம் மட்டும் கொதிக்கவிடுங்கள்.",
+   "back": "Royyala pulusu (prawn kuzhambu): Use 400 g cleaned prawns and let them boil on a low flame for only 5–6 minutes, until they turn pink on the outside, turn white inside as far as the middle part, and the glass-like look completely disappears."
   },
   "seg.5ca46c4f2cdb": {
    "src": "4 cups gongura leaves ⟦1⟧about 2 bunches (200 g), picked from the stems, washed and drained well⟦/1⟧",
@@ -12186,10 +12186,10 @@
    "t": "கோங்குரா சிக்கன்: எலும்புடன் கூடிய 750 g கோழி பயன்படுத்துங்கள்; பிரஷர் குக்கர் வேண்டாம். கோங்குரா சேர்க்கும் முன், கோழியை மசாலாவில் 1 கப் சூடான தண்ணீர் ஊற்றி, மூடி, எலும்பின் அருகே இளஞ்சிவப்பு நிறம் முழுவதும் மறையும் வரை 20–25 நிமிடம் சமையுங்கள்.",
    "back": "Gongura chicken: use 750 g chicken with bones; no pressure cooker. Before adding the gongura, pour 1 cup of hot water on the chicken in the masala, cover, and cook for 20–25 minutes until the pink colour near the bone disappears completely."
   },
-  "seg.3c9c2fc23dd9": {
-   "src": "Gongura royyalu: use 500 g cleaned prawns with the same spices, and skip the pressure cooker and the water. Add them after the onions and cook 5–6 minutes, just until they are pink and opaque all the way through, then add the gongura and garam masala and cook only 2–3 minutes more.",
-   "t": "கோங்குரா ரொய்யலு: சுத்தம் செய்த 500 g இறாலை இதே மசாலாக்களுடன் பயன்படுத்துங்கள்; பிரஷர் குக்கரும் தண்ணீரும் வேண்டாம். வெங்காயத்துக்குப் பிறகு இறாலைச் சேர்த்து, அவை இளஞ்சிவப்பாகி, உள்ளே நடுப்பகுதி வரை கண்ணாடி போலத் தெரிவது முழுவதும் மறையும் வரை மட்டும் 5–6 நிமிடம் சமைத்து, பிறகு கோங்குராவையும் கரம் மசாலாவையும் சேர்த்து இன்னும் 2–3 நிமிடம் மட்டும் சமையுங்கள்.",
-   "back": "Gongura royyalu: use 500 g cleaned prawns with these same spices; no pressure cooker and no water. After the onion add the prawns, cook for 5–6 minutes, only until they turn pink and the glass-like look inside, right to the middle, disappears completely, then add the gongura and garam masala and cook for only 2–3 minutes more."
+  "seg.05e94ea8cf75": {
+   "src": "Gongura royyalu: use 500 g cleaned prawns with the same spices, and skip the pressure cooker and the water. Add them after the onions and cook 5–6 minutes, just until they are pink outside, and white and opaque all the way through, then add the gongura and garam masala and cook only 2–3 minutes more.",
+   "t": "கோங்குரா ரொய்யலு: சுத்தம் செய்த 500 g இறாலை இதே மசாலாக்களுடன் பயன்படுத்துங்கள்; பிரஷர் குக்கரும் தண்ணீரும் வேண்டாம். வெங்காயத்துக்குப் பிறகு இறாலைச் சேர்த்து, அவை வெளியே இளஞ்சிவப்பாகி, உள்ளே நடுப்பகுதி வரை வெண்மையாகி, கண்ணாடி போலத் தெரிவது முழுவதும் மறையும் வரை மட்டும் 5–6 நிமிடம் சமைத்து, பிறகு கோங்குராவையும் கரம் மசாலாவையும் சேர்த்து இன்னும் 2–3 நிமிடம் மட்டும் சமையுங்கள்.",
+   "back": "Gongura royyalu: Use 500 g cleaned prawns with these same masalas; no pressure cooker and no water. After the onion, add the prawns and cook for 5–6 minutes, only until they turn pink on the outside, turn white inside as far as the middle part, and the glass-like look completely disappears, then add the gongura and the garam masala and cook for only 2–3 minutes more."
   },
   "seg.e3f7164c4b2a": {
    "src": "Red chilli gongura: fry 6 dried red chillies with the gongura, let them cool completely and grind them together for a darker, sharper curry.",

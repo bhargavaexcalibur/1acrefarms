@@ -6151,10 +6151,10 @@
    "t": "चिङ्गटान् योजयित्वा कुञ्चिताः पाटलवर्णाः च यावत् पचतु, 5–6 निमेषाः। अन्ते गरम-मसालां योजयतु। मध्यम-तीव्राग्नौ पुनः पुनः चालयतु येन मसाला शुष्यति चिङ्गटान् च आवृणोति।",
    "back": "Add the prawns and cook until curled and pink, 5–6 minutes. At the end add the garam masala. On medium-high fire stir again and again so that the masala dries and coats the prawns."
   },
-  "seg.af87e48d1429": {
-   "src": "Check doneness: prawns are cooked when they are pink and opaque all the way through and curled into a loose C. Cut one open if unsure; there should be no grey, see-through centre.",
-   "t": "पक्वतां परीक्षताम्: यदा चिङ्गटाः अन्तः यावत् पाटलाः अपारदर्शकाः च भूत्वा शिथिल-C-आकारेण कुञ्चिताः भवन्ति, तदा पक्वाः। संशये एकं छित्त्वा पश्यतु; मध्ये धूसरः पारदर्शकः भागः न भवेत्।",
-   "back": "Test for doneness: when the prawns are pink and opaque right through inside and curled into a loose C shape, then they are cooked. If in doubt cut one and look; there should be no grey translucent part in the middle."
+  "seg.7c53e786567c": {
+   "src": "Check doneness: prawns are cooked when they are pink outside, white and opaque all the way through, and curled into a loose C. Cut one open if unsure; there should be no grey, see-through centre.",
+   "t": "पक्वतां परीक्षताम्: यदा चिङ्गटाः बहिः पाटलाः, अन्तः श्वेताः अपारदर्शकाः च भूत्वा शिथिल-C-आकारेण कुञ्चिताः भवन्ति, तदा पक्वाः। संशये एकं छित्त्वा पश्यतु; मध्ये धूसरः पारदर्शकः भागः न भवेत्।",
+   "back": "Check the cookedness: when the prawns have become pink on the outside, white and not transparent on the inside, and are curled in a loose C shape, then they are cooked. If in doubt, cut one and look; there should be no grey transparent part in the middle."
   },
   "seg.32e58c09609e": {
    "src": "Taste for salt, scatter the coriander leaves and switch off. Do not keep cooking once the prawns are done, or they turn rubbery.",
@@ -6211,10 +6211,10 @@
    "t": "चिङ्गटाः पक्वाः इति कथं जानीयाम्?",
    "back": "How do I know the prawns are cooked?"
   },
-  "seg.45cd36ecb77b": {
-   "src": "They turn pink and opaque all the way through and curl into a loose C shape, usually in 5–6 minutes in the hot masala. A grey, see-through centre means they need a little longer.",
-   "t": "ते अन्तः यावत् पाटलाः अपारदर्शकाः च भूत्वा शिथिल-C-आकारेण कुञ्चन्ति, उष्णमसालायां प्रायः 5–6 निमेषेषु। मध्ये धूसरः पारदर्शकः भागः चेत् किञ्चित् अधिकः कालः आवश्यकः।",
-   "back": "They become pink and opaque right through inside and curl into a loose C shape, in about 5–6 minutes in the hot masala. If there is a grey translucent part in the middle a little more time is needed."
+  "seg.d64b1ba7d2e9": {
+   "src": "They turn pink outside, white and opaque all the way through, and curl into a loose C shape, usually in 5–6 minutes in the hot masala. A grey, see-through centre means they need a little longer.",
+   "t": "ते बहिः पाटलाः, अन्तः श्वेताः अपारदर्शकाः च भूत्वा शिथिल-C-आकारेण कुञ्चन्ति, उष्णमसालायां प्रायः 5–6 निमेषेषु। मध्ये धूसरः पारदर्शकः भागः चेत् किञ्चित् अधिकः कालः आवश्यकः।",
+   "back": "They become pink on the outside, white and not transparent on the inside, and curl in a loose C shape, in hot masala usually in 5–6 minutes. If there is a grey transparent part in the middle, a little more time is needed."
   },
   "seg.2e4c4a4632d7": {
    "src": "What is the difference between iguru and vepudu?",
@@ -12161,10 +12161,10 @@
    "t": "कुक्कुटमांसे दधि, तेजा-रक्तमरिचचूर्णं, हरिद्राचूर्णं, लवणं च मर्दयतु। 30 निमेषान् शीतकपेटिकायां स्थापयतु। एतस्मिन् काले पात्रम् आच्छाद्य रक्षतु, स्वहस्तौ, छुरिकां, कर्तनफलकं च फेनकेन प्रक्षालयतु।",
    "back": "Rub curd, Teja red chilli powder, turmeric powder and salt into the chicken meat. Keep it in the fridge for 30 minutes. During this time keep the vessel covered, and wash your own hands, the knife and the cutting board with soap."
   },
-  "seg.34748959e0ea": {
-   "src": "Royyala pulusu: use 400 g cleaned prawns and simmer only 5–6 minutes, until they are pink and opaque all the way through.",
+  "seg.53e227866982": {
+   "src": "Royyala pulusu: use 400 g cleaned prawns and simmer only 5–6 minutes, until they are pink outside, and white and opaque all the way through.",
    "t": "रोय्यल पुलुसु: 400 g शोधितान् चिङ्गटान् प्रयुज्य केवलं 5–6 निमेषान् मन्दं क्वाथयतु, यावत् ते पाटलवर्णाः भवन्ति, मध्यभागपर्यन्तं च तेषां पारदर्शकता पूर्णतया अपगच्छति।",
-   "back": "Royyala pulusu: use 400 g cleaned prawns and simmer gently only 5–6 minutes, until they become pink and their see-through look is completely gone, right to the middle."
+   "back": "Royyala pulusu: use 400 g cleaned prawns and boil them gently for only 5–6 minutes, until they become pink in colour and their transparency goes away completely, right to the middle part."
   },
   "seg.5ca46c4f2cdb": {
    "src": "4 cups gongura leaves ⟦1⟧about 2 bunches (200 g), picked from the stems, washed and drained well⟦/1⟧",
@@ -12186,10 +12186,10 @@
    "t": "गोंगूर-कुक्कुटमांसम्: 750 g सास्थि कुक्कुटमांसं प्रयुङ्क्ताम्, प्रेशर-कुकरं त्यजतु, गोंगूरयोजनात् पूर्वं मसालायां 1 चषकेण उष्णजलेन सह आच्छाद्य 20–25 निमेषान् पचतु, यावत् अस्थिसमीपे पाटलवर्णः पूर्णतया अपगच्छति।",
    "back": "Gongura chicken meat: use 750 g chicken meat with bone, leave out the pressure cooker, and before adding the gongura cook it covered in the masala with 1 cup hot water for 20–25 minutes, until the pink colour near the bone is completely gone."
   },
-  "seg.3c9c2fc23dd9": {
-   "src": "Gongura royyalu: use 500 g cleaned prawns with the same spices, and skip the pressure cooker and the water. Add them after the onions and cook 5–6 minutes, just until they are pink and opaque all the way through, then add the gongura and garam masala and cook only 2–3 minutes more.",
+  "seg.05e94ea8cf75": {
+   "src": "Gongura royyalu: use 500 g cleaned prawns with the same spices, and skip the pressure cooker and the water. Add them after the onions and cook 5–6 minutes, just until they are pink outside, and white and opaque all the way through, then add the gongura and garam masala and cook only 2–3 minutes more.",
    "t": "गोंगूर रोय्यलु: 500 g शोधितान् चिङ्गटान् ताभिः एव मसालाभिः सह प्रयुङ्क्ताम्, प्रेशर-कुकरं जलं च न प्रयुङ्क्ताम्। चिङ्गटान् पलाण्डूनाम् अनन्तरं योजयित्वा 5–6 निमेषान् पचतु, केवलं यावत् ते पाटलवर्णाः भवन्ति, मध्यभागपर्यन्तं च तेषां पारदर्शकता पूर्णतया अपगच्छति, ततः गोंगूरं गरम-मसालां च योजयित्वा केवलं 2–3 निमेषान् अधिकं पचतु।",
-   "back": "Gongura royyalu: use 500 g cleaned prawns with those same spices, and do not use the pressure cooker or water. Add the prawns after the onions and cook 5–6 minutes, only until they become pink and their see-through look is completely gone, right to the middle, then add the gongura and garam masala and cook only 2–3 minutes more."
+   "back": "Gongura royyalu: use 500 g cleaned prawns with those same spices, and do not use a pressure cooker or water. Add the prawns after the onions and cook for 5–6 minutes, only until they become pink in colour and their transparency goes away completely, right to the middle part, then add the gongura and garam masala and cook for only 2–3 minutes more."
   },
   "seg.e3f7164c4b2a": {
    "src": "Red chilli gongura: fry 6 dried red chillies with the gongura, let them cool completely and grind them together for a darker, sharper curry.",
